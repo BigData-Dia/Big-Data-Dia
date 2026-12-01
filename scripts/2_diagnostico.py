@@ -1,342 +1,448 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
-"""
-Diagnóstico de los datos originales de DIA (Tarea 3.2).
-
-Python >= 3.10
-Dependencia: pandas
-
-Uso:
-  python scripts/2_diagnostico.py
-
-Lee todas las capturas de:
-data/raw/<fecha_hora>/productos_dia.json
-
-Solo muestra resultados por pantalla: no modifica los originales.
-Cada fila del DataFrame es la aparición de un producto en una categoría.
-"""
 
 import json
-import sys
 from pathlib import Path
 
 import pandas as pd
 
 
-# ============================================================
-# 1. CONFIGURACIÓN
-# ============================================================
+# 0. CONFIGURACIÓN -------------------------------------------------------
 
-RAW_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
+# Si CAPTURA es None, se selecciona la captura más reciente.
+# Para elegir una concreta:
+# CAPTURA = "2026-11-09T13-32-49-511162Z"
+CAPTURA = None
 
-# Columnas que se muestran en los primeros registros
-SAMPLE_COLUMNS = [
-    "captura", "category_name", "object_id", "display_name", "brand",
-    "prices.price", "prices.price_per_unit", "prices.measure_unit",
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+
+
+# 1. LOCALIZAR LA CAPTURA ------------------------------------------------
+
+if CAPTURA is None:
+    capturas = sorted(
+        [
+            carpeta
+            for carpeta in RAW_DIR.iterdir()
+            if carpeta.is_dir()
+            and (carpeta / "metadata.json").exists()
+            and (carpeta / "categories").is_dir()
+        ],
+        key=lambda carpeta: carpeta.name,
+        reverse=True,
+    )
+
+    if not capturas:
+        raise FileNotFoundError("No se han encontrado capturas válidas.")
+
+    carpeta = capturas[0]
+
+else:
+    carpeta = RAW_DIR / CAPTURA
+
+if not carpeta.exists():
+    raise FileNotFoundError(f"No existe la captura: {carpeta}")
+
+carpeta_categorias = carpeta / "categories"
+
+if not carpeta_categorias.is_dir():
+    raise FileNotFoundError(
+        f"No existe la carpeta de categorías: {carpeta_categorias}"
+    )
+
+print("CAPTURA ANALIZADA:", carpeta.name)
+
+
+# 2. CARGAR LOS ARCHIVOS ORIGINALES --------------------------------------
+
+productos = []
+
+archivos = sorted(carpeta_categorias.glob("*.json"))
+
+if not archivos:
+    raise FileNotFoundError("No hay archivos JSON en la carpeta categories.")
+
+for archivo in archivos:
+
+    datos = json.loads(archivo.read_text(encoding="utf-8-sig"))
+
+    if not isinstance(datos, dict):
+        raise ValueError(f"El archivo {archivo.name} no contiene un objeto JSON.")
+
+    if not isinstance(datos.get("products"), list):
+        raise ValueError(
+            f"El archivo {archivo.name} no contiene una lista 'products'."
+        )
+
+    # Guardamos cada producto y añadimos información de procedencia
+    # para saber de qué archivo procede.
+    for producto in datos["products"]:
+
+        registro = producto.copy()
+
+        registro["_archivo"] = archivo.name
+        registro["_subcategoria_id"] = datos.get("id")
+        registro["_subcategoria_nombre"] = datos.get("name")
+
+        productos.append(registro)
+
+
+# Aplanamos los productos para examinarlos con pandas.
+original = pd.json_normalize(productos)
+
+if not productos:
+    raise ValueError(
+        "La captura no contiene productos para diagnosticar."
+    )
+
+# Campos que queremos estudiar.
+campos = [
+    "id",
+    "sku_id",
+    "brand",
+    "display_name",
+    "categories",
+    "thumbnail",
+    "price",
+    "price_per_unit",
+    "measure_unit",
+    "currency",
+    "cantidad_contenido",
+    "unidad_contenido",
 ]
 
-# Columnas numéricas cuyo rango se revisa
-NUMERIC_COLUMNS = [
-    "prices.price", "prices.price_per_unit", "prices.strikethrough_price",
-    "prices.discount_percentage", "units_in_stock", "weight",
-    "expiration_days", "units_in_cart",
-]
 
-# Columnas categóricas cuyos valores se cuentan
-CATEGORICAL_COLUMNS = [
-    "prices.measure_unit", "prices.currency", "headband_promotion",
-    "prices.is_club_price", "prices.is_promo_price",
-]
+# 3. EXAMINAR LA ESTRUCTURA ----------------------------------------------
 
-# Conversión de las unidades del nombre a kg o litros
-UNIT_FACTORS = {"kg": 1, "g": 0.001, "l": 1, "ml": 0.001, "cl": 0.01}
+print("\n--- ESTRUCTURA DE LOS DATOS ---")
 
+print("Número de archivos de subcategorías:", len(archivos))
+print("Número de filas y columnas:", original.shape)
 
-# ============================================================
-# 2. UTILIDADES
-# ============================================================
+print("\nTipos de datos:")
+print(original.dtypes)
 
-def title(text: str) -> None:
-    print(f"\n{'=' * 70}\n{text}\n{'=' * 70}")
+print("\nPrimeros registros:")
+print(
+    original.reindex(columns=campos)
+    .head()
+    .to_string(index=False, max_colwidth=40)
+)
 
 
-def show(label: str, value: object) -> None:
-    print(f"  {label}: {value}")
+# 4. COMPROBAR VALORES AUSENTES Y TEXTOS VACÍOS --------------------------
+
+print("\n--- VALORES AUSENTES ---")
+
+datos_relevantes = original.reindex(columns=campos)
+
+ausencias = datos_relevantes.isna().sum()
+
+print("Valores ausentes en los campos relevantes:")
+print(ausencias)
 
 
-# ============================================================
-# 3. CARGA DE LOS DATOS ORIGINALES
-# ============================================================
+def es_texto_vacio(valor):
 
-def load_capture(path: Path) -> tuple[pd.DataFrame, bool]:
-    """Aplana una captura: una fila por aparición producto-categoría.
+    if isinstance(valor, str):
+        return valor.strip() == ""
 
-    Devuelve también el indicador complete del archivo.
-    """
-    with path.open(encoding="utf-8") as file:
-        data = json.load(file)
+    return False
 
-    df = pd.json_normalize(
-        data["categories"],
-        record_path="items",
-        meta=["id", "name", "complete"],
-        meta_prefix="category_",
+
+vacios = datos_relevantes.map(es_texto_vacio).sum()
+
+print("\nTextos vacíos o compuestos solo por espacios:")
+print(vacios)
+
+
+# 5. COMPROBAR PRODUCTOS REPETIDOS ---------------------------------------
+
+print("\n--- DUPLICADOS E IDENTIFICADORES ---")
+
+# Convertimos los productos a texto para poder comparar
+# también los campos que contienen listas u objetos.
+textos_completos = []
+
+textos_sin_categoria = []
+
+for producto in productos:
+
+    producto_original = {
+        clave: valor
+        for clave, valor in producto.items()
+        if clave not in [
+            "_archivo",
+            "_subcategoria_id",
+            "_subcategoria_nombre",
+        ]
+    }
+
+    texto = json.dumps(
+        producto_original,
+        sort_keys=True,
+        ensure_ascii=False
     )
-    df.insert(0, "captura", path.parent.name)
-    df.insert(1, "captured_at", pd.to_datetime(data["captured_at"]))
-    return df, data["complete"]
 
+    textos_completos.append(texto)
 
-def load_all() -> pd.DataFrame:
-    files = sorted(RAW_DIR.glob("*/productos_dia.json"))
-    if not files:
-        sys.exit(f"No hay capturas en {RAW_DIR}")
+    # Se crea una copia sin el campo categories.
+    # Así podemos detectar productos iguales que aparecen
+    # en distintas categorías.
+    producto_sin_categoria = producto_original.copy()
+    producto_sin_categoria.pop("categories", None)
 
-    title("1. CARGA DE LOS DATOS ORIGINALES")
-    frames = []
-    for path in files:
-        df, complete = load_capture(path)
-        frames.append(df)
-        show(path.relative_to(RAW_DIR.parent.parent),
-             f"{path.stat().st_size:,} bytes | complete={complete}")
-
-    return pd.concat(frames, ignore_index=True)
-
-
-# ============================================================
-# 4. ESTRUCTURA
-# ============================================================
-
-def check_structure(df: pd.DataFrame) -> None:
-    title("2. ESTRUCTURA")
-    print(f"Filas y columnas: {df.shape}")
-    print(df.groupby("captura").size().rename("filas").to_string())
-
-    print("\nTipos de datos:")
-    print(df.dtypes.to_string())
-
-    print("\nPrimeros registros:")
-    print(df[SAMPLE_COLUMNS].head().to_string(index=False))
-
-
-# ============================================================
-# 5. CALIDAD: AUSENTES, REPETIDOS Y CLAVES
-# ============================================================
-
-def check_missing(df: pd.DataFrame) -> None:
-    title("3. CALIDAD: VALORES AUSENTES")
-    missing = df.isna().sum()
-    missing = missing[missing > 0].sort_values(ascending=False)
-    print(pd.DataFrame({
-        "ausentes": missing,
-        "%": (missing / len(df) * 100).round(1),
-    }).to_string())
-
-    brand = df["brand"].dropna()
-    show("brand vacía", (brand.str.strip() == "").sum())
-    show("brand con espacios sobrantes", (brand != brand.str.strip()).sum())
-    show("display_name vacío", (df["display_name"].str.strip() == "").sum())
-
-
-def check_duplicates(df: pd.DataFrame) -> None:
-    title("3. CALIDAD: FILAS REPETIDAS")
-    # Las listas y diccionarios no se pueden comparar: se pasan a texto.
-    hashable = df.map(
-        lambda v: json.dumps(v, sort_keys=True, ensure_ascii=False)
-        if isinstance(v, (list, dict)) else v
+    texto_sin_categoria = json.dumps(
+        producto_sin_categoria,
+        sort_keys=True,
+        ensure_ascii=False
     )
-    category_columns = ["category_id", "category_name", "category_complete"]
-    show("filas idénticas", hashable.duplicated().sum())
-    show("filas idénticas salvo la categoría",
-         hashable.drop(columns=category_columns).duplicated().sum())
+
+    textos_sin_categoria.append(texto_sin_categoria)
 
 
-def check_keys(df: pd.DataFrame) -> None:
-    title("3. CALIDAD: CLAVES DE LA TAREA 3.1")
-    show("object_id distinto de sku_id", (df["object_id"] != df["sku_id"]).sum())
-    show("object_id con sufijo de pack (filas)",
-         (~df["object_id"].str.fullmatch(r"\d+")).sum())
+productos_como_texto = pd.Series(textos_completos)
+productos_sin_categoria = pd.Series(textos_sin_categoria)
 
-    summary = df.groupby("captura").agg(
-        filas=("object_id", "size"),
-        object_id_unicos=("object_id", "nunique"),
+repeticiones_completas = productos_como_texto.duplicated().sum()
+
+repeticiones_sin_categoria = (
+    productos_sin_categoria.duplicated().sum()
+)
+
+ids = datos_relevantes["id"]
+
+repeticiones_id = ids.duplicated().sum()
+
+ids_repetidos = ids[
+    ids.duplicated(keep=False)
+].nunique()
+
+print("Registros completos repetidos:", repeticiones_completas)
+
+print(
+    "Registros repetidos al excluir la categoría:",
+    repeticiones_sin_categoria
+)
+
+print("Productos únicos según su ID:", ids.nunique())
+
+print(
+    "Veces que aparece un ID después de su primera aparición:",
+    repeticiones_id
+)
+
+print("IDs que aparecen más de una vez:", ids_repetidos)
+
+print(
+    "Un ID repetido puede corresponder a un producto "
+    "presente en varias subcategorías."
+)
+
+
+# 6. COMPROBAR CATEGORÍAS -----------------------------------------------
+
+print("\n--- CATEGORÍAS ---")
+
+nombres_categorias = []
+
+for producto in productos:
+
+    categorias_producto = producto.get("categories")
+
+    if isinstance(categorias_producto, list):
+
+        for categoria in categorias_producto:
+
+            if isinstance(categoria, dict):
+                nombre = categoria.get("name")
+
+                if isinstance(nombre, str):
+                    nombres_categorias.append(nombre)
+
+
+categorias = pd.Series(nombres_categorias, dtype="object")
+
+print("Categorías diferentes:", categorias.nunique())
+
+print("\nNúmero de apariciones por categoría:")
+print(categorias.value_counts())
+
+
+def no_tiene_categorias(valor):
+
+    if not isinstance(valor, list):
+        return True
+
+    if len(valor) == 0:
+        return True
+
+    return False
+
+
+categorias_vacias = datos_relevantes["categories"].map(
+    no_tiene_categorias
+).sum()
+
+
+print(
+    "\nApariciones sin una lista de categorías informada:",
+    categorias_vacias
+)
+
+
+# 7. COMPROBAR UNIDADES --------------------------------------------------
+
+print("\n--- UNIDADES DE MEDIDA ---")
+
+unidades = datos_relevantes["measure_unit"]
+
+print("Unidades encontradas:")
+print(unidades.value_counts(dropna=False))
+
+
+# No imponemos una lista de unidades permitidas.
+# Primero examinamos los valores que devuelve DIA.
+
+
+# 8. COMPROBAR VALORES NUMÉRICOS ----------------------------------------
+
+print("\n--- PRECIOS Y CANTIDADES ---")
+
+precios = pd.to_numeric(
+    original["price"],
+    errors="coerce"
+)
+
+precios_referencia = pd.to_numeric(
+    original["price_per_unit"],
+    errors="coerce"
+)
+
+cantidades = pd.to_numeric(
+    original["cantidad_contenido"],
+    errors="coerce"
+)
+
+
+precios_no_numericos = (
+    original["price"].notna()
+    & precios.isna()
+)
+
+precios_referencia_no_numericos = (
+    original["price_per_unit"].notna()
+    & precios_referencia.isna()
+)
+
+cantidades_no_numericas = (
+    original["cantidad_contenido"].notna()
+    & cantidades.isna()
+)
+
+
+print(
+    "Precios informados que no se interpretan como números:",
+    precios_no_numericos.sum()
+)
+
+print(
+    "Precios por unidad que no se interpretan como números:",
+    precios_referencia_no_numericos.sum()
+)
+
+print(
+    "Cantidades informadas que no se interpretan como números:",
+    cantidades_no_numericas.sum()
+)
+
+print(
+    "Precios iguales o inferiores a cero:",
+    (precios <= 0).sum()
+)
+
+print(
+    "Precios por unidad iguales o inferiores a cero:",
+    (precios_referencia <= 0).sum()
+)
+
+print(
+    "Cantidades iguales o inferiores a cero:",
+    (cantidades <= 0).sum()
+)
+
+
+# Resumen de monedas.
+print("\nMonedas encontradas:")
+print(original["currency"].value_counts(dropna=False))
+
+
+# 9. COMPROBAR MARCAS ----------------------------------------------------
+
+print("\n--- MARCAS ---")
+
+marcas = datos_relevantes["brand"]
+
+marcas_vacias = marcas.isna().sum()
+
+marcas_con_espacios = marcas.map(
+    lambda valor: (
+        isinstance(valor, str)
+        and valor != valor.strip()
     )
-    summary["object_id_repetidos"] = summary["filas"] - summary["object_id_unicos"]
-    summary["object_id_categoria_repetidos"] = df.groupby("captura").apply(
-        lambda g: g.duplicated(["object_id", "category_id"]).sum()
-    )
-    print(summary.to_string())
+).sum()
 
-    show("(object_id, captured_at) únicos",
-         len(df.drop_duplicates(["object_id", "captured_at"])))
+print("Marcas ausentes:", marcas_vacias)
 
-    print("\nCategorías por producto:")
-    per_product = df.groupby(["captura", "object_id"])["category_id"].nunique()
-    print(per_product.value_counts().sort_index().to_string())
+print(
+    "Marcas con espacios al principio o al final:",
+    marcas_con_espacios
+)
 
-    print("\nProductos con valores distintos entre sus apariciones:")
-    for column in ["display_name", "brand", "prices.price",
-                   "prices.price_per_unit", "units_in_stock"]:
-        varies = df.groupby(["captura", "object_id"])[column].nunique(dropna=False) > 1
-        show(column, varies.sum())
+print("Marcas diferentes:", marcas.nunique())
 
 
-# ============================================================
-# 6. CAMPOS RELEVANTES: CATEGORÍAS Y RANGOS
-# ============================================================
+# 10. COMPROBAR METADATA DE LA CAPTURA ----------------------------------
 
-def check_categories(df: pd.DataFrame) -> None:
-    title("4. CATEGORÍAS Y VALORES CATEGÓRICOS")
-    show("categorías distintas", df["category_name"].nunique())
+print("\n--- METADATA DE LA CAPTURA ---")
 
-    print("\nCategorías marcadas incompletas en el JSON:")
-    incomplete = df[~df["category_complete"].astype(bool)]
-    print(incomplete.groupby(["captura", "category_name"]).size()
-          .rename("filas").to_string())
+archivo_metadata = carpeta / "metadata.json"
 
-    for column in CATEGORICAL_COLUMNS:
-        print(f"\n{column}:")
-        print(df[column].value_counts(dropna=False).to_string())
+metadata = json.loads(
+    archivo_metadata.read_text(encoding="utf-8-sig")
+)
 
-    brand = df["brand"].dropna()
-    print()
-    show("marcas distintas", brand.nunique())
-    show("tras quitar espacios", brand.str.strip().nunique())
-    show("tras quitar espacios y pasar a minúsculas",
-         brand.str.strip().str.lower().nunique())
+print("Fecha de obtención:", metadata.get("started_at"))
+print("Fecha de finalización:", metadata.get("finished_at"))
+print("Estado de la captura:", metadata.get("status"))
 
+resumen = metadata.get("summary", {})
 
-def check_ranges(df: pd.DataFrame, products: pd.DataFrame) -> None:
-    title("4. RANGOS NUMÉRICOS")
-    print(df[NUMERIC_COLUMNS].describe().T.round(2).to_string())
+print(
+    "Subcategorías esperadas:",
+    resumen.get("expected_subcategories")
+)
 
-    price = products["prices.price"]
-    ppu = products["prices.price_per_unit"]
-    strike = products["prices.strikethrough_price"]
-    discount = products["prices.discount_percentage"]
-    stock = products["units_in_stock"]
+print(
+    "Subcategorías descargadas correctamente:",
+    resumen.get("successful_subcategories")
+)
 
-    print("\nComprobaciones (productos únicos por captura):")
-    show("price <= 0", (price <= 0).sum())
-    show("price_per_unit <= 0", (ppu <= 0).sum())
-    show("price_per_unit > 500 €", (ppu > 500).sum())
-    show("strikethrough_price < price", (strike < price).sum())
-    show("discount_percentage fuera de 0-100", (~discount.between(0, 100)).sum())
-    show("descuento declarado y calculado difieren > 2 pp",
-         (((1 - price / strike) * 100 - discount).abs() > 2).sum())
-    show("units_in_stock == 0", (stock == 0).sum())
-    show("units_in_stock < 0", (stock < 0).sum())
-    show("weight == 0", (products["weight"] == 0).sum())
+print("Errores registrados:", len(metadata.get("errors", [])))
 
-    print("\nprice_per_unit más altos:")
-    print(products.nlargest(5, "prices.price_per_unit")[
-        ["captura", "object_id", "display_name", "prices.price",
-         "prices.price_per_unit", "prices.measure_unit"]
-    ].to_string(index=False))
+for error in metadata.get("errors", []):
+    print("-", error)
 
 
-def check_price_per_unit(products: pd.DataFrame) -> None:
-    """Compara la cantidad del nombre con la que implica price / price_per_unit."""
-    title("4. COHERENCIA ENTRE NOMBRE Y PRECIO POR UNIDAD")
-    content = products["display_name"].str.extract(
-        r"(?:(\d+)\s*x\s*)?(\d+(?:[.,]\d+)?)\s*(kg|g|l|ml|cl)\b"
-        r"(?!.*\d+(?:[.,]\d+)?\s*(?:kg|g|l|ml|cl)\b)",
-        flags=2,  # re.IGNORECASE
-    )
-    count = content[0].fillna("1").astype(float)
-    quantity = content[1].str.replace(",", ".").astype(float)
-    factor = content[2].str.lower().map(UNIT_FACTORS)
+# Comprobamos los códigos HTTP de las peticiones realizadas.
+peticiones = metadata.get("requests", [])
 
-    stated = count * quantity * factor
-    implied = products["prices.price"] / products["prices.price_per_unit"]
-    ratio = implied / stated
+estados_http = pd.Series([
+    peticion.get("http_status")
+    for peticion in peticiones
+])
 
-    comparable = (products["prices.measure_unit"].isin(["KILO", "LITRO"])
-                  & stated.notna())
-    mismatch = comparable & ~ratio.between(0.8, 1.25)
-
-    show("KILO/LITRO con cantidad en el nombre", comparable.sum())
-    show("discrepancias > 20 %", mismatch.sum())
-    show("productos distintos", products.loc[mismatch, "object_id"].nunique())
-    show("desviación x100 o más",
-         (mismatch & ((ratio <= 0.01) | (ratio >= 100))).sum())
-
-    print(products.loc[mismatch]
-          .assign(cantidad_nombre=stated, cantidad_implicita=implied.round(4))
-          .sort_values("cantidad_implicita")
-          [["captura", "object_id", "display_name", "prices.price",
-            "prices.price_per_unit", "cantidad_nombre", "cantidad_implicita"]]
-          .to_string(index=False))
+print("\nEstados HTTP de las peticiones:")
+print(estados_http.value_counts(dropna=False))
 
 
-def check_packs(products: pd.DataFrame) -> None:
-    title("4. IDENTIFICADORES CON SUFIJO DE PACK")
-    is_pack = ~products["object_id"].str.fullmatch(r"\d+")
-    packs = products[is_pack]
-    show("productos con sufijo", len(packs))
-    print(packs["object_id"].str.extract(r"(P\d+)$")[0]
-          .value_counts().rename_axis("sufijo").rename("productos").to_string())
-
-    base_ids = packs["object_id"].str.extract(r"^(\d+)")[0]
-    show("con su id base también presente",
-         f"{base_ids.isin(products['object_id']).sum()} de {len(packs)}")
-
-
-# ============================================================
-# 7. COBERTURA TEMPORAL
-# ============================================================
-
-def check_coverage(products: pd.DataFrame) -> None:
-    title("4. COBERTURA TEMPORAL")
-    print(products.groupby("captura")["captured_at"]
-          .agg(["min", "max", "nunique"]).to_string())
-
-    captures = sorted(products["captura"].unique())
-    if len(captures) < 2:
-        return
-
-    first, last = (
-        products[products["captura"] == c].set_index("object_id")["prices.price"]
-        for c in captures[-2:]
-    )
-    common = first.index.intersection(last.index)
-    diff = last[common] - first[common]
-
-    print()
-    show("productos comunes", len(common))
-    show("solo en la primera", len(first.index.difference(last.index)))
-    show("solo en la segunda", len(last.index.difference(first.index)))
-    show("comunes con cambio de price",
-         f"{(diff != 0).sum()} ({(diff != 0).mean() * 100:.1f} %)")
-    show("subidas", (diff > 0).sum())
-    show("bajadas", (diff < 0).sum())
-
-
-# ============================================================
-# 8. PROCESO PRINCIPAL
-# ============================================================
-
-def main() -> None:
-    sys.stdout.reconfigure(encoding="utf-8")
-    pd.set_option("display.width", 200)
-    pd.set_option("display.max_columns", 30)
-    pd.set_option("display.max_colwidth", 60)
-
-    df = load_all()
-    # Un producto por captura para las comprobaciones de valores.
-    products = df.drop_duplicates(["captura", "object_id"])
-
-    check_structure(df)
-    check_missing(df)
-    check_duplicates(df)
-    check_keys(df)
-    check_categories(df)
-    check_ranges(df, products)
-    check_price_per_unit(products)
-    check_packs(products)
-    check_coverage(products)
-
-
-if __name__ == "__main__":
-    main()
+print("\n--- FIN DEL DIAGNÓSTICO ---")
