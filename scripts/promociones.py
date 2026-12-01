@@ -1,14 +1,19 @@
 """Promociones publicadas por DIA; importes monetarios en céntimos."""
 
 import re
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal, DecimalException, ROUND_HALF_UP
 
 
 def centimos(value):
     if value is None:
         return None
-    return int((Decimal(str(value).replace(',', '.')) * 100).quantize(
-        Decimal('1'), rounding=ROUND_HALF_UP))
+    try:
+        amount = Decimal(str(value).replace(',', '.'))
+        if amount.is_finite() and amount >= 0:
+            return int((amount * 100).quantize(Decimal('1'), rounding=ROUND_HALF_UP))
+    except DecimalException:
+        pass
+    return None
 
 
 def clasificar_promocion(description):
