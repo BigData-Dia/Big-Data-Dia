@@ -1,0 +1,666 @@
+{
+  "id": "L2322",
+  "name": "Barritas de cereales y proteínas",
+  "products": [
+    {
+      "id": "43947",
+      "sku_id": "43947",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de cereales con chocolate con leche Gran Dia 150 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/43947",
+      "thumbnail": "https://www.dia.es/product_images/43947/43947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306044",
+      "sku_id": "306044",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de frutos secos con chocolate y sal Gran Dia 90 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/306044",
+      "thumbnail": "https://www.dia.es/product_images/306044/306044_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 19.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306042",
+      "sku_id": "306042",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de cereales con chocolate blanco y frutos rojos Gran Dia 138 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/306042",
+      "thumbnail": "https://www.dia.es/product_images/306042/306042_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 12.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.138,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43949",
+      "sku_id": "43949",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de cereales plátano y chocolate con leche Gran Dia 150 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/43949",
+      "thumbnail": "https://www.dia.es/product_images/43949/43949_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306043",
+      "sku_id": "306043",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de cereales con plátano sin azúcares añadidos Gran Dia 150 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/306043",
+      "thumbnail": "https://www.dia.es/product_images/306043/306043_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 10.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43948",
+      "sku_id": "43948",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de cereales con avellanas Gran Dia 150 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/43948",
+      "thumbnail": "https://www.dia.es/product_images/43948/43948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 10.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306045",
+      "sku_id": "306045",
+      "brand": "Gran Dia",
+      "display_name": "Barritas de avena y pasas con zanahoria y naranja Gran Dia 138 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/306045",
+      "thumbnail": "https://www.dia.es/product_images/306045/306045_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 11.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.138,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307461",
+      "sku_id": "307461",
+      "brand": "Dia El diablo",
+      "display_name": "Barrita energética Dia El diablo 90 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/307461",
+      "thumbnail": "https://www.dia.es/product_images/307461/307461_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250334",
+      "sku_id": "250334",
+      "brand": "Nature Valley",
+      "display_name": "Barrita de avena y chocolate Nature Valley 210 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/250334",
+      "thumbnail": "https://www.dia.es/product_images/250334/250334_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 12.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314062",
+      "sku_id": "314062",
+      "brand": "Kellogg's",
+      "display_name": "Bizcochito con avena y chocolate Kellogg's 180 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/314062",
+      "thumbnail": "https://www.dia.es/product_images/314062/314062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312688",
+      "sku_id": "312688",
+      "brand": "Corny",
+      "display_name": "Barrita de cereales chocolate y banana Corny 50 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/312688",
+      "thumbnail": "https://www.dia.es/product_images/312688/312688_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304667",
+      "sku_id": "304667",
+      "brand": "Nakd",
+      "display_name": "Barritas proteicas de cacao y avellana Nakd 135 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/304667",
+      "thumbnail": "https://www.dia.es/product_images/304667/304667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 27.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292863",
+      "sku_id": "292863",
+      "brand": "Nakd",
+      "display_name": "Barritas de fruta y cacahuete Nakd 140 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/292863",
+      "thumbnail": "https://www.dia.es/product_images/292863/292863_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 23.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271171",
+      "sku_id": "271171",
+      "brand": "Nakd",
+      "display_name": "Barritas de fruta con frutos secos y arándanos Nakd 140 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/271171",
+      "thumbnail": "https://www.dia.es/product_images/271171/271171_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 23.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "232052",
+      "sku_id": "232052",
+      "brand": "Bicentury",
+      "display_name": "Barritas de cereales bañadas con chocolate negro sin azúcares Bicentury 102 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/232052",
+      "thumbnail": "https://www.dia.es/product_images/232052/232052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 35.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.102,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262294",
+      "sku_id": "262294",
+      "brand": "Nature Valley",
+      "display_name": "Barritas proteicas de cacahuete y chocolate Nature Valley 160 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/262294",
+      "thumbnail": "https://www.dia.es/product_images/262294/262294_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 4.08,
+      "price_per_unit": 25.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287449",
+      "sku_id": "287449",
+      "brand": "Just loading",
+      "display_name": "Barritas energéticas con dátil, coco y nueces Just loading 40 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/287449",
+      "thumbnail": "https://www.dia.es/product_images/287449/287449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 27.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296122",
+      "sku_id": "296122",
+      "brand": "Just loading",
+      "display_name": "Barrita de proteínas de coco y chocolate Just loading 27 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/296122",
+      "thumbnail": "https://www.dia.es/product_images/296122/296122_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 37.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.027,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256556",
+      "sku_id": "256556",
+      "brand": "Just loading",
+      "display_name": "Barrita proteína sabor chocolate blanco con stracciatella Just loading 35 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/256556",
+      "thumbnail": "https://www.dia.es/product_images/256556/256556_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 42.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250333",
+      "sku_id": "250333",
+      "brand": "Nature Valley",
+      "display_name": "Barritas de cereales de avena y miel crunchy Nature Valley 210 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/250333",
+      "thumbnail": "https://www.dia.es/product_images/250333/250333_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 12.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "235134",
+      "sku_id": "235134",
+      "brand": "Bicentury",
+      "display_name": "Barritas de cereales y cacao bañadas en chocolate con leche Bicentury 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/235134",
+      "thumbnail": "https://www.dia.es/product_images/235134/235134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 30.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279597",
+      "sku_id": "279597",
+      "brand": "Corny",
+      "display_name": "Barritas de cereales con cacahuetes y cacao Corny 35 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/279597",
+      "thumbnail": "https://www.dia.es/product_images/279597/279597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 56.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313161",
+      "sku_id": "313161",
+      "brand": "Kellogg's",
+      "display_name": "Barritas de chocolate y almendras high protein Kellogg's 140 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/313161",
+      "thumbnail": "https://www.dia.es/product_images/313161/313161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 28.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "245356",
+      "sku_id": "245356",
+      "brand": "Kellogg's",
+      "display_name": "Barritas de cereales con coco, cacao, anacardos y crema de almendra protein Kellogg's Special K 112 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/245356",
+      "thumbnail": "https://www.dia.es/product_images/245356/245356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 34.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.112,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314063",
+      "sku_id": "314063",
+      "brand": "Kellogg's",
+      "display_name": "Bizcochito con avena y pasas Kellogg's 180 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/314063",
+      "thumbnail": "https://www.dia.es/product_images/314063/314063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306677",
+      "sku_id": "306677",
+      "brand": "Kellogg's",
+      "display_name": "Barrita de cereales con coco, cacao y anacardos protein Kellogg's Special K 35 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/306677",
+      "thumbnail": "https://www.dia.es/product_images/306677/306677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 28.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307920",
+      "sku_id": "307920",
+      "brand": "Just loading",
+      "display_name": "Barritas energéticas sabor cacahuete con probióticos Just loading 105 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/307920",
+      "thumbnail": "https://www.dia.es/product_images/307920/307920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 33.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301583",
+      "sku_id": "301583",
+      "brand": "Fibre one",
+      "display_name": "Barritas de brownie de chocolate Fibre one 96 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/301583",
+      "thumbnail": "https://www.dia.es/product_images/301583/301583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 30.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.096,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307919",
+      "sku_id": "307919",
+      "brand": "Just loading",
+      "display_name": "Barritas energéticas sabor muffin de arándanos con probióticos Just loading 105 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/307919",
+      "thumbnail": "https://www.dia.es/product_images/307919/307919_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 33.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309208",
+      "sku_id": "309208",
+      "brand": "Just loading",
+      "display_name": "Barrita energética sabor cacahuete con creatina Just loading 40 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/309208",
+      "thumbnail": "https://www.dia.es/product_images/309208/309208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 32.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301595",
+      "sku_id": "301595",
+      "brand": "Corny",
+      "display_name": "Barrita de chocolate con 30% de proteínas Corny 50 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/301595",
+      "thumbnail": "https://www.dia.es/product_images/301595/301595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313095",
+      "sku_id": "313095",
+      "brand": "Bicentury",
+      "display_name": "Barrita de proteína choco brownie Bicentury 57 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/313095",
+      "thumbnail": "https://www.dia.es/product_images/313095/313095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 48.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.057,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313162",
+      "sku_id": "313162",
+      "brand": "Kellogg's",
+      "display_name": "Barritas de almendras y caramelo salado high protein Kellogg's 140 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/313162",
+      "thumbnail": "https://www.dia.es/product_images/313162/313162_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 28.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

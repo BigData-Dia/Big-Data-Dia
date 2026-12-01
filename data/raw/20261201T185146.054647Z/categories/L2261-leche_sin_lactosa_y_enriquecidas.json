@@ -1,0 +1,946 @@
+{
+  "id": "L2261",
+  "name": "Leche sin lactosa y enriquecidas",
+  "products": [
+    {
+      "id": "130063P6",
+      "sku_id": "130063P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada sin lactosa Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/130063P6",
+      "thumbnail": "https://www.dia.es/product_images/130063P6/130063P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 5.64,
+      "price_per_unit": 0.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "185450P6",
+      "sku_id": "185450P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada sin lactosa Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/185450P6",
+      "thumbnail": "https://www.dia.es/product_images/185450P6/185450P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 5.46,
+      "price_per_unit": 0.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130063",
+      "sku_id": "130063",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada sin lactosa Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/130063",
+      "thumbnail": "https://www.dia.es/product_images/130063/130063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 0.94,
+      "price_per_unit": 0.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309574",
+      "sku_id": "309574",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada sin lactosa Dia Láctea 3 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/309574",
+      "thumbnail": "https://www.dia.es/product_images/309574/309574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "225278P6",
+      "sku_id": "225278P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera sin lactosa Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/225278P6",
+      "thumbnail": "https://www.dia.es/product_images/225278P6/225278P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 6.18,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "148777P6",
+      "sku_id": "148777P6",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada sin lactosa Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/148777P6",
+      "thumbnail": "https://www.dia.es/product_images/148777P6/148777P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 7.38,
+      "price_per_unit": 1.23,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46626P6",
+      "sku_id": "46626P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada calcio Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/46626P6",
+      "thumbnail": "https://www.dia.es/product_images/46626P6/46626P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 6.12,
+      "price_per_unit": 1.02,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "34609",
+      "sku_id": "34609",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada calcio Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/34609",
+      "thumbnail": "https://www.dia.es/product_images/34609/34609_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "225278",
+      "sku_id": "225278",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera sin lactosa Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/225278",
+      "thumbnail": "https://www.dia.es/product_images/225278/225278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.03,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308772",
+      "sku_id": "308772",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada sin lactosa alta en proteínas Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/308772",
+      "thumbnail": "https://www.dia.es/product_images/308772/308772_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "185450",
+      "sku_id": "185450",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada sin lactosa Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/185450",
+      "thumbnail": "https://www.dia.es/product_images/185450/185450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 0.91,
+      "price_per_unit": 0.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "30052P6",
+      "sku_id": "30052P6",
+      "brand": "Puleva",
+      "display_name": "Leche desnatada omega 3 Puleva pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/30052P6",
+      "thumbnail": "https://www.dia.es/product_images/30052P6/30052P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 11.34,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "169355P6",
+      "sku_id": "169355P6",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada sin lactosa Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/169355P6",
+      "thumbnail": "https://www.dia.es/product_images/169355P6/169355P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 7.02,
+      "price_per_unit": 1.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "148777",
+      "sku_id": "148777",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada sin lactosa Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/148777",
+      "thumbnail": "https://www.dia.es/product_images/148777/148777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.23,
+      "price_per_unit": 1.23,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "34609P6",
+      "sku_id": "34609P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada calcio Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/34609P6",
+      "thumbnail": "https://www.dia.es/product_images/34609P6/34609P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 6.3,
+      "price_per_unit": 1.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46626",
+      "sku_id": "46626",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada calcio Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/46626",
+      "thumbnail": "https://www.dia.es/product_images/46626/46626_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.02,
+      "price_per_unit": 1.02,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "169355",
+      "sku_id": "169355",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada sin lactosa Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/169355",
+      "thumbnail": "https://www.dia.es/product_images/169355/169355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 1.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27258P6",
+      "sku_id": "27258P6",
+      "brand": "Puleva",
+      "display_name": "Leche entera calcio Puleva pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/27258P6",
+      "thumbnail": "https://www.dia.es/product_images/27258P6/27258P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 9.54,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "48888P6",
+      "sku_id": "48888P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada omega 3 Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/48888P6",
+      "thumbnail": "https://www.dia.es/product_images/48888P6/48888P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 7.14,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "240523P6",
+      "sku_id": "240523P6",
+      "brand": "Asturiana",
+      "display_name": "Leche entera sin lactosa Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/240523P6",
+      "thumbnail": "https://www.dia.es/product_images/240523P6/240523P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 7.74,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "22488",
+      "sku_id": "22488",
+      "brand": "Puleva",
+      "display_name": "Leche semidesnatada calcio Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/22488",
+      "thumbnail": "https://www.dia.es/product_images/22488/22488_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27987",
+      "sku_id": "27987",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada fibra Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/27987",
+      "thumbnail": "https://www.dia.es/product_images/27987/27987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222584",
+      "sku_id": "222584",
+      "brand": "Puleva",
+      "display_name": "Bebida láctea omega 3 sin Lactosa Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/222584",
+      "thumbnail": "https://www.dia.es/product_images/222584/222584_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "48888",
+      "sku_id": "48888",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada omega 3 Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/48888",
+      "thumbnail": "https://www.dia.es/product_images/48888/48888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222584P6",
+      "sku_id": "222584P6",
+      "brand": "Puleva",
+      "display_name": "Bebida láctea omega 3 sin lactosa Puleva pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/222584P6",
+      "thumbnail": "https://www.dia.es/product_images/222584P6/222584P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 11.7,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250631",
+      "sku_id": "250631",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada suprema Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/250631",
+      "thumbnail": "https://www.dia.es/product_images/250631/250631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46625P6",
+      "sku_id": "46625P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera calcio Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/46625P6",
+      "thumbnail": "https://www.dia.es/product_images/46625P6/46625P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 7.02,
+      "price_per_unit": 1.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "30052",
+      "sku_id": "30052",
+      "brand": "Puleva",
+      "display_name": "Leche desnatada omega 3 Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/30052",
+      "thumbnail": "https://www.dia.es/product_images/30052/30052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46625",
+      "sku_id": "46625",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera calcio Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/46625",
+      "thumbnail": "https://www.dia.es/product_images/46625/46625_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 1.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119675P6",
+      "sku_id": "119675P6",
+      "brand": "Pascual",
+      "display_name": "Leche semidesnatada sin lactosa Pascual pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/119675P6",
+      "thumbnail": "https://www.dia.es/product_images/119675P6/119675P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 9.3,
+      "price_per_unit": 1.55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "121677P6",
+      "sku_id": "121677P6",
+      "brand": "Puleva",
+      "display_name": "Bebida láctea omega 3 con nueces Puleva pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/121677P6",
+      "thumbnail": "https://www.dia.es/product_images/121677P6/121677P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 11.7,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "112295P6",
+      "sku_id": "112295P6",
+      "brand": "Pascual",
+      "display_name": "Leche semidesnatada calcio Pascual Movit pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/112295P6",
+      "thumbnail": "https://www.dia.es/product_images/112295P6/112295P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 9.54,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "104006P6",
+      "sku_id": "104006P6",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada calcio Pascual Movit pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/104006P6",
+      "thumbnail": "https://www.dia.es/product_images/104006P6/104006P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 9.54,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "241806",
+      "sku_id": "241806",
+      "brand": "Puleva",
+      "display_name": "Leche semidesnatada calcio sin lactosa Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/241806",
+      "thumbnail": "https://www.dia.es/product_images/241806/241806_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 1.69,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "22489P6",
+      "sku_id": "22489P6",
+      "brand": "Puleva",
+      "display_name": "Leche desnatada calcio Puleva pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/22489P6",
+      "thumbnail": "https://www.dia.es/product_images/22489P6/22489P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 9.54,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119676",
+      "sku_id": "119676",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada sin lactosa Pascual 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/119676",
+      "thumbnail": "https://www.dia.es/product_images/119676/119676_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27987P6",
+      "sku_id": "27987P6",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada fibra Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/27987P6",
+      "thumbnail": "https://www.dia.es/product_images/27987P6/27987P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 9.9,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "22489",
+      "sku_id": "22489",
+      "brand": "Puleva",
+      "display_name": "Leche desnatada calcio Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/22489",
+      "thumbnail": "https://www.dia.es/product_images/22489/22489_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "240523",
+      "sku_id": "240523",
+      "brand": "Asturiana",
+      "display_name": "Leche entera sin lactosa Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/240523",
+      "thumbnail": "https://www.dia.es/product_images/240523/240523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119676P6",
+      "sku_id": "119676P6",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada sin lactosa Pascual pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/119676P6",
+      "thumbnail": "https://www.dia.es/product_images/119676P6/119676P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 8.94,
+      "price_per_unit": 1.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250631P6",
+      "sku_id": "250631P6",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada suprema Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/250631P6",
+      "thumbnail": "https://www.dia.es/product_images/250631P6/250631P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 8.7,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306021",
+      "sku_id": "306021",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada sin lactosa dinamic protein Pascual 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/306021",
+      "thumbnail": "https://www.dia.es/product_images/306021/306021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "121677",
+      "sku_id": "121677",
+      "brand": "Puleva",
+      "display_name": "Bebida láctea omega 3 con nueces Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/121677",
+      "thumbnail": "https://www.dia.es/product_images/121677/121677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "112295",
+      "sku_id": "112295",
+      "brand": "Pascual",
+      "display_name": "Leche semidesnatada calcio Pascual Movit 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/112295",
+      "thumbnail": "https://www.dia.es/product_images/112295/112295_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119675",
+      "sku_id": "119675",
+      "brand": "Pascual",
+      "display_name": "Leche semidesnatada sin lactosa Pascual 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/119675",
+      "thumbnail": "https://www.dia.es/product_images/119675/119675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27258",
+      "sku_id": "27258",
+      "brand": "Puleva",
+      "display_name": "Leche entera calcio Puleva 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/27258",
+      "thumbnail": "https://www.dia.es/product_images/27258/27258_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "104006",
+      "sku_id": "104006",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada calcio Pascual Movit 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/104006",
+      "thumbnail": "https://www.dia.es/product_images/104006/104006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

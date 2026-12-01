@@ -1,0 +1,226 @@
+{
+  "id": "L2032",
+  "name": "Manzanas y peras",
+  "products": [
+    {
+      "id": "11466",
+      "sku_id": "11466",
+      "brand": null,
+      "display_name": "Manzana roja dulce 1 Kg",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/11466",
+      "thumbnail": "https://www.dia.es/product_images/11466/11466_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "159310",
+      "sku_id": "159310",
+      "brand": null,
+      "display_name": "Pera conferencia bandeja 700 g",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/159310",
+      "thumbnail": "https://www.dia.es/product_images/159310/159310_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "171233",
+      "sku_id": "171233",
+      "brand": null,
+      "display_name": "Manzana Golden 1 Kg",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/171233",
+      "thumbnail": "https://www.dia.es/product_images/171233/171233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "97",
+      "sku_id": "97",
+      "brand": null,
+      "display_name": "Manzana Golden granel 500 g aprox.",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/97",
+      "thumbnail": "https://www.dia.es/product_images/97/97_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 2.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "65",
+      "sku_id": "65",
+      "brand": null,
+      "display_name": "Manzana roja granel 800 g aprox.",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/65",
+      "thumbnail": "https://www.dia.es/product_images/65/65_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 2.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32063",
+      "sku_id": "32063",
+      "brand": "Rincon de soto",
+      "display_name": "Pera D.O.P. Rincon de soto granel 800 g aprox.",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/32063",
+      "thumbnail": "https://www.dia.es/product_images/32063/32063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 2.23,
+      "price_per_unit": 2.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314496",
+      "sku_id": "314496",
+      "brand": null,
+      "display_name": "Pera limonera 500 g",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/314496",
+      "thumbnail": "https://www.dia.es/product_images/314496/314496_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 2.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42085",
+      "sku_id": "42085",
+      "brand": null,
+      "display_name": "Manzana granny granel 800 g aprox.",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/42085",
+      "thumbnail": "https://www.dia.es/product_images/42085/42085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "91",
+      "sku_id": "91",
+      "brand": null,
+      "display_name": "Manzana reineta granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/91",
+      "thumbnail": "https://www.dia.es/product_images/91/91_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 2.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5821",
+      "sku_id": "5821",
+      "brand": null,
+      "display_name": "Pera rocha bandeja 500 g",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/5821",
+      "thumbnail": "https://www.dia.es/product_images/5821/5821_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 3.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14791",
+      "sku_id": "14791",
+      "brand": null,
+      "display_name": "Manzana Golden selección 750 g",
+      "share_url": "https://www.dia.es/frutas/manzanas-y-peras/p/14791",
+      "thumbnail": "https://www.dia.es/product_images/14791/14791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 3.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

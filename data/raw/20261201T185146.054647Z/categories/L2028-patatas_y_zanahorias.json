@@ -1,0 +1,426 @@
+{
+  "id": "L2028",
+  "name": "Patatas y zanahorias",
+  "products": [
+    {
+      "id": "296356",
+      "sku_id": "296356",
+      "brand": null,
+      "display_name": "Patatas 4 Kg",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296356",
+      "thumbnail": "https://www.dia.es/product_images/296356/296356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 4.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11421",
+      "sku_id": "11421",
+      "brand": null,
+      "display_name": "Zanahoria 1 Kg",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/11421",
+      "thumbnail": "https://www.dia.es/product_images/11421/11421_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5631",
+      "sku_id": "5631",
+      "brand": null,
+      "display_name": "Patatas granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/5631",
+      "thumbnail": "https://www.dia.es/product_images/5631/5631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60753",
+      "sku_id": "60753",
+      "brand": null,
+      "display_name": "Batata unidad 800 g aprox.",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/60753",
+      "thumbnail": "https://www.dia.es/product_images/60753/60753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "248458",
+      "sku_id": "248458",
+      "brand": null,
+      "display_name": "Patatas para freir 2 Kg",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/248458",
+      "thumbnail": "https://www.dia.es/product_images/248458/248458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 1.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20298",
+      "sku_id": "20298",
+      "brand": null,
+      "display_name": "Patatas de guarnición 1 Kg",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/20298",
+      "thumbnail": "https://www.dia.es/product_images/20298/20298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262863",
+      "sku_id": "262863",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Patatas corte fino Dia Patatas Unidas 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262863",
+      "thumbnail": "https://www.dia.es/product_images/262863/262863_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262861",
+      "sku_id": "262861",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Patatas corte clásico Dia Patatas Unidas 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262861",
+      "thumbnail": "https://www.dia.es/product_images/262861/262861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296355",
+      "sku_id": "296355",
+      "brand": null,
+      "display_name": "Patatas para cocer 2 Kg",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296355",
+      "thumbnail": "https://www.dia.es/product_images/296355/296355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 1.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265079",
+      "sku_id": "265079",
+      "brand": "Dia Vegecampo",
+      "display_name": "Brócoli, coliflor y zanahoria Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/265079",
+      "thumbnail": "https://www.dia.es/product_images/265079/265079_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 1.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280262",
+      "sku_id": "280262",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Patatas prefritas Dia Patatas Unidas 2 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/280262",
+      "thumbnail": "https://www.dia.es/product_images/280262/280262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1389",
+      "sku_id": "1389",
+      "brand": "Dia Vegecampo",
+      "display_name": "Menestra de verduras Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/1389",
+      "thumbnail": "https://www.dia.es/product_images/1389/1389_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 1.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265078",
+      "sku_id": "265078",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensaladilla Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/265078",
+      "thumbnail": "https://www.dia.es/product_images/265078/265078_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 1.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314897",
+      "sku_id": "314897",
+      "brand": null,
+      "display_name": "Patatas bravas Selección de Dia 470 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/314897",
+      "thumbnail": "https://www.dia.es/product_images/314897/314897_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.47,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190386",
+      "sku_id": "190386",
+      "brand": null,
+      "display_name": "Yuca unidad 1 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/190386",
+      "thumbnail": "https://www.dia.es/product_images/190386/190386_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 3.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "194709",
+      "sku_id": "194709",
+      "brand": "McCain",
+      "display_name": "Patatas fritas tradicionales McCain 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/194709",
+      "thumbnail": "https://www.dia.es/product_images/194709/194709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 3.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14986",
+      "sku_id": "14986",
+      "brand": null,
+      "display_name": "Patata de Madrid 2 Kg",
+      "share_url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/14986",
+      "thumbnail": "https://www.dia.es/product_images/14986/14986_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 1.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250786",
+      "sku_id": "250786",
+      "brand": "McCain",
+      "display_name": "Patatas gajo rústicas McCain 750 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/250786",
+      "thumbnail": "https://www.dia.es/product_images/250786/250786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "23106",
+      "sku_id": "23106",
+      "brand": "McCain",
+      "display_name": "Patatas fritas largas McCain 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/23106",
+      "thumbnail": "https://www.dia.es/product_images/23106/23106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 4.05,
+      "price_per_unit": 4.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41515",
+      "sku_id": "41515",
+      "brand": "Findus",
+      "display_name": "Menestra de la huerta Findus 650 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/41515",
+      "thumbnail": "https://www.dia.es/product_images/41515/41515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275117",
+      "sku_id": "275117",
+      "brand": "Findus",
+      "display_name": "Ensaladilla Findus 800 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/275117",
+      "thumbnail": "https://www.dia.es/product_images/275117/275117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 4.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

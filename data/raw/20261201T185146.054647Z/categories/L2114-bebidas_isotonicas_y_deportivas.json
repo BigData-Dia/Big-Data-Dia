@@ -1,0 +1,526 @@
+{
+  "id": "L2114",
+  "name": "Bebidas isotónicas y deportivas",
+  "products": [
+    {
+      "id": "130738",
+      "sku_id": "130738",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica sabor limón Dia Get Move 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/130738",
+      "thumbnail": "https://www.dia.es/product_images/130738/130738_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "145845",
+      "sku_id": "145845",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica sabor limón zero Dia Get Move 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/145845",
+      "thumbnail": "https://www.dia.es/product_images/145845/145845_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "145062",
+      "sku_id": "145062",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón 2 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/145062",
+      "thumbnail": "https://www.dia.es/product_images/145062/145062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 4.3,
+      "price_per_unit": 1.43,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "131436",
+      "sku_id": "131436",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica sabor naranja Dia Get Move 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/131436",
+      "thumbnail": "https://www.dia.es/product_images/131436/131436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "39737",
+      "sku_id": "39737",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/39737",
+      "thumbnail": "https://www.dia.es/product_images/39737/39737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 1.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "117445",
+      "sku_id": "117445",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de naranja 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/117445",
+      "thumbnail": "https://www.dia.es/product_images/117445/117445_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 1.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "124654",
+      "sku_id": "124654",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón zero 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/124654",
+      "thumbnail": "https://www.dia.es/product_images/124654/124654_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 1.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "124653",
+      "sku_id": "124653",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de naranja zero 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/124653",
+      "thumbnail": "https://www.dia.es/product_images/124653/124653_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 1.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "145040",
+      "sku_id": "145040",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón zero 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/145040",
+      "thumbnail": "https://www.dia.es/product_images/145040/145040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5138",
+      "sku_id": "5138",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/5138",
+      "thumbnail": "https://www.dia.es/product_images/5138/5138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306606",
+      "sku_id": "306606",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de melocotón rojo 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/306606",
+      "thumbnail": "https://www.dia.es/product_images/306606/306606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 1.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207367",
+      "sku_id": "207367",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica Dia Get Move 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/207367",
+      "thumbnail": "https://www.dia.es/product_images/207367/207367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 1.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "21347",
+      "sku_id": "21347",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de naranja 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/21347",
+      "thumbnail": "https://www.dia.es/product_images/21347/21347_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "242638",
+      "sku_id": "242638",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de naranja zero 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/242638",
+      "thumbnail": "https://www.dia.es/product_images/242638/242638_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47652",
+      "sku_id": "47652",
+      "brand": "Powerade",
+      "display_name": "Powerade 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/47652",
+      "thumbnail": "https://www.dia.es/product_images/47652/47652_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 3.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "61823",
+      "sku_id": "61823",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/61823",
+      "thumbnail": "https://www.dia.es/product_images/61823/61823_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 3.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313521",
+      "sku_id": "313521",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de granada açai 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/313521",
+      "thumbnail": "https://www.dia.es/product_images/313521/313521_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "141304",
+      "sku_id": "141304",
+      "brand": "Gatorade",
+      "display_name": "Gatorade sabor frambuesa 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/141304",
+      "thumbnail": "https://www.dia.es/product_images/141304/141304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 2.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313519",
+      "sku_id": "313519",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de manzana y kiwi 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/313519",
+      "thumbnail": "https://www.dia.es/product_images/313519/313519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303582",
+      "sku_id": "303582",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de melocotón rojo 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/303582",
+      "thumbnail": "https://www.dia.es/product_images/303582/303582_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305251",
+      "sku_id": "305251",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pouch pre entreno de frutas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305251",
+      "thumbnail": "https://www.dia.es/product_images/305251/305251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312607",
+      "sku_id": "312607",
+      "brand": "Electrolyt",
+      "display_name": "Bebida isotónica sabor lima limón Electrolyt 600 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/312607",
+      "thumbnail": "https://www.dia.es/product_images/312607/312607_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309566",
+      "sku_id": "309566",
+      "brand": "Vitaldin",
+      "display_name": "Gel con electrolitos sabor lima Vitaldin 3 x 55 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/309566",
+      "thumbnail": "https://www.dia.es/product_images/309566/309566_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 18.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312605",
+      "sku_id": "312605",
+      "brand": "Electrolyt",
+      "display_name": "Bebida isotónica sabor frambuesa Electrolyt 600 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/312605",
+      "thumbnail": "https://www.dia.es/product_images/312605/312605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309567",
+      "sku_id": "309567",
+      "brand": "Vitaldin",
+      "display_name": "Gel con cafeína sabor frutos del bosque Vitaldin 3 x 40 g",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/309567",
+      "thumbnail": "https://www.dia.es/product_images/309567/309567_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 22.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305252",
+      "sku_id": "305252",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pouch post entreno de frutas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305252",
+      "thumbnail": "https://www.dia.es/product_images/305252/305252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "L2102",
+  "name": "Listos para comer",
+  "products": [
+    {
+      "id": "313666",
+      "sku_id": "313666",
+      "brand": null,
+      "display_name": "Croquetones de ibérico Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313666",
+      "thumbnail": "https://www.dia.es/product_images/313666/313666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310997",
+      "sku_id": "310997",
+      "brand": null,
+      "display_name": "Ensaladilla rusa Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/310997",
+      "thumbnail": "https://www.dia.es/product_images/310997/310997_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313667",
+      "sku_id": "313667",
+      "brand": null,
+      "display_name": "Croquetones de pollo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313667",
+      "thumbnail": "https://www.dia.es/product_images/313667/313667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308577",
+      "sku_id": "308577",
+      "brand": null,
+      "display_name": "Libritos de jamón y queso con patatas fritas Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308577",
+      "thumbnail": "https://www.dia.es/product_images/308577/308577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 13.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308777",
+      "sku_id": "308777",
+      "brand": null,
+      "display_name": "Tortilla de patatas tradicional con cebolla Selección de Dia 1,3 Kg",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308777",
+      "thumbnail": "https://www.dia.es/product_images/308777/308777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309264",
+      "sku_id": "309264",
+      "brand": "Socarraet",
+      "display_name": "Arroz cocido con verduras Socarraet 280 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309264",
+      "thumbnail": "https://www.dia.es/product_images/309264/309264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 12.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308575",
+      "sku_id": "308575",
+      "brand": null,
+      "display_name": "Arroz de secreto ibérico y setas Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308575",
+      "thumbnail": "https://www.dia.es/product_images/308575/308575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309665",
+      "sku_id": "309665",
+      "brand": "Selección de Dia",
+      "display_name": "Carpaccio Selección de Dia 120 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309665",
+      "thumbnail": "https://www.dia.es/product_images/309665/309665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 41.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308574",
+      "sku_id": "308574",
+      "brand": null,
+      "display_name": "Macarrones a la boloñesa Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308574",
+      "thumbnail": "https://www.dia.es/product_images/308574/308574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308573",
+      "sku_id": "308573",
+      "brand": null,
+      "display_name": "Espaguetis a la carbonara Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308573",
+      "thumbnail": "https://www.dia.es/product_images/308573/308573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309666",
+      "sku_id": "309666",
+      "brand": "Selección de Dia",
+      "display_name": "Steak tartar Selección de Dia 160 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309666",
+      "thumbnail": "https://www.dia.es/product_images/309666/309666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 43.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

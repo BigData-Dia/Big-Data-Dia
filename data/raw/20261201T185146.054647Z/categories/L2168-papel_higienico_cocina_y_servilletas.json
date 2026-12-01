@@ -1,0 +1,706 @@
+{
+  "id": "L2168",
+  "name": "Papel higiénico, cocina y servilletas",
+  "products": [
+    {
+      "id": "276678",
+      "sku_id": "276678",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico doble rollo Dia La Llama 12 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276678",
+      "thumbnail": "https://www.dia.es/product_images/276678/276678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 4.6,
+      "price_per_unit": 0.38,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276676",
+      "sku_id": "276676",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico Dia La Llama 12 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276676",
+      "thumbnail": "https://www.dia.es/product_images/276676/276676_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276683",
+      "sku_id": "276683",
+      "brand": "Dia La Llama",
+      "display_name": "Papel de cocina absorbente Dia La Llama 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276683",
+      "thumbnail": "https://www.dia.es/product_images/276683/276683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 0.77,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276689",
+      "sku_id": "276689",
+      "brand": "Dia La Llama",
+      "display_name": "Papel multiusos absorbente Dia La Llama 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276689",
+      "thumbnail": "https://www.dia.es/product_images/276689/276689_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 2.95,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276681",
+      "sku_id": "276681",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico perfumado 4 capas Dia La Llama 8 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276681",
+      "thumbnail": "https://www.dia.es/product_images/276681/276681_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 0.47,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276692",
+      "sku_id": "276692",
+      "brand": "Dia La Llama",
+      "display_name": "Servilletas Dia La Llama 200 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276692",
+      "thumbnail": "https://www.dia.es/product_images/276692/276692_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "307298",
+      "sku_id": "307298",
+      "brand": "Dia La Llama",
+      "display_name": "Pañuelos hipoalergénicos Dia La Llama 10 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/307298",
+      "thumbnail": "https://www.dia.es/product_images/307298/307298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 0.11,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276698",
+      "sku_id": "276698",
+      "brand": "Dia La Llama",
+      "display_name": "Caja de pañuelos Dia La Llama 150 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276698",
+      "thumbnail": "https://www.dia.es/product_images/276698/276698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288727",
+      "sku_id": "288727",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico húmedo Dia La Llama 80 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/288727",
+      "thumbnail": "https://www.dia.es/product_images/288727/288727_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292546",
+      "sku_id": "292546",
+      "brand": "Dia La Llama",
+      "display_name": "Papel de cocina Dia La Llama 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/292546",
+      "thumbnail": "https://www.dia.es/product_images/292546/292546_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.65,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "270999",
+      "sku_id": "270999",
+      "brand": "Scottex",
+      "display_name": "Papel higiénico Scottex 12 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/270999",
+      "thumbnail": "https://www.dia.es/product_images/270999/270999_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276677",
+      "sku_id": "276677",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico doble rollo Dia La Llama 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276677",
+      "thumbnail": "https://www.dia.es/product_images/276677/276677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 0.4,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276693",
+      "sku_id": "276693",
+      "brand": "Dia La Llama",
+      "display_name": "Servilletas suaves Dia La Llama 100 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276693",
+      "thumbnail": "https://www.dia.es/product_images/276693/276693_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "300024",
+      "sku_id": "300024",
+      "brand": "Dia La Llama",
+      "display_name": "Papel multiusos resistente Dia La Llama 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/300024",
+      "thumbnail": "https://www.dia.es/product_images/300024/300024_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276680",
+      "sku_id": "276680",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico suave 3 capas Dia La Llama 12 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276680",
+      "thumbnail": "https://www.dia.es/product_images/276680/276680_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 5.35,
+      "price_per_unit": 0.45,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305601",
+      "sku_id": "305601",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico húmedo sensitive Dia La Llama 15 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/305601",
+      "thumbnail": "https://www.dia.es/product_images/305601/305601_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288728",
+      "sku_id": "288728",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Papel higiénico húmedo Dia Planeta Junior 100 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/288728",
+      "thumbnail": "https://www.dia.es/product_images/288728/288728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "307458",
+      "sku_id": "307458",
+      "brand": "Dia La Llama",
+      "display_name": "Servilletas cocktail 2 capas Dia La Llama 100 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/307458",
+      "thumbnail": "https://www.dia.es/product_images/307458/307458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303351",
+      "sku_id": "303351",
+      "brand": "Dia La Llama",
+      "display_name": "Pañuelos con loción de aloe vera Dia La Llama 10 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/303351",
+      "thumbnail": "https://www.dia.es/product_images/303351/303351_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 0.18,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "187744",
+      "sku_id": "187744",
+      "brand": "Foxy",
+      "display_name": "Papel higiénico seda Foxy 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/187744",
+      "thumbnail": "https://www.dia.es/product_images/187744/187744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.67,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "311413",
+      "sku_id": "311413",
+      "brand": "Scottex",
+      "display_name": "Papel higiénico seda Scottex 4+2 uds",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/311413",
+      "thumbnail": "https://www.dia.es/product_images/311413/311413_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276682",
+      "sku_id": "276682",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico acolchado 3 capas Dia La Llama 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276682",
+      "thumbnail": "https://www.dia.es/product_images/276682/276682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276691",
+      "sku_id": "276691",
+      "brand": "Dia La Llama",
+      "display_name": "Papel de cocina reciclado Dia La Llama 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276691",
+      "thumbnail": "https://www.dia.es/product_images/276691/276691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 1.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "299876",
+      "sku_id": "299876",
+      "brand": "Dia La Llama",
+      "display_name": "Papel de cocina limón Dia La Llama 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/299876",
+      "thumbnail": "https://www.dia.es/product_images/299876/299876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 1.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296004",
+      "sku_id": "296004",
+      "brand": "Dia La Llama",
+      "display_name": "Papel multiusos Revolution 3 capas Dia La Llama 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/296004",
+      "thumbnail": "https://www.dia.es/product_images/296004/296004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 3.45,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "100360",
+      "sku_id": "100360",
+      "brand": "Scottex",
+      "display_name": "Pañuelos Scottex 8 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/100360",
+      "thumbnail": "https://www.dia.es/product_images/100360/100360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276695",
+      "sku_id": "276695",
+      "brand": "Dia La Llama",
+      "display_name": "Servilletas fibra natural Dia La Llama 50 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276695",
+      "thumbnail": "https://www.dia.es/product_images/276695/276695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "152239",
+      "sku_id": "152239",
+      "brand": "Scottex",
+      "display_name": "Papel de cocina jumbo Scottex 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/152239",
+      "thumbnail": "https://www.dia.es/product_images/152239/152239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 3.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292544",
+      "sku_id": "292544",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico triple rollo Dia La Llama 4 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/292544",
+      "thumbnail": "https://www.dia.es/product_images/292544/292544_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.62,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302049",
+      "sku_id": "302049",
+      "brand": "Dia La Llama",
+      "display_name": "Papel multiusos con jabón Dia La Llama 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/302049",
+      "thumbnail": "https://www.dia.es/product_images/302049/302049_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 3.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308071",
+      "sku_id": "308071",
+      "brand": "Kartika",
+      "display_name": "Papel de cocina decorado Kartika 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/308071",
+      "thumbnail": "https://www.dia.es/product_images/308071/308071_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 1.53,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276684",
+      "sku_id": "276684",
+      "brand": "Dia La Llama",
+      "display_name": "Papel de cocina super absorbente Dia La Llama 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276684",
+      "thumbnail": "https://www.dia.es/product_images/276684/276684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "187745",
+      "sku_id": "187745",
+      "brand": "Foxy",
+      "display_name": "Papel de cocina Foxy 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/187745",
+      "thumbnail": "https://www.dia.es/product_images/187745/187745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 1.83,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "276679",
+      "sku_id": "276679",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico reciclado doble rollo Dia La Llama 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276679",
+      "thumbnail": "https://www.dia.es/product_images/276679/276679_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "299875",
+      "sku_id": "299875",
+      "brand": "Dia La Llama",
+      "display_name": "Papel higiénico aloe vera 3 capas Dia La Llama 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/299875",
+      "thumbnail": "https://www.dia.es/product_images/299875/299875_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

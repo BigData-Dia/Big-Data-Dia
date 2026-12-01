@@ -1,0 +1,286 @@
+{
+  "id": "L2143",
+  "name": "Higiene y cuidado",
+  "products": [
+    {
+      "id": "255950",
+      "sku_id": "255950",
+      "brand": "Johnson's baby",
+      "display_name": "Champú Johnson's baby 750 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/255950",
+      "thumbnail": "https://www.dia.es/product_images/255950/255950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 4.04,
+      "price_per_unit": 0.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "278740",
+      "sku_id": "278740",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Colonia infantil Dia Planeta Bebé 750 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/278740",
+      "thumbnail": "https://www.dia.es/product_images/278740/278740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 0.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304855",
+      "sku_id": "304855",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Gel y champú infantil Dia Planeta Bebé 500 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/304855",
+      "thumbnail": "https://www.dia.es/product_images/304855/304855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 0.38,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301823",
+      "sku_id": "301823",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Desenredante bifásico infantil Dia Planeta Junior 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/301823",
+      "thumbnail": "https://www.dia.es/product_images/301823/301823_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 0.68,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293561",
+      "sku_id": "293561",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Esponja infantil extratasuave Dia Planeta Junior 1 unidad",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/293561",
+      "thumbnail": "https://www.dia.es/product_images/293561/293561_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "275204",
+      "sku_id": "275204",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Suero fisiológico Dia Planeta Bebé 30 unidades",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/275204",
+      "thumbnail": "https://www.dia.es/product_images/275204/275204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 3.23,
+      "price_per_unit": 0.11,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "278741",
+      "sku_id": "278741",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Aceite corporal Dia Planeta Bebé 500 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/278741",
+      "thumbnail": "https://www.dia.es/product_images/278741/278741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.46,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301824",
+      "sku_id": "301824",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Colonia infantil Dia Planeta Bebé 100 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/301824",
+      "thumbnail": "https://www.dia.es/product_images/301824/301824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 2.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "245460",
+      "sku_id": "245460",
+      "brand": "Suavipiel",
+      "display_name": "Esponja infantil Suavipiel 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/245460",
+      "thumbnail": "https://www.dia.es/product_images/245460/245460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.9,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313608",
+      "sku_id": "313608",
+      "brand": "Nenuco",
+      "display_name": "Colonia Bluey Nenuco 240 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/313608",
+      "thumbnail": "https://www.dia.es/product_images/313608/313608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 18.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285172",
+      "sku_id": "285172",
+      "brand": "Salvelox",
+      "display_name": "Apósitos Patrulla Canina Salvelox 20 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/285172",
+      "thumbnail": "https://www.dia.es/product_images/285172/285172_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "15627",
+      "sku_id": "15627",
+      "brand": "Johnson's baby",
+      "display_name": "Crema protectora para pañal Johnson's baby 100 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/15627",
+      "thumbnail": "https://www.dia.es/product_images/15627/15627_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 4.92,
+      "price_per_unit": 4.92,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "300836",
+      "sku_id": "300836",
+      "brand": "Baby pelon",
+      "display_name": "Muñeco solidario Frozen Anna Baby pelon 1 unidad",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/300836",
+      "thumbnail": "https://www.dia.es/product_images/300836/300836_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 15.95,
+      "price_per_unit": 15.95,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "300837",
+      "sku_id": "300837",
+      "brand": "Baby pelon",
+      "display_name": "Muñeco solidario Rey León Baby pelon 1 unidad",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/300837",
+      "thumbnail": "https://www.dia.es/product_images/300837/300837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        }
+      ],
+      "price": 15.95,
+      "price_per_unit": 15.95,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

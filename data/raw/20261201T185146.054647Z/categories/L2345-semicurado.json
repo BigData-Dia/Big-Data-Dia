@@ -1,0 +1,166 @@
+{
+  "id": "L2345",
+  "name": "Semicurado",
+  "products": [
+    {
+      "id": "108586",
+      "sku_id": "108586",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso semicurado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/108586",
+      "thumbnail": "https://www.dia.es/product_images/108586/108586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 2.43,
+      "price_per_unit": 9.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263674",
+      "sku_id": "263674",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso semicurado cortado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/263674",
+      "thumbnail": "https://www.dia.es/product_images/263674/263674_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 3.13,
+      "price_per_unit": 12.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182970",
+      "sku_id": "182970",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso provolone con orégano Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/182970",
+      "thumbnail": "https://www.dia.es/product_images/182970/182970_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 12.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263573",
+      "sku_id": "263573",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso Scamorza ahumada Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/263573",
+      "thumbnail": "https://www.dia.es/product_images/263573/263573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304700",
+      "sku_id": "304700",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso semicurado Dia El Cencerro 1 Kg aprox.",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/304700",
+      "thumbnail": "https://www.dia.es/product_images/304700/304700_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301665",
+      "sku_id": "301665",
+      "brand": "García Baquero",
+      "display_name": "Queso semicurado cortado García Baquero 200 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/301665",
+      "thumbnail": "https://www.dia.es/product_images/301665/301665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300005",
+      "sku_id": "300005",
+      "brand": null,
+      "display_name": "Queso Mahón semicurado Quesería del Mundo 220 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/300005",
+      "thumbnail": "https://www.dia.es/product_images/300005/300005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 15.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300006",
+      "sku_id": "300006",
+      "brand": null,
+      "display_name": "Queso semicurado ibérico Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/300006",
+      "thumbnail": "https://www.dia.es/product_images/300006/300006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

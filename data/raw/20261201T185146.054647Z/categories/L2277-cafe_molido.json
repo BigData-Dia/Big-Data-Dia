@@ -1,0 +1,506 @@
+{
+  "id": "L2277",
+  "name": "Café molido",
+  "products": [
+    {
+      "id": "218159",
+      "sku_id": "218159",
+      "brand": "Dia Cafetería",
+      "display_name": "Café molido natural Dia Cafetería 2 x 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/218159",
+      "thumbnail": "https://www.dia.es/product_images/218159/218159_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 8.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "120826",
+      "sku_id": "120826",
+      "brand": "Dia Cafetería",
+      "display_name": "Café molido mezcla Dia Cafetería 2 x 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/120826",
+      "thumbnail": "https://www.dia.es/product_images/120826/120826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 8.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1161",
+      "sku_id": "1161",
+      "brand": "Dia Cafetería",
+      "display_name": "Café molido natural descafeinado Dia Cafetería 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/1161",
+      "thumbnail": "https://www.dia.es/product_images/1161/1161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253585",
+      "sku_id": "253585",
+      "brand": "Marcilla",
+      "display_name": "Café molido natural Marcilla 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/253585",
+      "thumbnail": "https://www.dia.es/product_images/253585/253585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 8.5,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6077",
+      "sku_id": "6077",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café molido natural Colombia Dia Arom'arte 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/6077",
+      "thumbnail": "https://www.dia.es/product_images/6077/6077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 14.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1160",
+      "sku_id": "1160",
+      "brand": "Dia Cafetería",
+      "display_name": "Café molido mezcla descafeinado Dia Cafetería 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/1160",
+      "thumbnail": "https://www.dia.es/product_images/1160/1160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 10.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119950",
+      "sku_id": "119950",
+      "brand": "Bonka",
+      "display_name": "Café molido natural Bonka 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/119950",
+      "thumbnail": "https://www.dia.es/product_images/119950/119950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.05,
+      "price_per_unit": 16.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288",
+      "sku_id": "288",
+      "brand": "Saimaza",
+      "display_name": "Café molido natural Saimaza 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/288",
+      "thumbnail": "https://www.dia.es/product_images/288/288_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 16.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289940",
+      "sku_id": "289940",
+      "brand": "Mascaf",
+      "display_name": "Café molido ecológico suave Mascaf 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/289940",
+      "thumbnail": "https://www.dia.es/product_images/289940/289940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.45,
+      "price_per_unit": 17.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225787",
+      "sku_id": "225787",
+      "brand": "La Estrella",
+      "display_name": "Café molido mezcla La Estrella 2 x 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/225787",
+      "thumbnail": "https://www.dia.es/product_images/225787/225787_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 13.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306518",
+      "sku_id": "306518",
+      "brand": "Dia Super Paco",
+      "display_name": "Filtros de café Dia Super Paco 40 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/306518",
+      "thumbnail": "https://www.dia.es/product_images/306518/306518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225575",
+      "sku_id": "225575",
+      "brand": "Toscaf",
+      "display_name": "Café molido natural Toscaf 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/225575",
+      "thumbnail": "https://www.dia.es/product_images/225575/225575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225574",
+      "sku_id": "225574",
+      "brand": "Toscaf",
+      "display_name": "Café molido natural intenso Toscaf 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/225574",
+      "thumbnail": "https://www.dia.es/product_images/225574/225574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161808",
+      "sku_id": "161808",
+      "brand": "Marcilla",
+      "display_name": "Café molido mezcla Marcilla 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/161808",
+      "thumbnail": "https://www.dia.es/product_images/161808/161808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.55,
+      "price_per_unit": 18.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207714",
+      "sku_id": "207714",
+      "brand": "Saimaza",
+      "display_name": "Café molido natural descafeinado Saimaza 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/207714",
+      "thumbnail": "https://www.dia.es/product_images/207714/207714_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 18.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207234",
+      "sku_id": "207234",
+      "brand": "Marcilla",
+      "display_name": "Café molido mezcla descafeinado Marcilla 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/207234",
+      "thumbnail": "https://www.dia.es/product_images/207234/207234_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 24.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "70573",
+      "sku_id": "70573",
+      "brand": "La Estrella",
+      "display_name": "Café molido mezcla La Estrella 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/70573",
+      "thumbnail": "https://www.dia.es/product_images/70573/70573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 15.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "151636",
+      "sku_id": "151636",
+      "brand": "Marcilla",
+      "display_name": "Café molido natural Marcilla 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/151636",
+      "thumbnail": "https://www.dia.es/product_images/151636/151636_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.55,
+      "price_per_unit": 18.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216520",
+      "sku_id": "216520",
+      "brand": "Marcilla",
+      "display_name": "Café molido mezcla Marcilla 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/216520",
+      "thumbnail": "https://www.dia.es/product_images/216520/216520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 8.5,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43193",
+      "sku_id": "43193",
+      "brand": "Marcilla",
+      "display_name": "Café molido mezcla créme express Marcilla 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/43193",
+      "thumbnail": "https://www.dia.es/product_images/43193/43193_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 5.31,
+      "price_per_unit": 21.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277655",
+      "sku_id": "277655",
+      "brand": "Marcilla",
+      "display_name": "Café molido natural Colombia Marcilla 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/277655",
+      "thumbnail": "https://www.dia.es/product_images/277655/277655_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 28.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "38691",
+      "sku_id": "38691",
+      "brand": "Marcilla",
+      "display_name": "Café molido natural créme express Marcilla 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/38691",
+      "thumbnail": "https://www.dia.es/product_images/38691/38691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 5.31,
+      "price_per_unit": 21.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290659",
+      "sku_id": "290659",
+      "brand": "Saimaza",
+      "display_name": "Café molido mezcla Saimaza 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/290659",
+      "thumbnail": "https://www.dia.es/product_images/290659/290659_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 15.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207235",
+      "sku_id": "207235",
+      "brand": "Marcilla",
+      "display_name": "Café molido natural descafeinado gran aroma Marcilla 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/207235",
+      "thumbnail": "https://www.dia.es/product_images/207235/207235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 24.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "245467",
+      "sku_id": "245467",
+      "brand": "Melitta",
+      "display_name": "Filtros de café Melitta 40 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/245467",
+      "thumbnail": "https://www.dia.es/product_images/245467/245467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

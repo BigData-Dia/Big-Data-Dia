@@ -1,0 +1,386 @@
+{
+  "id": "L2147",
+  "name": "Tintes",
+  "products": [
+    {
+      "id": "292762",
+      "sku_id": "292762",
+      "brand": "Imaqe",
+      "display_name": "Tinte negro N.º 1.0 VPlex Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/292762",
+      "thumbnail": "https://www.dia.es/product_images/292762/292762_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 3.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292775",
+      "sku_id": "292775",
+      "brand": "Imaqe",
+      "display_name": "Tinte rubio oscuro rojizo N.º 6.6 VPlex Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/292775",
+      "thumbnail": "https://www.dia.es/product_images/292775/292775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 3.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154973",
+      "sku_id": "154973",
+      "brand": "Palette",
+      "display_name": "Tinte castaño claro N.º 5 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/154973",
+      "thumbnail": "https://www.dia.es/product_images/154973/154973_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292774",
+      "sku_id": "292774",
+      "brand": "Imaqe",
+      "display_name": "Tinte chocolate N.º 5.93 VPlex Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/292774",
+      "thumbnail": "https://www.dia.es/product_images/292774/292774_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 3.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292769",
+      "sku_id": "292769",
+      "brand": "Imaqe",
+      "display_name": "Tinte rubio medio N.º 7.0 VPlex Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/292769",
+      "thumbnail": "https://www.dia.es/product_images/292769/292769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 3.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "169193",
+      "sku_id": "169193",
+      "brand": "Palette",
+      "display_name": "Tinte castaño caramelo N.º 5.6 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/169193",
+      "thumbnail": "https://www.dia.es/product_images/169193/169193_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148421",
+      "sku_id": "148421",
+      "brand": "Palette",
+      "display_name": "Tinte castaño oscuro N.º 3 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/148421",
+      "thumbnail": "https://www.dia.es/product_images/148421/148421_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148422",
+      "sku_id": "148422",
+      "brand": "Palette",
+      "display_name": "Tinte castaño chocolate N.º 3.65 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/148422",
+      "thumbnail": "https://www.dia.es/product_images/148422/148422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "203436",
+      "sku_id": "203436",
+      "brand": "Palette",
+      "display_name": "Tinte rubio claro ceniza N.º 8.1 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/203436",
+      "thumbnail": "https://www.dia.es/product_images/203436/203436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "171397",
+      "sku_id": "171397",
+      "brand": "Palette",
+      "display_name": "Tinte rubio medio nº7 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/171397",
+      "thumbnail": "https://www.dia.es/product_images/171397/171397_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148419",
+      "sku_id": "148419",
+      "brand": "Palette",
+      "display_name": "Tinte negro azulado N.º 1.1 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/148419",
+      "thumbnail": "https://www.dia.es/product_images/148419/148419_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292773",
+      "sku_id": "292773",
+      "brand": "Dia Imaqe",
+      "display_name": "Tinte silver N.º 0.12 VPlex Dia Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/tintes/p/292773",
+      "thumbnail": "https://www.dia.es/product_images/292773/292773_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 3.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148420",
+      "sku_id": "148420",
+      "brand": "Palette",
+      "display_name": "Tinte rubio oscuro N.º 6 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/148420",
+      "thumbnail": "https://www.dia.es/product_images/148420/148420_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148418",
+      "sku_id": "148418",
+      "brand": "Palette",
+      "display_name": "Tinte negro N.º 1 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/148418",
+      "thumbnail": "https://www.dia.es/product_images/148418/148418_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225779",
+      "sku_id": "225779",
+      "brand": "Nutrisse",
+      "display_name": "Tinte rubio dorado nº7.3 Nutrisse 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/tintes/p/225779",
+      "thumbnail": "https://www.dia.es/product_images/225779/225779_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 6.69,
+      "price_per_unit": 6.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225771",
+      "sku_id": "225771",
+      "brand": "Nutrisse",
+      "display_name": "Tinte rubio oscuro nº6.10 Nutrisse 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/tintes/p/225771",
+      "thumbnail": "https://www.dia.es/product_images/225771/225771_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 6.69,
+      "price_per_unit": 6.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154974",
+      "sku_id": "154974",
+      "brand": "Palette",
+      "display_name": "Tinte violín N.º 4,99 Palette 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/tintes/p/154974",
+      "thumbnail": "https://www.dia.es/product_images/154974/154974_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225775",
+      "sku_id": "225775",
+      "brand": "Nutrisse",
+      "display_name": "Tinte rubio muy claro nº9 Nutrisse 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/tintes/p/225775",
+      "thumbnail": "https://www.dia.es/product_images/225775/225775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 6.69,
+      "price_per_unit": 6.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225777",
+      "sku_id": "225777",
+      "brand": "Nutrisse",
+      "display_name": "Tinte negro nº1 Nutrisse 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/tintes/p/225777",
+      "thumbnail": "https://www.dia.es/product_images/225777/225777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        }
+      ],
+      "price": 6.69,
+      "price_per_unit": 6.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

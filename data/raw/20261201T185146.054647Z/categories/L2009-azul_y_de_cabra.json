@@ -1,0 +1,186 @@
+{
+  "id": "L2009",
+  "name": "Azul y de cabra",
+  "products": [
+    {
+      "id": "306094",
+      "sku_id": "306094",
+      "brand": "Dia Láctea",
+      "display_name": "Queso azul Dia Láctea 100 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/306094",
+      "thumbnail": "https://www.dia.es/product_images/306094/306094_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 1.28,
+      "price_per_unit": 12.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "120966",
+      "sku_id": "120966",
+      "brand": "Dia Láctea",
+      "display_name": "Rulo de queso de cabra Dia Láctea 140 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/120966",
+      "thumbnail": "https://www.dia.es/product_images/120966/120966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 1.86,
+      "price_per_unit": 13.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222761",
+      "sku_id": "222761",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso roquefort Dia Selección Mundial 100 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/222761",
+      "thumbnail": "https://www.dia.es/product_images/222761/222761_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 19.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308881",
+      "sku_id": "308881",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso azul cremoso Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/308881",
+      "thumbnail": "https://www.dia.es/product_images/308881/308881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299577",
+      "sku_id": "299577",
+      "brand": null,
+      "display_name": "Queso azul Quesería del Mundo 150 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/299577",
+      "thumbnail": "https://www.dia.es/product_images/299577/299577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207458",
+      "sku_id": "207458",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso gorgonzola D.O.P. Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/207458",
+      "thumbnail": "https://www.dia.es/product_images/207458/207458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 13.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307161",
+      "sku_id": "307161",
+      "brand": null,
+      "display_name": "Queso de cabra curado Hollandse Geitenkaas I.G.P. Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/307161",
+      "thumbnail": "https://www.dia.es/product_images/307161/307161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 19.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167150",
+      "sku_id": "167150",
+      "brand": "President",
+      "display_name": "Queso de cabra en medallones President 200 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/167150",
+      "thumbnail": "https://www.dia.es/product_images/167150/167150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 16.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299879",
+      "sku_id": "299879",
+      "brand": null,
+      "display_name": "Queso de cabra roquefort Quesería del Mundo 150 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/299879",
+      "thumbnail": "https://www.dia.es/product_images/299879/299879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 21.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

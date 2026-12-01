@@ -1,0 +1,166 @@
+{
+  "id": "L2344",
+  "name": "Bacon",
+  "products": [
+    {
+      "id": "273750",
+      "sku_id": "273750",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Bacon en tiras Dia Nuestra Alacena 2 x 100 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/273750",
+      "thumbnail": "https://www.dia.es/product_images/273750/273750_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273749",
+      "sku_id": "273749",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Bacon en lonchas Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/273749",
+      "thumbnail": "https://www.dia.es/product_images/273749/273749_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 1.82,
+      "price_per_unit": 9.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302663",
+      "sku_id": "302663",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Guanciale Dia Selección Mundial 100 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/302663",
+      "thumbnail": "https://www.dia.es/product_images/302663/302663_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 23.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310754",
+      "sku_id": "310754",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Torreznos de Soria Dia Nuestra Alacena 215 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/310754",
+      "thumbnail": "https://www.dia.es/product_images/310754/310754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 18.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.215,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309077",
+      "sku_id": "309077",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Panceta curada Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/309077",
+      "thumbnail": "https://www.dia.es/product_images/309077/309077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 15.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182281",
+      "sku_id": "182281",
+      "brand": "Oscar Mayer",
+      "display_name": "Bacón sabor ahumado Oscar Mayer 100 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/182281",
+      "thumbnail": "https://www.dia.es/product_images/182281/182281_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273751",
+      "sku_id": "273751",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Taco de bacon Dia Nuestra Alacena 300 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/273751",
+      "thumbnail": "https://www.dia.es/product_images/273751/273751_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 9.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314537",
+      "sku_id": "314537",
+      "brand": "Elpozo",
+      "display_name": "Bacon especial burger Elpozo 75 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/314537",
+      "thumbnail": "https://www.dia.es/product_images/314537/314537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 13.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

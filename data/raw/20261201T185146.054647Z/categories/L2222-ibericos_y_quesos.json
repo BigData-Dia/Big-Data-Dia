@@ -1,0 +1,866 @@
+{
+  "id": "L2222",
+  "name": "Ibéricos y quesos",
+  "products": [
+    {
+      "id": "312948",
+      "sku_id": "312948",
+      "brand": "Sánchez Alcaraz",
+      "display_name": "Jamón serrano reserva Sánchez Alcaraz 7 Kg aprox.",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/312948",
+      "thumbnail": "https://www.dia.es/product_images/312948/312948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 69,
+      "price_per_unit": 9.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 7.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313541",
+      "sku_id": "313541",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Cecina de León Dia Nuestra Alacena 55 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/313541",
+      "thumbnail": "https://www.dia.es/product_images/313541/313541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 54.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.055,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303985",
+      "sku_id": "303985",
+      "brand": "Navidul",
+      "display_name": "Paleta de cebo ibérica 50% Navidul 4 x 40 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/303985",
+      "thumbnail": "https://www.dia.es/product_images/303985/303985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 68.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274057",
+      "sku_id": "274057",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón de cebo ibérico 50% Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274057",
+      "thumbnail": "https://www.dia.es/product_images/274057/274057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 4.86,
+      "price_per_unit": 54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314110",
+      "sku_id": "314110",
+      "brand": "Villar",
+      "display_name": "Jamón de bellota 50% raza ibérica Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/314110",
+      "thumbnail": "https://www.dia.es/product_images/314110/314110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 112.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306085",
+      "sku_id": "306085",
+      "brand": "Villar",
+      "display_name": "Paleta de cebo de campo 50% raza ibérica Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/306085",
+      "thumbnail": "https://www.dia.es/product_images/306085/306085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 81.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301106",
+      "sku_id": "301106",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos paleta de cebo 50% raza ibérica Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/301106",
+      "thumbnail": "https://www.dia.es/product_images/301106/301106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 55.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301105",
+      "sku_id": "301105",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de jamón de cebo 50% raza ibérica Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/301105",
+      "thumbnail": "https://www.dia.es/product_images/301105/301105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 4.41,
+      "price_per_unit": 49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306083",
+      "sku_id": "306083",
+      "brand": "Villar",
+      "display_name": "Lomo de cebo de campo ibérico Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/306083",
+      "thumbnail": "https://www.dia.es/product_images/306083/306083_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 68.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307746",
+      "sku_id": "307746",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Lomo embuchado ya cortado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/307746",
+      "thumbnail": "https://www.dia.es/product_images/307746/307746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "229187",
+      "sku_id": "229187",
+      "brand": "Navidul",
+      "display_name": "Salchichón ibérico gran selección Navidul 100 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/229187",
+      "thumbnail": "https://www.dia.es/product_images/229187/229187_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 28.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306081",
+      "sku_id": "306081",
+      "brand": "Villar",
+      "display_name": "Salchichón de cebo ibérico extra Villar 90 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/306081",
+      "thumbnail": "https://www.dia.es/product_images/306081/306081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 27.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274186",
+      "sku_id": "274186",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón ibérico extra Dia Nuestra Alacena 2 x 60 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/274186",
+      "thumbnail": "https://www.dia.es/product_images/274186/274186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 19.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307745",
+      "sku_id": "307745",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón ya cortado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/307745",
+      "thumbnail": "https://www.dia.es/product_images/307745/307745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306082",
+      "sku_id": "306082",
+      "brand": "Villar",
+      "display_name": "Chorizo ibérico extra Villar 90 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/306082",
+      "thumbnail": "https://www.dia.es/product_images/306082/306082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 27.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307744",
+      "sku_id": "307744",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo ya cortado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/307744",
+      "thumbnail": "https://www.dia.es/product_images/307744/307744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263675",
+      "sku_id": "263675",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso curado cortado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/263675",
+      "thumbnail": "https://www.dia.es/product_images/263675/263675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 14.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263674",
+      "sku_id": "263674",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso semicurado cortado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/263674",
+      "thumbnail": "https://www.dia.es/product_images/263674/263674_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.13,
+      "price_per_unit": 12.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263673",
+      "sku_id": "263673",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno cortado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/263673",
+      "thumbnail": "https://www.dia.es/product_images/263673/263673_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 11.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304214",
+      "sku_id": "304214",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja curado Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/304214",
+      "thumbnail": "https://www.dia.es/product_images/304214/304214_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309173",
+      "sku_id": "309173",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla viejo Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/309173",
+      "thumbnail": "https://www.dia.es/product_images/309173/309173_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309174",
+      "sku_id": "309174",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja añejo con leche cruda Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/309174",
+      "thumbnail": "https://www.dia.es/product_images/309174/309174_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309789",
+      "sku_id": "309789",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja añejo en aceite Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/309789",
+      "thumbnail": "https://www.dia.es/product_images/309789/309789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292092",
+      "sku_id": "292092",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja curado Insólito Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/292092",
+      "thumbnail": "https://www.dia.es/product_images/292092/292092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304082",
+      "sku_id": "304082",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla Descarado Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/304082",
+      "thumbnail": "https://www.dia.es/product_images/304082/304082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308405",
+      "sku_id": "308405",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de vaca Canalla Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/308405",
+      "thumbnail": "https://www.dia.es/product_images/308405/308405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 16.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303984",
+      "sku_id": "303984",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla Evolución Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/303984",
+      "thumbnail": "https://www.dia.es/product_images/303984/303984_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.98,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282774",
+      "sku_id": "282774",
+      "brand": "Vega Sotuélamos",
+      "display_name": "Queso de oveja curado con trufa Vega Sotuélamos 170 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/282774",
+      "thumbnail": "https://www.dia.es/product_images/282774/282774_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 4.85,
+      "price_per_unit": 28.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "120966",
+      "sku_id": "120966",
+      "brand": "Dia Láctea",
+      "display_name": "Rulo de queso de cabra Dia Láctea 140 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/120966",
+      "thumbnail": "https://www.dia.es/product_images/120966/120966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 1.86,
+      "price_per_unit": 13.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299089",
+      "sku_id": "299089",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso Arzúa Ulloa D.O.P. Dia El Cencerro 550 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/299089",
+      "thumbnail": "https://www.dia.es/product_images/299089/299089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 4.92,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299087",
+      "sku_id": "299087",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso Tetilla D.O.P. Dia El Cencerro 550 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/299087",
+      "thumbnail": "https://www.dia.es/product_images/299087/299087_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 9.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299617",
+      "sku_id": "299617",
+      "brand": null,
+      "display_name": "Queso de oveja con trufa blanca Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/299617",
+      "thumbnail": "https://www.dia.es/product_images/299617/299617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 28.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307162",
+      "sku_id": "307162",
+      "brand": null,
+      "display_name": "Queso de oveja tierno ahumado Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/307162",
+      "thumbnail": "https://www.dia.es/product_images/307162/307162_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300005",
+      "sku_id": "300005",
+      "brand": null,
+      "display_name": "Queso Mahón semicurado Quesería del Mundo 220 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/300005",
+      "thumbnail": "https://www.dia.es/product_images/300005/300005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 15.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299583",
+      "sku_id": "299583",
+      "brand": null,
+      "display_name": "Queso gouda con comino Quesería del Mundo 200 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299583",
+      "thumbnail": "https://www.dia.es/product_images/299583/299583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299585",
+      "sku_id": "299585",
+      "brand": null,
+      "display_name": "Queso Wensleydale con arándanos Quesería del Mundo 150 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299585",
+      "thumbnail": "https://www.dia.es/product_images/299585/299585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 21.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300006",
+      "sku_id": "300006",
+      "brand": null,
+      "display_name": "Queso semicurado ibérico Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/300006",
+      "thumbnail": "https://www.dia.es/product_images/300006/300006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307161",
+      "sku_id": "307161",
+      "brand": null,
+      "display_name": "Queso de cabra curado Hollandse Geitenkaas I.G.P. Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/307161",
+      "thumbnail": "https://www.dia.es/product_images/307161/307161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 19.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299580",
+      "sku_id": "299580",
+      "brand": null,
+      "display_name": "Queso Munster Quesería del Mundo 125 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299580",
+      "thumbnail": "https://www.dia.es/product_images/299580/299580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305911",
+      "sku_id": "305911",
+      "brand": null,
+      "display_name": "Queso brie con trufa Quesería del Mundo 180 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/305911",
+      "thumbnail": "https://www.dia.es/product_images/305911/305911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299577",
+      "sku_id": "299577",
+      "brand": null,
+      "display_name": "Queso azul Quesería del Mundo 150 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/299577",
+      "thumbnail": "https://www.dia.es/product_images/299577/299577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299589",
+      "sku_id": "299589",
+      "brand": null,
+      "display_name": "Queso mascarpone gorgonzola Quesería del Mundo 180 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299589",
+      "thumbnail": "https://www.dia.es/product_images/299589/299589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299879",
+      "sku_id": "299879",
+      "brand": null,
+      "display_name": "Queso de cabra roquefort Quesería del Mundo 150 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/299879",
+      "thumbnail": "https://www.dia.es/product_images/299879/299879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 21.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "id": "L2079",
+  "name": "Naturales y desnatados",
+  "products": [
+    {
+      "id": "310847",
+      "sku_id": "310847",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur natural Dia Láctea 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/310847",
+      "thumbnail": "https://www.dia.es/product_images/310847/310847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "128592",
+      "sku_id": "128592",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur natural desnatado edulcorado Dia Láctea 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/128592",
+      "thumbnail": "https://www.dia.es/product_images/128592/128592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42065",
+      "sku_id": "42065",
+      "brand": "Dia",
+      "display_name": "Bífidus con fresa doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/42065",
+      "thumbnail": "https://www.dia.es/product_images/42065/42065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310849",
+      "sku_id": "310849",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur natural con azúcar de caña Dia Láctea 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/310849",
+      "thumbnail": "https://www.dia.es/product_images/310849/310849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5684",
+      "sku_id": "5684",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur desnatado con frutas Dia Láctea 8 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/5684",
+      "thumbnail": "https://www.dia.es/product_images/5684/5684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252335",
+      "sku_id": "252335",
+      "brand": "Dia",
+      "display_name": "Bífidus con nueces y cereales doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/252335",
+      "thumbnail": "https://www.dia.es/product_images/252335/252335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262830",
+      "sku_id": "262830",
+      "brand": "Dia",
+      "display_name": "Bífidus con melocotón doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262830",
+      "thumbnail": "https://www.dia.es/product_images/262830/262830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13963",
+      "sku_id": "13963",
+      "brand": "Danone",
+      "display_name": "Yogur natural Danone 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/13963",
+      "thumbnail": "https://www.dia.es/product_images/13963/13963_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262835",
+      "sku_id": "262835",
+      "brand": "Dia",
+      "display_name": "Bífidus con piña y coco doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262835",
+      "thumbnail": "https://www.dia.es/product_images/262835/262835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "128591",
+      "sku_id": "128591",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur natural desnatado Dia Láctea 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/128591",
+      "thumbnail": "https://www.dia.es/product_images/128591/128591_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13964",
+      "sku_id": "13964",
+      "brand": "Danone",
+      "display_name": "Yogur natural azucarado Danone 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/13964",
+      "thumbnail": "https://www.dia.es/product_images/13964/13964_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262831",
+      "sku_id": "262831",
+      "brand": "Dia",
+      "display_name": "Bífidus con kiwi y ciruela doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262831",
+      "thumbnail": "https://www.dia.es/product_images/262831/262831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303223",
+      "sku_id": "303223",
+      "brand": "Dia Láctea",
+      "display_name": "Postre lácteo natural alto en proteína Dia Láctea 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303223",
+      "thumbnail": "https://www.dia.es/product_images/303223/303223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 2.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "145652",
+      "sku_id": "145652",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur desnatado sabor limón, fresa y piña Dia Láctea 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/145652",
+      "thumbnail": "https://www.dia.es/product_images/145652/145652_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "219339",
+      "sku_id": "219339",
+      "brand": "Dia Láctea",
+      "display_name": "Postre sin lactosa natural azucarado Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/219339",
+      "thumbnail": "https://www.dia.es/product_images/219339/219339_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307307",
+      "sku_id": "307307",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur natural de cabra Dia Láctea 2 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/307307",
+      "thumbnail": "https://www.dia.es/product_images/307307/307307_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 4.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305841",
+      "sku_id": "305841",
+      "brand": "Dia Láctea",
+      "display_name": "Bífidus natural doble 0% Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/305841",
+      "thumbnail": "https://www.dia.es/product_images/305841/305841_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 1.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300743",
+      "sku_id": "300743",
+      "brand": "Activia",
+      "display_name": "Bífidus natural desnatado Activia 8 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/300743",
+      "thumbnail": "https://www.dia.es/product_images/300743/300743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 4.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132567",
+      "sku_id": "132567",
+      "brand": "Activia",
+      "display_name": "Bífidus desnatado con melocotón Activia 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/132567",
+      "thumbnail": "https://www.dia.es/product_images/132567/132567_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

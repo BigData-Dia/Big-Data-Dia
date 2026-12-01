@@ -1,0 +1,586 @@
+{
+  "id": "L2321",
+  "name": "Cereales integrales y muesli",
+  "products": [
+    {
+      "id": "105429",
+      "sku_id": "105429",
+      "brand": "Gran Dia",
+      "display_name": "Copos de avena Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/105429",
+      "thumbnail": "https://www.dia.es/product_images/105429/105429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 0.82,
+      "price_per_unit": 1.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135900",
+      "sku_id": "135900",
+      "brand": "Gran Dia",
+      "display_name": "Muesli crujiente con chocolate Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/135900",
+      "thumbnail": "https://www.dia.es/product_images/135900/135900_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10545",
+      "sku_id": "10545",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de arroz y trigo integral con chocolate Gran Dia 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/10545",
+      "thumbnail": "https://www.dia.es/product_images/10545/10545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309320",
+      "sku_id": "309320",
+      "brand": "Gran Dia",
+      "display_name": "Muesli triple chocolate Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309320",
+      "thumbnail": "https://www.dia.es/product_images/309320/309320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53222",
+      "sku_id": "53222",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de trigo integral fibre flakes Gran Dia 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/53222",
+      "thumbnail": "https://www.dia.es/product_images/53222/53222_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222639",
+      "sku_id": "222639",
+      "brand": "Kellogg's",
+      "display_name": "Cereales copos de trigo integral y arroz Kellogg's Special K 335 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/222639",
+      "thumbnail": "https://www.dia.es/product_images/222639/222639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.335,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309321",
+      "sku_id": "309321",
+      "brand": "Gran Dia",
+      "display_name": "Granola alta en proteínas Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309321",
+      "thumbnail": "https://www.dia.es/product_images/309321/309321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309318",
+      "sku_id": "309318",
+      "brand": "Gran Dia",
+      "display_name": "Crunchy muesli 0% azucares añadidos Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309318",
+      "thumbnail": "https://www.dia.es/product_images/309318/309318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222746",
+      "sku_id": "222746",
+      "brand": "Gran Dia",
+      "display_name": "Muesli extra Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/222746",
+      "thumbnail": "https://www.dia.es/product_images/222746/222746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 3.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10284",
+      "sku_id": "10284",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de arroz y trigo integral con frutos rojos Gran Dia 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/10284",
+      "thumbnail": "https://www.dia.es/product_images/10284/10284_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37203",
+      "sku_id": "37203",
+      "brand": "Gran Dia",
+      "display_name": "Muesli crujiente con frutas Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/37203",
+      "thumbnail": "https://www.dia.es/product_images/37203/37203_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 4.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289777",
+      "sku_id": "289777",
+      "brand": "Kellogg's",
+      "display_name": "Granola con avena y frutos rojos Kellogg's Special K 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/289777",
+      "thumbnail": "https://www.dia.es/product_images/289777/289777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 11.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "74305",
+      "sku_id": "74305",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de arroz, trigo integral y cebada Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/74305",
+      "thumbnail": "https://www.dia.es/product_images/74305/74305_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295978",
+      "sku_id": "295978",
+      "brand": "Esgir",
+      "display_name": "Cereales integrales 0% azúcares añadidos mix choco Esgir 250 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/295978",
+      "thumbnail": "https://www.dia.es/product_images/295978/295978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 9.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37201",
+      "sku_id": "37201",
+      "brand": "Gran Dia",
+      "display_name": "Muesli con frutas Gran Dia 1 Kg",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/37201",
+      "thumbnail": "https://www.dia.es/product_images/37201/37201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 2.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144546",
+      "sku_id": "144546",
+      "brand": "Nestlé",
+      "display_name": "Cereales integrales con chocolate y caramelo Nestlé Lion 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/144546",
+      "thumbnail": "https://www.dia.es/product_images/144546/144546_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 9.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309170",
+      "sku_id": "309170",
+      "brand": "Esgir",
+      "display_name": "Muesli crujiente con cacao sin gluten Esgir 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309170",
+      "thumbnail": "https://www.dia.es/product_images/309170/309170_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308964",
+      "sku_id": "308964",
+      "brand": "Nesquik",
+      "display_name": "Cereales integrales con chocolate y vainilla mix Nesquik 225 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/308964",
+      "thumbnail": "https://www.dia.es/product_images/308964/308964_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 10.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "3405",
+      "sku_id": "3405",
+      "brand": "Kellogg's",
+      "display_name": "Cereales copos de trigo integral y arroz Kellogg's Special K 700 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/3405",
+      "thumbnail": "https://www.dia.es/product_images/3405/3405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 4.85,
+      "price_per_unit": 6.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303758",
+      "sku_id": "303758",
+      "brand": "Gran Dia",
+      "display_name": "Copos de avena 100% integral sin gluten Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/303758",
+      "thumbnail": "https://www.dia.es/product_images/303758/303758_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 4.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309168",
+      "sku_id": "309168",
+      "brand": "Esgir",
+      "display_name": "Muesli crujiente alto en proteínas sin gluten Esgir 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309168",
+      "thumbnail": "https://www.dia.es/product_images/309168/309168_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 11.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43106",
+      "sku_id": "43106",
+      "brand": "Nestlé",
+      "display_name": "Cereales integrales con chocolate Nestlé Chocapic 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/43106",
+      "thumbnail": "https://www.dia.es/product_images/43106/43106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 9.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309319",
+      "sku_id": "309319",
+      "brand": "Gran Dia",
+      "display_name": "Avena tostada con semillas y frutos secos bajo en azúcares Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309319",
+      "thumbnail": "https://www.dia.es/product_images/309319/309319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303179",
+      "sku_id": "303179",
+      "brand": "Nestlé",
+      "display_name": "Cereales de trigo, avena y quinoa integral con cacao proteína Nestlé Fitness 310 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/303179",
+      "thumbnail": "https://www.dia.es/product_images/303179/303179_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267700",
+      "sku_id": "267700",
+      "brand": "Nestlé",
+      "display_name": "Cereales de desayuno con avena integral Nestlé Cheerios 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/267700",
+      "thumbnail": "https://www.dia.es/product_images/267700/267700_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 13.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87245",
+      "sku_id": "87245",
+      "brand": "Nestlé",
+      "display_name": "Cereales integrales con chocolate negro Nestlé Fitness 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/87245",
+      "thumbnail": "https://www.dia.es/product_images/87245/87245_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310572",
+      "sku_id": "310572",
+      "brand": "Kellogg's",
+      "display_name": "Granola con frutos secos y semillas Kellogg's Extra 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/310572",
+      "thumbnail": "https://www.dia.es/product_images/310572/310572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 12.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "168881",
+      "sku_id": "168881",
+      "brand": "Ecocesta",
+      "display_name": "Copos suaves de avena integral bio Ecocesta 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/168881",
+      "thumbnail": "https://www.dia.es/product_images/168881/168881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301409",
+      "sku_id": "301409",
+      "brand": "Nestlé",
+      "display_name": "Copos de trigo integral, avena integral y arroz tostados Nestlé 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/301409",
+      "thumbnail": "https://www.dia.es/product_images/301409/301409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 9.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

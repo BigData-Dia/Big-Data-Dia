@@ -1,0 +1,946 @@
+{
+  "id": "L2062",
+  "name": "Mermeladas",
+  "products": [
+    {
+      "id": "135272",
+      "sku_id": "135272",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de fresa extra Dia Fruticampo 390 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/135272",
+      "thumbnail": "https://www.dia.es/product_images/135272/135272_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.42,
+      "price_per_unit": 3.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135271",
+      "sku_id": "135271",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de melocotón extra Dia Fruticampo 390 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/135271",
+      "thumbnail": "https://www.dia.es/product_images/135271/135271_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 3.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161432",
+      "sku_id": "161432",
+      "brand": "Hero",
+      "display_name": "Mermelada de melocotón de temporada Hero 350 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/161432",
+      "thumbnail": "https://www.dia.es/product_images/161432/161432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.82,
+      "price_per_unit": 8.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312629",
+      "sku_id": "312629",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada 75% fresa extra Dia Fruticampo 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/312629",
+      "thumbnail": "https://www.dia.es/product_images/312629/312629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "213265",
+      "sku_id": "213265",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de naranja amarga Dia Fruticampo 310 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/213265",
+      "thumbnail": "https://www.dia.es/product_images/213265/213265_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212871",
+      "sku_id": "212871",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de frutas del bosque extra Dia Fruticampo 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/212871",
+      "thumbnail": "https://www.dia.es/product_images/212871/212871_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 8.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148313",
+      "sku_id": "148313",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de albaricoque extra Dia Fruticampo 390 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/148313",
+      "thumbnail": "https://www.dia.es/product_images/148313/148313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 3.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141570",
+      "sku_id": "141570",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de fresa 0% sin azúcares añadidos Dia Fruticampo 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/141570",
+      "thumbnail": "https://www.dia.es/product_images/141570/141570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 4.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261228",
+      "sku_id": "261228",
+      "brand": "Helios",
+      "display_name": "Mermelada de fresa Helios pack 10 x 25 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/261228",
+      "thumbnail": "https://www.dia.es/product_images/261228/261228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 7.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261230",
+      "sku_id": "261230",
+      "brand": "Helios",
+      "display_name": "Mermelada de melocotón Helios pack 10 x 25 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/261230",
+      "thumbnail": "https://www.dia.es/product_images/261230/261230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 7.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277825",
+      "sku_id": "277825",
+      "brand": "Dia Fruticampo",
+      "display_name": "Carne de membrillo Dia Fruticampo 250 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/277825",
+      "thumbnail": "https://www.dia.es/product_images/277825/277825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161423",
+      "sku_id": "161423",
+      "brand": "Hero",
+      "display_name": "Mermelada de fresas de temporada de Huelva Hero 350 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/161423",
+      "thumbnail": "https://www.dia.es/product_images/161423/161423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.82,
+      "price_per_unit": 8.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20586",
+      "sku_id": "20586",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de melocotón extra Dia Fruticampo 650 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/20586",
+      "thumbnail": "https://www.dia.es/product_images/20586/20586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301391",
+      "sku_id": "301391",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de frutas del bosque La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/301391",
+      "thumbnail": "https://www.dia.es/product_images/301391/301391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 10.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20568",
+      "sku_id": "20568",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de fresa extra Dia Fruticampo 650 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/20568",
+      "thumbnail": "https://www.dia.es/product_images/20568/20568_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247660",
+      "sku_id": "247660",
+      "brand": "Hero",
+      "display_name": "Confitura de arándanos y frambuesas 0% azúcares añadidos Hero 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/247660",
+      "thumbnail": "https://www.dia.es/product_images/247660/247660_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306539",
+      "sku_id": "306539",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de albaricoque 0% sin azúcares añadidos Dia Fruticampo 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/306539",
+      "thumbnail": "https://www.dia.es/product_images/306539/306539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 4.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141571",
+      "sku_id": "141571",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de ciruela extra Dia Fruticampo 390 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/141571",
+      "thumbnail": "https://www.dia.es/product_images/141571/141571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 4.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212872",
+      "sku_id": "212872",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de frambuesa extra Dia Fruticampo 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/212872",
+      "thumbnail": "https://www.dia.es/product_images/212872/212872_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 8.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "143249",
+      "sku_id": "143249",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de melocotón 0% sin azúcares añadidos Dia Fruticampo 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/143249",
+      "thumbnail": "https://www.dia.es/product_images/143249/143249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 4.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301392",
+      "sku_id": "301392",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de melocotón La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/301392",
+      "thumbnail": "https://www.dia.es/product_images/301392/301392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 9.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312628",
+      "sku_id": "312628",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de arándanos 0% azúcares añadidos Dia Fruticampo 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/312628",
+      "thumbnail": "https://www.dia.es/product_images/312628/312628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 7.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310487",
+      "sku_id": "310487",
+      "brand": "Helios",
+      "display_name": "Mermelada de arándanos Helios pack 10 x 25 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/310487",
+      "thumbnail": "https://www.dia.es/product_images/310487/310487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301443",
+      "sku_id": "301443",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de frambuesa La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/301443",
+      "thumbnail": "https://www.dia.es/product_images/301443/301443_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 10.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301390",
+      "sku_id": "301390",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de fresa La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/301390",
+      "thumbnail": "https://www.dia.es/product_images/301390/301390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 10.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20572",
+      "sku_id": "20572",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de albaricoque extra Dia Fruticampo 650 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/20572",
+      "thumbnail": "https://www.dia.es/product_images/20572/20572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305620",
+      "sku_id": "305620",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de piña La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/305620",
+      "thumbnail": "https://www.dia.es/product_images/305620/305620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 9.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277824",
+      "sku_id": "277824",
+      "brand": "Dia Fruticampo",
+      "display_name": "Dulce de membrillo Dia Fruticampo 350 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/277824",
+      "thumbnail": "https://www.dia.es/product_images/277824/277824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 3.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20577",
+      "sku_id": "20577",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de ciruela extra Dia Fruticampo 650 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/20577",
+      "thumbnail": "https://www.dia.es/product_images/20577/20577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246214",
+      "sku_id": "246214",
+      "brand": "Hero",
+      "display_name": "Mermelada de melocotón 0% azúcares añadidos Hero 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/246214",
+      "thumbnail": "https://www.dia.es/product_images/246214/246214_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181197",
+      "sku_id": "181197",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de naranja amarga diet La vieja fabrica 290 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/181197",
+      "thumbnail": "https://www.dia.es/product_images/181197/181197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 10.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.29,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "232314",
+      "sku_id": "232314",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de melocotón diet La vieja fabrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/232314",
+      "thumbnail": "https://www.dia.es/product_images/232314/232314_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 10.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "59513",
+      "sku_id": "59513",
+      "brand": "Helios",
+      "display_name": "Mermelada de melocotón extra Helios 340 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/59513",
+      "thumbnail": "https://www.dia.es/product_images/59513/59513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310485",
+      "sku_id": "310485",
+      "brand": "Helios",
+      "display_name": "Mermelada de melocotón 0% azúcares añadidos Helios pack 10 x 25 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/310485",
+      "thumbnail": "https://www.dia.es/product_images/310485/310485_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "211535",
+      "sku_id": "211535",
+      "brand": "Helios",
+      "display_name": "Mermelada de fresa 0% azúcares añadidos Helios pack 10 x 25 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/211535",
+      "thumbnail": "https://www.dia.es/product_images/211535/211535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246213",
+      "sku_id": "246213",
+      "brand": "Hero",
+      "display_name": "Mermelada de fresas 0% azúcares añadidos Hero 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/246213",
+      "thumbnail": "https://www.dia.es/product_images/246213/246213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "78698",
+      "sku_id": "78698",
+      "brand": "Helios",
+      "display_name": "Mermelada de fresa extra Helios 340 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/78698",
+      "thumbnail": "https://www.dia.es/product_images/78698/78698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306538",
+      "sku_id": "306538",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mermelada de ciruela 0% sin azúcares añadidos Dia Fruticampo 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/306538",
+      "thumbnail": "https://www.dia.es/product_images/306538/306538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 4.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303873",
+      "sku_id": "303873",
+      "brand": "Hero",
+      "display_name": "Mermelada de cerezas 0% azúcares añadidos Hero 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/303873",
+      "thumbnail": "https://www.dia.es/product_images/303873/303873_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 12.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301393",
+      "sku_id": "301393",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de naranja amarga La vieja fábrica 290 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/301393",
+      "thumbnail": "https://www.dia.es/product_images/301393/301393_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 9.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.29,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279374",
+      "sku_id": "279374",
+      "brand": "Hero",
+      "display_name": "Mermelada de albaricoque 0% azúcares añadidos Hero 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/279374",
+      "thumbnail": "https://www.dia.es/product_images/279374/279374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246209",
+      "sku_id": "246209",
+      "brand": "Hero",
+      "display_name": "Mermelada de fresas clásica Hero 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/246209",
+      "thumbnail": "https://www.dia.es/product_images/246209/246209_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246216",
+      "sku_id": "246216",
+      "brand": "Hero",
+      "display_name": "Mermelada de ciruela 0% azúcares añadidos Hero 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/246216",
+      "thumbnail": "https://www.dia.es/product_images/246216/246216_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "229936",
+      "sku_id": "229936",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de frambuesa diet La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/229936",
+      "thumbnail": "https://www.dia.es/product_images/229936/229936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 11.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187209",
+      "sku_id": "187209",
+      "brand": "Helios",
+      "display_name": "Mermelada de albaricoque extra Helios 340 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/187209",
+      "thumbnail": "https://www.dia.es/product_images/187209/187209_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312835",
+      "sku_id": "312835",
+      "brand": "Helios",
+      "display_name": "Mermelada de naranja amarga Helios 340 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/312835",
+      "thumbnail": "https://www.dia.es/product_images/312835/312835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203442",
+      "sku_id": "203442",
+      "brand": "La vieja fábrica",
+      "display_name": "Mermelada de arándanos La vieja fabrica 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/mermeladas/p/203442",
+      "thumbnail": "https://www.dia.es/product_images/203442/203442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

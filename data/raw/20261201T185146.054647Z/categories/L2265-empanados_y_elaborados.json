@@ -1,0 +1,426 @@
+{
+  "id": "L2265",
+  "name": "Empanados y elaborados",
+  "products": [
+    {
+      "id": "313103",
+      "sku_id": "313103",
+      "brand": "Dia Al Punto",
+      "display_name": "Nuggets de pollo Gremlins Dia al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313103",
+      "thumbnail": "https://www.dia.es/product_images/313103/313103_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 2.16,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43657",
+      "sku_id": "43657",
+      "brand": "Dia Al Punto",
+      "display_name": "San jacobo Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/43657",
+      "thumbnail": "https://www.dia.es/product_images/43657/43657_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 4.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312641",
+      "sku_id": "312641",
+      "brand": "Bonchef",
+      "display_name": "Carne de kebab de pollo Bonchef 250 g",
+      "share_url": "https://www.dia.es/carnes/empanados-y-elaborados/p/312641",
+      "thumbnail": "https://www.dia.es/product_images/312641/312641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 12.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313130",
+      "sku_id": "313130",
+      "brand": "Selección de Dia",
+      "display_name": "Cachopines de pollo con bacon y queso Selección de Dia 350 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313130",
+      "thumbnail": "https://www.dia.es/product_images/313130/313130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 10.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313104",
+      "sku_id": "313104",
+      "brand": "Dia Al Punto",
+      "display_name": "Fingers de pollo Gremlins Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313104",
+      "thumbnail": "https://www.dia.es/product_images/313104/313104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 7.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222880",
+      "sku_id": "222880",
+      "brand": "Dia Al Punto",
+      "display_name": "Relleno para fajitas con pollo, pimientos y cebolla Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/222880",
+      "thumbnail": "https://www.dia.es/product_images/222880/222880_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 6.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313666",
+      "sku_id": "313666",
+      "brand": null,
+      "display_name": "Croquetones de ibérico Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313666",
+      "thumbnail": "https://www.dia.es/product_images/313666/313666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313667",
+      "sku_id": "313667",
+      "brand": null,
+      "display_name": "Croquetones de pollo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313667",
+      "thumbnail": "https://www.dia.es/product_images/313667/313667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267138",
+      "sku_id": "267138",
+      "brand": "Dia Al Punto",
+      "display_name": "Braseado de verduras con pollo asado Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267138",
+      "thumbnail": "https://www.dia.es/product_images/267138/267138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 4.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "112150",
+      "sku_id": "112150",
+      "brand": "Selección de Dia",
+      "display_name": "Longaniza sin tripa Selección de Dia 325 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/112150",
+      "thumbnail": "https://www.dia.es/product_images/112150/112150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313351",
+      "sku_id": "313351",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillos de pollo empanado Gremlins Selección de Dia 600 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313351",
+      "thumbnail": "https://www.dia.es/product_images/313351/313351_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310716",
+      "sku_id": "310716",
+      "brand": "Dia Al Punto",
+      "display_name": "Carne de cerdo pulled pork con verduras alto en proteínas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/310716",
+      "thumbnail": "https://www.dia.es/product_images/310716/310716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282904",
+      "sku_id": "282904",
+      "brand": "Selección de Dia",
+      "display_name": "Longaniza fresca Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/282904",
+      "thumbnail": "https://www.dia.es/product_images/282904/282904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308577",
+      "sku_id": "308577",
+      "brand": null,
+      "display_name": "Libritos de jamón y queso con patatas fritas Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308577",
+      "thumbnail": "https://www.dia.es/product_images/308577/308577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 13.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285228",
+      "sku_id": "285228",
+      "brand": "Gancedo",
+      "display_name": "Callos a la madrileña Gancedo 500 g",
+      "share_url": "https://www.dia.es/carnes/empanados-y-elaborados/p/285228",
+      "thumbnail": "https://www.dia.es/product_images/285228/285228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 4.1,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310610",
+      "sku_id": "310610",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillos de pollo marinados estilo asiático Selección de Dia 450 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/310610",
+      "thumbnail": "https://www.dia.es/product_images/310610/310610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 4.05,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314649",
+      "sku_id": "314649",
+      "brand": "La Carloteña",
+      "display_name": "Redondo de pollo asado La Carloteña 320 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/314649",
+      "thumbnail": "https://www.dia.es/product_images/314649/314649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 12.34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304349",
+      "sku_id": "304349",
+      "brand": "Dia Al Punto",
+      "display_name": "Kebab de pollo con verduras alto en proteínas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/304349",
+      "thumbnail": "https://www.dia.es/product_images/304349/304349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309625",
+      "sku_id": "309625",
+      "brand": "Bonchef",
+      "display_name": "Alitas asadas de pollo Bonchef 600 g aprox.",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/309625",
+      "thumbnail": "https://www.dia.es/product_images/309625/309625_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 5.28,
+      "price_per_unit": 8.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276606",
+      "sku_id": "276606",
+      "brand": "Bonchef",
+      "display_name": "Pollo asado troceado Bonchef 1.5 Kg aprox.",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/276606",
+      "thumbnail": "https://www.dia.es/product_images/276606/276606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 6.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306545",
+      "sku_id": "306545",
+      "brand": "Aldelis",
+      "display_name": "Cachopo con jamón curado y queso Aldelis 350 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/306545",
+      "thumbnail": "https://www.dia.es/product_images/306545/306545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        }
+      ],
+      "price": 6.23,
+      "price_per_unit": 17.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

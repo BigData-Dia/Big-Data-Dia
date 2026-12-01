@@ -1,0 +1,1126 @@
+{
+  "id": "L2324",
+  "name": "Chocolate con leche",
+  "products": [
+    {
+      "id": "312944",
+      "sku_id": "312944",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/312944",
+      "thumbnail": "https://www.dia.es/product_images/312944/312944_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 0.88,
+      "price_per_unit": 8.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300057",
+      "sku_id": "300057",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche crujiente Dia Temptation 75 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/300057",
+      "thumbnail": "https://www.dia.es/product_images/300057/300057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 11.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216",
+      "sku_id": "216",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche Nestlé Extrafino 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/216",
+      "thumbnail": "https://www.dia.es/product_images/216/216_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "46581",
+      "sku_id": "46581",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche Nestlé Extrafino 3 x 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/46581",
+      "thumbnail": "https://www.dia.es/product_images/46581/46581_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.74,
+      "price_per_unit": 12.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307762",
+      "sku_id": "307762",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con pistacho estilo Dubai Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/307762",
+      "thumbnail": "https://www.dia.es/product_images/307762/307762_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 26.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300974",
+      "sku_id": "300974",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche con galleta Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/300974",
+      "thumbnail": "https://www.dia.es/product_images/300974/300974_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 12.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300975",
+      "sku_id": "300975",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate relleno de avellana caramelizada y galleta Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/300975",
+      "thumbnail": "https://www.dia.es/product_images/300975/300975_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 13.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "66565",
+      "sku_id": "66565",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche Milka 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/66565",
+      "thumbnail": "https://www.dia.es/product_images/66565/66565_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 15.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "82868",
+      "sku_id": "82868",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche y almendras Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/82868",
+      "thumbnail": "https://www.dia.es/product_images/82868/82868_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307163",
+      "sku_id": "307163",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche y galleta Nestlé Jungly 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/307163",
+      "thumbnail": "https://www.dia.es/product_images/307163/307163_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 19.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11176",
+      "sku_id": "11176",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche sin azúcares añadidos Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/11176",
+      "thumbnail": "https://www.dia.es/product_images/11176/11176_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 13.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148491",
+      "sku_id": "148491",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche con trozos de oreo Milka 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/148491",
+      "thumbnail": "https://www.dia.es/product_images/148491/148491_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161190",
+      "sku_id": "161190",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche cubierto de galletas Milka 87 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/161190",
+      "thumbnail": "https://www.dia.es/product_images/161190/161190_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 17.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.087,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310641",
+      "sku_id": "310641",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche Milka 45 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/310641",
+      "thumbnail": "https://www.dia.es/product_images/310641/310641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 22.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45685",
+      "sku_id": "45685",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche Milka 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/45685",
+      "thumbnail": "https://www.dia.es/product_images/45685/45685_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 13.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "82867",
+      "sku_id": "82867",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche y avellanas Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/82867",
+      "thumbnail": "https://www.dia.es/product_images/82867/82867_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300936",
+      "sku_id": "300936",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche con relleno cremoso Nestlé Extrafino 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/300936",
+      "thumbnail": "https://www.dia.es/product_images/300936/300936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 18.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "254523",
+      "sku_id": "254523",
+      "brand": "Dolca",
+      "display_name": "Chocolate con leche Dolca 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/254523",
+      "thumbnail": "https://www.dia.es/product_images/254523/254523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.36,
+      "price_per_unit": 13.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178025",
+      "sku_id": "178025",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche para postres Nestlé 170 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/178025",
+      "thumbnail": "https://www.dia.es/product_images/178025/178025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12362",
+      "sku_id": "12362",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche con cereales Nestlé Crunch 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/12362",
+      "thumbnail": "https://www.dia.es/product_images/12362/12362_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 21.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "122965",
+      "sku_id": "122965",
+      "brand": "Lacasitos",
+      "display_name": "Chocolate con leche relleno de lacasitos Lacasitos 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/122965",
+      "thumbnail": "https://www.dia.es/product_images/122965/122965_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188647",
+      "sku_id": "188647",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche y avellanas enteras Milka 95 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/188647",
+      "thumbnail": "https://www.dia.es/product_images/188647/188647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 22.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.095,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55979",
+      "sku_id": "55979",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche bubbly Milka 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/55979",
+      "thumbnail": "https://www.dia.es/product_images/55979/55979_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274381",
+      "sku_id": "274381",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche Milka 3 x 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/274381",
+      "thumbnail": "https://www.dia.es/product_images/274381/274381_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.4,
+      "price_per_unit": 16.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "68891",
+      "sku_id": "68891",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche Nestlé Extrafino 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/68891",
+      "thumbnail": "https://www.dia.es/product_images/68891/68891_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 14.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295387",
+      "sku_id": "295387",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche relleno de galleta Dinosaurus Nestlé Extrafino 84 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/295387",
+      "thumbnail": "https://www.dia.es/product_images/295387/295387_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 23.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.084,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297961",
+      "sku_id": "297961",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche con relleno sabor dulce de leche Nestlé Extrafino  83 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/297961",
+      "thumbnail": "https://www.dia.es/product_images/297961/297961_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 23.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.083,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300151",
+      "sku_id": "300151",
+      "brand": "Lindt",
+      "display_name": "Chocolate con leche Lindt 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/300151",
+      "thumbnail": "https://www.dia.es/product_images/300151/300151_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 31.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "49474",
+      "sku_id": "49474",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche milkinis Milka 87.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/49474",
+      "thumbnail": "https://www.dia.es/product_images/49474/49474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 22.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0875,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64352",
+      "sku_id": "64352",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche relleno de caramelo Milka 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/64352",
+      "thumbnail": "https://www.dia.es/product_images/64352/64352_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256290",
+      "sku_id": "256290",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche relleno de brownie oreo Milka 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/256290",
+      "thumbnail": "https://www.dia.es/product_images/256290/256290_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 20.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12964",
+      "sku_id": "12964",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche relleno de galleta choco-swing Milka 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/12964",
+      "thumbnail": "https://www.dia.es/product_images/12964/12964_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.28,
+      "price_per_unit": 14.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309240",
+      "sku_id": "309240",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche relleno de trocitos de maíz Nestlé Extrafino 84 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/309240",
+      "thumbnail": "https://www.dia.es/product_images/309240/309240_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 22.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.084,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314767",
+      "sku_id": "314767",
+      "brand": "Nestlé",
+      "display_name": "Chocotrio con avellana Nestlé Extrafino 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/314767",
+      "thumbnail": "https://www.dia.es/product_images/314767/314767_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 21.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "140040",
+      "sku_id": "140040",
+      "brand": "Valor",
+      "display_name": "Chocolate con leche con almendras enteras Valor 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/140040",
+      "thumbnail": "https://www.dia.es/product_images/140040/140040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 19.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310663",
+      "sku_id": "310663",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche edición limitada Nestlé Extrafino 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/310663",
+      "thumbnail": "https://www.dia.es/product_images/310663/310663_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 22.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "198049",
+      "sku_id": "198049",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche y almendras enteras Milka 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/198049",
+      "thumbnail": "https://www.dia.es/product_images/198049/198049_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 21.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187847",
+      "sku_id": "187847",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche y avellanas Nestlé Extrafino 123 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/187847",
+      "thumbnail": "https://www.dia.es/product_images/187847/187847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 3.03,
+      "price_per_unit": 24.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.123,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299365",
+      "sku_id": "299365",
+      "brand": "Trapa",
+      "display_name": "Chocolate con leche y almendras 0% azúcares añadidos Trapa 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/299365",
+      "thumbnail": "https://www.dia.es/product_images/299365/299365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310424",
+      "sku_id": "310424",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche con pistachos Nestlé 60 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/310424",
+      "thumbnail": "https://www.dia.es/product_images/310424/310424_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 41.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "49862",
+      "sku_id": "49862",
+      "brand": "Toblerone",
+      "display_name": "Chocolate con leche suizo con miel y almendras Toblerone 3 x 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/49862",
+      "thumbnail": "https://www.dia.es/product_images/49862/49862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.8,
+      "price_per_unit": 32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302050",
+      "sku_id": "302050",
+      "brand": "Trapa",
+      "display_name": "Chocolate con leche sin lactosa Trapa 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/302050",
+      "thumbnail": "https://www.dia.es/product_images/302050/302050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 23.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "34719",
+      "sku_id": "34719",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate con leche y almendras enteras Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/34719",
+      "thumbnail": "https://www.dia.es/product_images/34719/34719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306951",
+      "sku_id": "306951",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche con trozos biscoff lotus Milka 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/306951",
+      "thumbnail": "https://www.dia.es/product_images/306951/306951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161191",
+      "sku_id": "161191",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche relleno de galleta lu Milka 87 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/161191",
+      "thumbnail": "https://www.dia.es/product_images/161191/161191_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.087,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267908",
+      "sku_id": "267908",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche relleno strawberry cheesecake Milka 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/267908",
+      "thumbnail": "https://www.dia.es/product_images/267908/267908_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 5.2,
+      "price_per_unit": 17.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "249495",
+      "sku_id": "249495",
+      "brand": "Dia Temptation",
+      "display_name": "Pétalos de chocolate con leche Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/249495",
+      "thumbnail": "https://www.dia.es/product_images/249495/249495_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314768",
+      "sku_id": "314768",
+      "brand": "Nestlé",
+      "display_name": "Chocotrio con extra chocolate Nestlé Extrafino 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/314768",
+      "thumbnail": "https://www.dia.es/product_images/314768/314768_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 21.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310421",
+      "sku_id": "310421",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche con avellanas enteras Nestlé 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/310421",
+      "thumbnail": "https://www.dia.es/product_images/310421/310421_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 21.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "108713",
+      "sku_id": "108713",
+      "brand": "Valor",
+      "display_name": "Chocolate con leche y almendras enteras 0% azúcares Valor 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/108713",
+      "thumbnail": "https://www.dia.es/product_images/108713/108713_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 28.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "227028",
+      "sku_id": "227028",
+      "brand": "Kinder",
+      "display_name": "Kinder sorpresa Papá Noel 75 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/227028",
+      "thumbnail": "https://www.dia.es/product_images/227028/227028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 46.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310422",
+      "sku_id": "310422",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche con almendras enteras Nestlé 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/310422",
+      "thumbnail": "https://www.dia.es/product_images/310422/310422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 21.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1721",
+      "sku_id": "1721",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche y almendras Nestlé Extrafino 123 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/1721",
+      "thumbnail": "https://www.dia.es/product_images/1721/1721_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 23.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.123,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203153",
+      "sku_id": "203153",
+      "brand": "Milka",
+      "display_name": "Chocolate con leche con trozos de oreo Milka 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/203153",
+      "thumbnail": "https://www.dia.es/product_images/203153/203153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 4.7,
+      "price_per_unit": 15.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256289",
+      "sku_id": "256289",
+      "brand": "Milka",
+      "display_name": "Chocolate extra cacao 45% Milka 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/256289",
+      "thumbnail": "https://www.dia.es/product_images/256289/256289_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312064",
+      "sku_id": "312064",
+      "brand": "Valor",
+      "display_name": "Chocolate duo con leche y blanco caramelo y sal Valor 130 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/312064",
+      "thumbnail": "https://www.dia.es/product_images/312064/312064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

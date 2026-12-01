@@ -1,0 +1,366 @@
+{
+  "id": "L2001",
+  "name": "Jamón cocido",
+  "products": [
+    {
+      "id": "312882",
+      "sku_id": "312882",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido 90% Dia Nuestra Alacena 2 x 225 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/312882",
+      "thumbnail": "https://www.dia.es/product_images/312882/312882_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 8.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273737",
+      "sku_id": "273737",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido extra 97% Dia Nuestra Alacena 150 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/273737",
+      "thumbnail": "https://www.dia.es/product_images/273737/273737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313353",
+      "sku_id": "313353",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido 90% reducido en sal Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/313353",
+      "thumbnail": "https://www.dia.es/product_images/313353/313353_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312880",
+      "sku_id": "312880",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido extra 90% Dia Nuestra Alacena 250 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/312880",
+      "thumbnail": "https://www.dia.es/product_images/312880/312880_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 10.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303491",
+      "sku_id": "303491",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Lacón ahumado 97% Dia Nuestra Alacena 150 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/303491",
+      "thumbnail": "https://www.dia.es/product_images/303491/303491_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.58,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "137167",
+      "sku_id": "137167",
+      "brand": "Elpozo",
+      "display_name": "Maxi York Elpozo 300 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/137167",
+      "thumbnail": "https://www.dia.es/product_images/137167/137167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189993",
+      "sku_id": "189993",
+      "brand": "Campofrío",
+      "display_name": "Jamón cocido Campofrío 75 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/189993",
+      "thumbnail": "https://www.dia.es/product_images/189993/189993_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 13.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "146710",
+      "sku_id": "146710",
+      "brand": "Elpozo",
+      "display_name": "Jamón cocido extra Elpozo 1954 150 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/146710",
+      "thumbnail": "https://www.dia.es/product_images/146710/146710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301086",
+      "sku_id": "301086",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido 97% reducido en sal Dia Nuestra Alacena 150 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/301086",
+      "thumbnail": "https://www.dia.es/product_images/301086/301086_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296230",
+      "sku_id": "296230",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido braseado 97% Dia Nuestra Alacena 150 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/296230",
+      "thumbnail": "https://www.dia.es/product_images/296230/296230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309907",
+      "sku_id": "309907",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido en dados Dia Nuestra Alacena 125 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/309907",
+      "thumbnail": "https://www.dia.es/product_images/309907/309907_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 11.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309968",
+      "sku_id": "309968",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Magro de cerdo Dia Nuestra Alacena 220 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/309968",
+      "thumbnail": "https://www.dia.es/product_images/309968/309968_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 10.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308802",
+      "sku_id": "308802",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Lacón cortado a mano Dia Nuestra Alacena 170 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/308802",
+      "thumbnail": "https://www.dia.es/product_images/308802/308802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303612",
+      "sku_id": "303612",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paleta cocida Dia Nuestra Alacena 180 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/303612",
+      "thumbnail": "https://www.dia.es/product_images/303612/303612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304849",
+      "sku_id": "304849",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de jamón cocido 93% duroc 50% Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/304849",
+      "thumbnail": "https://www.dia.es/product_images/304849/304849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "219690",
+      "sku_id": "219690",
+      "brand": "Bonnatur",
+      "display_name": "Jamón asado al horno 98% Bonnatur 100 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/219690",
+      "thumbnail": "https://www.dia.es/product_images/219690/219690_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303660",
+      "sku_id": "303660",
+      "brand": "Elpozo",
+      "display_name": "Jamón cocido extra 95% Elpozo 1954 130 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/303660",
+      "thumbnail": "https://www.dia.es/product_images/303660/303660_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 23.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312881",
+      "sku_id": "312881",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón cocido extra 90% Dia Nuestra Alacena 180 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/312881",
+      "thumbnail": "https://www.dia.es/product_images/312881/312881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

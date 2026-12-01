@@ -1,0 +1,526 @@
+{
+  "id": "L2005",
+  "name": "Lomo y chorizo",
+  "products": [
+    {
+      "id": "274063",
+      "sku_id": "274063",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Lomo embuchado Dia Nuestra Alacena 2 x 70 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/274063",
+      "thumbnail": "https://www.dia.es/product_images/274063/274063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.38,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273988",
+      "sku_id": "273988",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo extra Dia Nuestra Alacena 2 x 100 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273988",
+      "thumbnail": "https://www.dia.es/product_images/273988/273988_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 8.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273976",
+      "sku_id": "273976",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo extra dulce Dia Nuestra Alacena 270 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273976",
+      "thumbnail": "https://www.dia.es/product_images/273976/273976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 8.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311317",
+      "sku_id": "311317",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de chorizo extra 50% duroc Dia Nuestra Alacena 80 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/311317",
+      "thumbnail": "https://www.dia.es/product_images/311317/311317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 22.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300434",
+      "sku_id": "300434",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Cabecero de lomo Dia Nuestra Alacena 2 x 70 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/300434",
+      "thumbnail": "https://www.dia.es/product_images/300434/300434_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.52,
+      "price_per_unit": 18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273982",
+      "sku_id": "273982",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo de pamplona extra Dia Nuestra Alacena 2 x 100 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273982",
+      "thumbnail": "https://www.dia.es/product_images/273982/273982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 7.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273991",
+      "sku_id": "273991",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo y salchichón extra Dia Nuestra Alacena 2 x 100 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273991",
+      "thumbnail": "https://www.dia.es/product_images/273991/273991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 11.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308579",
+      "sku_id": "308579",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Taquitos de chorizo Dia Nuestra Alacena 2 x 50 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/308579",
+      "thumbnail": "https://www.dia.es/product_images/308579/308579_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 12.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273977",
+      "sku_id": "273977",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo extra picante Dia Nuestra Alacena 270 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273977",
+      "thumbnail": "https://www.dia.es/product_images/273977/273977_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 8.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "15976",
+      "sku_id": "15976",
+      "brand": "Revilla",
+      "display_name": "Chorizo Revilla 65 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/15976",
+      "thumbnail": "https://www.dia.es/product_images/15976/15976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 15.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311316",
+      "sku_id": "311316",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de lomo 50% duroc Dia Nuestra Alacena 80 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/311316",
+      "thumbnail": "https://www.dia.es/product_images/311316/311316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 24.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "134228",
+      "sku_id": "134228",
+      "brand": "Navidul",
+      "display_name": "Caña de lomo Navidul 40 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/134228",
+      "thumbnail": "https://www.dia.es/product_images/134228/134228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 30,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307746",
+      "sku_id": "307746",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Lomo embuchado ya cortado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/307746",
+      "thumbnail": "https://www.dia.es/product_images/307746/307746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307966",
+      "sku_id": "307966",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pepperoni Dia Nuestra Alacena 75 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/307966",
+      "thumbnail": "https://www.dia.es/product_images/307966/307966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 13.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273985",
+      "sku_id": "273985",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo de león picante Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273985",
+      "thumbnail": "https://www.dia.es/product_images/273985/273985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273979",
+      "sku_id": "273979",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo de León picante Dia Nuestra Alacena 320 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273979",
+      "thumbnail": "https://www.dia.es/product_images/273979/273979_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 3.84,
+      "price_per_unit": 12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273984",
+      "sku_id": "273984",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo de león dulce Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273984",
+      "thumbnail": "https://www.dia.es/product_images/273984/273984_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273978",
+      "sku_id": "273978",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo de León dulce Dia Nuestra Alacena 320 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273978",
+      "thumbnail": "https://www.dia.es/product_images/273978/273978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 3.84,
+      "price_per_unit": 12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310502",
+      "sku_id": "310502",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo extra picante Dia Nuestra Alacena 80 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/310502",
+      "thumbnail": "https://www.dia.es/product_images/310502/310502_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306083",
+      "sku_id": "306083",
+      "brand": "Villar",
+      "display_name": "Lomo de cebo de campo ibérico Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/306083",
+      "thumbnail": "https://www.dia.es/product_images/306083/306083_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 68.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273996",
+      "sku_id": "273996",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo ibérico extra Dia Nuestra Alacena 2 x 60 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273996",
+      "thumbnail": "https://www.dia.es/product_images/273996/273996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.21,
+      "price_per_unit": 18.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303394",
+      "sku_id": "303394",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo de pavo extra Dia Nuestra Alacena 2 x 60 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/303394",
+      "thumbnail": "https://www.dia.es/product_images/303394/303394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.24,
+      "price_per_unit": 18.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307744",
+      "sku_id": "307744",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo ya cortado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/307744",
+      "thumbnail": "https://www.dia.es/product_images/307744/307744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "51728",
+      "sku_id": "51728",
+      "brand": "Palacios",
+      "display_name": "Chorizo dulce Palacios 250 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/51728",
+      "thumbnail": "https://www.dia.es/product_images/51728/51728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 15.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311412",
+      "sku_id": "311412",
+      "brand": "Tello",
+      "display_name": "Lomo de orza Tello 125 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/311412",
+      "thumbnail": "https://www.dia.es/product_images/311412/311412_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 21.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306082",
+      "sku_id": "306082",
+      "brand": "Villar",
+      "display_name": "Chorizo ibérico extra Villar 90 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/306082",
+      "thumbnail": "https://www.dia.es/product_images/306082/306082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 27.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

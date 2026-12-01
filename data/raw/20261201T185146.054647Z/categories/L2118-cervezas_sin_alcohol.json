@@ -1,0 +1,746 @@
+{
+  "id": "L2118",
+  "name": "Cervezas sin alcohol",
+  "products": [
+    {
+      "id": "54701",
+      "sku_id": "54701",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza 0,0% alcohol Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/54701",
+      "thumbnail": "https://www.dia.es/product_images/54701/54701_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.34,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54701P12",
+      "sku_id": "54701P12",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza 0,0% alcohol Dia Ramblers pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/54701P12",
+      "thumbnail": "https://www.dia.es/product_images/54701P12/54701P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 4.08,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "259450",
+      "sku_id": "259450",
+      "brand": "Mahou",
+      "display_name": "Cerveza tostada 0,0% alcohol Mahou pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/259450",
+      "thumbnail": "https://www.dia.es/product_images/259450/259450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 7.67,
+      "price_per_unit": 1.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1596P12",
+      "sku_id": "1596P12",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin alcohol Dia Ramblers pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/1596P12",
+      "thumbnail": "https://www.dia.es/product_images/1596P12/1596P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 3.72,
+      "price_per_unit": 0.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305557P12",
+      "sku_id": "305557P12",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza radler sin alcohol Dia Ramblers pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/305557P12",
+      "thumbnail": "https://www.dia.es/product_images/305557P12/305557P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 5.4,
+      "price_per_unit": 1.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303646",
+      "sku_id": "303646",
+      "brand": "El Águila",
+      "display_name": "Cerveza sin filtrar 0,0 El Águila 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/303646",
+      "thumbnail": "https://www.dia.es/product_images/303646/303646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 1.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250793",
+      "sku_id": "250793",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza tostada 0,0% alcohol Estrella Galicia 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/250793",
+      "thumbnail": "https://www.dia.es/product_images/250793/250793_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314052",
+      "sku_id": "314052",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza tostada 0,0% alcohol Estrella Galicia pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/314052",
+      "thumbnail": "https://www.dia.es/product_images/314052/314052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 2.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313199",
+      "sku_id": "313199",
+      "brand": "Mahou",
+      "display_name": "Cerveza rubia 0,0% alcohol Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/313199",
+      "thumbnail": "https://www.dia.es/product_images/313199/313199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.83,
+      "price_per_unit": 2.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "57520",
+      "sku_id": "57520",
+      "brand": "Ambar",
+      "display_name": "Cerveza triple zero Ambar 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/57520",
+      "thumbnail": "https://www.dia.es/product_images/57520/57520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "133106",
+      "sku_id": "133106",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza 0,0% alcohol Estrella Galicia pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/133106",
+      "thumbnail": "https://www.dia.es/product_images/133106/133106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275859",
+      "sku_id": "275859",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza tostada 0,0% alcohol Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/275859",
+      "thumbnail": "https://www.dia.es/product_images/275859/275859_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.46,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308712",
+      "sku_id": "308712",
+      "brand": "Victoria",
+      "display_name": "Cerveza tostada 0,0% alcohol Victoria 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/308712",
+      "thumbnail": "https://www.dia.es/product_images/308712/308712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "260302",
+      "sku_id": "260302",
+      "brand": "Amstel",
+      "display_name": "Cerveza tostada 0,0% alcohol Amstel Oro 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/260302",
+      "thumbnail": "https://www.dia.es/product_images/260302/260302_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313096",
+      "sku_id": "313096",
+      "brand": "Ambar",
+      "display_name": "Cerveza probiótica triple zero Ambar 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/313096",
+      "thumbnail": "https://www.dia.es/product_images/313096/313096_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274605",
+      "sku_id": "274605",
+      "brand": "Ambar",
+      "display_name": "Cerveza tostada triple zero Ambar 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/274605",
+      "thumbnail": "https://www.dia.es/product_images/274605/274605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "248453",
+      "sku_id": "248453",
+      "brand": "Amstel",
+      "display_name": "Cerveza radler sin alcohol Amstel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/248453",
+      "thumbnail": "https://www.dia.es/product_images/248453/248453_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125715",
+      "sku_id": "125715",
+      "brand": "San Miguel",
+      "display_name": "Cerveza radler sin alcohol San Miguel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/125715",
+      "thumbnail": "https://www.dia.es/product_images/125715/125715_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "10363",
+      "sku_id": "10363",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin alcohol Mahou pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/10363",
+      "thumbnail": "https://www.dia.es/product_images/10363/10363_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 3.72,
+      "price_per_unit": 2.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "236249",
+      "sku_id": "236249",
+      "brand": "Heineken",
+      "display_name": "Cerveza 0,0% alcohol Heineken 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/236249",
+      "thumbnail": "https://www.dia.es/product_images/236249/236249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "258078",
+      "sku_id": "258078",
+      "brand": "Mahou",
+      "display_name": "Cerveza tostada 0,0% alcohol Mahou pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/258078",
+      "thumbnail": "https://www.dia.es/product_images/258078/258078_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 2.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "237317",
+      "sku_id": "237317",
+      "brand": "Mahou",
+      "display_name": "Cerveza tostada 0,0% alcohol Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/237317",
+      "thumbnail": "https://www.dia.es/product_images/237317/237317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "29352",
+      "sku_id": "29352",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin alcohol Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/29352",
+      "thumbnail": "https://www.dia.es/product_images/29352/29352_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305557",
+      "sku_id": "305557",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza radler sin alcohol Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/305557",
+      "thumbnail": "https://www.dia.es/product_images/305557/305557_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 1.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275859P12",
+      "sku_id": "275859P12",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza tostada 0,0% alcohol Dia Ramblers pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/275859P12",
+      "thumbnail": "https://www.dia.es/product_images/275859P12/275859P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 5.52,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1596",
+      "sku_id": "1596",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin alcohol Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/1596",
+      "thumbnail": "https://www.dia.es/product_images/1596/1596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.31,
+      "price_per_unit": 0.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308081",
+      "sku_id": "308081",
+      "brand": "Mahou",
+      "display_name": "Cerveza tostada 0,0% alcohol sin gluten Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/308081",
+      "thumbnail": "https://www.dia.es/product_images/308081/308081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "29358",
+      "sku_id": "29358",
+      "brand": "San Miguel",
+      "display_name": "Cerveza 0,0% alcohol San Miguel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/29358",
+      "thumbnail": "https://www.dia.es/product_images/29358/29358_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.76,
+      "price_per_unit": 2.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "236249P24",
+      "sku_id": "236249P24",
+      "brand": "Heineken",
+      "display_name": "Cerveza 0,0% alcohol Heineken pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/236249P24",
+      "thumbnail": "https://www.dia.es/product_images/236249P24/236249P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 20.4,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303646P24",
+      "sku_id": "303646P24",
+      "brand": "El águila",
+      "display_name": "Cerveza sin filtrar 0,0 El aguila pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/303646P24",
+      "thumbnail": "https://www.dia.es/product_images/303646P24/303646P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 15.6,
+      "price_per_unit": 1.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "29359",
+      "sku_id": "29359",
+      "brand": "San Miguel",
+      "display_name": "Cerveza 0,0% alcohol San Miguel pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/29359",
+      "thumbnail": "https://www.dia.es/product_images/29359/29359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285388",
+      "sku_id": "285388",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza 0,0% alcohol Estrella Galicia 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/285388",
+      "thumbnail": "https://www.dia.es/product_images/285388/285388_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.84,
+      "price_per_unit": 2.55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "248453P24",
+      "sku_id": "248453P24",
+      "brand": "Amstel",
+      "display_name": "Cerveza radler con limón 0,0% alcohol Amstel pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/248453P24",
+      "thumbnail": "https://www.dia.es/product_images/248453P24/248453P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 20.4,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "260302P24",
+      "sku_id": "260302P24",
+      "brand": "Amstel",
+      "display_name": "Cerveza tostada 0,0% alcohol Amstel pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/260302P24",
+      "thumbnail": "https://www.dia.es/product_images/260302P24/260302P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 21.36,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "259683",
+      "sku_id": "259683",
+      "brand": "Pony",
+      "display_name": "Malta Pony 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/259683",
+      "thumbnail": "https://www.dia.es/product_images/259683/259683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 4.55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308080",
+      "sku_id": "308080",
+      "brand": "Corona",
+      "display_name": "Cerveza 0,0% alcohol Corona 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/308080",
+      "thumbnail": "https://www.dia.es/product_images/308080/308080_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 1.16,
+      "price_per_unit": 3.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "289660",
+      "sku_id": "289660",
+      "brand": "San Miguel",
+      "display_name": "Cerveza tostada 0,0% alcohol San Miguel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/289660",
+      "thumbnail": "https://www.dia.es/product_images/289660/289660_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

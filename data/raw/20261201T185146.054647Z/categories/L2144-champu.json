@@ -1,0 +1,1086 @@
+{
+  "id": "L2144",
+  "name": "Champú",
+  "products": [
+    {
+      "id": "301048",
+      "sku_id": "301048",
+      "brand": "Elvive",
+      "display_name": "Champú hidra hialurónico Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301048",
+      "thumbnail": "https://www.dia.es/product_images/301048/301048_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290119",
+      "sku_id": "290119",
+      "brand": "Imaqe",
+      "display_name": "Champú hidratación intensa Imaqe 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/290119",
+      "thumbnail": "https://www.dia.es/product_images/290119/290119_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 0.28,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304635",
+      "sku_id": "304635",
+      "brand": "Imaqe",
+      "display_name": "Champú fortificante con extracto cebolla Imaqe 380 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304635",
+      "thumbnail": "https://www.dia.es/product_images/304635/304635_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.79,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301685",
+      "sku_id": "301685",
+      "brand": "H&S",
+      "display_name": "Champú clásico H&S 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301685",
+      "thumbnail": "https://www.dia.es/product_images/301685/301685_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 1.32,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290117",
+      "sku_id": "290117",
+      "brand": null,
+      "display_name": "Champú 1 L",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/290117",
+      "thumbnail": "https://www.dia.es/product_images/290117/290117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 0.13,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304909",
+      "sku_id": "304909",
+      "brand": "Pantene",
+      "display_name": "Champú repara y protege Pantene 325 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304909",
+      "thumbnail": "https://www.dia.es/product_images/304909/304909_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 1.17,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306916",
+      "sku_id": "306916",
+      "brand": "Imaqe",
+      "display_name": "Champú en seco Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/306916",
+      "thumbnail": "https://www.dia.es/product_images/306916/306916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "247595",
+      "sku_id": "247595",
+      "brand": "Elvive",
+      "display_name": "Champú glycolic gloss Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/247595",
+      "thumbnail": "https://www.dia.es/product_images/247595/247595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "302127",
+      "sku_id": "302127",
+      "brand": "Elvive",
+      "display_name": "Champú hialurónico pure Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/302127",
+      "thumbnail": "https://www.dia.es/product_images/302127/302127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "267620",
+      "sku_id": "267620",
+      "brand": "Schwarzkopf",
+      "display_name": "Champú reparador Schwarzkopf 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/267620",
+      "thumbnail": "https://www.dia.es/product_images/267620/267620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297147",
+      "sku_id": "297147",
+      "brand": "Imaqe",
+      "display_name": "Champú rizos perfectos método curly Imaqe 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/297147",
+      "thumbnail": "https://www.dia.es/product_images/297147/297147_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301044",
+      "sku_id": "301044",
+      "brand": "Elvive",
+      "display_name": "Champú protector de color Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301044",
+      "thumbnail": "https://www.dia.es/product_images/301044/301044_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 1.15,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290120",
+      "sku_id": "290120",
+      "brand": "Imaqe",
+      "display_name": "Champú color keratina Imaqe 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/290120",
+      "thumbnail": "https://www.dia.es/product_images/290120/290120_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 0.28,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "307914",
+      "sku_id": "307914",
+      "brand": "Imaqe",
+      "display_name": "Champú anticaspa mentol Imaqe 380 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/307914",
+      "thumbnail": "https://www.dia.es/product_images/307914/307914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 0.53,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "291097",
+      "sku_id": "291097",
+      "brand": "Schwarzkopf",
+      "display_name": "Champú 7 hierbas Schwarzkopf 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/291097",
+      "thumbnail": "https://www.dia.es/product_images/291097/291097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.57,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301684",
+      "sku_id": "301684",
+      "brand": "H&S",
+      "display_name": "Champú menthol fresh H&S 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301684",
+      "thumbnail": "https://www.dia.es/product_images/301684/301684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 1.32,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290121",
+      "sku_id": "290121",
+      "brand": "Imaqe",
+      "display_name": "Recambio champú hidratación intensa Imaqe 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/290121",
+      "thumbnail": "https://www.dia.es/product_images/290121/290121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 0.25,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "21281",
+      "sku_id": "21281",
+      "brand": "Fructis",
+      "display_name": "Champú fortificante fuerza y brillo Fructis 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/21281",
+      "thumbnail": "https://www.dia.es/product_images/21281/21281_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301436",
+      "sku_id": "301436",
+      "brand": "Tresemmé",
+      "display_name": "Champú hidratación intensa Tresemmé 685 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301436",
+      "thumbnail": "https://www.dia.es/product_images/301436/301436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 0.92,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "206382",
+      "sku_id": "206382",
+      "brand": "Original Remedies",
+      "display_name": "Champú reparador tesoros de miel Original Remedies 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/206382",
+      "thumbnail": "https://www.dia.es/product_images/206382/206382_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "255950",
+      "sku_id": "255950",
+      "brand": "Johnson's baby",
+      "display_name": "Champú Johnson's baby 750 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/255950",
+      "thumbnail": "https://www.dia.es/product_images/255950/255950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 4.04,
+      "price_per_unit": 0.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293345",
+      "sku_id": "293345",
+      "brand": "Original Remedies",
+      "display_name": "Champú carbón magnético Original Remedies 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/293345",
+      "thumbnail": "https://www.dia.es/product_images/293345/293345_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "152591",
+      "sku_id": "152591",
+      "brand": "Flex",
+      "display_name": "Champú con keratina fortificante Flex 650 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/152591",
+      "thumbnail": "https://www.dia.es/product_images/152591/152591_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.51,
+      "price_per_unit": 0.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305188",
+      "sku_id": "305188",
+      "brand": "Imaqe",
+      "display_name": "Champú volumen Imaqe 380 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/305188",
+      "thumbnail": "https://www.dia.es/product_images/305188/305188_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.79,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301045",
+      "sku_id": "301045",
+      "brand": "Elvive",
+      "display_name": "Champú fortificante full resist Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301045",
+      "thumbnail": "https://www.dia.es/product_images/301045/301045_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151922",
+      "sku_id": "151922",
+      "brand": "Flex",
+      "display_name": "Champú con keratina Flex 650 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/151922",
+      "thumbnail": "https://www.dia.es/product_images/151922/151922_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.51,
+      "price_per_unit": 0.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304912",
+      "sku_id": "304912",
+      "brand": "Pantene",
+      "display_name": "Champú rizos definidos Pantene 325 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304912",
+      "thumbnail": "https://www.dia.es/product_images/304912/304912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301681",
+      "sku_id": "301681",
+      "brand": "H&S",
+      "display_name": "Champú anticaída H&S 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301681",
+      "thumbnail": "https://www.dia.es/product_images/301681/301681_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 1.32,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309269",
+      "sku_id": "309269",
+      "brand": "Pantene",
+      "display_name": "Champú hydra revitaliza Pantene 325 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/309269",
+      "thumbnail": "https://www.dia.es/product_images/309269/309269_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304910",
+      "sku_id": "304910",
+      "brand": "Pantene",
+      "display_name": "Champú suave y liso Pantene 325 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304910",
+      "thumbnail": "https://www.dia.es/product_images/304910/304910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "171646",
+      "sku_id": "171646",
+      "brand": "Fructis",
+      "display_name": "Champú reparador adios daños Fructis 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/171646",
+      "thumbnail": "https://www.dia.es/product_images/171646/171646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "134273",
+      "sku_id": "134273",
+      "brand": "Fructis",
+      "display_name": "Champú nutri rizos Fructis 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/134273",
+      "thumbnail": "https://www.dia.es/product_images/134273/134273_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "271322",
+      "sku_id": "271322",
+      "brand": "Imaqe",
+      "display_name": "Champú sólido reparador Imaqe 60 g",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/271322",
+      "thumbnail": "https://www.dia.es/product_images/271322/271322_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 4.92,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "267610",
+      "sku_id": "267610",
+      "brand": "Schwarzkopf",
+      "display_name": "Champú reparador con aceite de argán Schwarzkopf 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/267610",
+      "thumbnail": "https://www.dia.es/product_images/267610/267610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301049",
+      "sku_id": "301049",
+      "brand": "Elvive",
+      "display_name": "Champú reparador total repair 5 Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301049",
+      "thumbnail": "https://www.dia.es/product_images/301049/301049_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "267618",
+      "sku_id": "267618",
+      "brand": "Schwarzkopf",
+      "display_name": "Champú vitalidad y brillo Schwarzkopf 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/267618",
+      "thumbnail": "https://www.dia.es/product_images/267618/267618_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "278657",
+      "sku_id": "278657",
+      "brand": "Batiste",
+      "display_name": "Champú en seco Batiste 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/278657",
+      "thumbnail": "https://www.dia.es/product_images/278657/278657_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304637",
+      "sku_id": "304637",
+      "brand": "Imaqe",
+      "display_name": "Champú hidratante Imaqe 380 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304637",
+      "thumbnail": "https://www.dia.es/product_images/304637/304637_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.79,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "256344",
+      "sku_id": "256344",
+      "brand": "H&S",
+      "display_name": "Champú anticaída H&S 800 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/256344",
+      "thumbnail": "https://www.dia.es/product_images/256344/256344_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 11.24,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304913",
+      "sku_id": "304913",
+      "brand": "Pantene",
+      "display_name": "Champú purificante Pantene 325 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304913",
+      "thumbnail": "https://www.dia.es/product_images/304913/304913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301437",
+      "sku_id": "301437",
+      "brand": "Tresemmé",
+      "display_name": "Champú cuidado clásico Tresemmé 685 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301437",
+      "thumbnail": "https://www.dia.es/product_images/301437/301437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 0.92,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301747",
+      "sku_id": "301747",
+      "brand": "H&S",
+      "display_name": "Champú clásico H&S 800 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301747",
+      "thumbnail": "https://www.dia.es/product_images/301747/301747_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 11.24,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304601",
+      "sku_id": "304601",
+      "brand": "Pantene",
+      "display_name": "Champú suave y liso Pantene 625 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304601",
+      "thumbnail": "https://www.dia.es/product_images/304601/304601_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 12.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "289587",
+      "sku_id": "289587",
+      "brand": "Imaqe",
+      "display_name": "Champú plátano Imaqe 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/289587",
+      "thumbnail": "https://www.dia.es/product_images/289587/289587_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304636",
+      "sku_id": "304636",
+      "brand": "Imaqe",
+      "display_name": "Champú matificante Imaqe botella 380 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304636",
+      "thumbnail": "https://www.dia.es/product_images/304636/304636_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 0.69,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301683",
+      "sku_id": "301683",
+      "brand": "H&S",
+      "display_name": "Champú y acondicionador 2 en 1 H&S 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301683",
+      "thumbnail": "https://www.dia.es/product_images/301683/301683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 1.32,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301047",
+      "sku_id": "301047",
+      "brand": "Elvive",
+      "display_name": "Champú reconstructor dream long Elvive 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301047",
+      "thumbnail": "https://www.dia.es/product_images/301047/301047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305614",
+      "sku_id": "305614",
+      "brand": "Schwarzkopf",
+      "display_name": "Champú anticaspa Schwarzkopf 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/305614",
+      "thumbnail": "https://www.dia.es/product_images/305614/305614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304911",
+      "sku_id": "304911",
+      "brand": "Pantene",
+      "display_name": "Champú cuidado clásico Pantene 325 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304911",
+      "thumbnail": "https://www.dia.es/product_images/304911/304911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304603",
+      "sku_id": "304603",
+      "brand": "Pantene",
+      "display_name": "Champú repara y protege Pantene 625 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/304603",
+      "thumbnail": "https://www.dia.es/product_images/304603/304603_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 1.28,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304855",
+      "sku_id": "304855",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Gel y champú infantil Dia Planeta Bebé 500 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/304855",
+      "thumbnail": "https://www.dia.es/product_images/304855/304855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 0.38,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151921",
+      "sku_id": "151921",
+      "brand": "Flex",
+      "display_name": "Champú con keratina purificante Flex 650 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/151921",
+      "thumbnail": "https://www.dia.es/product_images/151921/151921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 0.57,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301682",
+      "sku_id": "301682",
+      "brand": "H&S",
+      "display_name": "Champú citrus fresh H&S 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/301682",
+      "thumbnail": "https://www.dia.es/product_images/301682/301682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 1.32,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "155713",
+      "sku_id": "155713",
+      "brand": "Kerzo",
+      "display_name": "Champú anticaída fortificante Kerzo 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/champu/p/155713",
+      "thumbnail": "https://www.dia.es/product_images/155713/155713_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "id": "L2311",
+  "name": "Perro snacks y cuidado",
+  "products": [
+    {
+      "id": "296071",
+      "sku_id": "296071",
+      "brand": "Dia Deliperro",
+      "display_name": "Snack para perros palitos con pollo Dia Deliperro 200 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296071",
+      "thumbnail": "https://www.dia.es/product_images/296071/296071_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297950",
+      "sku_id": "297950",
+      "brand": "Dia Deliperro",
+      "display_name": "Bolsas para residuos caninos con asas Dia Deliperro 36 unidades",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/297950",
+      "thumbnail": "https://www.dia.es/product_images/297950/297950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296064",
+      "sku_id": "296064",
+      "brand": "Dia Deliperro",
+      "display_name": "Snack para perros sticks con pollo Dia Deliperro 88 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296064",
+      "thumbnail": "https://www.dia.es/product_images/296064/296064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.088,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296073",
+      "sku_id": "296073",
+      "brand": "Dia Deliperro",
+      "display_name": "Snack para perros sticks de cuero con pollo Dia Deliperro 80 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296073",
+      "thumbnail": "https://www.dia.es/product_images/296073/296073_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 27.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296069",
+      "sku_id": "296069",
+      "brand": "Dia Deliperro",
+      "display_name": "Sticks dentales para perros Dia Deliperro 180 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296069",
+      "thumbnail": "https://www.dia.es/product_images/296069/296069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.51,
+      "price_per_unit": 8.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296065",
+      "sku_id": "296065",
+      "brand": "Dia Deliperro",
+      "display_name": "Snack para perros sticks con ternera Dia Deliperro 88 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296065",
+      "thumbnail": "https://www.dia.es/product_images/296065/296065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.088,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296066",
+      "sku_id": "296066",
+      "brand": "Dia Deliperro",
+      "display_name": "Snack para perros tiras con ternera Dia Deliperro 120 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296066",
+      "thumbnail": "https://www.dia.es/product_images/296066/296066_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 10.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296070",
+      "sku_id": "296070",
+      "brand": "Dia Deliperro",
+      "display_name": "Ministick dental para perros Dia Deliperro 110 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296070",
+      "thumbnail": "https://www.dia.es/product_images/296070/296070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 11.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155536",
+      "sku_id": "155536",
+      "brand": "Frolic",
+      "display_name": "Snack para perros Smiley Sticks Frolic 175 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/155536",
+      "thumbnail": "https://www.dia.es/product_images/155536/155536_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 12.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130346",
+      "sku_id": "130346",
+      "brand": "Pedigree",
+      "display_name": "Snack para perros Pedigree Biscrok 500 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/130346",
+      "thumbnail": "https://www.dia.es/product_images/130346/130346_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 5.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296067",
+      "sku_id": "296067",
+      "brand": "Dia Deliperro",
+      "display_name": "Snack para perros big bones con pollo Dia Deliperro 200 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/296067",
+      "thumbnail": "https://www.dia.es/product_images/296067/296067_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260283",
+      "sku_id": "260283",
+      "brand": "Vitakraft",
+      "display_name": "Snack para perros beef stick con buey Vitakraft 12 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/260283",
+      "thumbnail": "https://www.dia.es/product_images/260283/260283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 0.62,
+      "price_per_unit": 51.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.012,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293424",
+      "sku_id": "293424",
+      "brand": "Biozoo",
+      "display_name": "Snack para perros galletas rolls Biazoo 500 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/293424",
+      "thumbnail": "https://www.dia.es/product_images/293424/293424_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155928",
+      "sku_id": "155928",
+      "brand": "Vitakraft",
+      "display_name": "Snack para perros beef stick con pavo Vitakraft 12 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/155928",
+      "thumbnail": "https://www.dia.es/product_images/155928/155928_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 0.54,
+      "price_per_unit": 45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.012,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288808",
+      "sku_id": "288808",
+      "brand": "Pedigree",
+      "display_name": "Snack para perros medianos Pedigree Dentastix 180 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/288808",
+      "thumbnail": "https://www.dia.es/product_images/288808/288808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127938",
+      "sku_id": "127938",
+      "brand": "Pedigree",
+      "display_name": "Snack para perros mini Pedigree Dentastix 110 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/127938",
+      "thumbnail": "https://www.dia.es/product_images/127938/127938_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155929",
+      "sku_id": "155929",
+      "brand": "Vitakraft",
+      "display_name": "Snack para perros beef stick de caza Vitakraft 12 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/155929",
+      "thumbnail": "https://www.dia.es/product_images/155929/155929_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 54.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.012,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288796",
+      "sku_id": "288796",
+      "brand": "Dr. Zoo",
+      "display_name": "Helado para perros sabor salchicha y queso Dr. Zoo 50 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/288796",
+      "thumbnail": "https://www.dia.es/product_images/288796/288796_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 30,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303800",
+      "sku_id": "303800",
+      "brand": "Friskies",
+      "display_name": "Snack para perros picnic con pollo Friskies 42 g",
+      "share_url": "https://www.dia.es/mascotas/perro-snacks-y-cuidado/p/303800",
+      "thumbnail": "https://www.dia.es/product_images/303800/303800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 30.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.042,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "L2043",
+  "name": "Quinoa, couscous y soja",
+  "products": [
+    {
+      "id": "310270",
+      "sku_id": "310270",
+      "brand": "Dia Al Diante",
+      "display_name": "Cous Cous Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/310270",
+      "thumbnail": "https://www.dia.es/product_images/310270/310270_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 2.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310500",
+      "sku_id": "310500",
+      "brand": "Dia Al Punto",
+      "display_name": "Vasos de avena con quinoa Dia Al Punto 2 x 150 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/310500",
+      "thumbnail": "https://www.dia.es/product_images/310500/310500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 5.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222177",
+      "sku_id": "222177",
+      "brand": "Brillante",
+      "display_name": "Vasos de quinoa blanca y roja Brillante 2 x 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/222177",
+      "thumbnail": "https://www.dia.es/product_images/222177/222177_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 6.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282304",
+      "sku_id": "282304",
+      "brand": "Luengo",
+      "display_name": "Soja texturizada Luengo 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/282304",
+      "thumbnail": "https://www.dia.es/product_images/282304/282304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 13.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267140",
+      "sku_id": "267140",
+      "brand": "Dia Al Punto",
+      "display_name": "Quinoa con verduras  Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267140",
+      "thumbnail": "https://www.dia.es/product_images/267140/267140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "204541",
+      "sku_id": "204541",
+      "brand": "Trevijano",
+      "display_name": "Cous cous marroquí Trevijano 300 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/204541",
+      "thumbnail": "https://www.dia.es/product_images/204541/204541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 11.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "118805",
+      "sku_id": "118805",
+      "brand": "Gallo",
+      "display_name": "Cous cous Gallo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/118805",
+      "thumbnail": "https://www.dia.es/product_images/118805/118805_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 4.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309488",
+      "sku_id": "309488",
+      "brand": "Bonduelle",
+      "display_name": "Lunch bowl estilo oriental Bonduelle 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/ensaladas-y-bowls/p/309488",
+      "thumbnail": "https://www.dia.es/product_images/309488/309488_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147445",
+      "sku_id": "147445",
+      "brand": "Pierre Martinet",
+      "display_name": "Tabulé oriental Pierre Martinet 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/quinoa-couscous-y-soja/p/147445",
+      "thumbnail": "https://www.dia.es/product_images/147445/147445_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 9.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290517",
+      "sku_id": "290517",
+      "brand": "Bonduelle",
+      "display_name": "Lunch bowl de espelta Bonduelle 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/ensaladas-y-bowls/p/290517",
+      "thumbnail": "https://www.dia.es/product_images/290517/290517_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

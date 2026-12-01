@@ -1,0 +1,126 @@
+{
+  "id": "L2015",
+  "name": "Pavo y conejo",
+  "products": [
+    {
+      "id": "261350",
+      "sku_id": "261350",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillo de pavo Selección de Dia 500 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/261350",
+      "thumbnail": "https://www.dia.es/product_images/261350/261350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 8.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147147",
+      "sku_id": "147147",
+      "brand": "Selección de Dia",
+      "display_name": "Chuletas de pavo al ajillo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/147147",
+      "thumbnail": "https://www.dia.es/product_images/147147/147147_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        }
+      ],
+      "price": 5.45,
+      "price_per_unit": 7.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "71825",
+      "sku_id": "71825",
+      "brand": "Serrano",
+      "display_name": "Fiambre de pechuga de pavo adobada Serrano 240 g",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/71825",
+      "thumbnail": "https://www.dia.es/product_images/71825/71825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 10.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310478",
+      "sku_id": "310478",
+      "brand": "Selección de Dia",
+      "display_name": "Filetes de pechuga de pavo extra tiernos Selección de Dia bandeja 600 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/310478",
+      "thumbnail": "https://www.dia.es/product_images/310478/310478_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        }
+      ],
+      "price": 5.57,
+      "price_per_unit": 9.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261349",
+      "sku_id": "261349",
+      "brand": "Selección de Dia",
+      "display_name": "Filetes de pechuga de pavo Selección de Dia 750 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/261349",
+      "thumbnail": "https://www.dia.es/product_images/261349/261349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        }
+      ],
+      "price": 6.74,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "7020",
+      "sku_id": "7020",
+      "brand": "Selección de Dia",
+      "display_name": "Medio conejo troceado Selección de Dia 750 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/7020",
+      "thumbnail": "https://www.dia.es/product_images/7020/7020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        }
+      ],
+      "price": 7.87,
+      "price_per_unit": 10.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

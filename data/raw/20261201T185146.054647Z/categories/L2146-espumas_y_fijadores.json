@@ -1,0 +1,506 @@
+{
+  "id": "L2146",
+  "name": "Espumas y fijadores",
+  "products": [
+    {
+      "id": "289596",
+      "sku_id": "289596",
+      "brand": "Imaqe",
+      "display_name": "Crema activadora rizos perfectos método curly Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/289596",
+      "thumbnail": "https://www.dia.es/product_images/289596/289596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "161018",
+      "sku_id": "161018",
+      "brand": "Pantene",
+      "display_name": "Espuma rizos definidos Pantene 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/161018",
+      "thumbnail": "https://www.dia.es/product_images/161018/161018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.22,
+      "price_per_unit": 1.61,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297150",
+      "sku_id": "297150",
+      "brand": "Imaqe",
+      "display_name": "Laca fijación ultra fuerte Imaqe 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297150",
+      "thumbnail": "https://www.dia.es/product_images/297150/297150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 0.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "289597",
+      "sku_id": "289597",
+      "brand": "Imaqe",
+      "display_name": "Protector térmico Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/289597",
+      "thumbnail": "https://www.dia.es/product_images/289597/289597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297156",
+      "sku_id": "297156",
+      "brand": "Imaqe",
+      "display_name": "Espuma fijadora rizos perfectos Imaqe 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297156",
+      "thumbnail": "https://www.dia.es/product_images/297156/297156_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 0.77,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308861",
+      "sku_id": "308861",
+      "brand": "Imaqe",
+      "display_name": "Gel fijador extrafuerte Imaqe 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/308861",
+      "thumbnail": "https://www.dia.es/product_images/308861/308861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "152048",
+      "sku_id": "152048",
+      "brand": "Giorgi line",
+      "display_name": "Gel fijador extrafuerte Giorgi line 170 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/152048",
+      "thumbnail": "https://www.dia.es/product_images/152048/152048_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 1.91,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "315346",
+      "sku_id": "315346",
+      "brand": "Nelly",
+      "display_name": "Gel definidor con aceite de oliva Nelly 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/315346",
+      "thumbnail": "https://www.dia.es/product_images/315346/315346_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 0.84,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308860",
+      "sku_id": "308860",
+      "brand": "Imaqe",
+      "display_name": "Gel fijador efecto mojado Imaqe 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/308860",
+      "thumbnail": "https://www.dia.es/product_images/308860/308860_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "284924",
+      "sku_id": "284924",
+      "brand": "Giorgi line",
+      "display_name": "Espuma rizo marcado Giorgi line 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/284924",
+      "thumbnail": "https://www.dia.es/product_images/284924/284924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 1.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "288729",
+      "sku_id": "288729",
+      "brand": "Nelly",
+      "display_name": "Protector térmico Nelly 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/288729",
+      "thumbnail": "https://www.dia.es/product_images/288729/288729_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297155",
+      "sku_id": "297155",
+      "brand": "Imaqe",
+      "display_name": "Cera fijación acabado mate Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297155",
+      "thumbnail": "https://www.dia.es/product_images/297155/297155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 3.15,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "313854",
+      "sku_id": "313854",
+      "brand": "Pantene",
+      "display_name": "Laca volumen perfecto Pantene 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/313854",
+      "thumbnail": "https://www.dia.es/product_images/313854/313854_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 1.4,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "268770",
+      "sku_id": "268770",
+      "brand": "Pantene",
+      "display_name": "Laca fijación ultra fuerte Pantene 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/espumas-y-fijadores/p/268770",
+      "thumbnail": "https://www.dia.es/product_images/268770/268770_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 1.52,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "173063",
+      "sku_id": "173063",
+      "brand": "Nelly",
+      "display_name": "Laca formato viaje Nelly 75 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/173063",
+      "thumbnail": "https://www.dia.es/product_images/173063/173063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.72,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297159",
+      "sku_id": "297159",
+      "brand": "Imaqe",
+      "display_name": "Espuma fijadora extrafuerte Imaqe 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297159",
+      "thumbnail": "https://www.dia.es/product_images/297159/297159_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 0.73,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "287948",
+      "sku_id": "287948",
+      "brand": "Nelly",
+      "display_name": "Laca fijación fuerte Nelly 600 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/287948",
+      "thumbnail": "https://www.dia.es/product_images/287948/287948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 0.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "29176",
+      "sku_id": "29176",
+      "brand": "Nelly",
+      "display_name": "Laca Nelly 600 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/29176",
+      "thumbnail": "https://www.dia.es/product_images/29176/29176_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 0.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "148411",
+      "sku_id": "148411",
+      "brand": "Giorgi line",
+      "display_name": "Gel fijación control total Giorgi line 170 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/148411",
+      "thumbnail": "https://www.dia.es/product_images/148411/148411_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 1.91,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297154",
+      "sku_id": "297154",
+      "brand": "Imaqe",
+      "display_name": "Cera fijación acabado brillo Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297154",
+      "thumbnail": "https://www.dia.es/product_images/297154/297154_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 3.05,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297151",
+      "sku_id": "297151",
+      "brand": "Imaqe",
+      "display_name": "Laca fijación fuerte Imaqe 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297151",
+      "thumbnail": "https://www.dia.es/product_images/297151/297151_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 0.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "313855",
+      "sku_id": "313855",
+      "brand": "Pantene",
+      "display_name": "Laca fijación ultra fuerte Pantene 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/313855",
+      "thumbnail": "https://www.dia.es/product_images/313855/313855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 1.4,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "248204",
+      "sku_id": "248204",
+      "brand": "Giorgi line",
+      "display_name": "Cera fijadora en gel Giorgi line 145 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/248204",
+      "thumbnail": "https://www.dia.es/product_images/248204/248204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297153",
+      "sku_id": "297153",
+      "brand": "Imaqe",
+      "display_name": "Gomina fijación extrafuerte Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/espumas-y-fijadores/p/297153",
+      "thumbnail": "https://www.dia.es/product_images/297153/297153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 0.93,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "202943",
+      "sku_id": "202943",
+      "brand": "Pantene",
+      "display_name": "Laca volumen perfecto Pantene 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/espumas-y-fijadores/p/202943",
+      "thumbnail": "https://www.dia.es/product_images/202943/202943_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 1.52,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

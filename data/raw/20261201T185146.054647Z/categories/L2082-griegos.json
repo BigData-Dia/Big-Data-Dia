@@ -1,0 +1,286 @@
+{
+  "id": "L2082",
+  "name": "Griegos",
+  "products": [
+    {
+      "id": "272542",
+      "sku_id": "272542",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego stracciatella Dia Fidias 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/272542",
+      "thumbnail": "https://www.dia.es/product_images/272542/272542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 2.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135285",
+      "sku_id": "135285",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego natural Dia Fidias 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/135285",
+      "thumbnail": "https://www.dia.es/product_images/135285/135285_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 2.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303597",
+      "sku_id": "303597",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego natural con azúcar de caña Dia Fidias 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/303597",
+      "thumbnail": "https://www.dia.es/product_images/303597/303597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135291",
+      "sku_id": "135291",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego con fresa Dia Fidias 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/135291",
+      "thumbnail": "https://www.dia.es/product_images/135291/135291_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 2.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295081",
+      "sku_id": "295081",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur estilo griego natural con azúcar de caña Dia Fidias 1 kg",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/295081",
+      "thumbnail": "https://www.dia.es/product_images/295081/295081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306303",
+      "sku_id": "306303",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego natural ligero Dia Fidias 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/306303",
+      "thumbnail": "https://www.dia.es/product_images/306303/306303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 0.97,
+      "price_per_unit": 1.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "165956",
+      "sku_id": "165956",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego Dia Fidias 1 Kg",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/165956",
+      "thumbnail": "https://www.dia.es/product_images/165956/165956_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272513",
+      "sku_id": "272513",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego con nueces Dia Fidias 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/272513",
+      "thumbnail": "https://www.dia.es/product_images/272513/272513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 3.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301464",
+      "sku_id": "301464",
+      "brand": "Danone",
+      "display_name": "Yogur griego lima-limón Danone 4 x 110 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/301464",
+      "thumbnail": "https://www.dia.es/product_images/301464/301464_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 4.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305610",
+      "sku_id": "305610",
+      "brand": "Danone",
+      "display_name": "Yogur griego sabor manzana y canela 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/305610",
+      "thumbnail": "https://www.dia.es/product_images/305610/305610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.92,
+      "price_per_unit": 4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294221",
+      "sku_id": "294221",
+      "brand": "Danone",
+      "display_name": "Yogur griego stracciatella Danone 4 x 110 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/294221",
+      "thumbnail": "https://www.dia.es/product_images/294221/294221_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 4.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "165867",
+      "sku_id": "165867",
+      "brand": "Oikos",
+      "display_name": "Yogur griego natural Oikos 4 x 110 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/165867",
+      "thumbnail": "https://www.dia.es/product_images/165867/165867_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 6.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142181",
+      "sku_id": "142181",
+      "brand": "Danone",
+      "display_name": "Yogur griego natural Danone 4 x 110 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/142181",
+      "thumbnail": "https://www.dia.es/product_images/142181/142181_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 3.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266733",
+      "sku_id": "266733",
+      "brand": "Oikos",
+      "display_name": "Yogur griego stracciatella Oikos 4 x 110 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/266733",
+      "thumbnail": "https://www.dia.es/product_images/266733/266733_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

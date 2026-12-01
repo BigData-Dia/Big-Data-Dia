@@ -1,0 +1,306 @@
+{
+  "id": "L2193",
+  "name": "Lentejas",
+  "products": [
+    {
+      "id": "58809",
+      "sku_id": "58809",
+      "brand": "Dia Vegecampo",
+      "display_name": "Lentejas cocidas Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/58809",
+      "thumbnail": "https://www.dia.es/product_images/58809/58809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1878",
+      "sku_id": "1878",
+      "brand": "Luengo",
+      "display_name": "Lentejas pardinas Luengo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/1878",
+      "thumbnail": "https://www.dia.es/product_images/1878/1878_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 4.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "158",
+      "sku_id": "158",
+      "brand": "Dia Vegecampo",
+      "display_name": "Lentejas pardinas Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/158",
+      "thumbnail": "https://www.dia.es/product_images/158/158_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27933",
+      "sku_id": "27933",
+      "brand": "Dia Al Punto",
+      "display_name": "Lentejas con chorizo Dia Al Punto 430 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/27933",
+      "thumbnail": "https://www.dia.es/product_images/27933/27933_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 3.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304292",
+      "sku_id": "304292",
+      "brand": "Dia Vegecampo",
+      "display_name": "Lentejas Dia Vegecampo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/304292",
+      "thumbnail": "https://www.dia.es/product_images/304292/304292_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290920",
+      "sku_id": "290920",
+      "brand": "Dia Vegecampo",
+      "display_name": "Lentejas cocidas Dia Vegecampo 210 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/290920",
+      "thumbnail": "https://www.dia.es/product_images/290920/290920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 3.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155804",
+      "sku_id": "155804",
+      "brand": "Dia Al Punto",
+      "display_name": "Lentejas con verduras Dia Al Punto 430 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/155804",
+      "thumbnail": "https://www.dia.es/product_images/155804/155804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "157",
+      "sku_id": "157",
+      "brand": "Dia Vegecampo",
+      "display_name": "Lentejas castellanas Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/157",
+      "thumbnail": "https://www.dia.es/product_images/157/157_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189343",
+      "sku_id": "189343",
+      "brand": "Luengo",
+      "display_name": "Lentejas pardinas Luengo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/189343",
+      "thumbnail": "https://www.dia.es/product_images/189343/189343_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 3.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189347",
+      "sku_id": "189347",
+      "brand": "Luengo",
+      "display_name": "Lentejas cocidas Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/189347",
+      "thumbnail": "https://www.dia.es/product_images/189347/189347_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 3.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44471",
+      "sku_id": "44471",
+      "brand": "Litoral",
+      "display_name": "Lentejas a la riojana Litoral 430 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/44471",
+      "thumbnail": "https://www.dia.es/product_images/44471/44471_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 5.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310498",
+      "sku_id": "310498",
+      "brand": "Dia Al Punto",
+      "display_name": "Vasos de arroz con lentejas Dia Al Punto 2 x 150 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/310498",
+      "thumbnail": "https://www.dia.es/product_images/310498/310498_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "38252",
+      "sku_id": "38252",
+      "brand": "La Asturiana",
+      "display_name": "Lentejas pardinas La Asturiana 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/38252",
+      "thumbnail": "https://www.dia.es/product_images/38252/38252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 5.25,
+      "price_per_unit": 5.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300816",
+      "sku_id": "300816",
+      "brand": "Luengo",
+      "display_name": "Lentejas rojas peladas Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/300816",
+      "thumbnail": "https://www.dia.es/product_images/300816/300816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277677",
+      "sku_id": "277677",
+      "brand": "Bonduelle",
+      "display_name": "Lunch bowl de lentejas Bonduelle 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/ensaladas-y-bowls/p/277677",
+      "thumbnail": "https://www.dia.es/product_images/277677/277677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

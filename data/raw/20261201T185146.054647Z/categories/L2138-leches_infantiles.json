@@ -1,0 +1,326 @@
+{
+  "id": "L2138",
+  "name": "Leches infantiles",
+  "products": [
+    {
+      "id": "129742",
+      "sku_id": "129742",
+      "brand": "Nativa",
+      "display_name": "Leche infantil en polvo de inicio 1 Nativa 800 g",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/129742",
+      "thumbnail": "https://www.dia.es/product_images/129742/129742_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 12.95,
+      "price_per_unit": 16.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287953",
+      "sku_id": "287953",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo buenas noches Peques Puleva 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/287953",
+      "thumbnail": "https://www.dia.es/product_images/287953/287953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "129743",
+      "sku_id": "129743",
+      "brand": "Nidina",
+      "display_name": "Leche infantil en polvo de inicio 1 Nidina 800 g",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/129743",
+      "thumbnail": "https://www.dia.es/product_images/129743/129743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 14.95,
+      "price_per_unit": 18.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "108337",
+      "sku_id": "108337",
+      "brand": "Nativa",
+      "display_name": "Leche infantil en polvo de continuación 6 a 12 meses 2 Nativa 800 g",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/108337",
+      "thumbnail": "https://www.dia.es/product_images/108337/108337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 12.95,
+      "price_per_unit": 16.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "78262",
+      "sku_id": "78262",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo de crecimiento +12 meses Peques 3 Puleva 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/78262",
+      "thumbnail": "https://www.dia.es/product_images/78262/78262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "182329",
+      "sku_id": "182329",
+      "brand": "Nativa",
+      "display_name": "Preparado lácteo con galleta María de crecimiento 3 Nativa 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/182329",
+      "thumbnail": "https://www.dia.es/product_images/182329/182329_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "129519",
+      "sku_id": "129519",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo con cereales de crecimiento y desarrollo +3 años Puleva Max 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/129519",
+      "thumbnail": "https://www.dia.es/product_images/129519/129519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "63050",
+      "sku_id": "63050",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo de crecimiento y desarrollo +3 años Puleva Max 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/63050",
+      "thumbnail": "https://www.dia.es/product_images/63050/63050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "107434",
+      "sku_id": "107434",
+      "brand": "Nidina",
+      "display_name": "Leche infantil en polvo de continuación +6 meses 2 Nidina 800 g",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/107434",
+      "thumbnail": "https://www.dia.es/product_images/107434/107434_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 17.55,
+      "price_per_unit": 21.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83977",
+      "sku_id": "83977",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo de continuación +6 meses Peques 2 Puleva 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/83977",
+      "thumbnail": "https://www.dia.es/product_images/83977/83977_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 2.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "129428",
+      "sku_id": "129428",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo con cereales y fruta Peques 3 Puleva 3 x 200 ml",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/129428",
+      "thumbnail": "https://www.dia.es/product_images/129428/129428_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307334",
+      "sku_id": "307334",
+      "brand": "Puleva",
+      "display_name": "Preparado lácteo de crecimiento Peques 3 Puleva 3 x 200 ml",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/307334",
+      "thumbnail": "https://www.dia.es/product_images/307334/307334_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 3.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40297",
+      "sku_id": "40297",
+      "brand": "Nativa",
+      "display_name": "Preparado lácteo con cereales de crecimiento +12 meses 3 Nativa 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/40297",
+      "thumbnail": "https://www.dia.es/product_images/40297/40297_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "155416",
+      "sku_id": "155416",
+      "brand": "Nestlé",
+      "display_name": "Preparado lácteo con galleta María de crecimiento junior Nativa 1 L",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/155416",
+      "thumbnail": "https://www.dia.es/product_images/155416/155416_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 2.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "107406",
+      "sku_id": "107406",
+      "brand": "Nidina",
+      "display_name": "Leche infantil en polvo de crecimiento +12 meses 3 Nidina 800 g",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/107406",
+      "thumbnail": "https://www.dia.es/product_images/107406/107406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 17.05,
+      "price_per_unit": 21.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142318",
+      "sku_id": "142318",
+      "brand": "Nativa",
+      "display_name": "Leche infantil en polvo de crecimiento +12 meses 3 Nativa 800 g",
+      "share_url": "https://www.dia.es/infantil/leches-infantiles/p/142318",
+      "thumbnail": "https://www.dia.es/product_images/142318/142318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        }
+      ],
+      "price": 12.59,
+      "price_per_unit": 15.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

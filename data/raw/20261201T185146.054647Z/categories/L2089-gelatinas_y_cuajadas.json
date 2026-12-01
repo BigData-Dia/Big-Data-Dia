@@ -1,0 +1,166 @@
+{
+  "id": "L2089",
+  "name": "Gelatinas y cuajadas",
+  "products": [
+    {
+      "id": "139596",
+      "sku_id": "139596",
+      "brand": "Dia Caprichoso",
+      "display_name": "Postre gelificado de fresa, limón y multifruta Dia Caprichoso 6 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/139596",
+      "thumbnail": "https://www.dia.es/product_images/139596/139596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27195",
+      "sku_id": "27195",
+      "brand": "Dia Caprichoso",
+      "display_name": "Cuajada Dia Caprichoso 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/27195",
+      "thumbnail": "https://www.dia.es/product_images/27195/27195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "108518",
+      "sku_id": "108518",
+      "brand": "Dia Caprichoso",
+      "display_name": "Postre gelificado de fresa Dia Caprichoso 6 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/108518",
+      "thumbnail": "https://www.dia.es/product_images/108518/108518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305949",
+      "sku_id": "305949",
+      "brand": "Dia Caprichoso",
+      "display_name": "Postre gelificado sabor fresa y limón 0% Dia Caprichoso 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/305949",
+      "thumbnail": "https://www.dia.es/product_images/305949/305949_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 0.67,
+      "price_per_unit": 1.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252356",
+      "sku_id": "252356",
+      "brand": "Dia Láctea",
+      "display_name": "Postre gelificado sabor frutas alto en proteínas Dia Láctea 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/252356",
+      "thumbnail": "https://www.dia.es/product_images/252356/252356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "103680",
+      "sku_id": "103680",
+      "brand": "Royal",
+      "display_name": "Gelatina sabor fresa sin azúcar Royal 4 x 90 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/103680",
+      "thumbnail": "https://www.dia.es/product_images/103680/103680_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 5.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12692",
+      "sku_id": "12692",
+      "brand": "Danone",
+      "display_name": "Cuajada sin azúcar Danone 2 x 135 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/12692",
+      "thumbnail": "https://www.dia.es/product_images/12692/12692_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 6.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308041",
+      "sku_id": "308041",
+      "brand": "Dia Delimagic",
+      "display_name": "Gelatina de fresa 0% azúcar añadido Dia Delimagic 28 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/308041",
+      "thumbnail": "https://www.dia.es/product_images/308041/308041_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 53.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.028,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

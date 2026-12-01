@@ -1,0 +1,366 @@
+{
+  "id": "L2137",
+  "name": "Arroces y pasta",
+  "products": [
+    {
+      "id": "267141",
+      "sku_id": "267141",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz tres delicias Dia Al Punto 850 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/267141",
+      "thumbnail": "https://www.dia.es/product_images/267141/267141_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 2.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275223",
+      "sku_id": "275223",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275223",
+      "thumbnail": "https://www.dia.es/product_images/275223/275223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 4.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303314",
+      "sku_id": "303314",
+      "brand": "Dia Al Punto",
+      "display_name": "Risotto con setas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303314",
+      "thumbnail": "https://www.dia.es/product_images/303314/303314_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312642",
+      "sku_id": "312642",
+      "brand": "Dia Al Punto",
+      "display_name": "Fideuá con carne y setas alta cocina Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/312642",
+      "thumbnail": "https://www.dia.es/product_images/312642/312642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312643",
+      "sku_id": "312643",
+      "brand": "Dia Al Punto",
+      "display_name": "Fideuá de marisco alta cocina Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/312643",
+      "thumbnail": "https://www.dia.es/product_images/312643/312643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303315",
+      "sku_id": "303315",
+      "brand": "Dia Al Punto",
+      "display_name": "Gnocchis con pollo y verduras Dia Al Punto 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303315",
+      "thumbnail": "https://www.dia.es/product_images/303315/303315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275225",
+      "sku_id": "275225",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de carne Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275225",
+      "thumbnail": "https://www.dia.es/product_images/275225/275225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275228",
+      "sku_id": "275228",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña de verdura Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275228",
+      "thumbnail": "https://www.dia.es/product_images/275228/275228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275226",
+      "sku_id": "275226",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de atún Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275226",
+      "thumbnail": "https://www.dia.es/product_images/275226/275226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310709",
+      "sku_id": "310709",
+      "brand": "Dia Al Punto",
+      "display_name": "Pasta con pollo al pesto alta en proteínas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/310709",
+      "thumbnail": "https://www.dia.es/product_images/310709/310709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304785",
+      "sku_id": "304785",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa sin gluten Dia Al Punto 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/304785",
+      "thumbnail": "https://www.dia.es/product_images/304785/304785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 4.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310708",
+      "sku_id": "310708",
+      "brand": "Dia Al Punto",
+      "display_name": "Salteado asiático alto en proteínas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados/arroces-y-pasta/p/310708",
+      "thumbnail": "https://www.dia.es/product_images/310708/310708_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303311",
+      "sku_id": "303311",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz de marisco Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303311",
+      "thumbnail": "https://www.dia.es/product_images/303311/303311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303107",
+      "sku_id": "303107",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de cochinillo Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303107",
+      "thumbnail": "https://www.dia.es/product_images/303107/303107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303313",
+      "sku_id": "303313",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz negro Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303313",
+      "thumbnail": "https://www.dia.es/product_images/303313/303313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303106",
+      "sku_id": "303106",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de foie y trufa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303106",
+      "thumbnail": "https://www.dia.es/product_images/303106/303106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303109",
+      "sku_id": "303109",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de marisco Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303109",
+      "thumbnail": "https://www.dia.es/product_images/303109/303109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16263",
+      "sku_id": "16263",
+      "brand": "La Cocinera",
+      "display_name": "Lasaña boloñesa La Cocinera 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/16263",
+      "thumbnail": "https://www.dia.es/product_images/16263/16263_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 8.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

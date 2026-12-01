@@ -1,0 +1,1186 @@
+{
+  "id": "L2158",
+  "name": "Compresas e higiene íntima",
+  "products": [
+    {
+      "id": "283817",
+      "sku_id": "283817",
+      "brand": "Esos Dias",
+      "display_name": "Compresas ultrafinas normal con alas Esos Dias 16 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283817",
+      "thumbnail": "https://www.dia.es/product_images/283817/283817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.18,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283819",
+      "sku_id": "283819",
+      "brand": "Esos Dias",
+      "display_name": "Compresas ultrafina noche con alas Esos Dias 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283819",
+      "thumbnail": "https://www.dia.es/product_images/283819/283819_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "145741",
+      "sku_id": "145741",
+      "brand": "Evax",
+      "display_name": "Compresas normal con alas Evax 19 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/145741",
+      "thumbnail": "https://www.dia.es/product_images/145741/145741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.96,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310996",
+      "sku_id": "310996",
+      "brand": "Esos Dias",
+      "display_name": "Compresas clásicas noche sin alas Esos Dias 12 uds",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/310996",
+      "thumbnail": "https://www.dia.es/product_images/310996/310996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283818",
+      "sku_id": "283818",
+      "brand": "Esos Dias",
+      "display_name": "Compresas ultrafinas super con alas Esos Dias 14 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283818",
+      "thumbnail": "https://www.dia.es/product_images/283818/283818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.18,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "287447",
+      "sku_id": "287447",
+      "brand": "Esos Dias",
+      "display_name": "Protegeslips algodón normal Esos Dias 40 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/287447",
+      "thumbnail": "https://www.dia.es/product_images/287447/287447_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283825",
+      "sku_id": "283825",
+      "brand": "Esos Dias",
+      "display_name": "Protegeslip maxi Esos Dias 36 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283825",
+      "thumbnail": "https://www.dia.es/product_images/283825/283825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302797",
+      "sku_id": "302797",
+      "brand": "Esos Dias",
+      "display_name": "Tampón compact normal Esos Dias 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/302797",
+      "thumbnail": "https://www.dia.es/product_images/302797/302797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305972",
+      "sku_id": "305972",
+      "brand": "Evax",
+      "display_name": "Compresas super con alas Evax 14 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/305972",
+      "thumbnail": "https://www.dia.es/product_images/305972/305972_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.96,
+      "price_per_unit": 0.21,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283820",
+      "sku_id": "283820",
+      "brand": "Esos Dias",
+      "display_name": "Compresas ultrafinas algodón súper con alas Esos Dias 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283820",
+      "thumbnail": "https://www.dia.es/product_images/283820/283820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302798",
+      "sku_id": "302798",
+      "brand": "Esos Dias",
+      "display_name": "Tampón compact super Esos Dias 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/302798",
+      "thumbnail": "https://www.dia.es/product_images/302798/302798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298705",
+      "sku_id": "298705",
+      "brand": "Que nada pare tu Dia",
+      "display_name": "Compresas de incontinencia extra Que nada pare tu Dia 14 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/298705",
+      "thumbnail": "https://www.dia.es/product_images/298705/298705_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296951",
+      "sku_id": "296951",
+      "brand": "Imaqe",
+      "display_name": "Toallitas íntimas con aloe vera Imaqe 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/296951",
+      "thumbnail": "https://www.dia.es/product_images/296951/296951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154385",
+      "sku_id": "154385",
+      "brand": "Tampax",
+      "display_name": "Tampax compak pearl super 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/154385",
+      "thumbnail": "https://www.dia.es/product_images/154385/154385_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 0.26,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283816",
+      "sku_id": "283816",
+      "brand": "Esos Dias",
+      "display_name": "Compresas ultrafinas normal sin alas Esos Dias 16 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283816",
+      "thumbnail": "https://www.dia.es/product_images/283816/283816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305973",
+      "sku_id": "305973",
+      "brand": "Evax",
+      "display_name": "Compresas noche con alas Evax 11 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/305973",
+      "thumbnail": "https://www.dia.es/product_images/305973/305973_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.24,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "50304",
+      "sku_id": "50304",
+      "brand": "Carefree",
+      "display_name": "Protegeslip flexiform Carefree 30 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/50304",
+      "thumbnail": "https://www.dia.es/product_images/50304/50304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "309814",
+      "sku_id": "309814",
+      "brand": "Tampax",
+      "display_name": "Tampax compak super plus 26 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/309814",
+      "thumbnail": "https://www.dia.es/product_images/309814/309814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 5.75,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "309283",
+      "sku_id": "309283",
+      "brand": "Esos Dias",
+      "display_name": "Protegeslip ultrafino Esos Dias 30 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/309283",
+      "thumbnail": "https://www.dia.es/product_images/309283/309283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298703",
+      "sku_id": "298703",
+      "brand": "Que nada pare tu Dia",
+      "display_name": "Compresas de incontinencia normal Que nada pare tu Dia 16 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/298703",
+      "thumbnail": "https://www.dia.es/product_images/298703/298703_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.23,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "155516",
+      "sku_id": "155516",
+      "brand": "Tampax",
+      "display_name": "Tampax compak pearl super plus 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/155516",
+      "thumbnail": "https://www.dia.es/product_images/155516/155516_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 5.19,
+      "price_per_unit": 0.26,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "116098",
+      "sku_id": "116098",
+      "brand": "Carefree",
+      "display_name": "Protegeslip cotton feel Carefree 44 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/116098",
+      "thumbnail": "https://www.dia.es/product_images/116098/116098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "301360",
+      "sku_id": "301360",
+      "brand": "Ausonia",
+      "display_name": "Compresas incontinencia normal Ausonia 14 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/301360",
+      "thumbnail": "https://www.dia.es/product_images/301360/301360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289547",
+      "sku_id": "289547",
+      "brand": "Imaqe",
+      "display_name": "Gel íntimo Imaqe 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/289547",
+      "thumbnail": "https://www.dia.es/product_images/289547/289547_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308106",
+      "sku_id": "308106",
+      "brand": "Evax",
+      "display_name": "Protegeslip normal Evax 96 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/308106",
+      "thumbnail": "https://www.dia.es/product_images/308106/308106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298704",
+      "sku_id": "298704",
+      "brand": "Que nada pare tu Dia",
+      "display_name": "Compresas de incontinencia maxi Que nada pare tu Dia 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/298704",
+      "thumbnail": "https://www.dia.es/product_images/298704/298704_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 0.27,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "153537",
+      "sku_id": "153537",
+      "brand": "Evax",
+      "display_name": "Protegeslip maxi Evax 72 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/153537",
+      "thumbnail": "https://www.dia.es/product_images/153537/153537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "131303",
+      "sku_id": "131303",
+      "brand": "Ausonia",
+      "display_name": "Compresas día y noche con alas Ausonia 9 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/131303",
+      "thumbnail": "https://www.dia.es/product_images/131303/131303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.22,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "131302",
+      "sku_id": "131302",
+      "brand": "Ausonia",
+      "display_name": "Compresas normal con alas Ausonia 14 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/131302",
+      "thumbnail": "https://www.dia.es/product_images/131302/131302_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "287448",
+      "sku_id": "287448",
+      "brand": "Esos Dias",
+      "display_name": "Protegeslips algodón maxi Esos Dias 28 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/287448",
+      "thumbnail": "https://www.dia.es/product_images/287448/287448_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "234801",
+      "sku_id": "234801",
+      "brand": "Tena",
+      "display_name": "Compresas de incontinencia hombre level 2 Tena 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/234801",
+      "thumbnail": "https://www.dia.es/product_images/234801/234801_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 0.49,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "145695",
+      "sku_id": "145695",
+      "brand": "Tampax",
+      "display_name": "Tampax compak super 36 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/145695",
+      "thumbnail": "https://www.dia.es/product_images/145695/145695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 6.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283814",
+      "sku_id": "283814",
+      "brand": "Esos Dias",
+      "display_name": "Compresas clásicas súper plegada Esos Dias 16 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283814",
+      "thumbnail": "https://www.dia.es/product_images/283814/283814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "248754",
+      "sku_id": "248754",
+      "brand": "Evax",
+      "display_name": "Protegeslip normal en bolsitas Evax 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/248754",
+      "thumbnail": "https://www.dia.es/product_images/248754/248754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283813",
+      "sku_id": "283813",
+      "brand": "Esos Dias",
+      "display_name": "Compresas clásicas normal plegada Esos Dias 18 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283813",
+      "thumbnail": "https://www.dia.es/product_images/283813/283813_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298675",
+      "sku_id": "298675",
+      "brand": "Dia Botikit",
+      "display_name": "Protector cubrecamas 60 x 90 cm Dia Botikit 16 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/298675",
+      "thumbnail": "https://www.dia.es/product_images/298675/298675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 6.89,
+      "price_per_unit": 0.43,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "233572",
+      "sku_id": "233572",
+      "brand": "Tena",
+      "display_name": "Compresas de incontinencia normal Tena 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/233572",
+      "thumbnail": "https://www.dia.es/product_images/233572/233572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.65,
+      "price_per_unit": 0.39,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310492",
+      "sku_id": "310492",
+      "brand": "Tampax",
+      "display_name": "Tampax compak pearl regular 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/310492",
+      "thumbnail": "https://www.dia.es/product_images/310492/310492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 0.26,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "128557",
+      "sku_id": "128557",
+      "brand": "Carefree",
+      "display_name": "Protegeslip maxi Carefree 36 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/128557",
+      "thumbnail": "https://www.dia.es/product_images/128557/128557_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "311455",
+      "sku_id": "311455",
+      "brand": "Evax",
+      "display_name": "Protegeslip maxi plus Evax 60 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/311455",
+      "thumbnail": "https://www.dia.es/product_images/311455/311455_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "130336",
+      "sku_id": "130336",
+      "brand": "Tampax",
+      "display_name": "Tampax compak 38 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/130336",
+      "thumbnail": "https://www.dia.es/product_images/130336/130336_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283812",
+      "sku_id": "283812",
+      "brand": "Esos Dias",
+      "display_name": "Compresas clásicas normal sin alas Esos Dias 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283812",
+      "thumbnail": "https://www.dia.es/product_images/283812/283812_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "216906",
+      "sku_id": "216906",
+      "brand": "Ausonia",
+      "display_name": "Compresas super con alas Ausonia 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/216906",
+      "thumbnail": "https://www.dia.es/product_images/216906/216906_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "147117",
+      "sku_id": "147117",
+      "brand": "Chilly",
+      "display_name": "Gel íntimo delicado fórmula suave Chilly 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/147117",
+      "thumbnail": "https://www.dia.es/product_images/147117/147117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 1.88,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309284",
+      "sku_id": "309284",
+      "brand": "Esos Dias",
+      "display_name": "Protegeslip 2 en 1 todo tipo de pérdidas Esos Dias 24 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/309284",
+      "thumbnail": "https://www.dia.es/product_images/309284/309284_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303514",
+      "sku_id": "303514",
+      "brand": "Dim",
+      "display_name": "Braga menstrual lavable talla 36/38 Dim 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/303514",
+      "thumbnail": "https://www.dia.es/product_images/303514/303514_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283824",
+      "sku_id": "283824",
+      "brand": "Esos Dias",
+      "display_name": "Protegeslip normal plegado Esos Dias 30 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/283824",
+      "thumbnail": "https://www.dia.es/product_images/283824/283824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "301359",
+      "sku_id": "301359",
+      "brand": "Ausonia",
+      "display_name": "Compresas incontinencia extra Ausonia 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/301359",
+      "thumbnail": "https://www.dia.es/product_images/301359/301359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303515",
+      "sku_id": "303515",
+      "brand": "Dim",
+      "display_name": "Braga menstrual lavable talla 40/42 Dim 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/303515",
+      "thumbnail": "https://www.dia.es/product_images/303515/303515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "233571",
+      "sku_id": "233571",
+      "brand": "Tena",
+      "display_name": "Compresas incontinencia mini discreet ultra Tena 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/233571",
+      "thumbnail": "https://www.dia.es/product_images/233571/233571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.88,
+      "price_per_unit": 0.24,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303517",
+      "sku_id": "303517",
+      "brand": "Dim",
+      "display_name": "Braga menstrual lavable talla 48/50 Dim 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/303517",
+      "thumbnail": "https://www.dia.es/product_images/303517/303517_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "52373",
+      "sku_id": "52373",
+      "brand": "Tena",
+      "display_name": "Compresas de incontinencia extra Tena 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/52373",
+      "thumbnail": "https://www.dia.es/product_images/52373/52373_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.65,
+      "price_per_unit": 0.47,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "152208",
+      "sku_id": "152208",
+      "brand": "Chilly",
+      "display_name": "Toallitas íntimas fresh Chilly 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/152208",
+      "thumbnail": "https://www.dia.es/product_images/152208/152208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.26,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302620",
+      "sku_id": "302620",
+      "brand": "Carefree",
+      "display_name": "Protegeslip cotton feel plegable Carefree 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/302620",
+      "thumbnail": "https://www.dia.es/product_images/302620/302620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303516",
+      "sku_id": "303516",
+      "brand": "Dim",
+      "display_name": "Braga menstrual lavable talla 44/46 Dim 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/303516",
+      "thumbnail": "https://www.dia.es/product_images/303516/303516_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "163716",
+      "sku_id": "163716",
+      "brand": "Tena",
+      "display_name": "Pants de incontinencia plus talla L Tena 8 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/163716",
+      "thumbnail": "https://www.dia.es/product_images/163716/163716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 11.65,
+      "price_per_unit": 1.46,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "111094",
+      "sku_id": "111094",
+      "brand": "Tena",
+      "display_name": "Compresas de incontinencia maxi Tena 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/111094",
+      "thumbnail": "https://www.dia.es/product_images/111094/111094_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 7.69,
+      "price_per_unit": 0.64,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "163715",
+      "sku_id": "163715",
+      "brand": "Tena",
+      "display_name": "Pants de incontinencia plus talla M Tena 9 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/163715",
+      "thumbnail": "https://www.dia.es/product_images/163715/163715_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 11.65,
+      "price_per_unit": 1.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302569",
+      "sku_id": "302569",
+      "brand": "Tena",
+      "display_name": "Compresas de incontinencia hombre level 1 Tena 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/compresas-e-higiene-intima/p/302569",
+      "thumbnail": "https://www.dia.es/product_images/302569/302569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.42,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

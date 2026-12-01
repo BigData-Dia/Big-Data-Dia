@@ -1,0 +1,486 @@
+{
+  "id": "L2205",
+  "name": "En lonchas",
+  "products": [
+    {
+      "id": "263231",
+      "sku_id": "263231",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso gouda Dia Selección Mundial 240 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/263231",
+      "thumbnail": "https://www.dia.es/product_images/263231/263231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302962",
+      "sku_id": "302962",
+      "brand": "Dia Láctea",
+      "display_name": "Queso sándwich Dia Láctea 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/302962",
+      "thumbnail": "https://www.dia.es/product_images/302962/302962_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 0.88,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "664",
+      "sku_id": "664",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fundido sándwich Dia Láctea 300 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/664",
+      "thumbnail": "https://www.dia.es/product_images/664/664_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.27,
+      "price_per_unit": 4.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312916",
+      "sku_id": "312916",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso maasdam Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/312916",
+      "thumbnail": "https://www.dia.es/product_images/312916/312916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303099",
+      "sku_id": "303099",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso cheddar Dia Selección Mundial 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/303099",
+      "thumbnail": "https://www.dia.es/product_images/303099/303099_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 7.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304692",
+      "sku_id": "304692",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/304692",
+      "thumbnail": "https://www.dia.es/product_images/304692/304692_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303097",
+      "sku_id": "303097",
+      "brand": "Dia Láctea",
+      "display_name": "Queso Mozzarella Dia Láctea 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/303097",
+      "thumbnail": "https://www.dia.es/product_images/303097/303097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.44,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302948",
+      "sku_id": "302948",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso gouda sin lactosa Dia Selección Mundial 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/302948",
+      "thumbnail": "https://www.dia.es/product_images/302948/302948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304695",
+      "sku_id": "304695",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla semicurado Dia El Cencerro 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/304695",
+      "thumbnail": "https://www.dia.es/product_images/304695/304695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.96,
+      "price_per_unit": 12.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304693",
+      "sku_id": "304693",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno light Dia El Cencerro 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/304693",
+      "thumbnail": "https://www.dia.es/product_images/304693/304693_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 11.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304691",
+      "sku_id": "304691",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno de vaca Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/304691",
+      "thumbnail": "https://www.dia.es/product_images/304691/304691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 8.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304697",
+      "sku_id": "304697",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno de cabra Dia El Cencerro 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/304697",
+      "thumbnail": "https://www.dia.es/product_images/304697/304697_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2.37,
+      "price_per_unit": 14.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263218",
+      "sku_id": "263218",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso havarti Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/263218",
+      "thumbnail": "https://www.dia.es/product_images/263218/263218_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263217",
+      "sku_id": "263217",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso edam Dia Selección Mundial 240 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/263217",
+      "thumbnail": "https://www.dia.es/product_images/263217/263217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302542",
+      "sku_id": "302542",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fundido burger con cheddar Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/302542",
+      "thumbnail": "https://www.dia.es/product_images/302542/302542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302947",
+      "sku_id": "302947",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso havarti light Dia Selección Mundial 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/302947",
+      "thumbnail": "https://www.dia.es/product_images/302947/302947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 13.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302665",
+      "sku_id": "302665",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso ahumado Talkäse Dia Selección Mundial 120 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/302665",
+      "thumbnail": "https://www.dia.es/product_images/302665/302665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 14.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "177870",
+      "sku_id": "177870",
+      "brand": "El Caserío",
+      "display_name": "Queso fundido El Caserío 262 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/177870",
+      "thumbnail": "https://www.dia.es/product_images/177870/177870_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 10.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.262,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304696",
+      "sku_id": "304696",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja semicurado Dia El Cencerro 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/304696",
+      "thumbnail": "https://www.dia.es/product_images/304696/304696_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 14.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300805",
+      "sku_id": "300805",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de vaca barra gallega Dia El Cencerro 100 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/300805",
+      "thumbnail": "https://www.dia.es/product_images/300805/300805_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263227",
+      "sku_id": "263227",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno reducido en sal Dia El Cencerro 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/263227",
+      "thumbnail": "https://www.dia.es/product_images/263227/263227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309063",
+      "sku_id": "309063",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso gouda madurado Dia Selección Mundial 160 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/309063",
+      "thumbnail": "https://www.dia.es/product_images/309063/309063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 12.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283707",
+      "sku_id": "283707",
+      "brand": "García Baquero",
+      "display_name": "Queso semicurado García Baquero 110 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/283707",
+      "thumbnail": "https://www.dia.es/product_images/283707/283707_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 18.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252150",
+      "sku_id": "252150",
+      "brand": "Arla",
+      "display_name": "Queso rico en proteínas Arla 150 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/252150",
+      "thumbnail": "https://www.dia.es/product_images/252150/252150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

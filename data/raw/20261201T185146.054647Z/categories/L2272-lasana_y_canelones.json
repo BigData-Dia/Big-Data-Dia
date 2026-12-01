@@ -1,0 +1,306 @@
+{
+  "id": "L2272",
+  "name": "Lasaña y canelones",
+  "products": [
+    {
+      "id": "39200",
+      "sku_id": "39200",
+      "brand": "El pavo",
+      "display_name": "Placas para lasaña El pavo 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lasana-y-canelones/p/39200",
+      "thumbnail": "https://www.dia.es/product_images/39200/39200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 8.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275223",
+      "sku_id": "275223",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275223",
+      "thumbnail": "https://www.dia.es/product_images/275223/275223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 4.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275225",
+      "sku_id": "275225",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de carne Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275225",
+      "thumbnail": "https://www.dia.es/product_images/275225/275225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275226",
+      "sku_id": "275226",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de atún Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275226",
+      "thumbnail": "https://www.dia.es/product_images/275226/275226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304785",
+      "sku_id": "304785",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa sin gluten Dia Al Punto 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/304785",
+      "thumbnail": "https://www.dia.es/product_images/304785/304785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 4.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275228",
+      "sku_id": "275228",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña de verdura Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275228",
+      "thumbnail": "https://www.dia.es/product_images/275228/275228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294769",
+      "sku_id": "294769",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Dia Al Punto 900 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/294769",
+      "thumbnail": "https://www.dia.es/product_images/294769/294769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 4.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39198",
+      "sku_id": "39198",
+      "brand": "El pavo",
+      "display_name": "Placas para canelones precocidas El pavo 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lasana-y-canelones/p/39198",
+      "thumbnail": "https://www.dia.es/product_images/39198/39198_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313074",
+      "sku_id": "313074",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Gremlins Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/313074",
+      "thumbnail": "https://www.dia.es/product_images/313074/313074_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 7.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303107",
+      "sku_id": "303107",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de cochinillo Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303107",
+      "thumbnail": "https://www.dia.es/product_images/303107/303107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309960",
+      "sku_id": "309960",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña de pollo Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/309960",
+      "thumbnail": "https://www.dia.es/product_images/309960/309960_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 7.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16263",
+      "sku_id": "16263",
+      "brand": "La Cocinera",
+      "display_name": "Lasaña boloñesa La Cocinera 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/16263",
+      "thumbnail": "https://www.dia.es/product_images/16263/16263_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 8.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303109",
+      "sku_id": "303109",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de marisco Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303109",
+      "thumbnail": "https://www.dia.es/product_images/303109/303109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303106",
+      "sku_id": "303106",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de foie y trufa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303106",
+      "thumbnail": "https://www.dia.es/product_images/303106/303106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45244",
+      "sku_id": "45244",
+      "brand": "El pavo",
+      "display_name": "Placas para canelones El pavo 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/lasana-y-canelones/p/45244",
+      "thumbnail": "https://www.dia.es/product_images/45244/45244_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 10.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

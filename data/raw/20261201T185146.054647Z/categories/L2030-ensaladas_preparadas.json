@@ -1,0 +1,206 @@
+{
+  "id": "L2030",
+  "name": "Ensaladas preparadas",
+  "products": [
+    {
+      "id": "272834",
+      "sku_id": "272834",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada César Dia Al Punto 210 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/272834",
+      "thumbnail": "https://www.dia.es/product_images/272834/272834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311477",
+      "sku_id": "311477",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada Louisiana Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/311477",
+      "thumbnail": "https://www.dia.es/product_images/311477/311477_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 12.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311479",
+      "sku_id": "311479",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada Santorini Dia Al Punto 210 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/311479",
+      "thumbnail": "https://www.dia.es/product_images/311479/311479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "198528",
+      "sku_id": "198528",
+      "brand": "Florette",
+      "display_name": "Ensalada de pasta y rúcula Florette 325 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/198528",
+      "thumbnail": "https://www.dia.es/product_images/198528/198528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 10.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311478",
+      "sku_id": "311478",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada Tokyo Dia Al Punto 250 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/311478",
+      "thumbnail": "https://www.dia.es/product_images/311478/311478_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272836",
+      "sku_id": "272836",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada brooklyn con bacon Dia Al Punto 200 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas/p/272836",
+      "thumbnail": "https://www.dia.es/product_images/272836/272836_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295570",
+      "sku_id": "295570",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada wrap texas Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/295570",
+      "thumbnail": "https://www.dia.es/product_images/295570/295570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 11.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "165759",
+      "sku_id": "165759",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada de la huerta Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/165759",
+      "thumbnail": "https://www.dia.es/product_images/165759/165759_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310736",
+      "sku_id": "310736",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada de pasta, atún y huevo Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/310736",
+      "thumbnail": "https://www.dia.es/product_images/310736/310736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303488",
+      "sku_id": "303488",
+      "brand": "Freshkia",
+      "display_name": "Ensalada tex-mex Freshkia 200 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/303488",
+      "thumbnail": "https://www.dia.es/product_images/303488/303488_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

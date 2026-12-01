@@ -1,0 +1,246 @@
+{
+  "id": "L2281",
+  "name": "Té",
+  "products": [
+    {
+      "id": "295425",
+      "sku_id": "295425",
+      "brand": "Dia Tetería",
+      "display_name": "Té verde Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/295425",
+      "thumbnail": "https://www.dia.es/product_images/295425/295425_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "286149",
+      "sku_id": "286149",
+      "brand": "Dia Tetería",
+      "display_name": "Té negro sabor vainilla y caramelo Dia Tetería 12 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/286149",
+      "thumbnail": "https://www.dia.es/product_images/286149/286149_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296228",
+      "sku_id": "296228",
+      "brand": "Dia Tetería",
+      "display_name": "Té verde con hierbabuena Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/296228",
+      "thumbnail": "https://www.dia.es/product_images/296228/296228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306468",
+      "sku_id": "306468",
+      "brand": "Dia Tetería",
+      "display_name": "Té negro con canela Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/306468",
+      "thumbnail": "https://www.dia.es/product_images/306468/306468_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295424",
+      "sku_id": "295424",
+      "brand": "Dia Tetería",
+      "display_name": "Té rojo con hinojo y anís Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/295424",
+      "thumbnail": "https://www.dia.es/product_images/295424/295424_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314307",
+      "sku_id": "314307",
+      "brand": "Nectaran",
+      "display_name": "Té matcha Nectaran 10 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/314307",
+      "thumbnail": "https://www.dia.es/product_images/314307/314307_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154330",
+      "sku_id": "154330",
+      "brand": "Hornimans",
+      "display_name": "Té classic Hornimans 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/154330",
+      "thumbnail": "https://www.dia.es/product_images/154330/154330_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295422",
+      "sku_id": "295422",
+      "brand": "Dia Tetería",
+      "display_name": "Té negro Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/295422",
+      "thumbnail": "https://www.dia.es/product_images/295422/295422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "268924",
+      "sku_id": "268924",
+      "brand": "Hornimans",
+      "display_name": "Infusión de cúrcuma con té matcha Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/268924",
+      "thumbnail": "https://www.dia.es/product_images/268924/268924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "184953",
+      "sku_id": "184953",
+      "brand": "Hornimans",
+      "display_name": "Té verde puro Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/184953",
+      "thumbnail": "https://www.dia.es/product_images/184953/184953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313135",
+      "sku_id": "313135",
+      "brand": "Kaiku",
+      "display_name": "Matcha latte Kaiku 230 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/313135",
+      "thumbnail": "https://www.dia.es/product_images/313135/313135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 8.43,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "31913",
+      "sku_id": "31913",
+      "brand": "Hornimans",
+      "display_name": "Té verde a la menta Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/31913",
+      "thumbnail": "https://www.dia.es/product_images/31913/31913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2281",
+          "name": "Té"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

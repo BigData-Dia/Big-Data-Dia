@@ -1,0 +1,386 @@
+{
+  "id": "L2310",
+  "name": "Perro comida húmeda",
+  "products": [
+    {
+      "id": "297226",
+      "sku_id": "297226",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros trozos en salsa con buey y verduras Dia Deliperro 1.25 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297226",
+      "thumbnail": "https://www.dia.es/product_images/297226/297226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297227",
+      "sku_id": "297227",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros trozos en salsa con ave y arroz Dia Deliperro 1.25 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297227",
+      "thumbnail": "https://www.dia.es/product_images/297227/297227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297222",
+      "sku_id": "297222",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros de albóndigas con salsa con ave Dia Deliperro 1.2 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297222",
+      "thumbnail": "https://www.dia.es/product_images/297222/297222_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297340",
+      "sku_id": "297340",
+      "brand": "Dia Deliperro",
+      "display_name": "Paté para perro con ternera Dia Deliperro 300 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297340",
+      "thumbnail": "https://www.dia.es/product_images/297340/297340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 3.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297341",
+      "sku_id": "297341",
+      "brand": "Dia Deliperro",
+      "display_name": "Paté para perro con pollo Dia Deliperro 300 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297341",
+      "thumbnail": "https://www.dia.es/product_images/297341/297341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 3.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297534",
+      "sku_id": "297534",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros bocaditos en gelatina Dia Deliperro 12 x 100 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297534",
+      "thumbnail": "https://www.dia.es/product_images/297534/297534_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 3.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301317",
+      "sku_id": "301317",
+      "brand": "Ultima",
+      "display_name": "Alimento húmedo para perros mix salmón y pavo Ultima 4 x 100 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/301317",
+      "thumbnail": "https://www.dia.es/product_images/301317/301317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 3.32,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300428",
+      "sku_id": "300428",
+      "brand": "Ultima",
+      "display_name": "Alimento húmedo para perros mix con pollo y buey Ultima 4 x 100 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/300428",
+      "thumbnail": "https://www.dia.es/product_images/300428/300428_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 3.32,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297343",
+      "sku_id": "297343",
+      "brand": "Dia Deliperro",
+      "display_name": "Paté para perros senior con pollo Dia Deliperro 300 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297343",
+      "thumbnail": "https://www.dia.es/product_images/297343/297343_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 3.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297883",
+      "sku_id": "297883",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros paté de ave Dia Deliperro 400 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297883",
+      "thumbnail": "https://www.dia.es/product_images/297883/297883_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60019",
+      "sku_id": "60019",
+      "brand": "Pedigree",
+      "display_name": "Alimento húmedo para perros con pollo y cordero Pedigree 300 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/60019",
+      "thumbnail": "https://www.dia.es/product_images/60019/60019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308468",
+      "sku_id": "308468",
+      "brand": "Ultima",
+      "display_name": "Paté para perros mini con buey Ultima 150 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/308468",
+      "thumbnail": "https://www.dia.es/product_images/308468/308468_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297347",
+      "sku_id": "297347",
+      "brand": "Dia Deliperro",
+      "display_name": "Paté para perros mini con buey Dia Deliperro 150 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297347",
+      "thumbnail": "https://www.dia.es/product_images/297347/297347_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 5.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297350",
+      "sku_id": "297350",
+      "brand": "Dia Deliperro",
+      "display_name": "Paté para perros mini junior con pollo y pavo Dia Deliperro 150 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297350",
+      "thumbnail": "https://www.dia.es/product_images/297350/297350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 5.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297345",
+      "sku_id": "297345",
+      "brand": "Dia Deliperro",
+      "display_name": "Paté para perros cachorros con pollo Dia Deliperro 300 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/297345",
+      "thumbnail": "https://www.dia.es/product_images/297345/297345_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 3.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296781",
+      "sku_id": "296781",
+      "brand": "Dia Deliperro",
+      "display_name": "Salchicha para perros con cerdo y pollo Dia Deliperro 1 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/296781",
+      "thumbnail": "https://www.dia.es/product_images/296781/296781_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 1.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300429",
+      "sku_id": "300429",
+      "brand": "Ultima",
+      "display_name": "Paté para perros mini con pollo Ultima 150 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/300429",
+      "thumbnail": "https://www.dia.es/product_images/300429/300429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.27,
+      "price_per_unit": 8.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "171038",
+      "sku_id": "171038",
+      "brand": "Cesar",
+      "display_name": "Alimento húmedo para perros recetas de la huerta con pollo Cesar 150 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/171038",
+      "thumbnail": "https://www.dia.es/product_images/171038/171038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "151455",
+      "sku_id": "151455",
+      "brand": "Cesar",
+      "display_name": "Paté para perros con pollo Cesar 150 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-humeda/p/151455",
+      "thumbnail": "https://www.dia.es/product_images/151455/151455_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

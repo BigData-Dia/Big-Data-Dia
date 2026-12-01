@@ -1,0 +1,1266 @@
+{
+  "id": "L2121",
+  "name": "Vino blanco",
+  "products": [
+    {
+      "id": "112888",
+      "sku_id": "112888",
+      "brand": "Castillo de Velasco",
+      "display_name": "Vino blanco Castillo de Velasco 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/112888",
+      "thumbnail": "https://www.dia.es/product_images/112888/112888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "247002",
+      "sku_id": "247002",
+      "brand": "Don Simón",
+      "display_name": "Vino blanco Don Simón pack 3 x 187 ml",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/247002",
+      "thumbnail": "https://www.dia.es/product_images/247002/247002_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306460",
+      "sku_id": "306460",
+      "brand": "Luminis",
+      "display_name": "Vino blanco semidulce Luminis 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/306460",
+      "thumbnail": "https://www.dia.es/product_images/306460/306460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 3.72,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310427",
+      "sku_id": "310427",
+      "brand": "Señorío de Ayerbe",
+      "display_name": "Vino blanco mizunara Señorío de Ayerbe 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/310427",
+      "thumbnail": "https://www.dia.es/product_images/310427/310427_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 4.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "26585",
+      "sku_id": "26585",
+      "brand": "Vega del Báron",
+      "display_name": "Vino blanco verdejo-viura D.O. Rueda Vega del Báron 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/26585",
+      "thumbnail": "https://www.dia.es/product_images/26585/26585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 3.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "208412",
+      "sku_id": "208412",
+      "brand": "Condominium",
+      "display_name": "Frizzante blanco verdejo Condominium 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/208412",
+      "thumbnail": "https://www.dia.es/product_images/208412/208412_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 3.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "12931",
+      "sku_id": "12931",
+      "brand": "Castillo de Velasco",
+      "display_name": "Vino blanco Castillo de Velasco 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/12931",
+      "thumbnail": "https://www.dia.es/product_images/12931/12931_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 1.93,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265819",
+      "sku_id": "265819",
+      "brand": "Pinta en Copas",
+      "display_name": "Vino blanco viura-sauvignon Pinta en Copas 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265819",
+      "thumbnail": "https://www.dia.es/product_images/265819/265819_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207808",
+      "sku_id": "207808",
+      "brand": "Señorío de Ayerbe",
+      "display_name": "Vino blanco chardonnay D.O. Castilla Señorío de Ayerbe 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/207808",
+      "thumbnail": "https://www.dia.es/product_images/207808/207808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 3.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272358",
+      "sku_id": "272358",
+      "brand": "Viña Balcis",
+      "display_name": "Vino blanco albariño D.O. Rías baixas Viña Balcis 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/272358",
+      "thumbnail": "https://www.dia.es/product_images/272358/272358_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275266",
+      "sku_id": "275266",
+      "brand": "Castillo de Velasco",
+      "display_name": "Vino blanco para cocinar Castillo de Velasco 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/275266",
+      "thumbnail": "https://www.dia.es/product_images/275266/275266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 3.72,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "102899",
+      "sku_id": "102899",
+      "brand": "Blume",
+      "display_name": "Vino blanco D.O. Rueda Blume 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/102899",
+      "thumbnail": "https://www.dia.es/product_images/102899/102899_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 4.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263597",
+      "sku_id": "263597",
+      "brand": "Viña Danza",
+      "display_name": "Vino blanco D.O. Valdepeñas Viña Danza 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/263597",
+      "thumbnail": "https://www.dia.es/product_images/263597/263597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 2.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "205914",
+      "sku_id": "205914",
+      "brand": "Beronia",
+      "display_name": "Vino blanco verdejo D.O. Rueda Beronia 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/205914",
+      "thumbnail": "https://www.dia.es/product_images/205914/205914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265825",
+      "sku_id": "265825",
+      "brand": "Condominium",
+      "display_name": "Frizzante blue moscato Condominium 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265825",
+      "thumbnail": "https://www.dia.es/product_images/265825/265825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 3.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188884",
+      "sku_id": "188884",
+      "brand": "Muy fina",
+      "display_name": "Vino manzanilla Muy fina 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/188884",
+      "thumbnail": "https://www.dia.es/product_images/188884/188884_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 6.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "154918",
+      "sku_id": "154918",
+      "brand": "Don Simón",
+      "display_name": "Vino blanco Don Simón 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/154918",
+      "thumbnail": "https://www.dia.es/product_images/154918/154918_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 1.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265817",
+      "sku_id": "265817",
+      "brand": "Oceanus",
+      "display_name": "Vino blanco Oceanus 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265817",
+      "thumbnail": "https://www.dia.es/product_images/265817/265817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "79739",
+      "sku_id": "79739",
+      "brand": "Castillo de Velasco",
+      "display_name": "Vino blanco Castillo de Velasco 2 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/79739",
+      "thumbnail": "https://www.dia.es/product_images/79739/79739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "247005",
+      "sku_id": "247005",
+      "brand": "Faustino Rivero",
+      "display_name": "Vino blanco albariño D.O. Rías Baixas Faustino Rivero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/247005",
+      "thumbnail": "https://www.dia.es/product_images/247005/247005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 11.5,
+      "price_per_unit": 15.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "166038",
+      "sku_id": "166038",
+      "brand": "Mayor de Castilla",
+      "display_name": "Vino blanco verdejo D.O. Rueda Mayor de Castilla 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/166038",
+      "thumbnail": "https://www.dia.es/product_images/166038/166038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.05,
+      "price_per_unit": 5.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "103230",
+      "sku_id": "103230",
+      "brand": "Singular",
+      "display_name": "Vino fino Singular 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/103230",
+      "thumbnail": "https://www.dia.es/product_images/103230/103230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 4.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310440",
+      "sku_id": "310440",
+      "brand": "Conde de Farnals",
+      "display_name": "Vino blanco verdejo Conde de Farnals 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/310440",
+      "thumbnail": "https://www.dia.es/product_images/310440/310440_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "70959",
+      "sku_id": "70959",
+      "brand": "Diamante",
+      "display_name": "Vino blanco semidulce D.O. Rioja Diamante 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/70959",
+      "thumbnail": "https://www.dia.es/product_images/70959/70959_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.4,
+      "price_per_unit": 5.87,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "132500",
+      "sku_id": "132500",
+      "brand": "Protos",
+      "display_name": "Vino blanco verdejo D.O. Rueda Protos 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/132500",
+      "thumbnail": "https://www.dia.es/product_images/132500/132500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310484",
+      "sku_id": "310484",
+      "brand": "Condominium",
+      "display_name": "Frizzante sabor mango Condominium 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/310484",
+      "thumbnail": "https://www.dia.es/product_images/310484/310484_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 3.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "69569",
+      "sku_id": "69569",
+      "brand": "Viña Albalí",
+      "display_name": "Vino blanco semidulce afrutado D.O. Valdepeñas Viña Albalí 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/69569",
+      "thumbnail": "https://www.dia.es/product_images/69569/69569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 3.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "111947",
+      "sku_id": "111947",
+      "brand": "Barbadillo",
+      "display_name": "Vino blanco Barbadillo 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/111947",
+      "thumbnail": "https://www.dia.es/product_images/111947/111947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 5.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265216",
+      "sku_id": "265216",
+      "brand": "Viña Ardanche",
+      "display_name": "Vino blanco chardonnay D.O. Navarra Viña Ardanche 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265216",
+      "thumbnail": "https://www.dia.es/product_images/265216/265216_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 3.72,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272361",
+      "sku_id": "272361",
+      "brand": "Mourama",
+      "display_name": "Vino blanco D.O. Ribeiro Mourama 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/272361",
+      "thumbnail": "https://www.dia.es/product_images/272361/272361_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 5.29,
+      "price_per_unit": 7.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272360",
+      "sku_id": "272360",
+      "brand": "Mourama",
+      "display_name": "Vino blanco godello D.O. Monterrei Mourama 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/272360",
+      "thumbnail": "https://www.dia.es/product_images/272360/272360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "77654",
+      "sku_id": "77654",
+      "brand": "Señorío de Ondas",
+      "display_name": "Vino blanco semidulce D.O. Rioja Señorío de Ondas 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/77654",
+      "thumbnail": "https://www.dia.es/product_images/77654/77654_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 4.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "158173",
+      "sku_id": "158173",
+      "brand": "Cvne",
+      "display_name": "Vino blanco verdejo D.O. Rueda Cvne 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/158173",
+      "thumbnail": "https://www.dia.es/product_images/158173/158173_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 7.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303522",
+      "sku_id": "303522",
+      "brand": "Singular",
+      "display_name": "Vino Pedro Ximénez Singular 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/303522",
+      "thumbnail": "https://www.dia.es/product_images/303522/303522_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313041",
+      "sku_id": "313041",
+      "brand": "Souther ocean",
+      "display_name": "Vino blanco sauvignon Southern Ocean 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/313041",
+      "thumbnail": "https://www.dia.es/product_images/313041/313041_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 10.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275283",
+      "sku_id": "275283",
+      "brand": "Dulce María",
+      "display_name": "Vino blanco Dulce María 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/275283",
+      "thumbnail": "https://www.dia.es/product_images/275283/275283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 5.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310428",
+      "sku_id": "310428",
+      "brand": "Señorío de Ayerbe",
+      "display_name": "Vino blanco sauvignon Señorío de Ayerbe 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/310428",
+      "thumbnail": "https://www.dia.es/product_images/310428/310428_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "19361",
+      "sku_id": "19361",
+      "brand": "Geraldino",
+      "display_name": "Moscatel Geraldino 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/19361",
+      "thumbnail": "https://www.dia.es/product_images/19361/19361_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 4.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187127",
+      "sku_id": "187127",
+      "brand": "Veliterra",
+      "display_name": "Vino blanco verdejo D.O. Rueda Veliterra 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/187127",
+      "thumbnail": "https://www.dia.es/product_images/187127/187127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 5.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "127644",
+      "sku_id": "127644",
+      "brand": "Vega del Báron",
+      "display_name": "Vino blanco verdejo D.O. Rueda Vega del Báron 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/127644",
+      "thumbnail": "https://www.dia.es/product_images/127644/127644_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 3.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "124448",
+      "sku_id": "124448",
+      "brand": "Solell de Flix",
+      "display_name": "Vino blanco semidulce D.O. Penedés Solell de Flix 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/124448",
+      "thumbnail": "https://www.dia.es/product_images/124448/124448_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 4.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265816",
+      "sku_id": "265816",
+      "brand": "Rioseco",
+      "display_name": "Vino blanco sauvignon D.O. Rueda Rioseco 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265816",
+      "thumbnail": "https://www.dia.es/product_images/265816/265816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "59365",
+      "sku_id": "59365",
+      "brand": "Bach",
+      "display_name": "Vino blanco semidulce D.O. Penedés Bach 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/59365",
+      "thumbnail": "https://www.dia.es/product_images/59365/59365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 5.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303021",
+      "sku_id": "303021",
+      "brand": "Crysard",
+      "display_name": "Vino blanco Riesling Crysard 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/303021",
+      "thumbnail": "https://www.dia.es/product_images/303021/303021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 5.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275278",
+      "sku_id": "275278",
+      "brand": "Habla de ti",
+      "display_name": "Vino blanco Habla de ti 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/275278",
+      "thumbnail": "https://www.dia.es/product_images/275278/275278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 12.08,
+      "price_per_unit": 16.11,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272359",
+      "sku_id": "272359",
+      "brand": "Mourama",
+      "display_name": "Vino blanco albariño D.O. Rías Baixas Mourama 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/272359",
+      "thumbnail": "https://www.dia.es/product_images/272359/272359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 10.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46217",
+      "sku_id": "46217",
+      "brand": "Blume",
+      "display_name": "Vino blanco verdejo Blume 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/46217",
+      "thumbnail": "https://www.dia.es/product_images/46217/46217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 7.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119289",
+      "sku_id": "119289",
+      "brand": "Emina",
+      "display_name": "Vino blanco verdejo D.O. Rueda Emina 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/119289",
+      "thumbnail": "https://www.dia.es/product_images/119289/119289_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 6.5,
+      "price_per_unit": 8.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265826",
+      "sku_id": "265826",
+      "brand": "Condominium",
+      "display_name": "Frizzante blanco Condominium 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265826",
+      "thumbnail": "https://www.dia.es/product_images/265826/265826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 3.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302119",
+      "sku_id": "302119",
+      "brand": "Faustino Rivero",
+      "display_name": "Vino blanco semidulce D.O. Rioja Faustino Rivero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/302119",
+      "thumbnail": "https://www.dia.es/product_images/302119/302119_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 3.72,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306461",
+      "sku_id": "306461",
+      "brand": "Mirandoli",
+      "display_name": "Vino blanco dulce D.O. Valencia Mirandoli 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/306461",
+      "thumbnail": "https://www.dia.es/product_images/306461/306461_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 3.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "161480",
+      "sku_id": "161480",
+      "brand": "El Coto",
+      "display_name": "Vino blanco D.O. Rioja El coto 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/161480",
+      "thumbnail": "https://www.dia.es/product_images/161480/161480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265815",
+      "sku_id": "265815",
+      "brand": "Rioseco",
+      "display_name": "Vino blanco verdejo D.O. Rueda Rioseco 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265815",
+      "thumbnail": "https://www.dia.es/product_images/265815/265815_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119552",
+      "sku_id": "119552",
+      "brand": "Pescador",
+      "display_name": "Vino blanco Pescador 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/119552",
+      "thumbnail": "https://www.dia.es/product_images/119552/119552_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "712",
+      "sku_id": "712",
+      "brand": "Molinos",
+      "display_name": "Vino blanco verdejo D.O. Valdepeñas  Molinos 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/712",
+      "thumbnail": "https://www.dia.es/product_images/712/712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 3.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "716",
+      "sku_id": "716",
+      "brand": "Cumbre de Gredos",
+      "display_name": "Vino blanco Cumbre de Gredos 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/716",
+      "thumbnail": "https://www.dia.es/product_images/716/716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.76,
+      "price_per_unit": 1.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "224487",
+      "sku_id": "224487",
+      "brand": "Faustino Rivero",
+      "display_name": "Vino blanco verdejo IGP Tierra de Castilla Faustino Rivero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/224487",
+      "thumbnail": "https://www.dia.es/product_images/224487/224487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 5.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265214",
+      "sku_id": "265214",
+      "brand": "Fizzy",
+      "display_name": "Vino frizzante verde Fizzy 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/265214",
+      "thumbnail": "https://www.dia.es/product_images/265214/265214_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 4.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "105588",
+      "sku_id": "105588",
+      "brand": "Cuatro Rayas",
+      "display_name": "Vino blanco verdejo D.O. Rueda Cuatro Rayas 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/105588",
+      "thumbnail": "https://www.dia.es/product_images/105588/105588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308262",
+      "sku_id": "308262",
+      "brand": "Pata Negra",
+      "display_name": "Vino blanco verdejo DO Rueda Pata negra 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/308262",
+      "thumbnail": "https://www.dia.es/product_images/308262/308262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 5.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307921",
+      "sku_id": "307921",
+      "brand": "Pescador",
+      "display_name": "Vino blanco dulce sin alcohol Pescador 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/307921",
+      "thumbnail": "https://www.dia.es/product_images/307921/307921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 6.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187037",
+      "sku_id": "187037",
+      "brand": "Viñas del Vero",
+      "display_name": "Vino blanco D.O. Somontano Viñas del Vero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/187037",
+      "thumbnail": "https://www.dia.es/product_images/187037/187037_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313040",
+      "sku_id": "313040",
+      "brand": "Mucho Más",
+      "display_name": "Vino blanco Mucho Más 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/313040",
+      "thumbnail": "https://www.dia.es/product_images/313040/313040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

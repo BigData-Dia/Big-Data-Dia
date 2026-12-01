@@ -1,0 +1,346 @@
+{
+  "id": "L2020",
+  "name": "Ahumado y salazón",
+  "products": [
+    {
+      "id": "263686",
+      "sku_id": "263686",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salmón ahumado Noruego Dia Selección Mundial 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/263686",
+      "thumbnail": "https://www.dia.es/product_images/263686/263686_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 36.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293674",
+      "sku_id": "293674",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de anchoa en aceite de oliva Dia Mari Marinera 3 x 25 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/293674",
+      "thumbnail": "https://www.dia.es/product_images/293674/293674_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 31.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308655",
+      "sku_id": "308655",
+      "brand": "Arteiñaki",
+      "display_name": "Boquerones en vinagre con ajo y perejil Arteiñaki 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308655",
+      "thumbnail": "https://www.dia.es/product_images/308655/308655_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 5.59,
+      "price_per_unit": 22.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311362",
+      "sku_id": "311362",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salmón ahumado Noruego Dia Selección Mundial 2 x 125 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/311362",
+      "thumbnail": "https://www.dia.es/product_images/311362/311362_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 35.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "233894",
+      "sku_id": "233894",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Trucha ahumada Dia Mari Marinera 80 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/233894",
+      "thumbnail": "https://www.dia.es/product_images/233894/233894_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 37.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302187",
+      "sku_id": "302187",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salmón ahumado reducido en sal Dia Selección Mundial 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/302187",
+      "thumbnail": "https://www.dia.es/product_images/302187/302187_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 3.7,
+      "price_per_unit": 37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308615",
+      "sku_id": "308615",
+      "brand": "Arteiñaki",
+      "display_name": "Gilda de anchoa doble Arteiñaki 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308615",
+      "thumbnail": "https://www.dia.es/product_images/308615/308615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 3.32,
+      "price_per_unit": 33.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264138",
+      "sku_id": "264138",
+      "brand": "Caprimar",
+      "display_name": "Anchoas en aceite de girasol Caprimar 52 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/264138",
+      "thumbnail": "https://www.dia.es/product_images/264138/264138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 40.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.052,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267319",
+      "sku_id": "267319",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Boquerones en vinagre MSC Dia Mari Marinera 80 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/267319",
+      "thumbnail": "https://www.dia.es/product_images/267319/267319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 29.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181667",
+      "sku_id": "181667",
+      "brand": "Kiele",
+      "display_name": "Filetes de sardina anchoada Kiele 50 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/181667",
+      "thumbnail": "https://www.dia.es/product_images/181667/181667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 39.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "179044",
+      "sku_id": "179044",
+      "brand": "Royal",
+      "display_name": "Huevas de Islandia negras Royal 50 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/179044",
+      "thumbnail": "https://www.dia.es/product_images/179044/179044_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 41.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293673",
+      "sku_id": "293673",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de anchoa en aceite de girasol Dia Mari Marinera 3 x 25 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/293673",
+      "thumbnail": "https://www.dia.es/product_images/293673/293673_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 37.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308085",
+      "sku_id": "308085",
+      "brand": "Skandia",
+      "display_name": "Salmón ahumado en dados Skandia 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308085",
+      "thumbnail": "https://www.dia.es/product_images/308085/308085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 39.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303326",
+      "sku_id": "303326",
+      "brand": "Consorcio",
+      "display_name": "Anchoas en aceite de girasol alto oleico Consorcio 23 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/303326",
+      "thumbnail": "https://www.dia.es/product_images/303326/303326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 106.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.023,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264608",
+      "sku_id": "264608",
+      "brand": "Selección de Dia",
+      "display_name": "Bacalao desmigado desalado MSC Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/264608",
+      "thumbnail": "https://www.dia.es/product_images/264608/264608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 23.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314702",
+      "sku_id": "314702",
+      "brand": "La balinesa",
+      "display_name": "Salmón ahumado corte sashimi La Balinesa 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/314702",
+      "thumbnail": "https://www.dia.es/product_images/314702/314702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 69.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184569",
+      "sku_id": "184569",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anchoas del Cantábrico MSC en aceite de oliva Dia Mari Marinera 50 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/184569",
+      "thumbnail": "https://www.dia.es/product_images/184569/184569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

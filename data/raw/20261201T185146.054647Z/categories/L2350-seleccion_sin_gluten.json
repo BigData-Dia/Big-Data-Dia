@@ -1,0 +1,986 @@
+{
+  "id": "L2350",
+  "name": "Selección sin gluten",
+  "products": [
+    {
+      "id": "308160",
+      "sku_id": "308160",
+      "brand": "El horno real",
+      "display_name": "Roscón de Reyes sin relleno sin gluten El Horno Real 350 g",
+      "share_url": "https://www.dia.es/navidad/panettones-roscones-y-postres/p/308160",
+      "thumbnail": "https://www.dia.es/product_images/308160/308160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 25.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305934",
+      "sku_id": "305934",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas María con chocolate sin gluten Dia Galleteca 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/305934",
+      "thumbnail": "https://www.dia.es/product_images/305934/305934_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303559",
+      "sku_id": "303559",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas con pepitas de chocolate sin gluten Dia Galleteca 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/303559",
+      "thumbnail": "https://www.dia.es/product_images/303559/303559_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 13.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303807",
+      "sku_id": "303807",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas sabor mantequilla sin gluten Dia Galleteca 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/303807",
+      "thumbnail": "https://www.dia.es/product_images/303807/303807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 13.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303498",
+      "sku_id": "303498",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas sin gluten El Molino de Dia 160 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/303498",
+      "thumbnail": "https://www.dia.es/product_images/303498/303498_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303759",
+      "sku_id": "303759",
+      "brand": "El Molino de Dia",
+      "display_name": "Bocadito marmolado sin gluten El Molino de Dia 120 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/303759",
+      "thumbnail": "https://www.dia.es/product_images/303759/303759_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 14.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303998",
+      "sku_id": "303998",
+      "brand": "Gran Dia",
+      "display_name": "Cereales rellenos con cacao y avellana sin gluten Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/303998",
+      "thumbnail": "https://www.dia.es/product_images/303998/303998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303758",
+      "sku_id": "303758",
+      "brand": "Gran Dia",
+      "display_name": "Copos de avena 100% integral sin gluten Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/303758",
+      "thumbnail": "https://www.dia.es/product_images/303758/303758_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 4.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299092",
+      "sku_id": "299092",
+      "brand": "El Molino de Dia",
+      "display_name": "Chapata sin gluten El Molino de Dia 120 g",
+      "share_url": "https://www.dia.es/panaderia/pan-sin-gluten/p/299092",
+      "thumbnail": "https://www.dia.es/product_images/299092/299092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 12.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299090",
+      "sku_id": "299090",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde sin gluten El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299090",
+      "thumbnail": "https://www.dia.es/product_images/299090/299090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299085",
+      "sku_id": "299085",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde con semillas sin gluten El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299085",
+      "thumbnail": "https://www.dia.es/product_images/299085/299085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299091",
+      "sku_id": "299091",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos de pan sin gluten El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/299091",
+      "thumbnail": "https://www.dia.es/product_images/299091/299091_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 13.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308159",
+      "sku_id": "308159",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas sin gluten El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/308159",
+      "thumbnail": "https://www.dia.es/product_images/308159/308159_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 16.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300378P6",
+      "sku_id": "300378P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin gluten Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/300378P6",
+      "thumbnail": "https://www.dia.es/product_images/300378P6/300378P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.88,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300378",
+      "sku_id": "300378",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin gluten Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/300378",
+      "thumbnail": "https://www.dia.es/product_images/300378/300378_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 0.48,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187040",
+      "sku_id": "187040",
+      "brand": "Ambar",
+      "display_name": "Cerveza sin gluten Ambar 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/187040",
+      "thumbnail": "https://www.dia.es/product_images/187040/187040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 3.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313200",
+      "sku_id": "313200",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin gluten Mahou pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/313200",
+      "thumbnail": "https://www.dia.es/product_images/313200/313200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308081",
+      "sku_id": "308081",
+      "brand": "Mahou",
+      "display_name": "Cerveza tostada 0,0% alcohol sin gluten Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/308081",
+      "thumbnail": "https://www.dia.es/product_images/308081/308081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "242751",
+      "sku_id": "242751",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin gluten Mahou 5 Estrellas 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/242751",
+      "thumbnail": "https://www.dia.es/product_images/242751/242751_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 3.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312808",
+      "sku_id": "312808",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza sin gluten Estrella Galicia 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/312808",
+      "thumbnail": "https://www.dia.es/product_images/312808/312808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308712",
+      "sku_id": "308712",
+      "brand": "Victoria",
+      "display_name": "Cerveza tostada 0,0% alcohol Victoria 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/308712",
+      "thumbnail": "https://www.dia.es/product_images/308712/308712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308777",
+      "sku_id": "308777",
+      "brand": null,
+      "display_name": "Tortilla de patatas tradicional con cebolla Selección de Dia 1,3 Kg",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308777",
+      "thumbnail": "https://www.dia.es/product_images/308777/308777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304785",
+      "sku_id": "304785",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa sin gluten Dia Al Punto 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/304785",
+      "thumbnail": "https://www.dia.es/product_images/304785/304785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 4.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300803",
+      "sku_id": "300803",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de hamburguesa sin gluten El Molino de Dia 170 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/300803",
+      "thumbnail": "https://www.dia.es/product_images/300803/300803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272306",
+      "sku_id": "272306",
+      "brand": "Selección de Dia",
+      "display_name": "Burger BIO Selección de Dia 240 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/272306",
+      "thumbnail": "https://www.dia.es/product_images/272306/272306_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 16.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302298",
+      "sku_id": "302298",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de vacuno ecólogico baja en grasa Selección de Dia 150 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/302298",
+      "thumbnail": "https://www.dia.es/product_images/302298/302298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313133",
+      "sku_id": "313133",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de pollo con queso sabor trufa Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/313133",
+      "thumbnail": "https://www.dia.es/product_images/313133/313133_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313667",
+      "sku_id": "313667",
+      "brand": null,
+      "display_name": "Croquetones de pollo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313667",
+      "thumbnail": "https://www.dia.es/product_images/313667/313667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313666",
+      "sku_id": "313666",
+      "brand": null,
+      "display_name": "Croquetones de ibérico Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313666",
+      "thumbnail": "https://www.dia.es/product_images/313666/313666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313351",
+      "sku_id": "313351",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillos de pollo empanado Gremlins Selección de Dia 600 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313351",
+      "thumbnail": "https://www.dia.es/product_images/313351/313351_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313130",
+      "sku_id": "313130",
+      "brand": "Selección de Dia",
+      "display_name": "Cachopines de pollo con bacon y queso Selección de Dia 350 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313130",
+      "thumbnail": "https://www.dia.es/product_images/313130/313130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 10.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284308",
+      "sku_id": "284308",
+      "brand": "Dr. oetker",
+      "display_name": "Pizza prosciutto sin gluten Dr. Oetker Ristorante 345 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/284308",
+      "thumbnail": "https://www.dia.es/product_images/284308/284308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 4.82,
+      "price_per_unit": 13.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.345,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307960",
+      "sku_id": "307960",
+      "brand": "Mordi godi",
+      "display_name": "Pan de queso sin gluten Mordi & Godi 253 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/307960",
+      "thumbnail": "https://www.dia.es/product_images/307960/307960_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 12.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.253,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250632",
+      "sku_id": "250632",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas sin gluten Old El Paso 216 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/250632",
+      "thumbnail": "https://www.dia.es/product_images/250632/250632_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.216,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301293",
+      "sku_id": "301293",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salsa de soja sin gluten Dia Selección Mundial 150 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/301293",
+      "thumbnail": "https://www.dia.es/product_images/301293/301293_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 10,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267141",
+      "sku_id": "267141",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz tres delicias Dia Al Punto 850 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/267141",
+      "thumbnail": "https://www.dia.es/product_images/267141/267141_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 2.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303313",
+      "sku_id": "303313",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz negro Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303313",
+      "thumbnail": "https://www.dia.es/product_images/303313/303313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303314",
+      "sku_id": "303314",
+      "brand": "Dia Al Punto",
+      "display_name": "Risotto con setas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303314",
+      "thumbnail": "https://www.dia.es/product_images/303314/303314_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309226",
+      "sku_id": "309226",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309226",
+      "thumbnail": "https://www.dia.es/product_images/309226/309226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309225",
+      "sku_id": "309225",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309225",
+      "thumbnail": "https://www.dia.es/product_images/309225/309225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309573",
+      "sku_id": "309573",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de espárragos Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309573",
+      "thumbnail": "https://www.dia.es/product_images/309573/309573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305754",
+      "sku_id": "305754",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de lenteja roja Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/305754",
+      "thumbnail": "https://www.dia.es/product_images/305754/305754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310259",
+      "sku_id": "310259",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de garbanzo Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310259",
+      "thumbnail": "https://www.dia.es/product_images/310259/310259_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167481",
+      "sku_id": "167481",
+      "brand": "Gallo",
+      "display_name": "Plumas sin gluten Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/167481",
+      "thumbnail": "https://www.dia.es/product_images/167481/167481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302131",
+      "sku_id": "302131",
+      "brand": "Panceliac",
+      "display_name": "Pan rallado sin gluten Panceliac 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/302131",
+      "thumbnail": "https://www.dia.es/product_images/302131/302131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 2.54,
+      "price_per_unit": 6.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162439",
+      "sku_id": "162439",
+      "brand": "Esgir",
+      "display_name": "Preparado para rebozar crujiente sin gluten Esgir 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/162439",
+      "thumbnail": "https://www.dia.es/product_images/162439/162439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303734",
+      "sku_id": "303734",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de garbanzo El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303734",
+      "thumbnail": "https://www.dia.es/product_images/303734/303734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "197503",
+      "sku_id": "197503",
+      "brand": "Dia Delimagic",
+      "display_name": "Preparado para hornear en polvo Dia Delimagic 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/197503",
+      "thumbnail": "https://www.dia.es/product_images/197503/197503_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 7.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292171",
+      "sku_id": "292171",
+      "brand": "Gallo",
+      "display_name": "Harina mix sin gluten Gallo 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/292171",
+      "thumbnail": "https://www.dia.es/product_images/292171/292171_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 6.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

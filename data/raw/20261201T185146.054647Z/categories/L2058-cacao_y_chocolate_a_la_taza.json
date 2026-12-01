@@ -1,0 +1,426 @@
+{
+  "id": "L2058",
+  "name": "Cacao y chocolate a la taza",
+  "products": [
+    {
+      "id": "3053",
+      "sku_id": "3053",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate a la taza en polvo Dia Temptation 400 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/3053",
+      "thumbnail": "https://www.dia.es/product_images/3053/3053_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 4.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "237",
+      "sku_id": "237",
+      "brand": "Dia Temptation",
+      "display_name": "Cacao soluble Dia Temptation 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/237",
+      "thumbnail": "https://www.dia.es/product_images/237/237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 5.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "204",
+      "sku_id": "204",
+      "brand": "Nesquik",
+      "display_name": "Nesquik 390 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/204",
+      "thumbnail": "https://www.dia.es/product_images/204/204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.05,
+      "price_per_unit": 10.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26746",
+      "sku_id": "26746",
+      "brand": "Ram",
+      "display_name": "Chocolate a la taza Ram 1 L",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/26746",
+      "thumbnail": "https://www.dia.es/product_images/26746/26746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 3.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "6196",
+      "sku_id": "6196",
+      "brand": "Nesquik",
+      "display_name": "Nesquik 2 Kg",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/6196",
+      "thumbnail": "https://www.dia.es/product_images/6196/6196_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 13.55,
+      "price_per_unit": 6.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "238",
+      "sku_id": "238",
+      "brand": "Dia Temptation",
+      "display_name": "Cacao soluble Dia Temptation 900 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/238",
+      "thumbnail": "https://www.dia.es/product_images/238/238_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.41,
+      "price_per_unit": 4.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64150",
+      "sku_id": "64150",
+      "brand": "ColaCao",
+      "display_name": "ColaCao 383 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/64150",
+      "thumbnail": "https://www.dia.es/product_images/64150/64150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 5,
+      "price_per_unit": 13.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.383,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57965",
+      "sku_id": "57965",
+      "brand": "Dia Temptation",
+      "display_name": "Cacao soluble Dia Temptation 1.5 Kg",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/57965",
+      "thumbnail": "https://www.dia.es/product_images/57965/57965_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 6.59,
+      "price_per_unit": 4.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "169734",
+      "sku_id": "169734",
+      "brand": "Valor",
+      "display_name": "Cacao puro en polvo 0% azúcares añadidos Valor 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/169734",
+      "thumbnail": "https://www.dia.es/product_images/169734/169734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 27.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161437",
+      "sku_id": "161437",
+      "brand": "ColaCao",
+      "display_name": "ColaCao 760 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/161437",
+      "thumbnail": "https://www.dia.es/product_images/161437/161437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 7,
+      "price_per_unit": 9.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.76,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "223308",
+      "sku_id": "223308",
+      "brand": "ColaCao",
+      "display_name": "ColaCao 0% azúcares añadidos 325 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/223308",
+      "thumbnail": "https://www.dia.es/product_images/223308/223308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 16.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16255",
+      "sku_id": "16255",
+      "brand": "ColaCao",
+      "display_name": "ColaCao 1.1 Kg",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/16255",
+      "thumbnail": "https://www.dia.es/product_images/16255/16255_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314153",
+      "sku_id": "314153",
+      "brand": "Nesquik",
+      "display_name": "Nesquik 900 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/314153",
+      "thumbnail": "https://www.dia.es/product_images/314153/314153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 6.75,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275800",
+      "sku_id": "275800",
+      "brand": "Valor",
+      "display_name": "Cacao puro en polvo Valor 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/275800",
+      "thumbnail": "https://www.dia.es/product_images/275800/275800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 7.09,
+      "price_per_unit": 28.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "134054",
+      "sku_id": "134054",
+      "brand": "Nesquik",
+      "display_name": "Nesquik fresa 350 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/134054",
+      "thumbnail": "https://www.dia.es/product_images/134054/134054_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 11.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56481",
+      "sku_id": "56481",
+      "brand": "Nesquik",
+      "display_name": "Nesquik 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/56481",
+      "thumbnail": "https://www.dia.es/product_images/56481/56481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 9.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27083",
+      "sku_id": "27083",
+      "brand": "ColaCao",
+      "display_name": "ColaCao 2.2 Kg",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/27083",
+      "thumbnail": "https://www.dia.es/product_images/27083/27083_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 17,
+      "price_per_unit": 7.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "115604",
+      "sku_id": "115604",
+      "brand": "Valor",
+      "display_name": "Chocolate a la taza Valor 300 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/115604",
+      "thumbnail": "https://www.dia.es/product_images/115604/115604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310413",
+      "sku_id": "310413",
+      "brand": "Nesquik",
+      "display_name": "Nesquik alto en proteínas 330 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/310413",
+      "thumbnail": "https://www.dia.es/product_images/310413/310413_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 15.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279423",
+      "sku_id": "279423",
+      "brand": "Nesquik",
+      "display_name": "Nesquik 0% azúcares añadidos 320 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/279423",
+      "thumbnail": "https://www.dia.es/product_images/279423/279423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 19.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313068",
+      "sku_id": "313068",
+      "brand": "Nesquik",
+      "display_name": "Nesquik vainilla 350 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/313068",
+      "thumbnail": "https://www.dia.es/product_images/313068/313068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        }
+      ],
+      "price": 4.35,
+      "price_per_unit": 12.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,1486 @@
+{
+  "id": "L2067",
+  "name": "Magdalenas y bollería clásica",
+  "products": [
+    {
+      "id": "288022",
+      "sku_id": "288022",
+      "brand": "El Molino de Dia",
+      "display_name": "Croissants rellenos de cacao y avellanas El Molino de Dia 315 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/288022",
+      "thumbnail": "https://www.dia.es/product_images/288022/288022_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 5.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.315,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288020",
+      "sku_id": "288020",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas clásicas El Molino de Dia 515 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/288020",
+      "thumbnail": "https://www.dia.es/product_images/288020/288020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.87,
+      "price_per_unit": 3.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.515,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288023",
+      "sku_id": "288023",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de leche El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/288023",
+      "thumbnail": "https://www.dia.es/product_images/288023/288023_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 3.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310755",
+      "sku_id": "310755",
+      "brand": "El Molino de Dia",
+      "display_name": "Mojicones con aceite de oliva virgen extra El Molino de Dia 420 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/310755",
+      "thumbnail": "https://www.dia.es/product_images/310755/310755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 6.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303498",
+      "sku_id": "303498",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas sin gluten El Molino de Dia 160 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/303498",
+      "thumbnail": "https://www.dia.es/product_images/303498/303498_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288021",
+      "sku_id": "288021",
+      "brand": "El Molino de Dia",
+      "display_name": "Croissants El Molino de Dia 390 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/288021",
+      "thumbnail": "https://www.dia.es/product_images/288021/288021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 4.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127308",
+      "sku_id": "127308",
+      "brand": "El Molino de Dia",
+      "display_name": "Napolitanas rellenas de crema de cacao El Molino de Dia 270 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/127308",
+      "thumbnail": "https://www.dia.es/product_images/127308/127308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 4.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105304",
+      "sku_id": "105304",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas valencianas El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/105304",
+      "thumbnail": "https://www.dia.es/product_images/105304/105304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 3.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87066",
+      "sku_id": "87066",
+      "brand": "El Molino de Dia",
+      "display_name": "Ensaimadas El Molino de Dia 220 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/87066",
+      "thumbnail": "https://www.dia.es/product_images/87066/87066_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "54726",
+      "sku_id": "54726",
+      "brand": "El Molino de Dia",
+      "display_name": "Sobaos El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/54726",
+      "thumbnail": "https://www.dia.es/product_images/54726/54726_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 3.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "82569",
+      "sku_id": "82569",
+      "brand": "El Molino de Dia",
+      "display_name": "Palmeritas El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/82569",
+      "thumbnail": "https://www.dia.es/product_images/82569/82569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 5.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291299",
+      "sku_id": "291299",
+      "brand": "Mandul",
+      "display_name": "Bizcocho con cacao Mandul 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/291299",
+      "thumbnail": "https://www.dia.es/product_images/291299/291299_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 6.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222838",
+      "sku_id": "222838",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini croissants con cacao El Molino de Dia 150 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/222838",
+      "thumbnail": "https://www.dia.es/product_images/222838/222838_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 9.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299880",
+      "sku_id": "299880",
+      "brand": "El Molino de Dia",
+      "display_name": "Palmeritas al cacao El Molino de Dia 235 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/299880",
+      "thumbnail": "https://www.dia.es/product_images/299880/299880_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 8.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315157",
+      "sku_id": "315157",
+      "brand": "La abuela",
+      "display_name": "Bizcocho de manzana La abuela 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/315157",
+      "thumbnail": "https://www.dia.es/product_images/315157/315157_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "86108",
+      "sku_id": "86108",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas cuadradas rellenas de cacao El Molino de Dia 336 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/86108",
+      "thumbnail": "https://www.dia.es/product_images/86108/86108_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.336,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105303",
+      "sku_id": "105303",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas cuadradas El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/105303",
+      "thumbnail": "https://www.dia.es/product_images/105303/105303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 4.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309682",
+      "sku_id": "309682",
+      "brand": "El Molino de Dia",
+      "display_name": "Rollos con naranja El Molino de Dia 385 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/309682",
+      "thumbnail": "https://www.dia.es/product_images/309682/309682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.385,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "124134",
+      "sku_id": "124134",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Panettone de chocolate Dia Dulce Noel 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/124134",
+      "thumbnail": "https://www.dia.es/product_images/124134/124134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287689",
+      "sku_id": "287689",
+      "brand": "El Molino de Dia",
+      "display_name": "Hojaldres de Astorga El Molino de Dia 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/287689",
+      "thumbnail": "https://www.dia.es/product_images/287689/287689_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 7.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310757",
+      "sku_id": "310757",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas 0% azúcares añadidos El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/310757",
+      "thumbnail": "https://www.dia.es/product_images/310757/310757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303759",
+      "sku_id": "303759",
+      "brand": "El Molino de Dia",
+      "display_name": "Bocadito marmolado sin gluten El Molino de Dia 120 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/303759",
+      "thumbnail": "https://www.dia.es/product_images/303759/303759_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 14.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279788",
+      "sku_id": "279788",
+      "brand": "Brioche Pasquier",
+      "display_name": "Tortitas Brioche Pasquier 280 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/279788",
+      "thumbnail": "https://www.dia.es/product_images/279788/279788_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 10.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "136186",
+      "sku_id": "136186",
+      "brand": "Inés Rosales",
+      "display_name": "Tortas de aceite de oliva Inés Rosales 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/136186",
+      "thumbnail": "https://www.dia.es/product_images/136186/136186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 11.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307071",
+      "sku_id": "307071",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Magdalenas madeleines Dia Selección Mundial 175 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/307071",
+      "thumbnail": "https://www.dia.es/product_images/307071/307071_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 10.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "173904",
+      "sku_id": "173904",
+      "brand": "El Molino de Dia",
+      "display_name": "Tortas con aceite de oliva El Molino de Dia 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/173904",
+      "thumbnail": "https://www.dia.es/product_images/173904/173904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 6.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287873",
+      "sku_id": "287873",
+      "brand": "Virgen del Brezo",
+      "display_name": "Lacitos de hojaldre Virgen del Brezo 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/287873",
+      "thumbnail": "https://www.dia.es/product_images/287873/287873_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 8.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5543",
+      "sku_id": "5543",
+      "brand": "Dia Galleteca",
+      "display_name": "Bizcochos Dia Galleteca 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/5543",
+      "thumbnail": "https://www.dia.es/product_images/5543/5543_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 4.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282310",
+      "sku_id": "282310",
+      "brand": "Virgen del Brezo",
+      "display_name": "Mini palmeritas Virgen del Brezo 140 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/282310",
+      "thumbnail": "https://www.dia.es/product_images/282310/282310_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 13.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306402",
+      "sku_id": "306402",
+      "brand": "El Molino de Dia",
+      "display_name": "Bocaditos El Molino de Dia 195 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/306402",
+      "thumbnail": "https://www.dia.es/product_images/306402/306402_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 6.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.195,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306403",
+      "sku_id": "306403",
+      "brand": "El Molino de Dia",
+      "display_name": "Magdalenas estilo tradicional El Molino de Dia 434 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/306403",
+      "thumbnail": "https://www.dia.es/product_images/306403/306403_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 5.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.434,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "248525",
+      "sku_id": "248525",
+      "brand": "El Molino de Dia",
+      "display_name": "Bizcocho marmolado El Molino de Dia 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/248525",
+      "thumbnail": "https://www.dia.es/product_images/248525/248525_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306996",
+      "sku_id": "306996",
+      "brand": "Dulcesol",
+      "display_name": "Pan de leche con pepitas de chocolate Dulcesol 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/306996",
+      "thumbnail": "https://www.dia.es/product_images/306996/306996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271494",
+      "sku_id": "271494",
+      "brand": "Dulcesol",
+      "display_name": "Tarta de manzana Dulcesol 135 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/271494",
+      "thumbnail": "https://www.dia.es/product_images/271494/271494_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 7.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309629",
+      "sku_id": "309629",
+      "brand": "El Molino de Dia",
+      "display_name": "Medias noches El Molino de Dia 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/309629",
+      "thumbnail": "https://www.dia.es/product_images/309629/309629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 7.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282311",
+      "sku_id": "282311",
+      "brand": "Virgen del Brezo",
+      "display_name": "Mini palmeritas al cacao Virgen del Brezo 175 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/282311",
+      "thumbnail": "https://www.dia.es/product_images/282311/282311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 11.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306994",
+      "sku_id": "306994",
+      "brand": "Dulcesol",
+      "display_name": "Magdalenas 0% azúcares añadidos Dulcesol 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/306994",
+      "thumbnail": "https://www.dia.es/product_images/306994/306994_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162616",
+      "sku_id": "162616",
+      "brand": "Filo",
+      "display_name": "Bizcochos de soletilla Filo 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/162616",
+      "thumbnail": "https://www.dia.es/product_images/162616/162616_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 6.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310746",
+      "sku_id": "310746",
+      "brand": "Dulca",
+      "display_name": "Muffins con doble chocolate Dulca 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/310746",
+      "thumbnail": "https://www.dia.es/product_images/310746/310746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 8.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294660",
+      "sku_id": "294660",
+      "brand": "Lupiañez",
+      "display_name": "Tortas de algarrobo Lupiañez 250 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/294660",
+      "thumbnail": "https://www.dia.es/product_images/294660/294660_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287738",
+      "sku_id": "287738",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini magdalenas rellenas de cacao El Molino de Dia 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/287738",
+      "thumbnail": "https://www.dia.es/product_images/287738/287738_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307210",
+      "sku_id": "307210",
+      "brand": "Mandul",
+      "display_name": "Bizcochitos de limón Mandul 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/307210",
+      "thumbnail": "https://www.dia.es/product_images/307210/307210_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291053",
+      "sku_id": "291053",
+      "brand": "Sancho Panza",
+      "display_name": "Bizcochos Sancho Panza 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/291053",
+      "thumbnail": "https://www.dia.es/product_images/291053/291053_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216799",
+      "sku_id": "216799",
+      "brand": "La abuela",
+      "display_name": "Magdalenas con mantequilla La abuela 450 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/216799",
+      "thumbnail": "https://www.dia.es/product_images/216799/216799_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 6.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304001",
+      "sku_id": "304001",
+      "brand": "El Molino de Dia",
+      "display_name": "Rondo con naranja El Molino de Dia 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/304001",
+      "thumbnail": "https://www.dia.es/product_images/304001/304001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275656",
+      "sku_id": "275656",
+      "brand": "El Molino de Dia",
+      "display_name": "Bizcocho de naranja con chocolate El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/275656",
+      "thumbnail": "https://www.dia.es/product_images/275656/275656_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307262",
+      "sku_id": "307262",
+      "brand": "Florbu",
+      "display_name": "Torta de anís y sésamo Florbú 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/307262",
+      "thumbnail": "https://www.dia.es/product_images/307262/307262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 8.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181669",
+      "sku_id": "181669",
+      "brand": "El Molino de Dia",
+      "display_name": "Bizcocho con pepitas de chocolate El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/181669",
+      "thumbnail": "https://www.dia.es/product_images/181669/181669_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307320",
+      "sku_id": "307320",
+      "brand": "Inés Rosales",
+      "display_name": "Tortitas con coco Inés Rosales 120 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/307320",
+      "thumbnail": "https://www.dia.es/product_images/307320/307320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 16.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312069",
+      "sku_id": "312069",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Panettone de chocolate con masa madre Dia Dulce Noel 750 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/312069",
+      "thumbnail": "https://www.dia.es/product_images/312069/312069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 11.49,
+      "price_per_unit": 15.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297957",
+      "sku_id": "297957",
+      "brand": "Mandul",
+      "display_name": "Rondo de chocolate Mandul 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/297957",
+      "thumbnail": "https://www.dia.es/product_images/297957/297957_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119528",
+      "sku_id": "119528",
+      "brand": "Arenas",
+      "display_name": "Magdalenas concha Arenas 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/119528",
+      "thumbnail": "https://www.dia.es/product_images/119528/119528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311809",
+      "sku_id": "311809",
+      "brand": "El Molino de Dia",
+      "display_name": "Pandoro relleno de pistacho El Molino de Dia 750 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/311809",
+      "thumbnail": "https://www.dia.es/product_images/311809/311809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300604",
+      "sku_id": "300604",
+      "brand": "Mandul",
+      "display_name": "Bizcocho con fruta Mandul 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/300604",
+      "thumbnail": "https://www.dia.es/product_images/300604/300604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 8.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260757",
+      "sku_id": "260757",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini panettone de chocolate El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/260757",
+      "thumbnail": "https://www.dia.es/product_images/260757/260757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260752",
+      "sku_id": "260752",
+      "brand": "El Molino de Dia",
+      "display_name": "Panettone de chocolate El Molino de Dia 900 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/260752",
+      "thumbnail": "https://www.dia.es/product_images/260752/260752_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 6.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187450",
+      "sku_id": "187450",
+      "brand": "Vega pas",
+      "display_name": "Sobaos Vega pas 450 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/187450",
+      "thumbnail": "https://www.dia.es/product_images/187450/187450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295037",
+      "sku_id": "295037",
+      "brand": "Arenas",
+      "display_name": "Magdalenas concha mármol Arenas 165 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/295037",
+      "thumbnail": "https://www.dia.es/product_images/295037/295037_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 7.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302669",
+      "sku_id": "302669",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Lata libro decorativa con hojaldradas naranja y clásicas Dia Dulce Noel 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/302669",
+      "thumbnail": "https://www.dia.es/product_images/302669/302669_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 19.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288730",
+      "sku_id": "288730",
+      "brand": "Dulca",
+      "display_name": "Croissants rellenos de cacao con avellanas Dulca 320 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/288730",
+      "thumbnail": "https://www.dia.es/product_images/288730/288730_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 6.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "179095",
+      "sku_id": "179095",
+      "brand": "El Molino de Dia",
+      "display_name": "Bizcocho de limón El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/179095",
+      "thumbnail": "https://www.dia.es/product_images/179095/179095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260753",
+      "sku_id": "260753",
+      "brand": "El Molino de Dia",
+      "display_name": "Panettone clásico El Molino de Dia 900 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/260753",
+      "thumbnail": "https://www.dia.es/product_images/260753/260753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 6.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278086",
+      "sku_id": "278086",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini panettone clásico El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/278086",
+      "thumbnail": "https://www.dia.es/product_images/278086/278086_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "62153",
+      "sku_id": "62153",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Panettone clásico Dia Dulce Noel 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/62153",
+      "thumbnail": "https://www.dia.es/product_images/62153/62153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188865",
+      "sku_id": "188865",
+      "brand": "Pan de ángel",
+      "display_name": "Obleas Pan de ángel 24 unidades",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/188865",
+      "thumbnail": "https://www.dia.es/product_images/188865/188865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "224028",
+      "sku_id": "224028",
+      "brand": "El Molino de Dia",
+      "display_name": "Pandoro relleno de chocolate El Molino de Dia 750 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/224028",
+      "thumbnail": "https://www.dia.es/product_images/224028/224028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 7.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304874",
+      "sku_id": "304874",
+      "brand": "El Molino de Dia",
+      "display_name": "Bizcocho al cacao relleno de cacao El Molino de Dia 50 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/304874",
+      "thumbnail": "https://www.dia.es/product_images/304874/304874_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 0.39,
+      "price_per_unit": 7.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310650",
+      "sku_id": "310650",
+      "brand": "Milka",
+      "display_name": "Croissant relleno de chocolate Milka 50 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/310650",
+      "thumbnail": "https://www.dia.es/product_images/310650/310650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310571",
+      "sku_id": "310571",
+      "brand": "Brioche Pasquier",
+      "display_name": "Pan de leche Brioche Pasquier 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/310571",
+      "thumbnail": "https://www.dia.es/product_images/310571/310571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275602",
+      "sku_id": "275602",
+      "brand": "La bella easo",
+      "display_name": "Magdalenas 0% azúcares La bella easo 232 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/275602",
+      "thumbnail": "https://www.dia.es/product_images/275602/275602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 13.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.232,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312728",
+      "sku_id": "312728",
+      "brand": "Dulcesol",
+      "display_name": "Muffins rellenos con pepitas de chocolate Dulcesol 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/312728",
+      "thumbnail": "https://www.dia.es/product_images/312728/312728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303728",
+      "sku_id": "303728",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini panettone de chocolate con chocobotones El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/303728",
+      "thumbnail": "https://www.dia.es/product_images/303728/303728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 15.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "34806",
+      "sku_id": "34806",
+      "brand": "La bella easo",
+      "display_name": "Magdalenas La bella easo 261 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/34806",
+      "thumbnail": "https://www.dia.es/product_images/34806/34806_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 8.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.261,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "241810",
+      "sku_id": "241810",
+      "brand": "Schär",
+      "display_name": "Bizcocho marmolado sin gluten Schär 250 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/241810",
+      "thumbnail": "https://www.dia.es/product_images/241810/241810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

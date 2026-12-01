@@ -1,0 +1,246 @@
+{
+  "id": "L2200",
+  "name": "Pan sin gluten",
+  "products": [
+    {
+      "id": "313515",
+      "sku_id": "313515",
+      "brand": "Santiveri",
+      "display_name": "Tostadas de sarraceno Santiveri 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/313515",
+      "thumbnail": "https://www.dia.es/product_images/313515/313515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 27.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299090",
+      "sku_id": "299090",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde sin gluten El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299090",
+      "thumbnail": "https://www.dia.es/product_images/299090/299090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162439",
+      "sku_id": "162439",
+      "brand": "Esgir",
+      "display_name": "Preparado para rebozar crujiente sin gluten Esgir 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/162439",
+      "thumbnail": "https://www.dia.es/product_images/162439/162439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299085",
+      "sku_id": "299085",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde con semillas sin gluten El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299085",
+      "thumbnail": "https://www.dia.es/product_images/299085/299085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299092",
+      "sku_id": "299092",
+      "brand": "El Molino de Dia",
+      "display_name": "Chapata sin gluten El Molino de Dia 120 g",
+      "share_url": "https://www.dia.es/panaderia/pan-sin-gluten/p/299092",
+      "thumbnail": "https://www.dia.es/product_images/299092/299092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 12.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178617",
+      "sku_id": "178617",
+      "brand": "Schär",
+      "display_name": "Pan de molde sin gluten Schär 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/178617",
+      "thumbnail": "https://www.dia.es/product_images/178617/178617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 7.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250632",
+      "sku_id": "250632",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas sin gluten Old El Paso 216 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/250632",
+      "thumbnail": "https://www.dia.es/product_images/250632/250632_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.216,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20647",
+      "sku_id": "20647",
+      "brand": "Mexifoods",
+      "display_name": "Tortillas de maíz Mexifoods 250 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/20647",
+      "thumbnail": "https://www.dia.es/product_images/20647/20647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300803",
+      "sku_id": "300803",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de hamburguesa sin gluten El Molino de Dia 170 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/300803",
+      "thumbnail": "https://www.dia.es/product_images/300803/300803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256378",
+      "sku_id": "256378",
+      "brand": "Proceli",
+      "display_name": "Baguette rústica sin gluten Proceli 120 g",
+      "share_url": "https://www.dia.es/panaderia/pan-sin-gluten/p/256378",
+      "thumbnail": "https://www.dia.es/product_images/256378/256378_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 15.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302131",
+      "sku_id": "302131",
+      "brand": "Panceliac",
+      "display_name": "Pan rallado sin gluten Panceliac 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/302131",
+      "thumbnail": "https://www.dia.es/product_images/302131/302131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 2.54,
+      "price_per_unit": 6.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184414",
+      "sku_id": "184414",
+      "brand": "Proceli",
+      "display_name": "Pan tradicional sin gluten Proceli 160 g",
+      "share_url": "https://www.dia.es/panaderia/pan-sin-gluten/p/184414",
+      "thumbnail": "https://www.dia.es/product_images/184414/184414_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        }
+      ],
+      "price": 2.07,
+      "price_per_unit": 12.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

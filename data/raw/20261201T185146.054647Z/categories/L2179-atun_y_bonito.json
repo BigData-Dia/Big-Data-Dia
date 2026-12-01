@@ -1,0 +1,966 @@
+{
+  "id": "L2179",
+  "name": "Atún y bonito",
+  "products": [
+    {
+      "id": "262430",
+      "sku_id": "262430",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en aceite de girasol Dia Mari Marinera 6 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262430",
+      "thumbnail": "https://www.dia.es/product_images/262430/262430_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.64,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262439",
+      "sku_id": "262439",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro al natural Dia Mari Marinera 6 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262439",
+      "thumbnail": "https://www.dia.es/product_images/262439/262439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262432",
+      "sku_id": "262432",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro en aceite de oliva Dia Mari Marinera 6 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262432",
+      "thumbnail": "https://www.dia.es/product_images/262432/262432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.9,
+      "price_per_unit": 13.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304093",
+      "sku_id": "304093",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún al natural Dia Mari Marinera 3 x 56 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/304093",
+      "thumbnail": "https://www.dia.es/product_images/304093/304093_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.96,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "29395",
+      "sku_id": "29395",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bonito del norte en aceite de oliva Dia Mari Marinera 73 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/29395",
+      "thumbnail": "https://www.dia.es/product_images/29395/29395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 21.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.073,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "138259",
+      "sku_id": "138259",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en aceite de girasol Dia Mari Marinera 650 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/138259",
+      "thumbnail": "https://www.dia.es/product_images/138259/138259_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 6.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11829",
+      "sku_id": "11829",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Melva en aceite de oliva Dia Mari Marinera 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/11829",
+      "thumbnail": "https://www.dia.es/product_images/11829/11829_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 22.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303436",
+      "sku_id": "303436",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bonito del Norte MSC en aceite de oliva Dia Mari Marinera 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/303436",
+      "thumbnail": "https://www.dia.es/product_images/303436/303436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.65,
+      "price_per_unit": 33.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304092",
+      "sku_id": "304092",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en aceite de oliva Dia Mari Marinera 6 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/304092",
+      "thumbnail": "https://www.dia.es/product_images/304092/304092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 13.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288045",
+      "sku_id": "288045",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en aceite de oliva Dia Mari Marinera 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/288045",
+      "thumbnail": "https://www.dia.es/product_images/288045/288045_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 15.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262440",
+      "sku_id": "262440",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro en escabeche Dia Mari Marinera 6 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262440",
+      "thumbnail": "https://www.dia.es/product_images/262440/262440_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.6,
+      "price_per_unit": 12.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119959",
+      "sku_id": "119959",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en salsa de tomate Dia Mari Marinera 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/119959",
+      "thumbnail": "https://www.dia.es/product_images/119959/119959_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 13.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262429",
+      "sku_id": "262429",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en aceite de girasol Dia Mari Marinera 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262429",
+      "thumbnail": "https://www.dia.es/product_images/262429/262429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 14.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304089",
+      "sku_id": "304089",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún en aceite de girasol Dia Mari Marinera 260 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/304089",
+      "thumbnail": "https://www.dia.es/product_images/304089/304089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 13.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296414",
+      "sku_id": "296414",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bonito del norte en trozos Dia Mari Marinera 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/296414",
+      "thumbnail": "https://www.dia.es/product_images/296414/296414_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 18.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "61500",
+      "sku_id": "61500",
+      "brand": "Calvo",
+      "display_name": "Atún claro en aceite de oliva Calvo 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/61500",
+      "thumbnail": "https://www.dia.es/product_images/61500/61500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 28.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60574",
+      "sku_id": "60574",
+      "brand": "Calvo",
+      "display_name": "Atún claro al natural Calvo 3 x 56 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/60574",
+      "thumbnail": "https://www.dia.es/product_images/60574/60574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 20.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304827",
+      "sku_id": "304827",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro al natural alto en proteínas Dia Mari Marinera 2 x 56 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/304827",
+      "thumbnail": "https://www.dia.es/product_images/304827/304827_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 17.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297835",
+      "sku_id": "297835",
+      "brand": "Ribeira",
+      "display_name": "Atún en aceite de oliva Ribeira 650 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/297835",
+      "thumbnail": "https://www.dia.es/product_images/297835/297835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 9.96,
+      "price_per_unit": 15.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282560",
+      "sku_id": "282560",
+      "brand": "Calvo",
+      "display_name": "Atún claro en aceite de oliva Calvo 6 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/282560",
+      "thumbnail": "https://www.dia.es/product_images/282560/282560_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 8.24,
+      "price_per_unit": 26.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1334",
+      "sku_id": "1334",
+      "brand": "Ubago",
+      "display_name": "Melva en aceite de oliva Ubago 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/1334",
+      "thumbnail": "https://www.dia.es/product_images/1334/1334_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.31,
+      "price_per_unit": 38.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "258007",
+      "sku_id": "258007",
+      "brand": "Campos",
+      "display_name": "Bonito del norte en aceite de oliva MSC Campos 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/258007",
+      "thumbnail": "https://www.dia.es/product_images/258007/258007_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 31.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262435",
+      "sku_id": "262435",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro en aceite de oliva bajo en sal Dia Mari Marinera 3 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262435",
+      "thumbnail": "https://www.dia.es/product_images/262435/262435_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 16.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222366",
+      "sku_id": "222366",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bonito del norte en escabeche Dia Mari Marinera 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/222366",
+      "thumbnail": "https://www.dia.es/product_images/222366/222366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 24.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "371",
+      "sku_id": "371",
+      "brand": "Calvo",
+      "display_name": "Atún claro en aceite de girasol Calvo 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/371",
+      "thumbnail": "https://www.dia.es/product_images/371/371_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 23.01,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262434",
+      "sku_id": "262434",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro en aceite de oliva Dia Mari Marinera 3 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/262434",
+      "thumbnail": "https://www.dia.es/product_images/262434/262434_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 16.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10298",
+      "sku_id": "10298",
+      "brand": "Ubago",
+      "display_name": "Melva en aceite de girasol Ubago 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/10298",
+      "thumbnail": "https://www.dia.es/product_images/10298/10298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 34.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "116670",
+      "sku_id": "116670",
+      "brand": "Isabel",
+      "display_name": "Atún en aceite girasol Isabel 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/116670",
+      "thumbnail": "https://www.dia.es/product_images/116670/116670_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 21.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "121436",
+      "sku_id": "121436",
+      "brand": "Albo",
+      "display_name": "Atún claro en aceite de oliva Albo 3 x 48 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/121436",
+      "thumbnail": "https://www.dia.es/product_images/121436/121436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.85,
+      "price_per_unit": 33.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "78710",
+      "sku_id": "78710",
+      "brand": "Isabel",
+      "display_name": "Atún en aceite de girasol Isabel 6 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/78710",
+      "thumbnail": "https://www.dia.es/product_images/78710/78710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 5.95,
+      "price_per_unit": 19.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188440",
+      "sku_id": "188440",
+      "brand": "Albo",
+      "display_name": "Bonito del norte en aceite de oliva Albo 67 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/188440",
+      "thumbnail": "https://www.dia.es/product_images/188440/188440_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 43.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.067,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296869",
+      "sku_id": "296869",
+      "brand": "Ribeira",
+      "display_name": "Trozos de atún en aceite de girasol Ribeira 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/296869",
+      "thumbnail": "https://www.dia.es/product_images/296869/296869_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 15.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306019",
+      "sku_id": "306019",
+      "brand": "Ribeira",
+      "display_name": "Bonito del Norte en aceite de girasol Ribeira 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/306019",
+      "thumbnail": "https://www.dia.es/product_images/306019/306019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 16.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57862",
+      "sku_id": "57862",
+      "brand": "Isabel",
+      "display_name": "Atún con tomate Isabel 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/57862",
+      "thumbnail": "https://www.dia.es/product_images/57862/57862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 20.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189186",
+      "sku_id": "189186",
+      "brand": "Albo",
+      "display_name": "Atún claro en aceite de oliva Albo 67 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/189186",
+      "thumbnail": "https://www.dia.es/product_images/189186/189186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 35.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.067,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300955",
+      "sku_id": "300955",
+      "brand": "Albo",
+      "display_name": "Atún claro en aceite de girasol Albo 67 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/300955",
+      "thumbnail": "https://www.dia.es/product_images/300955/300955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 29.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.067,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311361",
+      "sku_id": "311361",
+      "brand": "Garden Gourmet",
+      "display_name": "Preparado vegano sabor atún Garden Gourmet 175 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/311361",
+      "thumbnail": "https://www.dia.es/product_images/311361/311361_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 5.97,
+      "price_per_unit": 34.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187268",
+      "sku_id": "187268",
+      "brand": "Consorcio",
+      "display_name": "Bonito del norte en aceite de oliva Consorcio 82 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/187268",
+      "thumbnail": "https://www.dia.es/product_images/187268/187268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.52,
+      "price_per_unit": 44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.082,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301323",
+      "sku_id": "301323",
+      "brand": "Calvo",
+      "display_name": "Atún claro en aceite de oliva Calvo 2 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/301323",
+      "thumbnail": "https://www.dia.es/product_images/301323/301323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 16.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302603",
+      "sku_id": "302603",
+      "brand": "Consorcio",
+      "display_name": "Bonito en aceite de girasol alto oleico Consorcio 80 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/302603",
+      "thumbnail": "https://www.dia.es/product_images/302603/302603_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 33.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308391",
+      "sku_id": "308391",
+      "brand": "Friscos",
+      "display_name": "Atún claro en aceite de oliva con jalapeños Friscos 50 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/308391",
+      "thumbnail": "https://www.dia.es/product_images/308391/308391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 29.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184524",
+      "sku_id": "184524",
+      "brand": "Calvo",
+      "display_name": "Atún en aceite de oliva Calvo 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/184524",
+      "thumbnail": "https://www.dia.es/product_images/184524/184524_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.45,
+      "price_per_unit": 28.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308392",
+      "sku_id": "308392",
+      "brand": "Friscos",
+      "display_name": "Atún claro en aceite de oliva con aceitunas Friscos 50 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/308392",
+      "thumbnail": "https://www.dia.es/product_images/308392/308392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 29.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "29906",
+      "sku_id": "29906",
+      "brand": "Isabel",
+      "display_name": "Atún en aceite de girasol Isabel 260 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/29906",
+      "thumbnail": "https://www.dia.es/product_images/29906/29906_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 5.95,
+      "price_per_unit": 22.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39255",
+      "sku_id": "39255",
+      "brand": "Calvo",
+      "display_name": "Atún claro en aceite de oliva bajo en sal Calvo 3 x 52 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/39255",
+      "thumbnail": "https://www.dia.es/product_images/39255/39255_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 4.67,
+      "price_per_unit": 29.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "186623",
+      "sku_id": "186623",
+      "brand": "Campos",
+      "display_name": "Atún claro en aceite de girasol Campos 104 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/186623",
+      "thumbnail": "https://www.dia.es/product_images/186623/186623_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 21.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.104,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1243",
+      "sku_id": "1243",
+      "brand": "Isabel",
+      "display_name": "Atún en aceite de girasol Isabel 600 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/1243",
+      "thumbnail": "https://www.dia.es/product_images/1243/1243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 9.49,
+      "price_per_unit": 15.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295390",
+      "sku_id": "295390",
+      "brand": "Albo",
+      "display_name": "Atún claro en aceite de girasol Albo 3 x 48 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/295390",
+      "thumbnail": "https://www.dia.es/product_images/295390/295390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 24.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

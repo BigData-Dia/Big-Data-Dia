@@ -1,0 +1,706 @@
+{
+  "id": "L2059",
+  "name": "Infusiones",
+  "products": [
+    {
+      "id": "1527",
+      "sku_id": "1527",
+      "brand": "Dia Tetería",
+      "display_name": "Manzanilla Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/1527",
+      "thumbnail": "https://www.dia.es/product_images/1527/1527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295421",
+      "sku_id": "295421",
+      "brand": "Dia Tetería",
+      "display_name": "Poleo menta Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/295421",
+      "thumbnail": "https://www.dia.es/product_images/295421/295421_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "110225",
+      "sku_id": "110225",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión dormir Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/110225",
+      "thumbnail": "https://www.dia.es/product_images/110225/110225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "177847",
+      "sku_id": "177847",
+      "brand": "Dia Tetería",
+      "display_name": "Manzanilla con anís Dia Tetería 40 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/177847",
+      "thumbnail": "https://www.dia.es/product_images/177847/177847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "110226",
+      "sku_id": "110226",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión digestiva Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/110226",
+      "thumbnail": "https://www.dia.es/product_images/110226/110226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295467",
+      "sku_id": "295467",
+      "brand": "Dia Tetería",
+      "display_name": "Tila Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/295467",
+      "thumbnail": "https://www.dia.es/product_images/295467/295467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306513",
+      "sku_id": "306513",
+      "brand": "Montesanto",
+      "display_name": "Infusión quemagrasas Montesanto 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/306513",
+      "thumbnail": "https://www.dia.es/product_images/306513/306513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295423",
+      "sku_id": "295423",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión de jengibre con limón Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/295423",
+      "thumbnail": "https://www.dia.es/product_images/295423/295423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288254",
+      "sku_id": "288254",
+      "brand": "Hornimans",
+      "display_name": "Infusión de maca con jengibre, canela y naranja Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/288254",
+      "thumbnail": "https://www.dia.es/product_images/288254/288254_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "286149",
+      "sku_id": "286149",
+      "brand": "Dia Tetería",
+      "display_name": "Té negro sabor vainilla y caramelo Dia Tetería 12 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/286149",
+      "thumbnail": "https://www.dia.es/product_images/286149/286149_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296229",
+      "sku_id": "296229",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión relax Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/296229",
+      "thumbnail": "https://www.dia.es/product_images/296229/296229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295424",
+      "sku_id": "295424",
+      "brand": "Dia Tetería",
+      "display_name": "Té rojo con hinojo y anís Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/295424",
+      "thumbnail": "https://www.dia.es/product_images/295424/295424_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306514",
+      "sku_id": "306514",
+      "brand": "Montesanto",
+      "display_name": "Infusión laxan Montesanto 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/306514",
+      "thumbnail": "https://www.dia.es/product_images/306514/306514_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "268925",
+      "sku_id": "268925",
+      "brand": "Hornimans",
+      "display_name": "Infusión de arándanos Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/268925",
+      "thumbnail": "https://www.dia.es/product_images/268925/268925_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296228",
+      "sku_id": "296228",
+      "brand": "Dia Tetería",
+      "display_name": "Té verde con hierbabuena Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/296228",
+      "thumbnail": "https://www.dia.es/product_images/296228/296228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306468",
+      "sku_id": "306468",
+      "brand": "Dia Tetería",
+      "display_name": "Té negro con canela Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/te/p/306468",
+      "thumbnail": "https://www.dia.es/product_images/306468/306468_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "188331",
+      "sku_id": "188331",
+      "brand": "Pompadour",
+      "display_name": "Infusión de cola de caballo Pompadour 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/188331",
+      "thumbnail": "https://www.dia.es/product_images/188331/188331_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313278",
+      "sku_id": "313278",
+      "brand": "Pompadour",
+      "display_name": "Infusión de jengibre Pompadour 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/313278",
+      "thumbnail": "https://www.dia.es/product_images/313278/313278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.84,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "82409",
+      "sku_id": "82409",
+      "brand": "Pompadour",
+      "display_name": "Infusión duerme bien Pompadour 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/82409",
+      "thumbnail": "https://www.dia.es/product_images/82409/82409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.82,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "143547",
+      "sku_id": "143547",
+      "brand": "Hornimans",
+      "display_name": "Infusión sueños Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/143547",
+      "thumbnail": "https://www.dia.es/product_images/143547/143547_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154327",
+      "sku_id": "154327",
+      "brand": "Hornimans",
+      "display_name": "Manzanilla Hornimans 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/154327",
+      "thumbnail": "https://www.dia.es/product_images/154327/154327_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298871",
+      "sku_id": "298871",
+      "brand": "Susaron",
+      "display_name": "Infusión elimina gases Susaron 10 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/298871",
+      "thumbnail": "https://www.dia.es/product_images/298871/298871_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "56818",
+      "sku_id": "56818",
+      "brand": "Compañía de las Indias",
+      "display_name": "Infusión tranquilizante Compañía de las Indias 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/56818",
+      "thumbnail": "https://www.dia.es/product_images/56818/56818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 0.12,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "286955",
+      "sku_id": "286955",
+      "brand": "Pompadour",
+      "display_name": "Infusión delgaxan fibra Pompadour 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/286955",
+      "thumbnail": "https://www.dia.es/product_images/286955/286955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306508",
+      "sku_id": "306508",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión de hinojo Dia Tetería 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/306508",
+      "thumbnail": "https://www.dia.es/product_images/306508/306508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306512",
+      "sku_id": "306512",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión fría con frambuesa y hierbabuena Dia Tetería 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/306512",
+      "thumbnail": "https://www.dia.es/product_images/306512/306512_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "267623",
+      "sku_id": "267623",
+      "brand": "Pompadour",
+      "display_name": "Infusión quema grasa Pompadour 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/267623",
+      "thumbnail": "https://www.dia.es/product_images/267623/267623_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "268924",
+      "sku_id": "268924",
+      "brand": "Hornimans",
+      "display_name": "Infusión de cúrcuma con té matcha Hornimans 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/268924",
+      "thumbnail": "https://www.dia.es/product_images/268924/268924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154331",
+      "sku_id": "154331",
+      "brand": "Hornimans",
+      "display_name": "Manzanilla con anís Hornimans 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/154331",
+      "thumbnail": "https://www.dia.es/product_images/154331/154331_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "209379",
+      "sku_id": "209379",
+      "brand": "Hornimans",
+      "display_name": "Manzanilla con miel Hornimans 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/209379",
+      "thumbnail": "https://www.dia.es/product_images/209379/209379_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314164",
+      "sku_id": "314164",
+      "brand": "Susaron",
+      "display_name": "Infusión dormir Susaron 10 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/314164",
+      "thumbnail": "https://www.dia.es/product_images/314164/314164_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306511",
+      "sku_id": "306511",
+      "brand": "Dia Tetería",
+      "display_name": "Infusión fría con piña y coco Dia Tetería 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/306511",
+      "thumbnail": "https://www.dia.es/product_images/306511/306511_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "154329",
+      "sku_id": "154329",
+      "brand": "Hornimans",
+      "display_name": "Poleo menta Hornimans 25 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/154329",
+      "thumbnail": "https://www.dia.es/product_images/154329/154329_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "173442",
+      "sku_id": "173442",
+      "brand": "Pompadour",
+      "display_name": "Infusión de valeriana Pompadour 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/173442",
+      "thumbnail": "https://www.dia.es/product_images/173442/173442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.82,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305814",
+      "sku_id": "305814",
+      "brand": "Playadito",
+      "display_name": "Yerba mate Playadito 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/infusiones/p/305814",
+      "thumbnail": "https://www.dia.es/product_images/305814/305814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

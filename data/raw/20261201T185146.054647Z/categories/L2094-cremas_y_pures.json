@@ -1,0 +1,466 @@
+{
+  "id": "L2094",
+  "name": "Cremas y purés",
+  "products": [
+    {
+      "id": "27907",
+      "sku_id": "27907",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/27907",
+      "thumbnail": "https://www.dia.es/product_images/27907/27907_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27874",
+      "sku_id": "27874",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabacín Dia Al Punto 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/27874",
+      "thumbnail": "https://www.dia.es/product_images/27874/27874_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27906",
+      "sku_id": "27906",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/27906",
+      "thumbnail": "https://www.dia.es/product_images/27906/27906_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "33365",
+      "sku_id": "33365",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Puré de patatas Dia Patatas Unidas 500 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/33365",
+      "thumbnail": "https://www.dia.es/product_images/33365/33365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305837",
+      "sku_id": "305837",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de pollo con verduras Dia Al Punto 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/305837",
+      "thumbnail": "https://www.dia.es/product_images/305837/305837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309226",
+      "sku_id": "309226",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309226",
+      "thumbnail": "https://www.dia.es/product_images/309226/309226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295243",
+      "sku_id": "295243",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de puerros Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/295243",
+      "thumbnail": "https://www.dia.es/product_images/295243/295243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309225",
+      "sku_id": "309225",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309225",
+      "thumbnail": "https://www.dia.es/product_images/309225/309225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286075",
+      "sku_id": "286075",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de hongos Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/286075",
+      "thumbnail": "https://www.dia.es/product_images/286075/286075_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188816",
+      "sku_id": "188816",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopinstant de esparrágos con picatostes Gallina Blanca 57 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/188816",
+      "thumbnail": "https://www.dia.es/product_images/188816/188816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 27.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.057,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "551",
+      "sku_id": "551",
+      "brand": "Mousline",
+      "display_name": "Puré de patatas Mousline 230 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/551",
+      "thumbnail": "https://www.dia.es/product_images/551/551_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 11.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1778",
+      "sku_id": "1778",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopinstant de pollo con picatostes Gallina Blanca 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/1778",
+      "thumbnail": "https://www.dia.es/product_images/1778/1778_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 24.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295272",
+      "sku_id": "295272",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/295272",
+      "thumbnail": "https://www.dia.es/product_images/295272/295272_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "286077",
+      "sku_id": "286077",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/286077",
+      "thumbnail": "https://www.dia.es/product_images/286077/286077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311508",
+      "sku_id": "311508",
+      "brand": "Alvalle",
+      "display_name": "Crema de verduras Alvalle 600 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/311508",
+      "thumbnail": "https://www.dia.es/product_images/311508/311508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "261928",
+      "sku_id": "261928",
+      "brand": "Knorr",
+      "display_name": "Crema de zanahoria, calabaza y guisantes Knorr 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/261928",
+      "thumbnail": "https://www.dia.es/product_images/261928/261928_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.38,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "142769",
+      "sku_id": "142769",
+      "brand": "Knorr",
+      "display_name": "Crema de champiñones Knorr 68 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/142769",
+      "thumbnail": "https://www.dia.es/product_images/142769/142769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.068,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309573",
+      "sku_id": "309573",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de espárragos Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309573",
+      "thumbnail": "https://www.dia.es/product_images/309573/309573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261934",
+      "sku_id": "261934",
+      "brand": "Knorr",
+      "display_name": "Crema de verduras de la huerta Knorr 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/261934",
+      "thumbnail": "https://www.dia.es/product_images/261934/261934_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.22,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "80291",
+      "sku_id": "80291",
+      "brand": "Mousline",
+      "display_name": "Puré de patatas con leche Mousline 230 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/80291",
+      "thumbnail": "https://www.dia.es/product_images/80291/80291_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 11.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250990",
+      "sku_id": "250990",
+      "brand": "Gallina Blanca",
+      "display_name": "Crema de pollo con verduras Gallina Blanca 500 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/250990",
+      "thumbnail": "https://www.dia.es/product_images/250990/250990_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 4.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307103",
+      "sku_id": "307103",
+      "brand": "Carlota Organic",
+      "display_name": "Crema de calabaza con chía Carlota Organic 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/307103",
+      "thumbnail": "https://www.dia.es/product_images/307103/307103_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 4.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311509",
+      "sku_id": "311509",
+      "brand": "Alvalle",
+      "display_name": "Crema de calabaza Alvalle 600 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/311509",
+      "thumbnail": "https://www.dia.es/product_images/311509/311509_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

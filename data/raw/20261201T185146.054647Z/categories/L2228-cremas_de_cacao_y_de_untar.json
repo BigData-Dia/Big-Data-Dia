@@ -1,0 +1,566 @@
+{
+  "id": "L2228",
+  "name": "Cremas de cacao y de untar",
+  "products": [
+    {
+      "id": "10446",
+      "sku_id": "10446",
+      "brand": "Dia Temptation",
+      "display_name": "Crema al cacao duo Dia Temptation 400 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/10446",
+      "thumbnail": "https://www.dia.es/product_images/10446/10446_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "49869",
+      "sku_id": "49869",
+      "brand": "Nutella",
+      "display_name": "Nutella 350 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/49869",
+      "thumbnail": "https://www.dia.es/product_images/49869/49869_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10445",
+      "sku_id": "10445",
+      "brand": "Dia Temptation",
+      "display_name": "Crema al cacao Dia Temptation 400 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/10445",
+      "thumbnail": "https://www.dia.es/product_images/10445/10445_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1068",
+      "sku_id": "1068",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao y avellanas Nocilla 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/1068",
+      "thumbnail": "https://www.dia.es/product_images/1068/1068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 16.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301463",
+      "sku_id": "301463",
+      "brand": "Dia Temptation",
+      "display_name": "Crema de avellanas y cacao Dia Temptation 380 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/301463",
+      "thumbnail": "https://www.dia.es/product_images/301463/301463_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.23,
+      "price_per_unit": 5.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.38,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306417",
+      "sku_id": "306417",
+      "brand": "Nut's amore",
+      "display_name": "Crema de avellanas y dátiles Nut's amore 175 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/306417",
+      "thumbnail": "https://www.dia.es/product_images/306417/306417_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 25.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101750",
+      "sku_id": "101750",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao y leche de avellanas dúo Nocilla 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/101750",
+      "thumbnail": "https://www.dia.es/product_images/101750/101750_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 15.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "226688",
+      "sku_id": "226688",
+      "brand": "Nocilla",
+      "display_name": "Sticks con crema de cacao y leche de avellanas Nocilla 60 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/226688",
+      "thumbnail": "https://www.dia.es/product_images/226688/226688_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87057",
+      "sku_id": "87057",
+      "brand": "Mardel",
+      "display_name": "Dulce de leche Mardel 450 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/87057",
+      "thumbnail": "https://www.dia.es/product_images/87057/87057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 7.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290808",
+      "sku_id": "290808",
+      "brand": "Just loading",
+      "display_name": "Crema de cacahuete Just loading 475 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/290808",
+      "thumbnail": "https://www.dia.es/product_images/290808/290808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 6.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.475,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312723",
+      "sku_id": "312723",
+      "brand": "We natural",
+      "display_name": "Crema de cacahuete con caramelo y sal We Natural 340 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/312723",
+      "thumbnail": "https://www.dia.es/product_images/312723/312723_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 7.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19896",
+      "sku_id": "19896",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao y leche de avellanas dúo Nocilla 610 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/19896",
+      "thumbnail": "https://www.dia.es/product_images/19896/19896_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 8.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.61,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271523",
+      "sku_id": "271523",
+      "brand": "Just loading",
+      "display_name": "Crema de cacahuete Just loading 500 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/271523",
+      "thumbnail": "https://www.dia.es/product_images/271523/271523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282763",
+      "sku_id": "282763",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao noir Nocilla 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/282763",
+      "thumbnail": "https://www.dia.es/product_images/282763/282763_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 16.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101749",
+      "sku_id": "101749",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao con avellanas original Nocilla 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/101749",
+      "thumbnail": "https://www.dia.es/product_images/101749/101749_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 15.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20019",
+      "sku_id": "20019",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao con avellanas original Nocilla 610 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/20019",
+      "thumbnail": "https://www.dia.es/product_images/20019/20019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 8.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.61,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291105",
+      "sku_id": "291105",
+      "brand": "Actibran",
+      "display_name": "Crema de almendras Actibran 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/291105",
+      "thumbnail": "https://www.dia.es/product_images/291105/291105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312794",
+      "sku_id": "312794",
+      "brand": "Nickelodeon",
+      "display_name": "Sticks con crema de cacao Nickelodeon 25 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/312794",
+      "thumbnail": "https://www.dia.es/product_images/312794/312794_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 31.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265005",
+      "sku_id": "265005",
+      "brand": "Lotus",
+      "display_name": "Crema de galletas para untar Lotus Biscoff 400 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/265005",
+      "thumbnail": "https://www.dia.es/product_images/265005/265005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "113078",
+      "sku_id": "113078",
+      "brand": "Nutella",
+      "display_name": "Nutella 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/113078",
+      "thumbnail": "https://www.dia.es/product_images/113078/113078_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306416",
+      "sku_id": "306416",
+      "brand": "Nut's amore",
+      "display_name": "Crema de anacardos y coco Nut's amore 175 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/306416",
+      "thumbnail": "https://www.dia.es/product_images/306416/306416_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312613",
+      "sku_id": "312613",
+      "brand": "Nocilla",
+      "display_name": "Crema de pistacho Nocilla 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/312613",
+      "thumbnail": "https://www.dia.es/product_images/312613/312613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101748",
+      "sku_id": "101748",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao y leche de avellanas dúo Nocilla 360 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/101748",
+      "thumbnail": "https://www.dia.es/product_images/101748/101748_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "145830",
+      "sku_id": "145830",
+      "brand": "Capitán Mani",
+      "display_name": "Crema de cacahuete Capitán Mani 340 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/145830",
+      "thumbnail": "https://www.dia.es/product_images/145830/145830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268342",
+      "sku_id": "268342",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao y leche de avellanas dúo 0% Nocilla 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/268342",
+      "thumbnail": "https://www.dia.es/product_images/268342/268342_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 18.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101751",
+      "sku_id": "101751",
+      "brand": "Nocilla",
+      "display_name": "Crema de cacao con avellanas original Nocilla 360 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/101751",
+      "thumbnail": "https://www.dia.es/product_images/101751/101751_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311563",
+      "sku_id": "311563",
+      "brand": "Nut's amore",
+      "display_name": "Crema de mango y almendras Nut's amore 175 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/311563",
+      "thumbnail": "https://www.dia.es/product_images/311563/311563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 34.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "194452",
+      "sku_id": "194452",
+      "brand": "Capitán Mani",
+      "display_name": "Crema de cacahuete crujiente Capitán Mani 340 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/194452",
+      "thumbnail": "https://www.dia.es/product_images/194452/194452_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

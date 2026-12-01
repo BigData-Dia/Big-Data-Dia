@@ -1,0 +1,246 @@
+{
+  "id": "L2304",
+  "name": "Horno",
+  "products": [
+    {
+      "id": "274318",
+      "sku_id": "274318",
+      "brand": "El Molino de Dia",
+      "display_name": "Napolitana mixta El Molino de Dia 150 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/274318",
+      "thumbnail": "https://www.dia.es/product_images/274318/274318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307540",
+      "sku_id": "307540",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanada de atún El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/307540",
+      "thumbnail": "https://www.dia.es/product_images/307540/307540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 7.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307539",
+      "sku_id": "307539",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanada de pollo cremoso El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/307539",
+      "thumbnail": "https://www.dia.es/product_images/307539/307539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 7.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312713",
+      "sku_id": "312713",
+      "brand": "El Molino de Dia",
+      "display_name": "Barqueta de jamón y queso El Molino de Dia 180 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/312713",
+      "thumbnail": "https://www.dia.es/product_images/312713/312713_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "196890",
+      "sku_id": "196890",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanada de pollo El Molino de Dia 120 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/196890",
+      "thumbnail": "https://www.dia.es/product_images/196890/196890_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "227961",
+      "sku_id": "227961",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanadilla de pisto El Molino de Dia 105 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/227961",
+      "thumbnail": "https://www.dia.es/product_images/227961/227961_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 8.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313145",
+      "sku_id": "313145",
+      "brand": "El Molino de Dia",
+      "display_name": "Panini bacon barbacoa El Molino de Dia 122 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/313145",
+      "thumbnail": "https://www.dia.es/product_images/313145/313145_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 12.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.122,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275074",
+      "sku_id": "275074",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini delicia mixta El Molino de Dia 18 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/275074",
+      "thumbnail": "https://www.dia.es/product_images/275074/275074_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.15,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.018,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275075",
+      "sku_id": "275075",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini delicia de atún El Molino de Dia 18 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/275075",
+      "thumbnail": "https://www.dia.es/product_images/275075/275075_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.15,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.018,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302887",
+      "sku_id": "302887",
+      "brand": "El Molino de Dia",
+      "display_name": "Napolitana barbacoa El Molino de Dia 130 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/302887",
+      "thumbnail": "https://www.dia.es/product_images/302887/302887_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 5.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274319",
+      "sku_id": "274319",
+      "brand": "El Molino de Dia",
+      "display_name": "Napolitana de atún El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/274319",
+      "thumbnail": "https://www.dia.es/product_images/274319/274319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307118",
+      "sku_id": "307118",
+      "brand": "El Molino de Dia",
+      "display_name": "Bollo relleno de salchicha salchiroll El Molino de Dia 108 g",
+      "share_url": "https://www.dia.es/panaderia/horno/p/307118",
+      "thumbnail": "https://www.dia.es/product_images/307118/307118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2304",
+          "name": "Horno"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 9.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.108,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

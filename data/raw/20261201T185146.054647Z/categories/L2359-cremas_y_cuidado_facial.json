@@ -1,0 +1,526 @@
+{
+  "id": "L2359",
+  "name": "Cremas y cuidado facial",
+  "products": [
+    {
+      "id": "218757",
+      "sku_id": "218757",
+      "brand": "L'Oréal",
+      "display_name": "Crema de día antiarrugas expert 55+ L'Oréal 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/218757",
+      "thumbnail": "https://www.dia.es/product_images/218757/218757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 13.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "292839",
+      "sku_id": "292839",
+      "brand": "Imaqe",
+      "display_name": "Crema de día con vitamina C Imaqe 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/292839",
+      "thumbnail": "https://www.dia.es/product_images/292839/292839_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 4.45,
+      "price_per_unit": 8.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272039",
+      "sku_id": "272039",
+      "brand": "Imaqe",
+      "display_name": "Crema de día antipolución & detox Imaqe 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/272039",
+      "thumbnail": "https://www.dia.es/product_images/272039/272039_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 9.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "276978",
+      "sku_id": "276978",
+      "brand": "Iroha nature",
+      "display_name": "Mascarilla facial hidratante con aguacate Iroha nature 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/276978",
+      "thumbnail": "https://www.dia.es/product_images/276978/276978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 2.3,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292840",
+      "sku_id": "292840",
+      "brand": "Imaqe",
+      "display_name": "Sérum vitamina C Imaqe 30 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/292840",
+      "thumbnail": "https://www.dia.es/product_images/292840/292840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 5.4,
+      "price_per_unit": 18,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "312968",
+      "sku_id": "312968",
+      "brand": "Iroha nature",
+      "display_name": "Mascarilla facial mindful ritual Iroha nature 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/312968",
+      "thumbnail": "https://www.dia.es/product_images/312968/312968_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 1.8,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303683",
+      "sku_id": "303683",
+      "brand": "Imaqe",
+      "display_name": "Contorno de ojos vitamina C ecocert Imaqe 15 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/303683",
+      "thumbnail": "https://www.dia.es/product_images/303683/303683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "243239",
+      "sku_id": "243239",
+      "brand": "Garnier",
+      "display_name": "Mascarilla facial carbón activo Garnier 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/243239",
+      "thumbnail": "https://www.dia.es/product_images/243239/243239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272038",
+      "sku_id": "272038",
+      "brand": "Imaqe",
+      "display_name": "Crema para cara y cuerpo Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/272038",
+      "thumbnail": "https://www.dia.es/product_images/272038/272038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 2.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272033",
+      "sku_id": "272033",
+      "brand": "Imaqe",
+      "display_name": "Mascarilla facial carbón activo Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/272033",
+      "thumbnail": "https://www.dia.es/product_images/272033/272033_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 3.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "124593",
+      "sku_id": "124593",
+      "brand": "Nivea",
+      "display_name": "Crema de día nutritiva SPF 30 Nivea 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/124593",
+      "thumbnail": "https://www.dia.es/product_images/124593/124593_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 6.6,
+      "price_per_unit": 13.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272025",
+      "sku_id": "272025",
+      "brand": "Imaqe",
+      "display_name": "Tónico facial calmante Imaqe 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/272025",
+      "thumbnail": "https://www.dia.es/product_images/272025/272025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.68,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "218762",
+      "sku_id": "218762",
+      "brand": "L'Oréal",
+      "display_name": "Sérum antiarrugas revitalift L'Oréal 30 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/218762",
+      "thumbnail": "https://www.dia.es/product_images/218762/218762_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 11.5,
+      "price_per_unit": 38.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "52646",
+      "sku_id": "52646",
+      "brand": "Nivea",
+      "display_name": "Crema de día antiarrugas Q10 SPF 15 Nivea 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/52646",
+      "thumbnail": "https://www.dia.es/product_images/52646/52646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 20.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272040",
+      "sku_id": "272040",
+      "brand": "Imaqe",
+      "display_name": "Crema de noche antipolución & detox Imaqe 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/272040",
+      "thumbnail": "https://www.dia.es/product_images/272040/272040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 5.9,
+      "price_per_unit": 11.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "155214",
+      "sku_id": "155214",
+      "brand": "L'Oréal Men Expert",
+      "display_name": "Crema hidratante antiedad power age L'Oréal Men Expert 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/155214",
+      "thumbnail": "https://www.dia.es/product_images/155214/155214_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 9.95,
+      "price_per_unit": 19.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "278239",
+      "sku_id": "278239",
+      "brand": "Imaqe",
+      "display_name": "Sérum antipolución & detox Imaqe 30 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/278239",
+      "thumbnail": "https://www.dia.es/product_images/278239/278239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 5.9,
+      "price_per_unit": 19.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "218760",
+      "sku_id": "218760",
+      "brand": "L'Oréal",
+      "display_name": "Crema de día antiarrugas expert 45+ L'Oréal 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/218760",
+      "thumbnail": "https://www.dia.es/product_images/218760/218760_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 13.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "283006",
+      "sku_id": "283006",
+      "brand": "Iroha nature",
+      "display_name": "Parches para el contorno de ojos antiarrugas Iroha nature 2 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/283006",
+      "thumbnail": "https://www.dia.es/product_images/283006/283006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 1.55,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "227416",
+      "sku_id": "227416",
+      "brand": "Garnier",
+      "display_name": "Mascarilla facial hydra bomb Garnier 1 unidad",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/227416",
+      "thumbnail": "https://www.dia.es/product_images/227416/227416_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "203365",
+      "sku_id": "203365",
+      "brand": "Nivea",
+      "display_name": "Crema para cara, cuerpo y manos Nivea Men 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/203365",
+      "thumbnail": "https://www.dia.es/product_images/203365/203365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 3.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "170096",
+      "sku_id": "170096",
+      "brand": "L'Oréal",
+      "display_name": "Crema de día antiarrugas revitalift SFP 30 L'Oréal 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/170096",
+      "thumbnail": "https://www.dia.es/product_images/170096/170096_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 11.5,
+      "price_per_unit": 23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "155687",
+      "sku_id": "155687",
+      "brand": "L'Oréal",
+      "display_name": "Crema de día antiedad revitalift laser L'Oréal 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/155687",
+      "thumbnail": "https://www.dia.es/product_images/155687/155687_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 20.95,
+      "price_per_unit": 41.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "13974",
+      "sku_id": "13974",
+      "brand": "Nivea",
+      "display_name": "Crema de día refrescante SPF 30 Nivea 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/13974",
+      "thumbnail": "https://www.dia.es/product_images/13974/13974_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 12.58,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "160766",
+      "sku_id": "160766",
+      "brand": "Nivea",
+      "display_name": "Crema de noche antiarrugas Q10Nivea 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/160766",
+      "thumbnail": "https://www.dia.es/product_images/160766/160766_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 20.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290050",
+      "sku_id": "290050",
+      "brand": "Nivea",
+      "display_name": "Crema de día antiedad cellular SPF 30 Nivea 50 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/cremas-y-cuidado-facial/p/290050",
+      "thumbnail": "https://www.dia.es/product_images/290050/290050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        }
+      ],
+      "price": 15.99,
+      "price_per_unit": 31.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

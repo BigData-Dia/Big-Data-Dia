@@ -1,0 +1,506 @@
+{
+  "id": "L2161",
+  "name": "Lejía y desinfectantes",
+  "products": [
+    {
+      "id": "49695",
+      "sku_id": "49695",
+      "brand": "Dia",
+      "display_name": "Lejía Dia 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/49695",
+      "thumbnail": "https://www.dia.es/product_images/49695/49695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "252380",
+      "sku_id": "252380",
+      "brand": "Dia",
+      "display_name": "Lejía con detergente limón Dia 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/252380",
+      "thumbnail": "https://www.dia.es/product_images/252380/252380_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1662",
+      "sku_id": "1662",
+      "brand": "Dia",
+      "display_name": "Lejía con detergente Dia 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/1662",
+      "thumbnail": "https://www.dia.es/product_images/1662/1662_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274789",
+      "sku_id": "274789",
+      "brand": "Dia Super Paco",
+      "display_name": "Desinfectante multiusos Dia Super Paco 970 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/274789",
+      "thumbnail": "https://www.dia.es/product_images/274789/274789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 2.11,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "68802",
+      "sku_id": "68802",
+      "brand": "Dia",
+      "display_name": "Lejía Dia 5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/68802",
+      "thumbnail": "https://www.dia.es/product_images/68802/68802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 0.37,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "59626",
+      "sku_id": "59626",
+      "brand": "Dia Super Paco",
+      "display_name": "Amoniaco perfumado Dia Super Paco 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/59626",
+      "thumbnail": "https://www.dia.es/product_images/59626/59626_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "154785",
+      "sku_id": "154785",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante multiusos Sanytol 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/154785",
+      "thumbnail": "https://www.dia.es/product_images/154785/154785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 4.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "129117",
+      "sku_id": "129117",
+      "brand": "Dia",
+      "display_name": "Lejía densa hogar Dia 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/129117",
+      "thumbnail": "https://www.dia.es/product_images/129117/129117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277569",
+      "sku_id": "277569",
+      "brand": "Dia Super Paco",
+      "display_name": "Amoniaco con detergente Dia Super Paco 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/277569",
+      "thumbnail": "https://www.dia.es/product_images/277569/277569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296945",
+      "sku_id": "296945",
+      "brand": "Dia Super Paco",
+      "display_name": "Toallitas desinfectantes multiusos Dia Super Paco 50 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/296945",
+      "thumbnail": "https://www.dia.es/product_images/296945/296945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283975",
+      "sku_id": "283975",
+      "brand": "Estrella",
+      "display_name": "Lejía con detergente limón Estrella 1,43 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/283975",
+      "thumbnail": "https://www.dia.es/product_images/283975/283975_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 2.56,
+      "price_per_unit": 1.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "289546",
+      "sku_id": "289546",
+      "brand": "Sanicentro",
+      "display_name": "Gel desinfectante WC frescor montaña Sanicentro 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-bano/p/289546",
+      "thumbnail": "https://www.dia.es/product_images/289546/289546_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "153923",
+      "sku_id": "153923",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante para suelo y superficies Sanytol 1,2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/153923",
+      "thumbnail": "https://www.dia.es/product_images/153923/153923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 2.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "129118",
+      "sku_id": "129118",
+      "brand": "Dia",
+      "display_name": "Agua fuerte Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/129118",
+      "thumbnail": "https://www.dia.es/product_images/129118/129118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285311",
+      "sku_id": "285311",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante hogar y tejidos Sanytol 300 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/285311",
+      "thumbnail": "https://www.dia.es/product_images/285311/285311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 13.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "152111",
+      "sku_id": "152111",
+      "brand": "Cloromax",
+      "display_name": "Lejía con detergente Cloromax 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/152111",
+      "thumbnail": "https://www.dia.es/product_images/152111/152111_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188985",
+      "sku_id": "188985",
+      "brand": "Disiclin",
+      "display_name": "Limpiador multiusos desinfectante lavanda Disiclin 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/188985",
+      "thumbnail": "https://www.dia.es/product_images/188985/188985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 1.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "223244",
+      "sku_id": "223244",
+      "brand": "Asevi",
+      "display_name": "Desinfectante multiusos Asevi 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/223244",
+      "thumbnail": "https://www.dia.es/product_images/223244/223244_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 2.68,
+      "price_per_unit": 3.57,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "199405",
+      "sku_id": "199405",
+      "brand": "Sanicentro",
+      "display_name": "Desinfectante para suelos y superficies Sanicentro 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/199405",
+      "thumbnail": "https://www.dia.es/product_images/199405/199405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 1.74,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "212817",
+      "sku_id": "212817",
+      "brand": "Sanytol",
+      "display_name": "Desodorante desinfectante para calzado Sanytol spray 150 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/212817",
+      "thumbnail": "https://www.dia.es/product_images/212817/212817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 27.93,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "233091",
+      "sku_id": "233091",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante quitagrasas Sanytol 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/233091",
+      "thumbnail": "https://www.dia.es/product_images/233091/233091_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 4.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "48317",
+      "sku_id": "48317",
+      "brand": "Cif",
+      "display_name": "Limpiador en crema Cif 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/48317",
+      "thumbnail": "https://www.dia.es/product_images/48317/48317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 4.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297021",
+      "sku_id": "297021",
+      "brand": "Disiclin",
+      "display_name": "Limpiador multiusos desinfectante polar fresh Disiclin 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/297021",
+      "thumbnail": "https://www.dia.es/product_images/297021/297021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 1.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "156598",
+      "sku_id": "156598",
+      "brand": "Sanytol",
+      "display_name": "Toallitas desinfectantes Sanytol 30 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/156598",
+      "thumbnail": "https://www.dia.es/product_images/156598/156598_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "188482",
+      "sku_id": "188482",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante para baños Sanytol 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/188482",
+      "thumbnail": "https://www.dia.es/product_images/188482/188482_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 4.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

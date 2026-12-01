@@ -1,0 +1,826 @@
+{
+  "id": "L2211",
+  "name": "Gel de ducha y esponjas",
+  "products": [
+    {
+      "id": "273851",
+      "sku_id": "273851",
+      "brand": null,
+      "display_name": "Gel de ducha avena 1 L",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273851",
+      "thumbnail": "https://www.dia.es/product_images/273851/273851_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 0.11,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273855",
+      "sku_id": "273855",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha de almendras y miel Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273855",
+      "thumbnail": "https://www.dia.es/product_images/273855/273855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273850",
+      "sku_id": "273850",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha nutritivo con proteínas de leche Imaqe 1.5 L",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273850",
+      "thumbnail": "https://www.dia.es/product_images/273850/273850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 0.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "310036",
+      "sku_id": "310036",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha Caribbean Secret Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/310036",
+      "thumbnail": "https://www.dia.es/product_images/310036/310036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.22,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273849",
+      "sku_id": "273849",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha zero recambio Imaqe 1 L",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273849",
+      "thumbnail": "https://www.dia.es/product_images/273849/273849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.17,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273963",
+      "sku_id": "273963",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha vainilla y macadamia Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273963",
+      "thumbnail": "https://www.dia.es/product_images/273963/273963_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293505",
+      "sku_id": "293505",
+      "brand": "Imaqe",
+      "display_name": "Esponja exfoliante Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/293505",
+      "thumbnail": "https://www.dia.es/product_images/293505/293505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.8,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "231201",
+      "sku_id": "231201",
+      "brand": "Instituto Español",
+      "display_name": "Gel de ducha aloe vera Instituto Español 1.25 L",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/231201",
+      "thumbnail": "https://www.dia.es/product_images/231201/231201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.37,
+      "price_per_unit": 0.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "197473",
+      "sku_id": "197473",
+      "brand": "Sanex",
+      "display_name": "Gel de ducha cuidado experto Sanex 600 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/197473",
+      "thumbnail": "https://www.dia.es/product_images/197473/197473_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 0.61,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294087",
+      "sku_id": "294087",
+      "brand": "Lactovit",
+      "display_name": "Gel de ducha nutritivo Lactovit 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/294087",
+      "thumbnail": "https://www.dia.es/product_images/294087/294087_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 0.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293507",
+      "sku_id": "293507",
+      "brand": "Imaqe",
+      "display_name": "Esponjas doble acción Imaqe 2 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/293507",
+      "thumbnail": "https://www.dia.es/product_images/293507/293507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.65,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273857",
+      "sku_id": "273857",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha clásico Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273857",
+      "thumbnail": "https://www.dia.es/product_images/273857/273857_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "241743",
+      "sku_id": "241743",
+      "brand": "Natural Honey",
+      "display_name": "Gel de ducha coco Natural Honey 650 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/241743",
+      "thumbnail": "https://www.dia.es/product_images/241743/241743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.41,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "289547",
+      "sku_id": "289547",
+      "brand": "Imaqe",
+      "display_name": "Gel íntimo Imaqe 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/289547",
+      "thumbnail": "https://www.dia.es/product_images/289547/289547_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273848",
+      "sku_id": "273848",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha Zero sin colorantes Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273848",
+      "thumbnail": "https://www.dia.es/product_images/273848/273848_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273858",
+      "sku_id": "273858",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha thermal Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273858",
+      "thumbnail": "https://www.dia.es/product_images/273858/273858_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 0.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "70918",
+      "sku_id": "70918",
+      "brand": "Natural Honey",
+      "display_name": "Gel de ducha hidratante Natural Honey 650 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/70918",
+      "thumbnail": "https://www.dia.es/product_images/70918/70918_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 0.37,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "188783",
+      "sku_id": "188783",
+      "brand": "Instituto Español",
+      "display_name": "Gel de ducha avena Instituto Español 1.25 L",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/188783",
+      "thumbnail": "https://www.dia.es/product_images/188783/188783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.37,
+      "price_per_unit": 0.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "241741",
+      "sku_id": "241741",
+      "brand": "Natural Honey",
+      "display_name": "Gel de ducha elixir de argán Natural Honey 650 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/241741",
+      "thumbnail": "https://www.dia.es/product_images/241741/241741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.41,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "273846",
+      "sku_id": "273846",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha rosa y jazmín Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273846",
+      "thumbnail": "https://www.dia.es/product_images/273846/273846_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "197474",
+      "sku_id": "197474",
+      "brand": "Sanex",
+      "display_name": "Gel de ducha neutro Sanex 600 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/197474",
+      "thumbnail": "https://www.dia.es/product_images/197474/197474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 0.61,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231193",
+      "sku_id": "231193",
+      "brand": "Instituto Español",
+      "display_name": "Gel de ducha urea Instituto Español 1,25 L",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/231193",
+      "thumbnail": "https://www.dia.es/product_images/231193/231193_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.24,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293561",
+      "sku_id": "293561",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Esponja infantil extratasuave Dia Planeta Junior 1 unidad",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/293561",
+      "thumbnail": "https://www.dia.es/product_images/293561/293561_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "293508",
+      "sku_id": "293508",
+      "brand": "Imaqe",
+      "display_name": "Esponja vegetal Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/293508",
+      "thumbnail": "https://www.dia.es/product_images/293508/293508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.49,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273853",
+      "sku_id": "273853",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha oliva mediterránea Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273853",
+      "thumbnail": "https://www.dia.es/product_images/273853/273853_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304303",
+      "sku_id": "304303",
+      "brand": "Dove",
+      "display_name": "Gel de ducha original Dove 450 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/304303",
+      "thumbnail": "https://www.dia.es/product_images/304303/304303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 0.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293542",
+      "sku_id": "293542",
+      "brand": "Noname",
+      "display_name": "Esponjas jabonosas desechables Noname 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/293542",
+      "thumbnail": "https://www.dia.es/product_images/293542/293542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273847",
+      "sku_id": "273847",
+      "brand": "Imaqe",
+      "display_name": "Gel de ducha glicerina Imaqe 750 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/273847",
+      "thumbnail": "https://www.dia.es/product_images/273847/273847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "288302",
+      "sku_id": "288302",
+      "brand": "Moussel",
+      "display_name": "Gel de ducha clásico Moussel 650 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/288302",
+      "thumbnail": "https://www.dia.es/product_images/288302/288302_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 0.61,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "312820",
+      "sku_id": "312820",
+      "brand": "Imaqe",
+      "display_name": "Lata con jabón de manos y cuerpo Imaqe 100 g",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/jabon-de-manos/p/312820",
+      "thumbnail": "https://www.dia.es/product_images/312820/312820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 2.7,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "296950",
+      "sku_id": "296950",
+      "brand": "Dia Botikit",
+      "display_name": "Toallitas de higiene corporal Dia Botikit 60 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/296950",
+      "thumbnail": "https://www.dia.es/product_images/296950/296950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "245460",
+      "sku_id": "245460",
+      "brand": "Suavipiel",
+      "display_name": "Esponja infantil Suavipiel 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/245460",
+      "thumbnail": "https://www.dia.es/product_images/245460/245460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.9,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "198131",
+      "sku_id": "198131",
+      "brand": "Palmolive",
+      "display_name": "Gel de ducha leche y miel Palmolive NB 600 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/198131",
+      "thumbnail": "https://www.dia.es/product_images/198131/198131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.52,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304686",
+      "sku_id": "304686",
+      "brand": "Imaqe",
+      "display_name": "Gel y champú sport hombre Imaqe 300 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/304686",
+      "thumbnail": "https://www.dia.es/product_images/304686/304686_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.48,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "303244",
+      "sku_id": "303244",
+      "brand": "Magno",
+      "display_name": "Gel de ducha Classic Magno 600 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/303244",
+      "thumbnail": "https://www.dia.es/product_images/303244/303244_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 3.7,
+      "price_per_unit": 0.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151912",
+      "sku_id": "151912",
+      "brand": "Sanex",
+      "display_name": "Gel de ducha cuidado experto Sanex 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/151912",
+      "thumbnail": "https://www.dia.es/product_images/151912/151912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 1.12,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304855",
+      "sku_id": "304855",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Gel y champú infantil Dia Planeta Bebé 500 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/304855",
+      "thumbnail": "https://www.dia.es/product_images/304855/304855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 0.38,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "303240",
+      "sku_id": "303240",
+      "brand": "La Toja",
+      "display_name": "Gel de ducha Aloe Vera La Toja 600 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/303240",
+      "thumbnail": "https://www.dia.es/product_images/303240/303240_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "147117",
+      "sku_id": "147117",
+      "brand": "Chilly",
+      "display_name": "Gel íntimo delicado fórmula suave Chilly 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/147117",
+      "thumbnail": "https://www.dia.es/product_images/147117/147117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 1.88,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304687",
+      "sku_id": "304687",
+      "brand": "Imaqe",
+      "display_name": "Gel y champú balance Imaqe 300 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/304687",
+      "thumbnail": "https://www.dia.es/product_images/304687/304687_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.48,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290292",
+      "sku_id": "290292",
+      "brand": "Imaqe",
+      "display_name": "Bomba de baño frutos rojos Imaqe 100 g",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/gel-de-ducha-y-esponjas/p/290292",
+      "thumbnail": "https://www.dia.es/product_images/290292/290292_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 2.5,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    }
+  ]
+}

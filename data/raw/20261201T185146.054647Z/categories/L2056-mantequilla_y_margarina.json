@@ -1,0 +1,306 @@
+{
+  "id": "L2056",
+  "name": "Mantequilla y margarina",
+  "products": [
+    {
+      "id": "268200",
+      "sku_id": "268200",
+      "brand": "Dia Láctea",
+      "display_name": "Mantequilla con sal Dia Láctea 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/268200",
+      "thumbnail": "https://www.dia.es/product_images/268200/268200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268201",
+      "sku_id": "268201",
+      "brand": "Dia Láctea",
+      "display_name": "Mantequilla sin sal Dia Láctea 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/268201",
+      "thumbnail": "https://www.dia.es/product_images/268201/268201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55576",
+      "sku_id": "55576",
+      "brand": "Diasol",
+      "display_name": "Margarina vitaminada con sal Diasol 500 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/55576",
+      "thumbnail": "https://www.dia.es/product_images/55576/55576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55574",
+      "sku_id": "55574",
+      "brand": "Diasol",
+      "display_name": "Margarina ligera Diasol 500 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/55574",
+      "thumbnail": "https://www.dia.es/product_images/55574/55574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275561",
+      "sku_id": "275561",
+      "brand": "Tulipán",
+      "display_name": "Margarina Tulipán 400 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/275561",
+      "thumbnail": "https://www.dia.es/product_images/275561/275561_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 7.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187545",
+      "sku_id": "187545",
+      "brand": "Asturiana",
+      "display_name": "Mantequilla tradicional Asturiana 125 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/187545",
+      "thumbnail": "https://www.dia.es/product_images/187545/187545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 15.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53766",
+      "sku_id": "53766",
+      "brand": "Asturiana",
+      "display_name": "Mantequilla Asturiana 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/53766",
+      "thumbnail": "https://www.dia.es/product_images/53766/53766_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 15.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55575",
+      "sku_id": "55575",
+      "brand": "Diasol",
+      "display_name": "Margarina vitaminada Diasol 500 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/55575",
+      "thumbnail": "https://www.dia.es/product_images/55575/55575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187554",
+      "sku_id": "187554",
+      "brand": "Asturiana",
+      "display_name": "Mantequilla ligera fácil de untar Asturiana 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/187554",
+      "thumbnail": "https://www.dia.es/product_images/187554/187554_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 14.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275563",
+      "sku_id": "275563",
+      "brand": "Tulipán",
+      "display_name": "Margarina con sal Tulipán 400 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/275563",
+      "thumbnail": "https://www.dia.es/product_images/275563/275563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 7.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278909",
+      "sku_id": "278909",
+      "brand": "Flora",
+      "display_name": "Margarina al toque de aceite de oliva Flora 225 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/278909",
+      "thumbnail": "https://www.dia.es/product_images/278909/278909_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 2.08,
+      "price_per_unit": 9.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216865",
+      "sku_id": "216865",
+      "brand": "Asturiana",
+      "display_name": "Mantequilla ligera sin lactosa Asturiana 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/216865",
+      "thumbnail": "https://www.dia.es/product_images/216865/216865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 14.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278898",
+      "sku_id": "278898",
+      "brand": "Flora",
+      "display_name": "Margarina rica en omega 3 Flora 400 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/278898",
+      "thumbnail": "https://www.dia.es/product_images/278898/278898_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 7.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271001",
+      "sku_id": "271001",
+      "brand": "Asturiana",
+      "display_name": "Mantequilla en rulo Asturiana 500 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/271001",
+      "thumbnail": "https://www.dia.es/product_images/271001/271001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 13.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "65292",
+      "sku_id": "65292",
+      "brand": "Proactiv",
+      "display_name": "Margarina Proactiv 225 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/65292",
+      "thumbnail": "https://www.dia.es/product_images/65292/65292_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 13.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

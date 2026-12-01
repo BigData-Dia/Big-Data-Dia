@@ -1,0 +1,206 @@
+{
+  "id": "L2021",
+  "name": "Surimi y elaborados",
+  "products": [
+    {
+      "id": "3374",
+      "sku_id": "3374",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Palitos de surimi congelados MSC Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/3374",
+      "thumbnail": "https://www.dia.es/product_images/3374/3374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263242",
+      "sku_id": "263242",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sucedáneo de angulas MSC congelado Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/263242",
+      "thumbnail": "https://www.dia.es/product_images/263242/263242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287250",
+      "sku_id": "287250",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sucedáneo de angulas con gambas refrigerado Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/287250",
+      "thumbnail": "https://www.dia.es/product_images/287250/287250_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "35499",
+      "sku_id": "35499",
+      "brand": "Krissia",
+      "display_name": "Palitos de surimi refrigerados Krissia 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/35499",
+      "thumbnail": "https://www.dia.es/product_images/35499/35499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "71213",
+      "sku_id": "71213",
+      "brand": "Pescanova",
+      "display_name": "Anguriñas Pescanova 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/71213",
+      "thumbnail": "https://www.dia.es/product_images/71213/71213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 10.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "62403",
+      "sku_id": "62403",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Palitos de surimi refrigeradas MSC Dia Mari Marinera 300 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/62403",
+      "thumbnail": "https://www.dia.es/product_images/62403/62403_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256038",
+      "sku_id": "256038",
+      "brand": "Aguinamar",
+      "display_name": "Mejillones en salsa de tomate Aguinamar 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/256038",
+      "thumbnail": "https://www.dia.es/product_images/256038/256038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 4.65,
+      "price_per_unit": 9.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264682",
+      "sku_id": "264682",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sucedáneo de angulas refrigerado MSC Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/264682",
+      "thumbnail": "https://www.dia.es/product_images/264682/264682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105460",
+      "sku_id": "105460",
+      "brand": "Aguinamar",
+      "display_name": "Colas de langostino al ajillo Aguinamar 105 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/105460",
+      "thumbnail": "https://www.dia.es/product_images/105460/105460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 29.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107047",
+      "sku_id": "107047",
+      "brand": "La Gula del Norte",
+      "display_name": "La Gula del Norte 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/107047",
+      "thumbnail": "https://www.dia.es/product_images/107047/107047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 33.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "L2207",
+  "name": "Caballa y sardinas",
+  "products": [
+    {
+      "id": "182509",
+      "sku_id": "182509",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinillas en aceite de oliva Dia Mari Marinera 2 x 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/182509",
+      "thumbnail": "https://www.dia.es/product_images/182509/182509_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 16.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303437",
+      "sku_id": "303437",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de caballa en aceite de oliva bajo en sal Dia Mari Marinera 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/303437",
+      "thumbnail": "https://www.dia.es/product_images/303437/303437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.73,
+      "price_per_unit": 20.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "72355",
+      "sku_id": "72355",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinillas en aceite de oliva reducido en sal Dia Mari Marinera 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/72355",
+      "thumbnail": "https://www.dia.es/product_images/72355/72355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.08,
+      "price_per_unit": 16.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284386",
+      "sku_id": "284386",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de caballa del sur en aceite de oliva Dia Mari Marinera 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/284386",
+      "thumbnail": "https://www.dia.es/product_images/284386/284386_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 21.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5832",
+      "sku_id": "5832",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinillas en tomate Dia Mari Marinera 62 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/5832",
+      "thumbnail": "https://www.dia.es/product_images/5832/5832_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 18.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.062,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284387",
+      "sku_id": "284387",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de caballa del sur en aceite de girasol Dia Mari Marinera 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/284387",
+      "thumbnail": "https://www.dia.es/product_images/284387/284387_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 19.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17891",
+      "sku_id": "17891",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinillas picantes Dia Mari Marinera 62 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/17891",
+      "thumbnail": "https://www.dia.es/product_images/17891/17891_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 19.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.062,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "7975",
+      "sku_id": "7975",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinas en aceite de oliva Dia Mari Marinera 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/7975",
+      "thumbnail": "https://www.dia.es/product_images/7975/7975_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 15.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6084",
+      "sku_id": "6084",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinas en tomate Dia Mari Marinera 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/6084",
+      "thumbnail": "https://www.dia.es/product_images/6084/6084_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.14,
+      "price_per_unit": 13.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5834",
+      "sku_id": "5834",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinillas en aceite de girasol Dia Mari Marinera 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/5834",
+      "thumbnail": "https://www.dia.es/product_images/5834/5834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.08,
+      "price_per_unit": 16.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6721",
+      "sku_id": "6721",
+      "brand": "Ubago",
+      "display_name": "Filetes de caballa del sur en aceite de girasol Ubago 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/6721",
+      "thumbnail": "https://www.dia.es/product_images/6721/6721_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 28.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5833",
+      "sku_id": "5833",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sardinillas en escabeche Dia Mari Marinera 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/5833",
+      "thumbnail": "https://www.dia.es/product_images/5833/5833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 19.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "137675",
+      "sku_id": "137675",
+      "brand": "Albo",
+      "display_name": "Sardinas picantes Albo 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/137675",
+      "thumbnail": "https://www.dia.es/product_images/137675/137675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 32.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293421",
+      "sku_id": "293421",
+      "brand": "Cuca",
+      "display_name": "Sardinilla aceite oliva Cuca 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/293421",
+      "thumbnail": "https://www.dia.es/product_images/293421/293421_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 50.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "137118",
+      "sku_id": "137118",
+      "brand": "Albo",
+      "display_name": "Sardinas en aceite de oliva Albo 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/137118",
+      "thumbnail": "https://www.dia.es/product_images/137118/137118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 32.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181199",
+      "sku_id": "181199",
+      "brand": "Calvo",
+      "display_name": "Sardinillas en aceite de oliva bajo en sal Calvo 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/181199",
+      "thumbnail": "https://www.dia.es/product_images/181199/181199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 2.26,
+      "price_per_unit": 37.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "211594",
+      "sku_id": "211594",
+      "brand": "Albo",
+      "display_name": "Sardinillas en aceite de oliva Albo 82 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caballa-y-sardinas/p/211594",
+      "thumbnail": "https://www.dia.es/product_images/211594/211594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 36.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.082,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

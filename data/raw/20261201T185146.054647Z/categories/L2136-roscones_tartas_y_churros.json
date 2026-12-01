@@ -1,0 +1,186 @@
+{
+  "id": "L2136",
+  "name": "Roscones, tartas y churros",
+  "products": [
+    {
+      "id": "313492",
+      "sku_id": "313492",
+      "brand": "El horno real",
+      "display_name": "Roscón de Reyes con nata masa madre El Horno Real 800 g",
+      "share_url": "https://www.dia.es/navidad/panettones-roscones-y-postres/p/313492",
+      "thumbnail": "https://www.dia.es/product_images/313492/313492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 12.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308160",
+      "sku_id": "308160",
+      "brand": "El horno real",
+      "display_name": "Roscón de Reyes sin relleno sin gluten El Horno Real 350 g",
+      "share_url": "https://www.dia.es/navidad/panettones-roscones-y-postres/p/308160",
+      "thumbnail": "https://www.dia.es/product_images/308160/308160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 25.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294456",
+      "sku_id": "294456",
+      "brand": "Dia Al Punto",
+      "display_name": "Churros Dia Al Punto 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/294456",
+      "thumbnail": "https://www.dia.es/product_images/294456/294456_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 2.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294457",
+      "sku_id": "294457",
+      "brand": "Dia Al Punto",
+      "display_name": "Porras fritas Dia Al Punto 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/294457",
+      "thumbnail": "https://www.dia.es/product_images/294457/294457_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310743",
+      "sku_id": "310743",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta de queso con arándanos congelada Dia Caprichoso 390 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310743",
+      "thumbnail": "https://www.dia.es/product_images/310743/310743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 15.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310753",
+      "sku_id": "310753",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta galleta speculoos congelada Dia Caprichoso 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310753",
+      "thumbnail": "https://www.dia.es/product_images/310753/310753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 17.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310744",
+      "sku_id": "310744",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta de queso con cookies congelada Dia Caprichoso 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310744",
+      "thumbnail": "https://www.dia.es/product_images/310744/310744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 17.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310483",
+      "sku_id": "310483",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta bombón congelada Dia Caprichoso 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310483",
+      "thumbnail": "https://www.dia.es/product_images/310483/310483_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 10.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310745",
+      "sku_id": "310745",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta red velvet congelada Dia Caprichoso 625 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310745",
+      "thumbnail": "https://www.dia.es/product_images/310745/310745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 14.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.625,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

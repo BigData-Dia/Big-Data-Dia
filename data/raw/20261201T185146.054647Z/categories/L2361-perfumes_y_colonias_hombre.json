@@ -1,0 +1,386 @@
+{
+  "id": "L2361",
+  "name": "Perfumes y colonias hombre",
+  "products": [
+    {
+      "id": "199600",
+      "sku_id": "199600",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 66 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/199600",
+      "thumbnail": "https://www.dia.es/product_images/199600/199600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "303882",
+      "sku_id": "303882",
+      "brand": "Imaqe",
+      "display_name": "Perfume hombre l'esprit de victoire Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/303882",
+      "thumbnail": "https://www.dia.es/product_images/303882/303882_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 6.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "194580",
+      "sku_id": "194580",
+      "brand": "Caravan",
+      "display_name": "Colonia oriental N.º 13 Caravan 30 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/194580",
+      "thumbnail": "https://www.dia.es/product_images/194580/194580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 11.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "220952",
+      "sku_id": "220952",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 66 Caravan 30 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/220952",
+      "thumbnail": "https://www.dia.es/product_images/220952/220952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 11.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231214",
+      "sku_id": "231214",
+      "brand": "Poseidon",
+      "display_name": "Colonia hombre Poseidon gold Poseidon 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/231214",
+      "thumbnail": "https://www.dia.es/product_images/231214/231214_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 12.59,
+      "price_per_unit": 8.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "196653",
+      "sku_id": "196653",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 61 Caravan 30 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/196653",
+      "thumbnail": "https://www.dia.es/product_images/196653/196653_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 11.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "303883",
+      "sku_id": "303883",
+      "brand": "Imaqe",
+      "display_name": "Perfume hombre âme de guerrie Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/303883",
+      "thumbnail": "https://www.dia.es/product_images/303883/303883_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 6.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "196071",
+      "sku_id": "196071",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 16 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/196071",
+      "thumbnail": "https://www.dia.es/product_images/196071/196071_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "259033",
+      "sku_id": "259033",
+      "brand": "Álvarez Gómez",
+      "display_name": "Agua fresca de flor de naranjo Álvarez Gómez 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-mujer/p/259033",
+      "thumbnail": "https://www.dia.es/product_images/259033/259033_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 0.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "194487",
+      "sku_id": "194487",
+      "brand": "Caravan",
+      "display_name": "Colonia fresca N.º 11 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/194487",
+      "thumbnail": "https://www.dia.es/product_images/194487/194487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "196068",
+      "sku_id": "196068",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 13 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/196068",
+      "thumbnail": "https://www.dia.es/product_images/196068/196068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "196072",
+      "sku_id": "196072",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 61 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/196072",
+      "thumbnail": "https://www.dia.es/product_images/196072/196072_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "196070",
+      "sku_id": "196070",
+      "brand": "Caravan",
+      "display_name": "Colonia fresca N.º 15 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/196070",
+      "thumbnail": "https://www.dia.es/product_images/196070/196070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "251403",
+      "sku_id": "251403",
+      "brand": "Titto bluni",
+      "display_name": "Colonia sport Titto bluni 75 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/251403",
+      "thumbnail": "https://www.dia.es/product_images/251403/251403_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 12.25,
+      "price_per_unit": 16.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151982",
+      "sku_id": "151982",
+      "brand": "Brummel",
+      "display_name": "Colonia Brummel 125 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/151982",
+      "thumbnail": "https://www.dia.es/product_images/151982/151982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 6.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "194489",
+      "sku_id": "194489",
+      "brand": "Caravan",
+      "display_name": "Colonia fresca N.º 18 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/194489",
+      "thumbnail": "https://www.dia.es/product_images/194489/194489_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "235579",
+      "sku_id": "235579",
+      "brand": "Caravan",
+      "display_name": "Colonia amaderada N.º 57 Caravan 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/235579",
+      "thumbnail": "https://www.dia.es/product_images/235579/235579_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 7.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "223525",
+      "sku_id": "223525",
+      "brand": "Playboy",
+      "display_name": "Colonia masculina generation Playboy 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/223525",
+      "thumbnail": "https://www.dia.es/product_images/223525/223525_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 15.95,
+      "price_per_unit": 15.95,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "223535",
+      "sku_id": "223535",
+      "brand": "Playboy",
+      "display_name": "Colonia play it wild Playboy 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/perfumes-y-colonias-hombre/p/223535",
+      "thumbnail": "https://www.dia.es/product_images/223535/223535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        }
+      ],
+      "price": 15.95,
+      "price_per_unit": 15.95,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

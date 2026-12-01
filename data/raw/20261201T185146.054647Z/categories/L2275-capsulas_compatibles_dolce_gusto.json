@@ -1,0 +1,346 @@
+{
+  "id": "L2275",
+  "name": "Cápsulas compatibles Dolce Gusto",
+  "products": [
+    {
+      "id": "308473",
+      "sku_id": "308473",
+      "brand": "Dia Cafetería",
+      "display_name": "Cápsulas intenso espresso Dia Cafetería 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/308473",
+      "thumbnail": "https://www.dia.es/product_images/308473/308473_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.04,
+      "price_per_unit": 0.19,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308672",
+      "sku_id": "308672",
+      "brand": "Dia Cafetería",
+      "display_name": "Cápsulas de café descafeinado Dia Cafetería 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/308672",
+      "thumbnail": "https://www.dia.es/product_images/308672/308672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.08,
+      "price_per_unit": 0.19,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "255048",
+      "sku_id": "255048",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café con leche Dolce Gusto 30 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/255048",
+      "thumbnail": "https://www.dia.es/product_images/255048/255048_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 8.55,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302802",
+      "sku_id": "302802",
+      "brand": "Ubago",
+      "display_name": "Cápsulas de café cappuccino con aroma a caramelo Ubago 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/302802",
+      "thumbnail": "https://www.dia.es/product_images/302802/302802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 0.24,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "129910",
+      "sku_id": "129910",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de cafe con leche Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/129910",
+      "thumbnail": "https://www.dia.es/product_images/129910/129910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305847",
+      "sku_id": "305847",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café latte Genova Dolce Gusto 14 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/305847",
+      "thumbnail": "https://www.dia.es/product_images/305847/305847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "105195",
+      "sku_id": "105195",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café expresso descafeinado intenso Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/105195",
+      "thumbnail": "https://www.dia.es/product_images/105195/105195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "184422",
+      "sku_id": "184422",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café grande intenso Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/184422",
+      "thumbnail": "https://www.dia.es/product_images/184422/184422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "86874",
+      "sku_id": "86874",
+      "brand": "Nescafé",
+      "display_name": "Cápuslas de café expresso intenso Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/86874",
+      "thumbnail": "https://www.dia.es/product_images/86874/86874_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "220579",
+      "sku_id": "220579",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café con leche descafeinado Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/220579",
+      "thumbnail": "https://www.dia.es/product_images/220579/220579_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310414",
+      "sku_id": "310414",
+      "brand": "Nestlé",
+      "display_name": "Cápsulas de café descafeinado Dolce Gusto 30 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/310414",
+      "thumbnail": "https://www.dia.es/product_images/310414/310414_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 8.55,
+      "price_per_unit": 8.55,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "240969",
+      "sku_id": "240969",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café con leche intenso Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/240969",
+      "thumbnail": "https://www.dia.es/product_images/240969/240969_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "122969",
+      "sku_id": "122969",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café cortado Dolce Gusto 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/122969",
+      "thumbnail": "https://www.dia.es/product_images/122969/122969_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310501",
+      "sku_id": "310501",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café espresso Palermo Dolce Gusto 14 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/310501",
+      "thumbnail": "https://www.dia.es/product_images/310501/310501_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308563",
+      "sku_id": "308563",
+      "brand": "Ubago",
+      "display_name": "Cápsulas de café extra intentso Ubago 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/308563",
+      "thumbnail": "https://www.dia.es/product_images/308563/308563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 0.22,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292467",
+      "sku_id": "292467",
+      "brand": "Nescafé",
+      "display_name": "Cápsulas de café espresso intenso descafeinado red Dolce Gusto 30 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/292467",
+      "thumbnail": "https://www.dia.es/product_images/292467/292467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 8.55,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308564",
+      "sku_id": "308564",
+      "brand": "Ubago",
+      "display_name": "Cápsulas de café cortado Ubago 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-dolce-gusto/p/308564",
+      "thumbnail": "https://www.dia.es/product_images/308564/308564_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 0.22,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

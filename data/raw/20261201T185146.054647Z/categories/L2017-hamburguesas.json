@@ -1,0 +1,326 @@
+{
+  "id": "L2017",
+  "name": "Hamburguesas",
+  "products": [
+    {
+      "id": "244790",
+      "sku_id": "244790",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de vacuno 6 unidades Selección de Dia 540 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/244790",
+      "thumbnail": "https://www.dia.es/product_images/244790/244790_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 8.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244789",
+      "sku_id": "244789",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de cerdo y vacuno 6 unidades Selección de Dia 540 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/244789",
+      "thumbnail": "https://www.dia.es/product_images/244789/244789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 7.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288198",
+      "sku_id": "288198",
+      "brand": "Selección de Dia",
+      "display_name": "Burger crunchy de pollo Selección de Dia 240 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/288198",
+      "thumbnail": "https://www.dia.es/product_images/288198/288198_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 8.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311343",
+      "sku_id": "311343",
+      "brand": "Selección de Dia",
+      "display_name": "World burger Alemania Selección de Dia 120 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/311343",
+      "thumbnail": "https://www.dia.es/product_images/311343/311343_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 20.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311341",
+      "sku_id": "311341",
+      "brand": "Selección de Dia",
+      "display_name": "World burger India Selección de Dia 120 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/311341",
+      "thumbnail": "https://www.dia.es/product_images/311341/311341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 20.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313132",
+      "sku_id": "313132",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de pollo alta en proteínas Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/313132",
+      "thumbnail": "https://www.dia.es/product_images/313132/313132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273119",
+      "sku_id": "273119",
+      "brand": "Selección de Dia",
+      "display_name": "Burger Big New York Selección de Dia 280 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/273119",
+      "thumbnail": "https://www.dia.es/product_images/273119/273119_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 14.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303508",
+      "sku_id": "303508",
+      "brand": "Selección de Dia",
+      "display_name": "Burger crunchy de pollo con bacón y queso Selección de Dia 200 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/303508",
+      "thumbnail": "https://www.dia.es/product_images/303508/303508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313131",
+      "sku_id": "313131",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de pollo 6 unidades Gremlins Selección de Dia 540 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/313131",
+      "thumbnail": "https://www.dia.es/product_images/313131/313131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313133",
+      "sku_id": "313133",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de pollo con queso sabor trufa Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/313133",
+      "thumbnail": "https://www.dia.es/product_images/313133/313133_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272306",
+      "sku_id": "272306",
+      "brand": "Selección de Dia",
+      "display_name": "Burger BIO Selección de Dia 240 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/272306",
+      "thumbnail": "https://www.dia.es/product_images/272306/272306_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 16.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309622",
+      "sku_id": "309622",
+      "brand": "Selección de Dia",
+      "display_name": "Burger Maestra 99% Selección de Dia 150 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/309622",
+      "thumbnail": "https://www.dia.es/product_images/309622/309622_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 23.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302298",
+      "sku_id": "302298",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de vacuno ecólogico baja en grasa Selección de Dia 150 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/302298",
+      "thumbnail": "https://www.dia.es/product_images/302298/302298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309623",
+      "sku_id": "309623",
+      "brand": "Selección de Dia",
+      "display_name": "Burger Maestra smoked BB Selección de Dia 150 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/309623",
+      "thumbnail": "https://www.dia.es/product_images/309623/309623_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 23.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310737",
+      "sku_id": "310737",
+      "brand": "Dia Al Punto",
+      "display_name": "Hamburguesa con pan brioche y salsa dulce de bacon Dia Al Punto 210 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/310737",
+      "thumbnail": "https://www.dia.es/product_images/310737/310737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 16.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311480",
+      "sku_id": "311480",
+      "brand": "Brooklyng town",
+      "display_name": "Hamburguesa con queso Brooklyng Town 210 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/311480",
+      "thumbnail": "https://www.dia.es/product_images/311480/311480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

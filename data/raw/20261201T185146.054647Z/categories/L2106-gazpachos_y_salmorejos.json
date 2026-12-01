@@ -1,0 +1,126 @@
+{
+  "id": "L2106",
+  "name": "Gazpachos y salmorejos",
+  "products": [
+    {
+      "id": "43231",
+      "sku_id": "43231",
+      "brand": "Dia Al Punto",
+      "display_name": "Gazpacho Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/gazpachos-y-salmorejos/p/43231",
+      "thumbnail": "https://www.dia.es/product_images/43231/43231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "231863",
+      "sku_id": "231863",
+      "brand": "Dia Al Punto",
+      "display_name": "Salmorejo Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/gazpachos-y-salmorejos/p/231863",
+      "thumbnail": "https://www.dia.es/product_images/231863/231863_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 2.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263694",
+      "sku_id": "263694",
+      "brand": "García Millán",
+      "display_name": "Gazpacho fresco sin gluten García Millán 330 ml",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/gazpachos-y-salmorejos/p/263694",
+      "thumbnail": "https://www.dia.es/product_images/263694/263694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 4.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263693",
+      "sku_id": "263693",
+      "brand": "García Millán",
+      "display_name": "Salmorejo fresco con aceite de oliva García Millán 330 ml",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/gazpachos-y-salmorejos/p/263693",
+      "thumbnail": "https://www.dia.es/product_images/263693/263693_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "246136",
+      "sku_id": "246136",
+      "brand": "Dia Al Punto",
+      "display_name": "Gazpacho suave Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/gazpachos-y-salmorejos/p/246136",
+      "thumbnail": "https://www.dia.es/product_images/246136/246136_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "217992",
+      "sku_id": "217992",
+      "brand": "Dia Al Punto",
+      "display_name": "Gazpacho Dia Al Punto 330 ml",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/gazpachos-y-salmorejos/p/217992",
+      "thumbnail": "https://www.dia.es/product_images/217992/217992_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "L2181",
+  "name": "Calabacín, calabaza y berenjena",
+  "products": [
+    {
+      "id": "93",
+      "sku_id": "93",
+      "brand": null,
+      "display_name": "Calabacín unidad 650 g aprox.",
+      "share_url": "https://www.dia.es/verduras/calabacin-calabaza-y-berenjena/p/93",
+      "thumbnail": "https://www.dia.es/product_images/93/93_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2181",
+          "name": "Calabacín, calabaza y berenjena"
+        }
+      ],
+      "price": 1.23,
+      "price_per_unit": 1.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190830",
+      "sku_id": "190830",
+      "brand": null,
+      "display_name": "Berenjena unidad",
+      "share_url": "https://www.dia.es/verduras/calabacin-calabaza-y-berenjena/p/190830",
+      "thumbnail": "https://www.dia.es/product_images/190830/190830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2181",
+          "name": "Calabacín, calabaza y berenjena"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278899",
+      "sku_id": "278899",
+      "brand": null,
+      "display_name": "Calabaza cortada a trozos al vacío 500 g",
+      "share_url": "https://www.dia.es/verduras/calabacin-calabaza-y-berenjena/p/278899",
+      "thumbnail": "https://www.dia.es/product_images/278899/278899_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2181",
+          "name": "Calabacín, calabaza y berenjena"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "75926",
+      "sku_id": "75926",
+      "brand": null,
+      "display_name": "Calabaza 1.6 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/calabacin-calabaza-y-berenjena/p/75926",
+      "thumbnail": "https://www.dia.es/product_images/75926/75926_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2181",
+          "name": "Calabacín, calabaza y berenjena"
+        }
+      ],
+      "price": 3.18,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.6,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

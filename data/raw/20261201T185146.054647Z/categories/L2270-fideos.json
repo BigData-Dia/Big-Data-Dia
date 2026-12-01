@@ -1,0 +1,246 @@
+{
+  "id": "L2270",
+  "name": "Fideos",
+  "products": [
+    {
+      "id": "515",
+      "sku_id": "515",
+      "brand": "Dia Al Diante",
+      "display_name": "Fideo cabellín Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/515",
+      "thumbnail": "https://www.dia.es/product_images/515/515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290665",
+      "sku_id": "290665",
+      "brand": "Dia Al Diante",
+      "display_name": "Fideo grueso Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/290665",
+      "thumbnail": "https://www.dia.es/product_images/290665/290665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6265",
+      "sku_id": "6265",
+      "brand": "Dia Al Diante",
+      "display_name": "Fideuá Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/6265",
+      "thumbnail": "https://www.dia.es/product_images/6265/6265_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50971",
+      "sku_id": "50971",
+      "brand": "Dia Al Diante",
+      "display_name": "Fideo entrefino Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/50971",
+      "thumbnail": "https://www.dia.es/product_images/50971/50971_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187463",
+      "sku_id": "187463",
+      "brand": "Gallo",
+      "display_name": "Pasta de estrellas Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/187463",
+      "thumbnail": "https://www.dia.es/product_images/187463/187463_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 2.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300487",
+      "sku_id": "300487",
+      "brand": "Gallo",
+      "display_name": "Fideo N.º 0 Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/300487",
+      "thumbnail": "https://www.dia.es/product_images/300487/300487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "519",
+      "sku_id": "519",
+      "brand": "Dia Al Diante",
+      "display_name": "Sopa maravilla Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/519",
+      "thumbnail": "https://www.dia.es/product_images/519/519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310677",
+      "sku_id": "310677",
+      "brand": "Gallo",
+      "display_name": "Fideo N.º 1 Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/310677",
+      "thumbnail": "https://www.dia.es/product_images/310677/310677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 2.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "139628",
+      "sku_id": "139628",
+      "brand": "Gallo",
+      "display_name": "Fideo N.º 4 Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/139628",
+      "thumbnail": "https://www.dia.es/product_images/139628/139628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 2.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312643",
+      "sku_id": "312643",
+      "brand": "Dia Al Punto",
+      "display_name": "Fideuá de marisco alta cocina Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/312643",
+      "thumbnail": "https://www.dia.es/product_images/312643/312643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312642",
+      "sku_id": "312642",
+      "brand": "Dia Al Punto",
+      "display_name": "Fideuá con carne y setas alta cocina Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/312642",
+      "thumbnail": "https://www.dia.es/product_images/312642/312642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282671",
+      "sku_id": "282671",
+      "brand": "Gallo",
+      "display_name": "Fideuá Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/fideos/p/282671",
+      "thumbnail": "https://www.dia.es/product_images/282671/282671_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 2.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

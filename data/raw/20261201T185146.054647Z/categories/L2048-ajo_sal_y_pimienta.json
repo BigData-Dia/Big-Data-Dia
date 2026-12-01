@@ -1,0 +1,526 @@
+{
+  "id": "L2048",
+  "name": "Ajo, sal y pimienta",
+  "products": [
+    {
+      "id": "299121",
+      "sku_id": "299121",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ajo en polvo Dia Vegecampo 85 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/299121",
+      "thumbnail": "https://www.dia.es/product_images/299121/299121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 0.92,
+      "price_per_unit": 10.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "419",
+      "sku_id": "419",
+      "brand": "Dia",
+      "display_name": "Sal fina Dia 1 Kg",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/419",
+      "thumbnail": "https://www.dia.es/product_images/419/419_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 0.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299147",
+      "sku_id": "299147",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimienta negra molida Dia Vegecampo 65 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/299147",
+      "thumbnail": "https://www.dia.es/product_images/299147/299147_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 18.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310458",
+      "sku_id": "310458",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ajo y perejil Dia Vegecampo 80 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/310458",
+      "thumbnail": "https://www.dia.es/product_images/310458/310458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 18.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19518",
+      "sku_id": "19518",
+      "brand": "Dia",
+      "display_name": "Sal yodada Dia 1 Kg",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/19518",
+      "thumbnail": "https://www.dia.es/product_images/19518/19518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 0.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "51835",
+      "sku_id": "51835",
+      "brand": "Dia",
+      "display_name": "Sal gruesa Dia 1 Kg",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/51835",
+      "thumbnail": "https://www.dia.es/product_images/51835/51835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 0.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297074",
+      "sku_id": "297074",
+      "brand": "Dia Vegecampo",
+      "display_name": "Molinillo cuatro pimientas Dia Vegecampo 42 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/297074",
+      "thumbnail": "https://www.dia.es/product_images/297074/297074_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 39.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.042,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142926",
+      "sku_id": "142926",
+      "brand": "Dia",
+      "display_name": "Sal fina Dia 250 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/142926",
+      "thumbnail": "https://www.dia.es/product_images/142926/142926_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 2.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303855",
+      "sku_id": "303855",
+      "brand": "Dia",
+      "display_name": "Bicarbonato sódico Dia 1 Kg",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/303855",
+      "thumbnail": "https://www.dia.es/product_images/303855/303855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 1.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297097",
+      "sku_id": "297097",
+      "brand": "Dia Vegecampo",
+      "display_name": "Molinillo pimienta negra Dia Vegecampo 46 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/297097",
+      "thumbnail": "https://www.dia.es/product_images/297097/297097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 28.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.046,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107989",
+      "sku_id": "107989",
+      "brand": "Dani",
+      "display_name": "Ajo molido Dani 55 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/107989",
+      "thumbnail": "https://www.dia.es/product_images/107989/107989_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 34.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.055,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "214697",
+      "sku_id": "214697",
+      "brand": "Toque",
+      "display_name": "Molinillo de sal rosa Toque 100 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/214697",
+      "thumbnail": "https://www.dia.es/product_images/214697/214697_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 19.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299146",
+      "sku_id": "299146",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimienta blanca molida Dia Vegecampo 65 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/299146",
+      "thumbnail": "https://www.dia.es/product_images/299146/299146_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 2.14,
+      "price_per_unit": 32.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282359",
+      "sku_id": "282359",
+      "brand": "Toque",
+      "display_name": "Sal rosa del Himalaya fina Toque 250 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/282359",
+      "thumbnail": "https://www.dia.es/product_images/282359/282359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 7.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303497",
+      "sku_id": "303497",
+      "brand": "Halos",
+      "display_name": "Sal en escamas Halos 125 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/303497",
+      "thumbnail": "https://www.dia.es/product_images/303497/303497_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 19.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278586",
+      "sku_id": "278586",
+      "brand": "Toque",
+      "display_name": "Molinillo de sal negra Toque 100 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/278586",
+      "thumbnail": "https://www.dia.es/product_images/278586/278586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308329",
+      "sku_id": "308329",
+      "brand": "Maggi",
+      "display_name": "Sazonador tex-mex Maggi 66 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/308329",
+      "thumbnail": "https://www.dia.es/product_images/308329/308329_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 21.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.066,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308328",
+      "sku_id": "308328",
+      "brand": "Maggi",
+      "display_name": "Sazonador para fajitas mix air fryer Maggi 27 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/308328",
+      "thumbnail": "https://www.dia.es/product_images/308328/308328_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 5.15,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "169228",
+      "sku_id": "169228",
+      "brand": "Maldon",
+      "display_name": "Escamas de sal marina Maldon 125 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/169228",
+      "thumbnail": "https://www.dia.es/product_images/169228/169228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 27.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "102185",
+      "sku_id": "102185",
+      "brand": "Dani",
+      "display_name": "Sal de ajo Dani 100 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/102185",
+      "thumbnail": "https://www.dia.es/product_images/102185/102185_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 15.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303981",
+      "sku_id": "303981",
+      "brand": "Dia",
+      "display_name": "Bicarbonato sódico Dia 275 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/303981",
+      "thumbnail": "https://www.dia.es/product_images/303981/303981_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.01,
+      "price_per_unit": 3.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304809",
+      "sku_id": "304809",
+      "brand": "Dani",
+      "display_name": "Ajo y perejil Dani 25 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/304809",
+      "thumbnail": "https://www.dia.es/product_images/304809/304809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 59.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307239",
+      "sku_id": "307239",
+      "brand": "Toque",
+      "display_name": "Sal en escamas Toque 125 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/307239",
+      "thumbnail": "https://www.dia.es/product_images/307239/307239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 19.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303869",
+      "sku_id": "303869",
+      "brand": "Dia",
+      "display_name": "Sal para hornear Dia 2 Kg",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/303869",
+      "thumbnail": "https://www.dia.es/product_images/303869/303869_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307238",
+      "sku_id": "307238",
+      "brand": "Toque",
+      "display_name": "Sal con ajo negro Toque 100 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/307238",
+      "thumbnail": "https://www.dia.es/product_images/307238/307238_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 32.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107991",
+      "sku_id": "107991",
+      "brand": "Dani",
+      "display_name": "Pimienta negra molida Dani 45 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/107991",
+      "thumbnail": "https://www.dia.es/product_images/107991/107991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 47.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

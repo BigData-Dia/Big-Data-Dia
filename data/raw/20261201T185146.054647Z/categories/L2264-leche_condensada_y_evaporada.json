@@ -1,0 +1,126 @@
+{
+  "id": "L2264",
+  "name": "Leche condensada y evaporada",
+  "products": [
+    {
+      "id": "57797",
+      "sku_id": "57797",
+      "brand": "Dia Láctea",
+      "display_name": "Leche condensada Dia Láctea 450 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-condensada-y-evaporada/p/57797",
+      "thumbnail": "https://www.dia.es/product_images/57797/57797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 5.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6006",
+      "sku_id": "6006",
+      "brand": "Dia Láctea",
+      "display_name": "Leche condensada Dia Láctea 1 Kg",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-condensada-y-evaporada/p/6006",
+      "thumbnail": "https://www.dia.es/product_images/6006/6006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 3.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "163643",
+      "sku_id": "163643",
+      "brand": "Ideal",
+      "display_name": "Leche evaporada Ideal 525 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-condensada-y-evaporada/p/163643",
+      "thumbnail": "https://www.dia.es/product_images/163643/163643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 5.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "613",
+      "sku_id": "613",
+      "brand": "La lechera",
+      "display_name": "Leche condensada La Lechera 370 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-condensada-y-evaporada/p/613",
+      "thumbnail": "https://www.dia.es/product_images/613/613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        }
+      ],
+      "price": 3.03,
+      "price_per_unit": 8.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "239520",
+      "sku_id": "239520",
+      "brand": "Ideal",
+      "display_name": "Leche evaporada sin lactosa Ideal 525 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-condensada-y-evaporada/p/239520",
+      "thumbnail": "https://www.dia.es/product_images/239520/239520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 6.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41309",
+      "sku_id": "41309",
+      "brand": "La lechera",
+      "display_name": "Leche condensada La Lechera 450 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-condensada-y-evaporada/p/41309",
+      "thumbnail": "https://www.dia.es/product_images/41309/41309_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 7.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "id": "L2278",
+  "name": "Café soluble",
+  "products": [
+    {
+      "id": "34615",
+      "sku_id": "34615",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble clásico Dia Cafetería 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/34615",
+      "thumbnail": "https://www.dia.es/product_images/34615/34615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.9,
+      "price_per_unit": 19.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "229",
+      "sku_id": "229",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble descafeinado Dia Cafetería 100 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/229",
+      "thumbnail": "https://www.dia.es/product_images/229/229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "234",
+      "sku_id": "234",
+      "brand": "Nescafé",
+      "display_name": "Café soluble natural Nescafé 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/234",
+      "thumbnail": "https://www.dia.es/product_images/234/234_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 8.09,
+      "price_per_unit": 40.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "230",
+      "sku_id": "230",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble descafeinado Dia Cafetería 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/230",
+      "thumbnail": "https://www.dia.es/product_images/230/230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 4.4,
+      "price_per_unit": 22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203923",
+      "sku_id": "203923",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble crema Dia Cafetería 100 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/203923",
+      "thumbnail": "https://www.dia.es/product_images/203923/203923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.63,
+      "price_per_unit": 36.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1533",
+      "sku_id": "1533",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble cappuccino en sobres Dia Cafetería 125 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/1533",
+      "thumbnail": "https://www.dia.es/product_images/1533/1533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 17.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1726",
+      "sku_id": "1726",
+      "brand": "Nescafé",
+      "display_name": "Café soluble descafeinado en sobres Nescafé 20 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/1726",
+      "thumbnail": "https://www.dia.es/product_images/1726/1726_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1546",
+      "sku_id": "1546",
+      "brand": "Nescafé",
+      "display_name": "Cafe soluble capuccino Nescafé 140 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/1546",
+      "thumbnail": "https://www.dia.es/product_images/1546/1546_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 28.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "231",
+      "sku_id": "231",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble clásico Dia Cafetería 100 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/231",
+      "thumbnail": "https://www.dia.es/product_images/231/231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53754",
+      "sku_id": "53754",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble liofilizado Dia Cafetería 100 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/53754",
+      "thumbnail": "https://www.dia.es/product_images/53754/53754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 39.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306467",
+      "sku_id": "306467",
+      "brand": "Dia Cafetería",
+      "display_name": "Café soluble cappuccino sabor caramelo en sobres Dia Cafetería 125 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/306467",
+      "thumbnail": "https://www.dia.es/product_images/306467/306467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "233",
+      "sku_id": "233",
+      "brand": "Nescafé",
+      "display_name": "Café soluble descafeinado Nescafé 200 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/233",
+      "thumbnail": "https://www.dia.es/product_images/233/233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 8.09,
+      "price_per_unit": 40.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "206",
+      "sku_id": "206",
+      "brand": "Eko",
+      "display_name": "Cereales solubles Eko 150 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/206",
+      "thumbnail": "https://www.dia.es/product_images/206/206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 24.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "143005",
+      "sku_id": "143005",
+      "brand": "Nescafé",
+      "display_name": "Café soluble 3 en 1 Nescafé 180 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/143005",
+      "thumbnail": "https://www.dia.es/product_images/143005/143005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 17.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1727",
+      "sku_id": "1727",
+      "brand": "Nescafé",
+      "display_name": "Café soluble natural Nescafé 100 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/1727",
+      "thumbnail": "https://www.dia.es/product_images/1727/1727_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 49.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45646",
+      "sku_id": "45646",
+      "brand": "Nescafé",
+      "display_name": "Café soluble natural Nescafé 75 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/45646",
+      "thumbnail": "https://www.dia.es/product_images/45646/45646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 47.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1725",
+      "sku_id": "1725",
+      "brand": "Nescafé",
+      "display_name": "Café soluble descafeinado Nescafé 100 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/1725",
+      "thumbnail": "https://www.dia.es/product_images/1725/1725_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 49.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310416",
+      "sku_id": "310416",
+      "brand": "Nescafé",
+      "display_name": "Café espresso concentrado vainilla Nescafé 500 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/310416",
+      "thumbnail": "https://www.dia.es/product_images/310416/310416_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 5.45,
+      "price_per_unit": 10.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310417",
+      "sku_id": "310417",
+      "brand": "Nescafé",
+      "display_name": "Café espresso concentrado black Nescafé 500 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-soluble/p/310417",
+      "thumbnail": "https://www.dia.es/product_images/310417/310417_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        }
+      ],
+      "price": 5.45,
+      "price_per_unit": 10.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

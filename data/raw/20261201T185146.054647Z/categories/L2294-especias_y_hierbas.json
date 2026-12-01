@@ -1,0 +1,746 @@
+{
+  "id": "L2294",
+  "name": "Especias y hierbas",
+  "products": [
+    {
+      "id": "1293",
+      "sku_id": "1293",
+      "brand": "Dia Vegecampo",
+      "display_name": "Orégano Dia Vegecampo 15 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/1293",
+      "thumbnail": "https://www.dia.es/product_images/1293/1293_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.6,
+      "price_per_unit": 40,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.015,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299128",
+      "sku_id": "299128",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cebolla en polvo Dia Vegecampo 60 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299128",
+      "thumbnail": "https://www.dia.es/product_images/299128/299128_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.94,
+      "price_per_unit": 15.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297208",
+      "sku_id": "297208",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimentón dulce Dia Vegecampo 58 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297208",
+      "thumbnail": "https://www.dia.es/product_images/297208/297208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 17.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.058,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310991",
+      "sku_id": "310991",
+      "brand": "Dia Vegecampo",
+      "display_name": "Laurel Dia Vegecampo 10 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/310991",
+      "thumbnail": "https://www.dia.es/product_images/310991/310991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.01,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305817",
+      "sku_id": "305817",
+      "brand": "Dia Vegecampo",
+      "display_name": "Colorante Dia Vegecampo 85 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/305817",
+      "thumbnail": "https://www.dia.es/product_images/305817/305817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 11.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299136",
+      "sku_id": "299136",
+      "brand": "Dia Vegecampo",
+      "display_name": "Perejil Dia Vegecampo 18 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299136",
+      "thumbnail": "https://www.dia.es/product_images/299136/299136_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.018,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299126",
+      "sku_id": "299126",
+      "brand": "Dia Vegecampo",
+      "display_name": "Canela molida Dia Vegecampo 45 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299126",
+      "thumbnail": "https://www.dia.es/product_images/299126/299126_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.87,
+      "price_per_unit": 19.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305818",
+      "sku_id": "305818",
+      "brand": "Dia Vegecampo",
+      "display_name": "Romero Dia Vegecampo 40 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/305818",
+      "thumbnail": "https://www.dia.es/product_images/305818/305818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 33.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297926",
+      "sku_id": "297926",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimentón dulce de la Vera Dia Vegecampo 75 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297926",
+      "thumbnail": "https://www.dia.es/product_images/297926/297926_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 24.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297205",
+      "sku_id": "297205",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cúrcuma Dia Vegecampo 60 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297205",
+      "thumbnail": "https://www.dia.es/product_images/297205/297205_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 21.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299132",
+      "sku_id": "299132",
+      "brand": "Dia Vegecampo",
+      "display_name": "Comino molido Dia Vegecampo 60 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299132",
+      "thumbnail": "https://www.dia.es/product_images/299132/299132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 19.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299125",
+      "sku_id": "299125",
+      "brand": "Dia Vegecampo",
+      "display_name": "Canela en rama Dia Vegecampo 20 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299125",
+      "thumbnail": "https://www.dia.es/product_images/299125/299125_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297206",
+      "sku_id": "297206",
+      "brand": "Dia Vegecampo",
+      "display_name": "Hierbas provenzales Dia Vegecampo 22 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297206",
+      "thumbnail": "https://www.dia.es/product_images/297206/297206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.06,
+      "price_per_unit": 48.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.022,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297202",
+      "sku_id": "297202",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cayena entera Dia Vegecampo 20 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297202",
+      "thumbnail": "https://www.dia.es/product_images/297202/297202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 49.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299135",
+      "sku_id": "299135",
+      "brand": "Dia Vegecampo",
+      "display_name": "Jengibre molido Dia Vegecampo 50 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299135",
+      "thumbnail": "https://www.dia.es/product_images/299135/299135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297207",
+      "sku_id": "297207",
+      "brand": "Dia Vegecampo",
+      "display_name": "Nuez moscada molida Dia Vegecampo 60 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297207",
+      "thumbnail": "https://www.dia.es/product_images/297207/297207_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 27.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299134",
+      "sku_id": "299134",
+      "brand": "Dia Vegecampo",
+      "display_name": "Eneldo Dia Vegecampo 20 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299134",
+      "thumbnail": "https://www.dia.es/product_images/299134/299134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 92.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299133",
+      "sku_id": "299133",
+      "brand": "Dia Vegecampo",
+      "display_name": "Curry Dia Vegecampo 55 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299133",
+      "thumbnail": "https://www.dia.es/product_images/299133/299133_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.06,
+      "price_per_unit": 19.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.055,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297209",
+      "sku_id": "297209",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimentón picante Dia Vegecampo 58 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297209",
+      "thumbnail": "https://www.dia.es/product_images/297209/297209_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 22.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.058,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147509",
+      "sku_id": "147509",
+      "brand": "Pote",
+      "display_name": "Azafrán en hebras Pote 0,4 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/147509",
+      "thumbnail": "https://www.dia.es/product_images/147509/147509_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 6875,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0004,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299149",
+      "sku_id": "299149",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomillo Dia Vegecampo 25 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299149",
+      "thumbnail": "https://www.dia.es/product_images/299149/299149_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 39.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187984",
+      "sku_id": "187984",
+      "brand": "Carmencita",
+      "display_name": "Hojas de laurel Carmencita 8 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/187984",
+      "thumbnail": "https://www.dia.es/product_images/187984/187984_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 218.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.008,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "205709",
+      "sku_id": "205709",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimentón dulce ahumado Dia Vegecampo 75 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/205709",
+      "thumbnail": "https://www.dia.es/product_images/205709/205709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 17.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107990",
+      "sku_id": "107990",
+      "brand": "Dani",
+      "display_name": "Perejil Dani 13 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/107990",
+      "thumbnail": "https://www.dia.es/product_images/107990/107990_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 126.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.013,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187990",
+      "sku_id": "187990",
+      "brand": "Carmencita",
+      "display_name": "Canela molida Carmencita 43 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/187990",
+      "thumbnail": "https://www.dia.es/product_images/187990/187990_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 2.36,
+      "price_per_unit": 54.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.043,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297201",
+      "sku_id": "297201",
+      "brand": "Dia Vegecampo",
+      "display_name": "Albahaca Dia Vegecampo 20 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297201",
+      "thumbnail": "https://www.dia.es/product_images/297201/297201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 62.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297204",
+      "sku_id": "297204",
+      "brand": "Dia Vegecampo",
+      "display_name": "Comino en grano Dia Vegecampo 50 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297204",
+      "thumbnail": "https://www.dia.es/product_images/297204/297204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.74,
+      "price_per_unit": 34.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107992",
+      "sku_id": "107992",
+      "brand": "Dani",
+      "display_name": "Orégano Dani 11 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/107992",
+      "thumbnail": "https://www.dia.es/product_images/107992/107992_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 150,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.011,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178105",
+      "sku_id": "178105",
+      "brand": "Dani",
+      "display_name": "Clavo Dani 30 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/178105",
+      "thumbnail": "https://www.dia.es/product_images/178105/178105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 51.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297943",
+      "sku_id": "297943",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimentón picante de la Vera Dia Vegecampo 75 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/297943",
+      "thumbnail": "https://www.dia.es/product_images/297943/297943_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 24.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187972",
+      "sku_id": "187972",
+      "brand": "Carmencita",
+      "display_name": "Hierbas provenzales Carmencita 10 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/187972",
+      "thumbnail": "https://www.dia.es/product_images/187972/187972_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 139,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.01,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299130",
+      "sku_id": "299130",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cilantro Dia Vegecampo 15 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/299130",
+      "thumbnail": "https://www.dia.es/product_images/299130/299130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 123.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.015,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187993",
+      "sku_id": "187993",
+      "brand": "Carmencita",
+      "display_name": "Colorante Carmencita 65 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/187993",
+      "thumbnail": "https://www.dia.es/product_images/187993/187993_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 33.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262580",
+      "sku_id": "262580",
+      "brand": "Pote",
+      "display_name": "Colorante natural Pote 20 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/262580",
+      "thumbnail": "https://www.dia.es/product_images/262580/262580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 74.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187983",
+      "sku_id": "187983",
+      "brand": "Carmencita",
+      "display_name": "Canela en rama Carmencita 5 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/187983",
+      "thumbnail": "https://www.dia.es/product_images/187983/187983_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 278,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.005,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187916",
+      "sku_id": "187916",
+      "brand": "Carmencita",
+      "display_name": "Perejil Carmencita 8 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/187916",
+      "thumbnail": "https://www.dia.es/product_images/187916/187916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 173.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.008,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313420",
+      "sku_id": "313420",
+      "brand": "Dia Arom'arte",
+      "display_name": "Golden latte Dia Arom'arte 40 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/especias-y-hierbas/p/313420",
+      "thumbnail": "https://www.dia.es/product_images/313420/313420_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 69.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

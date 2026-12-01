@@ -1,0 +1,1086 @@
+{
+  "id": "L2289",
+  "name": "Multifrutas y otros sabores",
+  "products": [
+    {
+      "id": "205791",
+      "sku_id": "205791",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo tropical sin azúcares añadidos Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/205791",
+      "thumbnail": "https://www.dia.es/product_images/205791/205791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "288690",
+      "sku_id": "288690",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo de manzana sin azúcares añadidos Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/288690",
+      "thumbnail": "https://www.dia.es/product_images/288690/288690_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277775",
+      "sku_id": "277775",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo de mango sin azúcares añadidos Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/277775",
+      "thumbnail": "https://www.dia.es/product_images/277775/277775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43228",
+      "sku_id": "43228",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de manzana Dia Saborfera pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/43228",
+      "thumbnail": "https://www.dia.es/product_images/43228/43228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 1.08,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "281",
+      "sku_id": "281",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de manzana Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/281",
+      "thumbnail": "https://www.dia.es/product_images/281/281_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "11522",
+      "sku_id": "11522",
+      "brand": "Dia Saborfera",
+      "display_name": "Néctar de mango Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/11522",
+      "thumbnail": "https://www.dia.es/product_images/11522/11522_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309233",
+      "sku_id": "309233",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de plátano y maracuyá Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/309233",
+      "thumbnail": "https://www.dia.es/product_images/309233/309233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 1.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "221311",
+      "sku_id": "221311",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de tomate Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/221311",
+      "thumbnail": "https://www.dia.es/product_images/221311/221311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309231",
+      "sku_id": "309231",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo con frambuesa antiox Dia Saborfera 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/309231",
+      "thumbnail": "https://www.dia.es/product_images/309231/309231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "190046",
+      "sku_id": "190046",
+      "brand": "Don Simón",
+      "display_name": "Néctar de piña y coco Don Simón 1,5 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/190046",
+      "thumbnail": "https://www.dia.es/product_images/190046/190046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 1.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310643",
+      "sku_id": "310643",
+      "brand": "Cofrutos",
+      "display_name": "Néctar de guayaba Cofrutos 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310643",
+      "thumbnail": "https://www.dia.es/product_images/310643/310643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274804",
+      "sku_id": "274804",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de uva, granada y aronia Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/274804",
+      "thumbnail": "https://www.dia.es/product_images/274804/274804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298231",
+      "sku_id": "298231",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo 10 frutas sin azúcares añadidos Juver 1,5 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/298231",
+      "thumbnail": "https://www.dia.es/product_images/298231/298231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 1.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283982",
+      "sku_id": "283982",
+      "brand": "Hohes c",
+      "display_name": "Zumo de frutas con hierro Hohes c 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/283982",
+      "thumbnail": "https://www.dia.es/product_images/283982/283982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 3.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309230",
+      "sku_id": "309230",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo con maracuyá vitalidad Dia Saborfera 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/309230",
+      "thumbnail": "https://www.dia.es/product_images/309230/309230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "268231",
+      "sku_id": "268231",
+      "brand": "Surprise drinks",
+      "display_name": "Bebida multifrutas Surprise drinks 300 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/268231",
+      "thumbnail": "https://www.dia.es/product_images/268231/268231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310316",
+      "sku_id": "310316",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de frutos rojos Dia Saborfera 500 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310316",
+      "thumbnail": "https://www.dia.es/product_images/310316/310316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189923",
+      "sku_id": "189923",
+      "brand": "Don Simón",
+      "display_name": "Mosto tinto Don Simón 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/189923",
+      "thumbnail": "https://www.dia.es/product_images/189923/189923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207817",
+      "sku_id": "207817",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo Hawaii Dia Saborfera 1,5 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/207817",
+      "thumbnail": "https://www.dia.es/product_images/207817/207817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.86,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295836",
+      "sku_id": "295836",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de uva Merlot y uva roja Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/295836",
+      "thumbnail": "https://www.dia.es/product_images/295836/295836_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314965",
+      "sku_id": "314965",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de frutas tropicales Juver 2 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/314965",
+      "thumbnail": "https://www.dia.es/product_images/314965/314965_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 1.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309232",
+      "sku_id": "309232",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo con mango y lima Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/309232",
+      "thumbnail": "https://www.dia.es/product_images/309232/309232_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189922",
+      "sku_id": "189922",
+      "brand": "Don Simón",
+      "display_name": "Mosto blanco Don Simón 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/189922",
+      "thumbnail": "https://www.dia.es/product_images/189922/189922_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309306",
+      "sku_id": "309306",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de manzana y té blanco Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/309306",
+      "thumbnail": "https://www.dia.es/product_images/309306/309306_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304090",
+      "sku_id": "304090",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de frutas tropicales sin azúcares añadidos Juver 1,5 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/304090",
+      "thumbnail": "https://www.dia.es/product_images/304090/304090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 1.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310748",
+      "sku_id": "310748",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo tropical Dia Saborfera 750 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310748",
+      "thumbnail": "https://www.dia.es/product_images/310748/310748_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310644",
+      "sku_id": "310644",
+      "brand": "Cofrutos",
+      "display_name": "Néctar de frutas del bosque Cofrutos 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310644",
+      "thumbnail": "https://www.dia.es/product_images/310644/310644_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314966",
+      "sku_id": "314966",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de mango Juver 2 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/314966",
+      "thumbnail": "https://www.dia.es/product_images/314966/314966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 1.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312608",
+      "sku_id": "312608",
+      "brand": "Auara",
+      "display_name": "Bebida de zumo de kiwi y lima Auara 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/312608",
+      "thumbnail": "https://www.dia.es/product_images/312608/312608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 5.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188896",
+      "sku_id": "188896",
+      "brand": "Don Simón",
+      "display_name": "Zumo de manzana Don Simón 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/188896",
+      "thumbnail": "https://www.dia.es/product_images/188896/188896_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 1.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125714",
+      "sku_id": "125714",
+      "brand": "Granini",
+      "display_name": "Zumo de tomate Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/125714",
+      "thumbnail": "https://www.dia.es/product_images/125714/125714_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 3.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310318",
+      "sku_id": "310318",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de fruta y verdura Dia Saborfera 500 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310318",
+      "thumbnail": "https://www.dia.es/product_images/310318/310318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298232",
+      "sku_id": "298232",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de manzana sin azúcares añadidos Juver 1,5 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/298232",
+      "thumbnail": "https://www.dia.es/product_images/298232/298232_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 1.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310317",
+      "sku_id": "310317",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de naranja y zanahoria Dia Saborfera 750 ml",
+      "share_url": "https://www.dia.es/zumos/naranja/p/310317",
+      "thumbnail": "https://www.dia.es/product_images/310317/310317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310321",
+      "sku_id": "310321",
+      "brand": "Dia Saborfera",
+      "display_name": "Smoothie tropical con mango Dia Saborfera 250 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310321",
+      "thumbnail": "https://www.dia.es/product_images/310321/310321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310323",
+      "sku_id": "310323",
+      "brand": "Dia Saborfera",
+      "display_name": "Smoothie fresa y plátano Dia Saborfera 250 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310323",
+      "thumbnail": "https://www.dia.es/product_images/310323/310323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310322",
+      "sku_id": "310322",
+      "brand": "Dia Saborfera",
+      "display_name": "Smoothie de manzana y jengibre Dia Saborfera 250 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310322",
+      "thumbnail": "https://www.dia.es/product_images/310322/310322_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 4.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309229",
+      "sku_id": "309229",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo con té matcha detox Dia Saborfera 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/309229",
+      "thumbnail": "https://www.dia.es/product_images/309229/309229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125597",
+      "sku_id": "125597",
+      "brand": "Greip",
+      "display_name": "Mosto blanco Greip 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/125597",
+      "thumbnail": "https://www.dia.es/product_images/125597/125597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 2.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "196693",
+      "sku_id": "196693",
+      "brand": "Granini",
+      "display_name": "Bebida de zumo de arándanos y uva sin azúcares añadidos Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/196693",
+      "thumbnail": "https://www.dia.es/product_images/196693/196693_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.03,
+      "price_per_unit": 3.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314306",
+      "sku_id": "314306",
+      "brand": "Vía nature",
+      "display_name": "Bebida de zumo de fresa y plátano con avena Vía Nature 750 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/314306",
+      "thumbnail": "https://www.dia.es/product_images/314306/314306_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305249",
+      "sku_id": "305249",
+      "brand": "Dia Naturmundo",
+      "display_name": "Smoothie antioxidante Dia Naturmundo 150 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305249",
+      "thumbnail": "https://www.dia.es/product_images/305249/305249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 11.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305247",
+      "sku_id": "305247",
+      "brand": "Dia Naturmundo",
+      "display_name": "Smoothie energy Dia Naturmundo 150 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305247",
+      "thumbnail": "https://www.dia.es/product_images/305247/305247_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 11.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305251",
+      "sku_id": "305251",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pouch pre entreno de frutas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305251",
+      "thumbnail": "https://www.dia.es/product_images/305251/305251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305248",
+      "sku_id": "305248",
+      "brand": "Dia Naturmundo",
+      "display_name": "Smoothie detox Dia Naturmundo 150 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305248",
+      "thumbnail": "https://www.dia.es/product_images/305248/305248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 11.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305252",
+      "sku_id": "305252",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pouch post entreno de frutas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305252",
+      "thumbnail": "https://www.dia.es/product_images/305252/305252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307185",
+      "sku_id": "307185",
+      "brand": "Auara",
+      "display_name": "Bebida de zumo energía Auara 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/307185",
+      "thumbnail": "https://www.dia.es/product_images/307185/307185_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 5.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307186",
+      "sku_id": "307186",
+      "brand": "Auara",
+      "display_name": "Bebida de zumo antioxidante Auara 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/307186",
+      "thumbnail": "https://www.dia.es/product_images/307186/307186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 5.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "60672",
+      "sku_id": "60672",
+      "brand": "Greip",
+      "display_name": "Mosto tinto Greip 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/60672",
+      "thumbnail": "https://www.dia.es/product_images/60672/60672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 2.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "6070",
+      "sku_id": "6070",
+      "brand": "Granini",
+      "display_name": "Bebida de zumo de pera Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/6070",
+      "thumbnail": "https://www.dia.es/product_images/6070/6070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 3.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "74804",
+      "sku_id": "74804",
+      "brand": "Granini",
+      "display_name": "Bebida de zumo de naranja y zanahoria sin azúcares añadidos Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/74804",
+      "thumbnail": "https://www.dia.es/product_images/74804/74804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 3.14,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "186985",
+      "sku_id": "186985",
+      "brand": "Granini",
+      "display_name": "Zumo de manzana Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/186985",
+      "thumbnail": "https://www.dia.es/product_images/186985/186985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 3.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314967",
+      "sku_id": "314967",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo on guaraná Juver 330 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/314967",
+      "thumbnail": "https://www.dia.es/product_images/314967/314967_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 3.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "315406",
+      "sku_id": "315406",
+      "brand": "Hohes c",
+      "display_name": "Zumo de frutas con electrolitos Hohes C 1 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/315406",
+      "thumbnail": "https://www.dia.es/product_images/315406/315406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 3.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

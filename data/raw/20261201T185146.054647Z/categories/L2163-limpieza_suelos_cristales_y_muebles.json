@@ -1,0 +1,626 @@
+{
+  "id": "L2163",
+  "name": "Limpieza suelos, cristales y muebles",
+  "products": [
+    {
+      "id": "297917",
+      "sku_id": "297917",
+      "brand": "Dia Super Paco",
+      "display_name": "Friegasuelos lavanda Dia Super Paco 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/297917",
+      "thumbnail": "https://www.dia.es/product_images/297917/297917_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305385",
+      "sku_id": "305385",
+      "brand": "Dia Super Paco",
+      "display_name": "Friegasuelos concentrado mascotas Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/305385",
+      "thumbnail": "https://www.dia.es/product_images/305385/305385_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274782",
+      "sku_id": "274782",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiacristales Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/274782",
+      "thumbnail": "https://www.dia.es/product_images/274782/274782_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 1.1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305594",
+      "sku_id": "305594",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador multiusos Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/305594",
+      "thumbnail": "https://www.dia.es/product_images/305594/305594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 2.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297916",
+      "sku_id": "297916",
+      "brand": "Dia Super Paco",
+      "display_name": "Friegasuelos pino Dia Super Paco 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/297916",
+      "thumbnail": "https://www.dia.es/product_images/297916/297916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "301698",
+      "sku_id": "301698",
+      "brand": "Dia Super Paco",
+      "display_name": "Vinagre de limpieza Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/301698",
+      "thumbnail": "https://www.dia.es/product_images/301698/301698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305383",
+      "sku_id": "305383",
+      "brand": "Dia Super Paco",
+      "display_name": "Friegasuelos concentrado paraíso Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/305383",
+      "thumbnail": "https://www.dia.es/product_images/305383/305383_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305382",
+      "sku_id": "305382",
+      "brand": "Dia Super Paco",
+      "display_name": "Friegasuelos concentrado floral Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/305382",
+      "thumbnail": "https://www.dia.es/product_images/305382/305382_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274791",
+      "sku_id": "274791",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiahogar ph neutro Dia Super Paco 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/274791",
+      "thumbnail": "https://www.dia.es/product_images/274791/274791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274790",
+      "sku_id": "274790",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador oxígeno activo Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/274790",
+      "thumbnail": "https://www.dia.es/product_images/274790/274790_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 1.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "288571",
+      "sku_id": "288571",
+      "brand": "Dia Super Paco",
+      "display_name": "Bayeta limpiacristales Dia Super Paco 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/estropajos-bayetas-y-guantes/p/288571",
+      "thumbnail": "https://www.dia.es/product_images/288571/288571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 0.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "51517",
+      "sku_id": "51517",
+      "brand": "Dia Super Paco",
+      "display_name": "Toallitas limpiagafas Dia Super Paco 30 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/51517",
+      "thumbnail": "https://www.dia.es/product_images/51517/51517_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "309215",
+      "sku_id": "309215",
+      "brand": "Dia Super Paco",
+      "display_name": "Estropajo multiusos Dia Super Paco 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/estropajos-bayetas-y-guantes/p/309215",
+      "thumbnail": "https://www.dia.es/product_images/309215/309215_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.66,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288588",
+      "sku_id": "288588",
+      "brand": "Dia Super Paco",
+      "display_name": "Borrador mágico Dia Super Paco 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/288588",
+      "thumbnail": "https://www.dia.es/product_images/288588/288588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.48,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "275611",
+      "sku_id": "275611",
+      "brand": "Hechicera",
+      "display_name": "Limpiamuebles Hechicera 400 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/275611",
+      "thumbnail": "https://www.dia.es/product_images/275611/275611_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 7.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305384",
+      "sku_id": "305384",
+      "brand": "Dia Super Paco",
+      "display_name": "Friegasuelos concentrado loto Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/305384",
+      "thumbnail": "https://www.dia.es/product_images/305384/305384_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "199405",
+      "sku_id": "199405",
+      "brand": "Sanicentro",
+      "display_name": "Desinfectante para suelos y superficies Sanicentro 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/199405",
+      "thumbnail": "https://www.dia.es/product_images/199405/199405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 1.74,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "39574",
+      "sku_id": "39574",
+      "brand": "Cristasol",
+      "display_name": "Limpiacristales Cristasol 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/39574",
+      "thumbnail": "https://www.dia.es/product_images/39574/39574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 2.82,
+      "price_per_unit": 3.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "152153",
+      "sku_id": "152153",
+      "brand": "Limpiamas",
+      "display_name": "Paño de microfibras para cristales Limpiamas 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/152153",
+      "thumbnail": "https://www.dia.es/product_images/152153/152153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 3.49,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "274792",
+      "sku_id": "274792",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiahogar pino con bioalcohol Dia Super Paco 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/274792",
+      "thumbnail": "https://www.dia.es/product_images/274792/274792_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "2775",
+      "sku_id": "2775",
+      "brand": "Dia Super Paco",
+      "display_name": "Toallitas limpiadoras multiusos Dia Super Paco 80 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/2775",
+      "thumbnail": "https://www.dia.es/product_images/2775/2775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296945",
+      "sku_id": "296945",
+      "brand": "Dia Super Paco",
+      "display_name": "Toallitas desinfectantes multiusos Dia Super Paco 50 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/296945",
+      "thumbnail": "https://www.dia.es/product_images/296945/296945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "17103",
+      "sku_id": "17103",
+      "brand": "Don Limpio",
+      "display_name": "Friegasuelos superficies delicadas Don Limpio 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/17103",
+      "thumbnail": "https://www.dia.es/product_images/17103/17103_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 2.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265954",
+      "sku_id": "265954",
+      "brand": "Dia Super Paco",
+      "display_name": "Alcohol de limpieza perfumado Dia Super Paco 300 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/265954",
+      "thumbnail": "https://www.dia.es/product_images/265954/265954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 5.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "157027",
+      "sku_id": "157027",
+      "brand": "Ajax",
+      "display_name": "Limpiador multiusos lavanda Ajax 1,2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/157027",
+      "thumbnail": "https://www.dia.es/product_images/157027/157027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 2241.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297021",
+      "sku_id": "297021",
+      "brand": "Disiclin",
+      "display_name": "Limpiador multiusos desinfectante polar fresh Disiclin 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/297021",
+      "thumbnail": "https://www.dia.es/product_images/297021/297021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 1.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313283",
+      "sku_id": "313283",
+      "brand": "Dia Super Paco",
+      "display_name": "Jabón potásico multiusos Dia Super Paco 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/313283",
+      "thumbnail": "https://www.dia.es/product_images/313283/313283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188985",
+      "sku_id": "188985",
+      "brand": "Disiclin",
+      "display_name": "Limpiador multiusos desinfectante lavanda Disiclin 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/188985",
+      "thumbnail": "https://www.dia.es/product_images/188985/188985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 1.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297017",
+      "sku_id": "297017",
+      "brand": "Disiclin",
+      "display_name": "Limpiador multiusos concentrado gold Disiclin 900 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/297017",
+      "thumbnail": "https://www.dia.es/product_images/297017/297017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293307",
+      "sku_id": "293307",
+      "brand": "Pronto",
+      "display_name": "Limpiamuebles cuidado experto madera classic Pronto 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/293307",
+      "thumbnail": "https://www.dia.es/product_images/293307/293307_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 11.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "156598",
+      "sku_id": "156598",
+      "brand": "Sanytol",
+      "display_name": "Toallitas desinfectantes Sanytol 30 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/156598",
+      "thumbnail": "https://www.dia.es/product_images/156598/156598_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

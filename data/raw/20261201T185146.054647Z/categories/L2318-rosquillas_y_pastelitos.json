@@ -1,0 +1,1026 @@
+{
+  "id": "L2318",
+  "name": "Rosquillas y pastelitos",
+  "products": [
+    {
+      "id": "313088",
+      "sku_id": "313088",
+      "brand": "El Molino de Dia",
+      "display_name": "Rosquillas glaseadas Gremlins El Molino de Dia 208 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/313088",
+      "thumbnail": "https://www.dia.es/product_images/313088/313088_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 7.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.208,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "88697",
+      "sku_id": "88697",
+      "brand": "El Molino de Dia",
+      "display_name": "Rosquillas de chocolate El Molino de Dia 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/88697",
+      "thumbnail": "https://www.dia.es/product_images/88697/88697_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 6.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271492",
+      "sku_id": "271492",
+      "brand": "Dulcesol",
+      "display_name": "Chapelas de cacao Dulcesol 126 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271492",
+      "thumbnail": "https://www.dia.es/product_images/271492/271492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 7.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.126,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303756",
+      "sku_id": "303756",
+      "brand": "Dulcesol",
+      "display_name": "Flaminguitos pinky Dulcesol 150 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/303756",
+      "thumbnail": "https://www.dia.es/product_images/303756/303756_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42843",
+      "sku_id": "42843",
+      "brand": "El Molino de Dia",
+      "display_name": "Brazo relleno de fresa El Molino de Dia 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/42843",
+      "thumbnail": "https://www.dia.es/product_images/42843/42843_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 5.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271497",
+      "sku_id": "271497",
+      "brand": "Dulcesol",
+      "display_name": "Briochoco con pepitas de chocolate Dulcesol 160 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271497",
+      "thumbnail": "https://www.dia.es/product_images/271497/271497_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 8.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312886",
+      "sku_id": "312886",
+      "brand": "Pelayo",
+      "display_name": "Rosquillas azucaradas Pelayo 225 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/312886",
+      "thumbnail": "https://www.dia.es/product_images/312886/312886_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 7.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293030",
+      "sku_id": "293030",
+      "brand": "Dulcesol",
+      "display_name": "Mini brownies de chocolate Dulcesol 115 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/293030",
+      "thumbnail": "https://www.dia.es/product_images/293030/293030_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271501",
+      "sku_id": "271501",
+      "brand": "Dulcesol",
+      "display_name": "Cañas de cacao rellenas de crema Dulcesol 153 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271501",
+      "thumbnail": "https://www.dia.es/product_images/271501/271501_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.153,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271505",
+      "sku_id": "271505",
+      "brand": "Dulcesol",
+      "display_name": "Bizcocho zebra relleno de cacao Dulcesol 120 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271505",
+      "thumbnail": "https://www.dia.es/product_images/271505/271505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182645",
+      "sku_id": "182645",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini rosquillas al cacao El Molino de Dia 155 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/182645",
+      "thumbnail": "https://www.dia.es/product_images/182645/182645_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.32,
+      "price_per_unit": 8.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.155,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271495",
+      "sku_id": "271495",
+      "brand": "Dulcesol",
+      "display_name": "Cañas rellenas de crema Dulcesol 150 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271495",
+      "thumbnail": "https://www.dia.es/product_images/271495/271495_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308714",
+      "sku_id": "308714",
+      "brand": "Cuétara",
+      "display_name": "Bizcocho sabor chocolate Cuétara 112 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/308714",
+      "thumbnail": "https://www.dia.es/product_images/308714/308714_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.112,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288720",
+      "sku_id": "288720",
+      "brand": "Oh la france",
+      "display_name": "Crêpes rellenos de cacao Oh la france 192 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/288720",
+      "thumbnail": "https://www.dia.es/product_images/288720/288720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 9.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.192,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310570",
+      "sku_id": "310570",
+      "brand": "Brioche Pasquier",
+      "display_name": "Tortitas con pepitas de chocolate Brioche Pasquier 280 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/310570",
+      "thumbnail": "https://www.dia.es/product_images/310570/310570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 3.56,
+      "price_per_unit": 12.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271507",
+      "sku_id": "271507",
+      "brand": "Dulcesol",
+      "display_name": "Chapelas pinky Dulcesol 126 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271507",
+      "thumbnail": "https://www.dia.es/product_images/271507/271507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 7.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.126,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271493",
+      "sku_id": "271493",
+      "brand": "Dulcesol",
+      "display_name": "Pandorinos rellenos de cacao Dulcesol 135 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271493",
+      "thumbnail": "https://www.dia.es/product_images/271493/271493_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 7.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141611",
+      "sku_id": "141611",
+      "brand": "El Molino de Dia",
+      "display_name": "Gofre al cacao El Molino de Dia 360 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/141611",
+      "thumbnail": "https://www.dia.es/product_images/141611/141611_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299588",
+      "sku_id": "299588",
+      "brand": "Jr Brownie",
+      "display_name": "Brownies Jr Brownie 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/299588",
+      "thumbnail": "https://www.dia.es/product_images/299588/299588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271503",
+      "sku_id": "271503",
+      "brand": "Dulcesol",
+      "display_name": "Chapelas zebra Dulcesol 126 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271503",
+      "thumbnail": "https://www.dia.es/product_images/271503/271503_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 7.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.126,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313705",
+      "sku_id": "313705",
+      "brand": "Phoskitos",
+      "display_name": "Mini Phoskitos chocolate blanco 140 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/313705",
+      "thumbnail": "https://www.dia.es/product_images/313705/313705_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 21.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "38177",
+      "sku_id": "38177",
+      "brand": "Donuts",
+      "display_name": "Donuts 208 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/38177",
+      "thumbnail": "https://www.dia.es/product_images/38177/38177_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.208,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307916",
+      "sku_id": "307916",
+      "brand": "Dulcesol",
+      "display_name": "Lunas al cacao Dulcesol 110 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/307916",
+      "thumbnail": "https://www.dia.es/product_images/307916/307916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 9.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "89469",
+      "sku_id": "89469",
+      "brand": "Codan",
+      "display_name": "Conchas de chocolate Codan 330 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/89469",
+      "thumbnail": "https://www.dia.es/product_images/89469/89469_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107385",
+      "sku_id": "107385",
+      "brand": "Fontaneda",
+      "display_name": "Bizcocho ositos lulú rellenos de chocolate Fontaneda 150 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/107385",
+      "thumbnail": "https://www.dia.es/product_images/107385/107385_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 15.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308715",
+      "sku_id": "308715",
+      "brand": "Cuétara",
+      "display_name": "Bizcocho sabor chocolate blanco Cuétara 112 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/308715",
+      "thumbnail": "https://www.dia.es/product_images/308715/308715_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 13.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.112,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303687",
+      "sku_id": "303687",
+      "brand": "El cateto",
+      "display_name": "Rosquillas de azúcar El cateto 260 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/303687",
+      "thumbnail": "https://www.dia.es/product_images/303687/303687_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 6.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187457",
+      "sku_id": "187457",
+      "brand": "Monjas",
+      "display_name": "Rosquillas Monjas 275 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/187457",
+      "thumbnail": "https://www.dia.es/product_images/187457/187457_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312729",
+      "sku_id": "312729",
+      "brand": "Dulcesol",
+      "display_name": "Bracitos de cacao rellenos de trufa Dulcesol 105 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/312729",
+      "thumbnail": "https://www.dia.es/product_images/312729/312729_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 9.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "65834",
+      "sku_id": "65834",
+      "brand": "Donettes",
+      "display_name": "Donettes 176 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/65834",
+      "thumbnail": "https://www.dia.es/product_images/65834/65834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.176,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287740",
+      "sku_id": "287740",
+      "brand": "El Molino de Dia",
+      "display_name": "Brownies de chocolate El Molino de Dia 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/287740",
+      "thumbnail": "https://www.dia.es/product_images/287740/287740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303755",
+      "sku_id": "303755",
+      "brand": "Dulcesol",
+      "display_name": "Chapelas extracao Dulcesol 126 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/303755",
+      "thumbnail": "https://www.dia.es/product_images/303755/303755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 7.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.126,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310815",
+      "sku_id": "310815",
+      "brand": "Lacasitos",
+      "display_name": "Gofre de chocolate Lacasitos 80 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/310815",
+      "thumbnail": "https://www.dia.es/product_images/310815/310815_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 16.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "73170",
+      "sku_id": "73170",
+      "brand": "Bollycao",
+      "display_name": "Bollycao 228 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/73170",
+      "thumbnail": "https://www.dia.es/product_images/73170/73170_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 13.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.228,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309235",
+      "sku_id": "309235",
+      "brand": "Dulcesol",
+      "display_name": "Cuadrados de cacao relleno sabor trufa Dulcesol 114 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/309235",
+      "thumbnail": "https://www.dia.es/product_images/309235/309235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.114,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271500",
+      "sku_id": "271500",
+      "brand": "Dulcesol",
+      "display_name": "Bracitos de azúcar Dulcesol 120 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/271500",
+      "thumbnail": "https://www.dia.es/product_images/271500/271500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43712",
+      "sku_id": "43712",
+      "brand": "Phoskitos",
+      "display_name": "Phoskitos 160 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/43712",
+      "thumbnail": "https://www.dia.es/product_images/43712/43712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 19.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294350",
+      "sku_id": "294350",
+      "brand": "Dulcesol",
+      "display_name": "vulcanitos de crema Dulcesol 143 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/294350",
+      "thumbnail": "https://www.dia.es/product_images/294350/294350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.143,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "100947",
+      "sku_id": "100947",
+      "brand": "Weikis",
+      "display_name": "Weikis 240 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/100947",
+      "thumbnail": "https://www.dia.es/product_images/100947/100947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 12.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182476",
+      "sku_id": "182476",
+      "brand": "Milka",
+      "display_name": "Bizcocho chocotrio Milka 150 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/182476",
+      "thumbnail": "https://www.dia.es/product_images/182476/182476_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 20.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "145706",
+      "sku_id": "145706",
+      "brand": "Milka",
+      "display_name": "Bizcocho relleno choco & cake Milka 175 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/145706",
+      "thumbnail": "https://www.dia.es/product_images/145706/145706_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 17.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294454",
+      "sku_id": "294454",
+      "brand": "Milka",
+      "display_name": "Choco brookie Milka 132 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/294454",
+      "thumbnail": "https://www.dia.es/product_images/294454/294454_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 22.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.132,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187851",
+      "sku_id": "187851",
+      "brand": "Milka",
+      "display_name": "Bizcocho tender moo Milka 140 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/187851",
+      "thumbnail": "https://www.dia.es/product_images/187851/187851_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 16.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "226662",
+      "sku_id": "226662",
+      "brand": "Oceanix",
+      "display_name": "Bizcochitos rellenos de leche y chocolate Oceanix 160 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/226662",
+      "thumbnail": "https://www.dia.es/product_images/226662/226662_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 19.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307219",
+      "sku_id": "307219",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Lata cascanueces decorativa con rosquillas chocolate Dia Dulce Noel 200 g ",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/307219",
+      "thumbnail": "https://www.dia.es/product_images/307219/307219_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 24.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "258197",
+      "sku_id": "258197",
+      "brand": "Dulcesol",
+      "display_name": "Mini lunas de cacao Doraemon Dulcesol 180 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/258197",
+      "thumbnail": "https://www.dia.es/product_images/258197/258197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "179614",
+      "sku_id": "179614",
+      "brand": "Bimbo",
+      "display_name": "Pantera Rosa Bimbo 159 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/179614",
+      "thumbnail": "https://www.dia.es/product_images/179614/179614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 16.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.159,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41173",
+      "sku_id": "41173",
+      "brand": "Donettes",
+      "display_name": "Donettes rayados 176 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/41173",
+      "thumbnail": "https://www.dia.es/product_images/41173/41173_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.176,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270807",
+      "sku_id": "270807",
+      "brand": "Milka",
+      "display_name": "Pastelitos choc & choc Milka 150 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/270807",
+      "thumbnail": "https://www.dia.es/product_images/270807/270807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 17.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144325",
+      "sku_id": "144325",
+      "brand": "Cuétara",
+      "display_name": "Bizcochitos rellenos Cuétara TostaRica 125 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/144325",
+      "thumbnail": "https://www.dia.es/product_images/144325/144325_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 23.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "121001",
+      "sku_id": "121001",
+      "brand": "Donuts",
+      "display_name": "Berlinas fondant Donuts 4 unidades 228 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/121001",
+      "thumbnail": "https://www.dia.es/product_images/121001/121001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 13.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.228,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

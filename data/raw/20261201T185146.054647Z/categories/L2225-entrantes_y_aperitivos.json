@@ -1,0 +1,806 @@
+{
+  "id": "L2225",
+  "name": "Entrantes y aperitivos",
+  "products": [
+    {
+      "id": "312575",
+      "sku_id": "312575",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Nachos dipeo navideño Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312575",
+      "thumbnail": "https://www.dia.es/product_images/312575/312575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 7.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303695",
+      "sku_id": "303695",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor queso curado y trufa Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/303695",
+      "thumbnail": "https://www.dia.es/product_images/303695/303695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312573",
+      "sku_id": "312573",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor confit de pato Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/312573",
+      "thumbnail": "https://www.dia.es/product_images/312573/312573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312574",
+      "sku_id": "312574",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor mantequilla y finas hierbas Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/312574",
+      "thumbnail": "https://www.dia.es/product_images/312574/312574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 11.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294394",
+      "sku_id": "294394",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas gourmet extra crujientes Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/294394",
+      "thumbnail": "https://www.dia.es/product_images/294394/294394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286996",
+      "sku_id": "286996",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor jamón ibérico Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/286996",
+      "thumbnail": "https://www.dia.es/product_images/286996/286996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 11.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302923",
+      "sku_id": "302923",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de cerdo ibérico con trufa Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302923",
+      "thumbnail": "https://www.dia.es/product_images/302923/302923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302924",
+      "sku_id": "302924",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de cerdo ibérico con higos Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302924",
+      "thumbnail": "https://www.dia.es/product_images/302924/302924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302925",
+      "sku_id": "302925",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de cerdo ibérico con moscatel Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302925",
+      "thumbnail": "https://www.dia.es/product_images/302925/302925_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307246",
+      "sku_id": "307246",
+      "brand": "Selección de Dia",
+      "display_name": "Crema tartufata Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307246",
+      "thumbnail": "https://www.dia.es/product_images/307246/307246_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307248",
+      "sku_id": "307248",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de boletus Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307248",
+      "thumbnail": "https://www.dia.es/product_images/307248/307248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295195",
+      "sku_id": "295195",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de queso de cabra con anacardos Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/295195",
+      "thumbnail": "https://www.dia.es/product_images/295195/295195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295196",
+      "sku_id": "295196",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de queso azul con cebolla caramelizada Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/295196",
+      "thumbnail": "https://www.dia.es/product_images/295196/295196_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280341",
+      "sku_id": "280341",
+      "brand": "Aoste",
+      "display_name": "Mousse de pato Aoste 100 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/280341",
+      "thumbnail": "https://www.dia.es/product_images/280341/280341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 20.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "213550",
+      "sku_id": "213550",
+      "brand": "Martiko",
+      "display_name": "Paté de pato superior Martiko 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/213550",
+      "thumbnail": "https://www.dia.es/product_images/213550/213550_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 22.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312576",
+      "sku_id": "312576",
+      "brand": "La cuina",
+      "display_name": "Paté dúo pimienta y finas hierbas La Cuina 2 x 50 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/312576",
+      "thumbnail": "https://www.dia.es/product_images/312576/312576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312577",
+      "sku_id": "312577",
+      "brand": "La cuina",
+      "display_name": "Paté dúo trufa y cebolla La Cuina 2 x 50 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/312577",
+      "thumbnail": "https://www.dia.es/product_images/312577/312577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276249",
+      "sku_id": "276249",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas con arándanos El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/276249",
+      "thumbnail": "https://www.dia.es/product_images/276249/276249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183247",
+      "sku_id": "183247",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas con pasas El Molino de Dia 110 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/183247",
+      "thumbnail": "https://www.dia.es/product_images/183247/183247_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 9.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "104447",
+      "sku_id": "104447",
+      "brand": "Ortiz",
+      "display_name": "Mini tostas rectangulares Ortiz 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/104447",
+      "thumbnail": "https://www.dia.es/product_images/104447/104447_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314104",
+      "sku_id": "314104",
+      "brand": "Ortiz",
+      "display_name": "Mini tostas sabor trufa Ortiz 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/314104",
+      "thumbnail": "https://www.dia.es/product_images/314104/314104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311505",
+      "sku_id": "311505",
+      "brand": "Dia Láctea",
+      "display_name": "Crema de queso con trufa Dia Láctea 125 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/311505",
+      "thumbnail": "https://www.dia.es/product_images/311505/311505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 12.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314429",
+      "sku_id": "314429",
+      "brand": "Can bech",
+      "display_name": "Maridajes para quesos Can Bech pack 3 x 43 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/314429",
+      "thumbnail": "https://www.dia.es/product_images/314429/314429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 20.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271977",
+      "sku_id": "271977",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos rústicos con aceite de oliva El Molino de Dia 130 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/271977",
+      "thumbnail": "https://www.dia.es/product_images/271977/271977_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 9.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278038",
+      "sku_id": "278038",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tartaletas El Molino de Dia 112 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/278038",
+      "thumbnail": "https://www.dia.es/product_images/278038/278038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 17.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.112,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286137",
+      "sku_id": "286137",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepperoncini rellenos de queso Dia Vegecampo 170 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/286137",
+      "thumbnail": "https://www.dia.es/product_images/286137/286137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 23.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312919",
+      "sku_id": "312919",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepperoncini relleno de queso e higos Dia Vegecampo 170 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/312919",
+      "thumbnail": "https://www.dia.es/product_images/312919/312919_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 23.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287250",
+      "sku_id": "287250",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sucedáneo de angulas con gambas refrigerado Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/287250",
+      "thumbnail": "https://www.dia.es/product_images/287250/287250_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263242",
+      "sku_id": "263242",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sucedáneo de angulas MSC congelado Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/263242",
+      "thumbnail": "https://www.dia.es/product_images/263242/263242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264682",
+      "sku_id": "264682",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sucedáneo de angulas refrigerado MSC Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/264682",
+      "thumbnail": "https://www.dia.es/product_images/264682/264682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107047",
+      "sku_id": "107047",
+      "brand": "La Gula del Norte",
+      "display_name": "La Gula del Norte 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/107047",
+      "thumbnail": "https://www.dia.es/product_images/107047/107047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 33.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294391",
+      "sku_id": "294391",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Potón cocido en rodajas Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/294391",
+      "thumbnail": "https://www.dia.es/product_images/294391/294391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 23.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294392",
+      "sku_id": "294392",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Taquitos de mar cocidos Dia Mari Marinera 125 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/294392",
+      "thumbnail": "https://www.dia.es/product_images/294392/294392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 19.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "179044",
+      "sku_id": "179044",
+      "brand": "Royal",
+      "display_name": "Huevas de Islandia negras Royal 50 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/179044",
+      "thumbnail": "https://www.dia.es/product_images/179044/179044_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 41.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105460",
+      "sku_id": "105460",
+      "brand": "Aguinamar",
+      "display_name": "Colas de langostino al ajillo Aguinamar 105 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/105460",
+      "thumbnail": "https://www.dia.es/product_images/105460/105460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 29.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307250",
+      "sku_id": "307250",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en salsa marinera Dia Mari Marinera 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/307250",
+      "thumbnail": "https://www.dia.es/product_images/307250/307250_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 39.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "139082",
+      "sku_id": "139082",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Zamburiñas en salsa vieira Dia Mari Marinera 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/139082",
+      "thumbnail": "https://www.dia.es/product_images/139082/139082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 32.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26914",
+      "sku_id": "26914",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Almejones al natural Dia Mari Marinera 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/26914",
+      "thumbnail": "https://www.dia.es/product_images/26914/26914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 23.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "110474",
+      "sku_id": "110474",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Berberechos al natural 60/90 piezas Dia Mari Marinera 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/110474",
+      "thumbnail": "https://www.dia.es/product_images/110474/110474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 51.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184569",
+      "sku_id": "184569",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anchoas del Cantábrico MSC en aceite de oliva Dia Mari Marinera 50 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/184569",
+      "thumbnail": "https://www.dia.es/product_images/184569/184569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

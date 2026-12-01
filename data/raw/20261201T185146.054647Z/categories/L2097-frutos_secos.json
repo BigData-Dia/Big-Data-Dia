@@ -1,0 +1,1126 @@
+{
+  "id": "L2097",
+  "name": "Frutos secos",
+  "products": [
+    {
+      "id": "214775",
+      "sku_id": "214775",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nueces peladas al natural Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/214775",
+      "thumbnail": "https://www.dia.es/product_images/214775/214775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271641",
+      "sku_id": "271641",
+      "brand": "Dia Naturmundo",
+      "display_name": "Anacardos al natural Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271641",
+      "thumbnail": "https://www.dia.es/product_images/271641/271641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 13.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222910",
+      "sku_id": "222910",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras al natural con piel Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/222910",
+      "thumbnail": "https://www.dia.es/product_images/222910/222910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 11.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310476",
+      "sku_id": "310476",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos naturales Dia Naturmundo 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/310476",
+      "thumbnail": "https://www.dia.es/product_images/310476/310476_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 19.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119605",
+      "sku_id": "119605",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos clásico Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/119605",
+      "thumbnail": "https://www.dia.es/product_images/119605/119605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271642",
+      "sku_id": "271642",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pistachos tostados con sal Dia Naturmundo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271642",
+      "thumbnail": "https://www.dia.es/product_images/271642/271642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 13.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312946",
+      "sku_id": "312946",
+      "brand": "Dia Naturmundo",
+      "display_name": "Cacahuetes fritos Gremlins Dia Naturmundo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/312946",
+      "thumbnail": "https://www.dia.es/product_images/312946/312946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 3.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290564",
+      "sku_id": "290564",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nuez pecana Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/290564",
+      "thumbnail": "https://www.dia.es/product_images/290564/290564_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 19.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271643",
+      "sku_id": "271643",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pistachos tostados sin sal añadida Dia Naturmundo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271643",
+      "thumbnail": "https://www.dia.es/product_images/271643/271643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 13.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298912",
+      "sku_id": "298912",
+      "brand": "Dia Naturmundo",
+      "display_name": "Cacahuetes tostados sin sal añadida Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/298912",
+      "thumbnail": "https://www.dia.es/product_images/298912/298912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 5.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307143",
+      "sku_id": "307143",
+      "brand": "Dia Naturmundo",
+      "display_name": "Anacardos tostados sin sal añadida Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/307143",
+      "thumbnail": "https://www.dia.es/product_images/307143/307143_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.03,
+      "price_per_unit": 13.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162083",
+      "sku_id": "162083",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Pipas gigantes con sal Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/162083",
+      "thumbnail": "https://www.dia.es/product_images/162083/162083_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277767",
+      "sku_id": "277767",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Cacahuetes fritos con miel Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/277767",
+      "thumbnail": "https://www.dia.es/product_images/277767/277767_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 8.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275650",
+      "sku_id": "275650",
+      "brand": "Dia Naturmundo",
+      "display_name": "Anacardos fritos Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/275650",
+      "thumbnail": "https://www.dia.es/product_images/275650/275650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220831",
+      "sku_id": "220831",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras fritas Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/220831",
+      "thumbnail": "https://www.dia.es/product_images/220831/220831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 14.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309204",
+      "sku_id": "309204",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos tostados sin sal añadida Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/309204",
+      "thumbnail": "https://www.dia.es/product_images/309204/309204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 18.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312942",
+      "sku_id": "312942",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Pipas gigantes aguasal Gremlins Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/312942",
+      "thumbnail": "https://www.dia.es/product_images/312942/312942_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309778",
+      "sku_id": "309778",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pistachos pelados al natural Dia Naturmundo 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/309778",
+      "thumbnail": "https://www.dia.es/product_images/309778/309778_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 33.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "63978",
+      "sku_id": "63978",
+      "brand": "Grefusa",
+      "display_name": "Pipas tijuana Grefusa 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/63978",
+      "thumbnail": "https://www.dia.es/product_images/63978/63978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 11.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260924",
+      "sku_id": "260924",
+      "brand": null,
+      "display_name": "Castañas 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/260924",
+      "thumbnail": "https://www.dia.es/product_images/260924/260924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309779",
+      "sku_id": "309779",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nueces troceadas Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/309779",
+      "thumbnail": "https://www.dia.es/product_images/309779/309779_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 11.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119604",
+      "sku_id": "119604",
+      "brand": "Dia Naturmundo",
+      "display_name": "Cacahuete con cáscara sin sal Dia Naturmundo 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/119604",
+      "thumbnail": "https://www.dia.es/product_images/119604/119604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 3.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286894",
+      "sku_id": "286894",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Maíz frito sabor barbacoa Dia Snack Maniac 170 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/286894",
+      "thumbnail": "https://www.dia.es/product_images/286894/286894_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253837",
+      "sku_id": "253837",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras peladas al natural Dia Naturmundo 125 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/253837",
+      "thumbnail": "https://www.dia.es/product_images/253837/253837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 15.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306002",
+      "sku_id": "306002",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nuez de Brasil Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/306002",
+      "thumbnail": "https://www.dia.es/product_images/306002/306002_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.63,
+      "price_per_unit": 17.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310026",
+      "sku_id": "310026",
+      "brand": "Dlu Nature",
+      "display_name": "Castañas peladas y tostadas Dlu Nature 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/310026",
+      "thumbnail": "https://www.dia.es/product_images/310026/310026_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 14.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271639",
+      "sku_id": "271639",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pipas peladas Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271639",
+      "thumbnail": "https://www.dia.es/product_images/271639/271639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305210",
+      "sku_id": "305210",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos naturales Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/305210",
+      "thumbnail": "https://www.dia.es/product_images/305210/305210_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17633",
+      "sku_id": "17633",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pistacho tostado salado Dia Naturmundo 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/17633",
+      "thumbnail": "https://www.dia.es/product_images/17633/17633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 12.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282883",
+      "sku_id": "282883",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Pipas gigantes sin sal Dia Snack Maniac 125 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/282883",
+      "thumbnail": "https://www.dia.es/product_images/282883/282883_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 7.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "125616",
+      "sku_id": "125616",
+      "brand": "Dia Naturmundo",
+      "display_name": "Avellanas tostadas sin sal añadida Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/125616",
+      "thumbnail": "https://www.dia.es/product_images/125616/125616_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 19.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275588",
+      "sku_id": "275588",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras tostadas con piel sin sal Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/275588",
+      "thumbnail": "https://www.dia.es/product_images/275588/275588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 14.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286029",
+      "sku_id": "286029",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras recubiertas con chocolate negro Dia Naturmundo 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/286029",
+      "thumbnail": "https://www.dia.es/product_images/286029/286029_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 22.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220830",
+      "sku_id": "220830",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras tostadas con piel Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/220830",
+      "thumbnail": "https://www.dia.es/product_images/220830/220830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 12.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144801",
+      "sku_id": "144801",
+      "brand": "Dia Naturmundo",
+      "display_name": "Piñones al natural Dia Naturmundo 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/144801",
+      "thumbnail": "https://www.dia.es/product_images/144801/144801_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 49.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307787",
+      "sku_id": "307787",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Maíz frito gigante Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/307787",
+      "thumbnail": "https://www.dia.es/product_images/307787/307787_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310477",
+      "sku_id": "310477",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos clásico Dia Naturmundo 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/310477",
+      "thumbnail": "https://www.dia.es/product_images/310477/310477_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 19.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294942",
+      "sku_id": "294942",
+      "brand": "Dia Naturmundo",
+      "display_name": "Cacahuetes recubiertos de 3 chocolates Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/294942",
+      "thumbnail": "https://www.dia.es/product_images/294942/294942_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275044",
+      "sku_id": "275044",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nuez de macadamia tostada con sal Dia Naturmundo 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/275044",
+      "thumbnail": "https://www.dia.es/product_images/275044/275044_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 28.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284861",
+      "sku_id": "284861",
+      "brand": "Ecocesta",
+      "display_name": "Semillas de chía Ecocesta 160 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/284861",
+      "thumbnail": "https://www.dia.es/product_images/284861/284861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 14.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294818",
+      "sku_id": "294818",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pistachos recubiertos de chocolate con leche Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/294818",
+      "thumbnail": "https://www.dia.es/product_images/294818/294818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 23.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305613",
+      "sku_id": "305613",
+      "brand": "Chulapas",
+      "display_name": "Pipas saladas Chulapas 110 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/305613",
+      "thumbnail": "https://www.dia.es/product_images/305613/305613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 13.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "99132",
+      "sku_id": "99132",
+      "brand": "Grefusa",
+      "display_name": "Pipas con sal Grefusa 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/99132",
+      "thumbnail": "https://www.dia.es/product_images/99132/99132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 10.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286028",
+      "sku_id": "286028",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nueces recubiertas con chocolate con leche Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/286028",
+      "thumbnail": "https://www.dia.es/product_images/286028/286028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 22.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311484",
+      "sku_id": "311484",
+      "brand": "Prunita",
+      "display_name": "Nueces peladas Prunita 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/311484",
+      "thumbnail": "https://www.dia.es/product_images/311484/311484_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 10.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312571",
+      "sku_id": "312571",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nuez pecana con chocolate blanco y caramelo Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/312571",
+      "thumbnail": "https://www.dia.es/product_images/312571/312571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 23.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306140",
+      "sku_id": "306140",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos sabor trufa Dia Naturmundo 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/306140",
+      "thumbnail": "https://www.dia.es/product_images/306140/306140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 15.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312651",
+      "sku_id": "312651",
+      "brand": "Lacasa",
+      "display_name": "Pistachos con chocolate con leche Lacasa 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/312651",
+      "thumbnail": "https://www.dia.es/product_images/312651/312651_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 45.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297836",
+      "sku_id": "297836",
+      "brand": "Manzanares",
+      "display_name": "Pipas tostadas con leña Manzanares 360 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/297836",
+      "thumbnail": "https://www.dia.es/product_images/297836/297836_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304100",
+      "sku_id": "304100",
+      "brand": "Ecocesta",
+      "display_name": "Semillas molidas de lino con coco y almendra Ecocesta 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/304100",
+      "thumbnail": "https://www.dia.es/product_images/304100/304100_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 4.75,
+      "price_per_unit": 23.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222906",
+      "sku_id": "222906",
+      "brand": "Dia Naturmundo",
+      "display_name": "Cacahuetes con cáscara salados Dia Naturmundo 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/222906",
+      "thumbnail": "https://www.dia.es/product_images/222906/222906_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 4.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284860",
+      "sku_id": "284860",
+      "brand": "Ecocesta",
+      "display_name": "Semillas de lino dorado Ecocesta 160 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/284860",
+      "thumbnail": "https://www.dia.es/product_images/284860/284860_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 14.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284859",
+      "sku_id": "284859",
+      "brand": "Ecocesta",
+      "display_name": "Sésamo tostado Ecocesta 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/284859",
+      "thumbnail": "https://www.dia.es/product_images/284859/284859_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267268",
+      "sku_id": "267268",
+      "brand": "Grefusa",
+      "display_name": "Pipas Grefusa Piponazo 119 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/267268",
+      "thumbnail": "https://www.dia.es/product_images/267268/267268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 16.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.119,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313092",
+      "sku_id": "313092",
+      "brand": "Prunita",
+      "display_name": "Almendras con cáscara tostadas Prunita 425 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/313092",
+      "thumbnail": "https://www.dia.es/product_images/313092/313092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 11.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314980",
+      "sku_id": "314980",
+      "brand": "Emilio arias",
+      "display_name": "Pipas aguasal Emilio Arias 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/314980",
+      "thumbnail": "https://www.dia.es/product_images/314980/314980_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

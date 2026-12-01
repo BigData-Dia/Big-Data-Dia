@@ -1,0 +1,1526 @@
+{
+  "id": "L2282",
+  "name": "Snacks salados",
+  "products": [
+    {
+      "id": "16073",
+      "sku_id": "16073",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Conos de maíz sabor queso y bacon Dia Snack Maniac 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/16073",
+      "thumbnail": "https://www.dia.es/product_images/16073/16073_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 7.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "23253",
+      "sku_id": "23253",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Torzitos Dia Snack Maniac 120 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/23253",
+      "thumbnail": "https://www.dia.es/product_images/23253/23253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 7.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1530",
+      "sku_id": "1530",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Tiras de maíz sabor barbacoa Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/1530",
+      "thumbnail": "https://www.dia.es/product_images/1530/1530_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 5.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83685",
+      "sku_id": "83685",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Palomitas sabor mantequilla Dia Snack Maniac 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/83685",
+      "thumbnail": "https://www.dia.es/product_images/83685/83685_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 9.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313509",
+      "sku_id": "313509",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Likes sabor barbacoa Dia Snack Maniac 65 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/313509",
+      "thumbnail": "https://www.dia.es/product_images/313509/313509_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 16.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312979",
+      "sku_id": "312979",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Cóctel de aperitivos Gremlins Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312979",
+      "thumbnail": "https://www.dia.es/product_images/312979/312979_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 8.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252314",
+      "sku_id": "252314",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Bolazos sabor queso Dia Snack Maniac 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/252314",
+      "thumbnail": "https://www.dia.es/product_images/252314/252314_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 9.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296683",
+      "sku_id": "296683",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Ganchitos sabor queso Dia Snack Maniac 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/296683",
+      "thumbnail": "https://www.dia.es/product_images/296683/296683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312967",
+      "sku_id": "312967",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Torreznos Gremlins Dia Snack Maniac 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312967",
+      "thumbnail": "https://www.dia.es/product_images/312967/312967_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294775",
+      "sku_id": "294775",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Sustillos sabor bacon y queso Dia Snack Maniac 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/294775",
+      "thumbnail": "https://www.dia.es/product_images/294775/294775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 12.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277828",
+      "sku_id": "277828",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Nachos naturales Dia Snack Maniac bolsa 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/277828",
+      "thumbnail": "https://www.dia.es/product_images/277828/277828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312976",
+      "sku_id": "312976",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Nachos tex-mex Gremlins Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312976",
+      "thumbnail": "https://www.dia.es/product_images/312976/312976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 6.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312947",
+      "sku_id": "312947",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Palomitas con sal para microondas Gremlins Dia Snack Maniac 270 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312947",
+      "thumbnail": "https://www.dia.es/product_images/312947/312947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 4.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189130",
+      "sku_id": "189130",
+      "brand": "Jumpers",
+      "display_name": "Jumpers sabor mantequilla 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/189130",
+      "thumbnail": "https://www.dia.es/product_images/189130/189130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.52,
+      "price_per_unit": 15.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16228",
+      "sku_id": "16228",
+      "brand": "Tosfrit",
+      "display_name": "Kaskys Tosfrit 120 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/16228",
+      "thumbnail": "https://www.dia.es/product_images/16228/16228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 9.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306905",
+      "sku_id": "306905",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Palitos de patata Dia Snack Maniac 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/306905",
+      "thumbnail": "https://www.dia.es/product_images/306905/306905_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 11.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "120825",
+      "sku_id": "120825",
+      "brand": "Tosfrit",
+      "display_name": "Apetinas sabor ketchup Tosfrit 90 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/120825",
+      "thumbnail": "https://www.dia.es/product_images/120825/120825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 13.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101148",
+      "sku_id": "101148",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Sticks 96 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/101148",
+      "thumbnail": "https://www.dia.es/product_images/101148/101148_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 20.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.096,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129665",
+      "sku_id": "129665",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Palomitas sabor mantequilla para microondas Dia Snack Maniac 270 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/129665",
+      "thumbnail": "https://www.dia.es/product_images/129665/129665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 4.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83684",
+      "sku_id": "83684",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Dianitos Dia Snack Maniac 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/83684",
+      "thumbnail": "https://www.dia.es/product_images/83684/83684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212249",
+      "sku_id": "212249",
+      "brand": "Doritos",
+      "display_name": "Doritos Bits original barbacoa 40 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/212249",
+      "thumbnail": "https://www.dia.es/product_images/212249/212249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 1.25,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "11614",
+      "sku_id": "11614",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Pandilla 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/11614",
+      "thumbnail": "https://www.dia.es/product_images/11614/11614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 25.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141494",
+      "sku_id": "141494",
+      "brand": "Fritos",
+      "display_name": "Fritos barbacoa 49 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/141494",
+      "thumbnail": "https://www.dia.es/product_images/141494/141494_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 10.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.049,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "85499",
+      "sku_id": "85499",
+      "brand": "Risi",
+      "display_name": "Risketos Risi 120 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/85499",
+      "thumbnail": "https://www.dia.es/product_images/85499/85499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64783",
+      "sku_id": "64783",
+      "brand": "Popitas",
+      "display_name": "Palomitas con sal para microondas Popitas 300 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/64783",
+      "thumbnail": "https://www.dia.es/product_images/64783/64783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 7.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277834",
+      "sku_id": "277834",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Cortezas Dia Snack Maniac 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/277834",
+      "thumbnail": "https://www.dia.es/product_images/277834/277834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 13.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303835",
+      "sku_id": "303835",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mini aros de maíz Dia Snack Maniac 45 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/303835",
+      "thumbnail": "https://www.dia.es/product_images/303835/303835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56174",
+      "sku_id": "56174",
+      "brand": "Cheetos",
+      "display_name": "Chettos Pelotazos 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/56174",
+      "thumbnail": "https://www.dia.es/product_images/56174/56174_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271831",
+      "sku_id": "271831",
+      "brand": "Grefusa",
+      "display_name": "Gublins Grefusa 135 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/271831",
+      "thumbnail": "https://www.dia.es/product_images/271831/271831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.73,
+      "price_per_unit": 12.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188945",
+      "sku_id": "188945",
+      "brand": "Doritos",
+      "display_name": "Doritos Tex-Mex 225 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/188945",
+      "thumbnail": "https://www.dia.es/product_images/188945/188945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 13.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209565",
+      "sku_id": "209565",
+      "brand": "Tosfrit",
+      "display_name": "Surtido de snacks Picoteo Tosfrit 90 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/209565",
+      "thumbnail": "https://www.dia.es/product_images/209565/209565_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141495",
+      "sku_id": "141495",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Pelotazos 36 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/141495",
+      "thumbnail": "https://www.dia.es/product_images/141495/141495_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 13.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.036,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247144",
+      "sku_id": "247144",
+      "brand": "Lay's",
+      "display_name": "Lay's 3D's sabor queso y bacon 85 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/247144",
+      "thumbnail": "https://www.dia.es/product_images/247144/247144_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 22.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309207",
+      "sku_id": "309207",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Torreznos sabor barbacoa Dia Snack Maniac 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/309207",
+      "thumbnail": "https://www.dia.es/product_images/309207/309207_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16630",
+      "sku_id": "16630",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Cortezas de trigo Dia Snack Maniac 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/16630",
+      "thumbnail": "https://www.dia.es/product_images/16630/16630_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 10.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11610",
+      "sku_id": "11610",
+      "brand": "Doritos",
+      "display_name": "Doritos Tex-Mex 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/11610",
+      "thumbnail": "https://www.dia.es/product_images/11610/11610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 14.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305826",
+      "sku_id": "305826",
+      "brand": "Smileat",
+      "display_name": "Snack infantil con fresa y plátano smilitos Smileat 25 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/305826",
+      "thumbnail": "https://www.dia.es/product_images/305826/305826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "232731",
+      "sku_id": "232731",
+      "brand": "Takis",
+      "display_name": "Takis fuego 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/232731",
+      "thumbnail": "https://www.dia.es/product_images/232731/232731_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 18.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "224959",
+      "sku_id": "224959",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Pandilla 20 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/224959",
+      "thumbnail": "https://www.dia.es/product_images/224959/224959_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "150876",
+      "sku_id": "150876",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Gustosines 25 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/150876",
+      "thumbnail": "https://www.dia.es/product_images/150876/150876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 2,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "141492",
+      "sku_id": "141492",
+      "brand": "Lay's",
+      "display_name": "Lay's 3D's sabor queso y bacon 28 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/141492",
+      "thumbnail": "https://www.dia.es/product_images/141492/141492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 17.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.028,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313573",
+      "sku_id": "313573",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Nachos naturales Dia Snack Maniac 300 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/313573",
+      "thumbnail": "https://www.dia.es/product_images/313573/313573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 5.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11620",
+      "sku_id": "11620",
+      "brand": "Fritos",
+      "display_name": "Fritos barbacoa 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/11620",
+      "thumbnail": "https://www.dia.es/product_images/11620/11620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303836",
+      "sku_id": "303836",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mix snacks mini Dia Snack Maniac 34 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/303836",
+      "thumbnail": "https://www.dia.es/product_images/303836/303836_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 13.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.034,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272910",
+      "sku_id": "272910",
+      "brand": "Grefusa",
+      "display_name": "Papadelta Grefusa 73 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/272910",
+      "thumbnail": "https://www.dia.es/product_images/272910/272910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 24.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.073,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142233",
+      "sku_id": "142233",
+      "brand": "Doritos",
+      "display_name": "Doritos Sweet Chilli 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/142233",
+      "thumbnail": "https://www.dia.es/product_images/142233/142233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 14.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308513",
+      "sku_id": "308513",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mini bolas sabor queso Dia Snack Maniac 30 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/308513",
+      "thumbnail": "https://www.dia.es/product_images/308513/308513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17313",
+      "sku_id": "17313",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Rizos 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/17313",
+      "thumbnail": "https://www.dia.es/product_images/17313/17313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305615",
+      "sku_id": "305615",
+      "brand": "Aspil",
+      "display_name": "Aspitos Bio 6 x 6 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/305615",
+      "thumbnail": "https://www.dia.es/product_images/305615/305615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 43.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42455",
+      "sku_id": "42455",
+      "brand": "Risi",
+      "display_name": "Aperitivo de maíz horneado Risi 85 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/42455",
+      "thumbnail": "https://www.dia.es/product_images/42455/42455_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 17.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311432",
+      "sku_id": "311432",
+      "brand": "Doritos",
+      "display_name": "Doritos Bits tex mex 35 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/311432",
+      "thumbnail": "https://www.dia.es/product_images/311432/311432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 14.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "238443",
+      "sku_id": "238443",
+      "brand": "Doritos",
+      "display_name": "Doritos Dippas 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/238443",
+      "thumbnail": "https://www.dia.es/product_images/238443/238443_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "111344",
+      "sku_id": "111344",
+      "brand": "Risi",
+      "display_name": "Aperitivo frito Risi 115 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/111344",
+      "thumbnail": "https://www.dia.es/product_images/111344/111344_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.53,
+      "price_per_unit": 13.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262784",
+      "sku_id": "262784",
+      "brand": "Matutano",
+      "display_name": "Mix Ups snacks sabor queso 125 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/262784",
+      "thumbnail": "https://www.dia.es/product_images/262784/262784_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11622",
+      "sku_id": "11622",
+      "brand": "Lay's",
+      "display_name": "Boca Bits 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/11622",
+      "thumbnail": "https://www.dia.es/product_images/11622/11622_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 25.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311431",
+      "sku_id": "311431",
+      "brand": "Doritos",
+      "display_name": "Doritos Bits sweet chilli 40 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/311431",
+      "thumbnail": "https://www.dia.es/product_images/311431/311431_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 12.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306421",
+      "sku_id": "306421",
+      "brand": "Takis",
+      "display_name": "Takis blue heat 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/306421",
+      "thumbnail": "https://www.dia.es/product_images/306421/306421_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 18.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307179",
+      "sku_id": "307179",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Palomitas dulces Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/307179",
+      "thumbnail": "https://www.dia.es/product_images/307179/307179_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 10.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269527",
+      "sku_id": "269527",
+      "brand": "Hero",
+      "display_name": "Snack infantil de zanahoria y maíz bio Hero Solo 40 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/269527",
+      "thumbnail": "https://www.dia.es/product_images/269527/269527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 69.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203728",
+      "sku_id": "203728",
+      "brand": "Cheetos",
+      "display_name": "Cheetos Gustosines 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/203728",
+      "thumbnail": "https://www.dia.es/product_images/203728/203728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 21.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311433",
+      "sku_id": "311433",
+      "brand": "Matutano",
+      "display_name": "Matutano xplorers 90 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/311433",
+      "thumbnail": "https://www.dia.es/product_images/311433/311433_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 11.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277830",
+      "sku_id": "277830",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Palomitas con sal Dia Snack Maniac 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/277830",
+      "thumbnail": "https://www.dia.es/product_images/277830/277830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 13.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "82072",
+      "sku_id": "82072",
+      "brand": "Doritos",
+      "display_name": "Doritos Tex-Mex 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/82072",
+      "thumbnail": "https://www.dia.es/product_images/82072/82072_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "313520",
+      "sku_id": "313520",
+      "brand": "Fritos Pérez",
+      "display_name": "Palomitas con mantequilla para microondas Fritos Pérez 300 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/313520",
+      "thumbnail": "https://www.dia.es/product_images/313520/313520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 4.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312778",
+      "sku_id": "312778",
+      "brand": "Matutano",
+      "display_name": "Matutano gravitis 90 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312778",
+      "thumbnail": "https://www.dia.es/product_images/312778/312778_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 11.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312575",
+      "sku_id": "312575",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Nachos dipeo navideño Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/312575",
+      "thumbnail": "https://www.dia.es/product_images/312575/312575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 7.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314119",
+      "sku_id": "314119",
+      "brand": "Doritos",
+      "display_name": "Doritos dippas al toque de lima 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/314119",
+      "thumbnail": "https://www.dia.es/product_images/314119/314119_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 10.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "4670",
+      "sku_id": "4670",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Maíz para palomitas Dia Snack Maniac 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/4670",
+      "thumbnail": "https://www.dia.es/product_images/4670/4670_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 3.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295285",
+      "sku_id": "295285",
+      "brand": "Hero",
+      "display_name": "Snack infantil de maíz y avena puffs bio Hero Solo 25 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/295285",
+      "thumbnail": "https://www.dia.es/product_images/295285/295285_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.62,
+      "price_per_unit": 6.48,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "314648",
+      "sku_id": "314648",
+      "brand": "Cheetos",
+      "display_name": "Cheetos cola y vainilla 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/314648",
+      "thumbnail": "https://www.dia.es/product_images/314648/314648_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 13.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141016",
+      "sku_id": "141016",
+      "brand": "Tendilla",
+      "display_name": "Torreznos Tendilla 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/141016",
+      "thumbnail": "https://www.dia.es/product_images/141016/141016_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 3.03,
+      "price_per_unit": 21.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "218490",
+      "sku_id": "218490",
+      "brand": "Tendilla",
+      "display_name": "Torreznos sabor jamón ibérico Tendilla 125 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/218490",
+      "thumbnail": "https://www.dia.es/product_images/218490/218490_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 19.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189142",
+      "sku_id": "189142",
+      "brand": "Jumpers",
+      "display_name": "Conchitas sabor ketchup Jumpers 95 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/189142",
+      "thumbnail": "https://www.dia.es/product_images/189142/189142_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 15.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.095,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "111394",
+      "sku_id": "111394",
+      "brand": "Old El Paso",
+      "display_name": "Nachips Old El Paso 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/111394",
+      "thumbnail": "https://www.dia.es/product_images/111394/111394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 11.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313143",
+      "sku_id": "313143",
+      "brand": "Grefusa",
+      "display_name": "Gublins tijuana Grefusa 135 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/313143",
+      "thumbnail": "https://www.dia.es/product_images/313143/313143_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 12.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312172",
+      "sku_id": "312172",
+      "brand": "Goodies",
+      "display_name": "Snack infantil dino puffs pizza Goodies 12 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/312172",
+      "thumbnail": "https://www.dia.es/product_images/312172/312172_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 83.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.012,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

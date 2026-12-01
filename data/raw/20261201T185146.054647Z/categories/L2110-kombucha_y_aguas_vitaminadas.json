@@ -1,0 +1,146 @@
+{
+  "id": "L2110",
+  "name": "Kombucha y aguas vitaminadas",
+  "products": [
+    {
+      "id": "310699",
+      "sku_id": "310699",
+      "brand": "Oso libre",
+      "display_name": "Kombucha con jengibre y limón Oso libre 370 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/310699",
+      "thumbnail": "https://www.dia.es/product_images/310699/310699_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277589",
+      "sku_id": "277589",
+      "brand": "Komvida",
+      "display_name": "Kombucha con jengibre y limón Komvida 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/277589",
+      "thumbnail": "https://www.dia.es/product_images/277589/277589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 11.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277590",
+      "sku_id": "277590",
+      "brand": "Komvida",
+      "display_name": "Kombucha con frutos rojos Komvida 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/277590",
+      "thumbnail": "https://www.dia.es/product_images/277590/277590_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 11.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310324",
+      "sku_id": "310324",
+      "brand": "Dia Upss",
+      "display_name": "Bebida de limón y ginseng con kéfir Dia Upss 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/310324",
+      "thumbnail": "https://www.dia.es/product_images/310324/310324_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307333",
+      "sku_id": "307333",
+      "brand": "Puro exorcismo",
+      "display_name": "Agua con gas vitaminada Puro Exorcismo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/307333",
+      "thumbnail": "https://www.dia.es/product_images/307333/307333_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 1.38,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310704",
+      "sku_id": "310704",
+      "brand": "Oso libre",
+      "display_name": "Kombucha de frambuesa Oso libre 370 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/310704",
+      "thumbnail": "https://www.dia.es/product_images/310704/310704_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305420",
+      "sku_id": "305420",
+      "brand": "Komvida",
+      "display_name": "Kombucha fibra Komvida 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/kombucha-y-aguas-vitaminadas/p/305420",
+      "thumbnail": "https://www.dia.es/product_images/305420/305420_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 10.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

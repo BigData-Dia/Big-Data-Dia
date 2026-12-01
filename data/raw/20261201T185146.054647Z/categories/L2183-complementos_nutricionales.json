@@ -1,0 +1,446 @@
+{
+  "id": "L2183",
+  "name": "Complementos nutricionales",
+  "products": [
+    {
+      "id": "306628",
+      "sku_id": "306628",
+      "brand": "Natur Tierra",
+      "display_name": "Comprimidos de Vitamina C + Zinc Natur Tierra 20 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/306628",
+      "thumbnail": "https://www.dia.es/product_images/306628/306628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "307952",
+      "sku_id": "307952",
+      "brand": "Vitaldin",
+      "display_name": "Gominolas de melatonina Vitaldin 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/307952",
+      "thumbnail": "https://www.dia.es/product_images/307952/307952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306629",
+      "sku_id": "306629",
+      "brand": "Natur Tierra",
+      "display_name": "Comprimidos de Magnesio + Vitamina B2 y B6 Natur Tierra 20 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/306629",
+      "thumbnail": "https://www.dia.es/product_images/306629/306629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310238",
+      "sku_id": "310238",
+      "brand": "Vive+",
+      "display_name": "Comprimidos efervescentes multivitaminicos Vive+ 20 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/310238",
+      "thumbnail": "https://www.dia.es/product_images/310238/310238_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "307954",
+      "sku_id": "307954",
+      "brand": "Vitaldin",
+      "display_name": "Gominolas para pelo, piel y uñas Vitaldin 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/307954",
+      "thumbnail": "https://www.dia.es/product_images/307954/307954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "312598",
+      "sku_id": "312598",
+      "brand": "Vitaldin",
+      "display_name": "Gominolas de Omega 3 Vitaldin 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/312598",
+      "thumbnail": "https://www.dia.es/product_images/312598/312598_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313077",
+      "sku_id": "313077",
+      "brand": "Just loading",
+      "display_name": "Creatina monohidrato Just loading 100 g",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/313077",
+      "thumbnail": "https://www.dia.es/product_images/313077/313077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 49.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215444",
+      "sku_id": "215444",
+      "brand": "Natur Tierra",
+      "display_name": "Comprimidos laxantes Natur Tierra 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/215444",
+      "thumbnail": "https://www.dia.es/product_images/215444/215444_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306630",
+      "sku_id": "306630",
+      "brand": "Natur Tierra",
+      "display_name": "Cápsulas probióticas Natur Tierra 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/306630",
+      "thumbnail": "https://www.dia.es/product_images/306630/306630_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 5.95,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148155",
+      "sku_id": "148155",
+      "brand": "Vivisima+",
+      "display_name": "Cápsulas de colágeno hidrolizado Vivisima+ 50 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/148155",
+      "thumbnail": "https://www.dia.es/product_images/148155/148155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314053",
+      "sku_id": "314053",
+      "brand": "Vivisima+",
+      "display_name": "Melatonina plus Vivisima+ 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/314053",
+      "thumbnail": "https://www.dia.es/product_images/314053/314053_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314054",
+      "sku_id": "314054",
+      "brand": "Vivisima+",
+      "display_name": "Valeriana Vivisima+ 60 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/314054",
+      "thumbnail": "https://www.dia.es/product_images/314054/314054_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310237",
+      "sku_id": "310237",
+      "brand": "Vive+",
+      "display_name": "Cápsulas activadoras quemagrasas Vive+ 40 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/310237",
+      "thumbnail": "https://www.dia.es/product_images/310237/310237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 0.11,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "189101",
+      "sku_id": "189101",
+      "brand": "Vive+",
+      "display_name": "Viales própolis defensas con jalea real Vive+ 12 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/189101",
+      "thumbnail": "https://www.dia.es/product_images/189101/189101_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 5.95,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "224086",
+      "sku_id": "224086",
+      "brand": "Natur Tierra",
+      "display_name": "Comprimidos para el colesterol Natur Tierra 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/224086",
+      "thumbnail": "https://www.dia.es/product_images/224086/224086_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 5.85,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "183256",
+      "sku_id": "183256",
+      "brand": "Natur Tierra",
+      "display_name": "Drenante liquído con alcachofa y zarzaparrilla Natur Tierra 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/183256",
+      "thumbnail": "https://www.dia.es/product_images/183256/183256_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 6.85,
+      "price_per_unit": 27.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "183257",
+      "sku_id": "183257",
+      "brand": "Natur Tierra",
+      "display_name": "Comprimidos antioxidantes de arándano rojo Natur Tierra 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/183257",
+      "thumbnail": "https://www.dia.es/product_images/183257/183257_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 0.19,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "141203",
+      "sku_id": "141203",
+      "brand": "Vivisima+",
+      "display_name": "Cápsulas de cola caballo Vivisima+ 50 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/141203",
+      "thumbnail": "https://www.dia.es/product_images/141203/141203_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314645",
+      "sku_id": "314645",
+      "brand": "Vivisima+",
+      "display_name": "Potenciador de la memoria Vivisima+ 50 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/314645",
+      "thumbnail": "https://www.dia.es/product_images/314645/314645_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314641",
+      "sku_id": "314641",
+      "brand": "Vivisima+",
+      "display_name": "Omega 3 Vivisima+ 60 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/314641",
+      "thumbnail": "https://www.dia.es/product_images/314641/314641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314638",
+      "sku_id": "314638",
+      "brand": "Vivisima+",
+      "display_name": "Aceite de onagra Vivisima+ 60 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/314638",
+      "thumbnail": "https://www.dia.es/product_images/314638/314638_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314055",
+      "sku_id": "314055",
+      "brand": "Vivisima+",
+      "display_name": "Colágeno hidrolizado Vivísima+ 200 g",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/314055",
+      "thumbnail": "https://www.dia.es/product_images/314055/314055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 20.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

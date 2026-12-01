@@ -1,0 +1,266 @@
+{
+  "id": "L2104",
+  "name": "Sándwiches y hamburguesas",
+  "products": [
+    {
+      "id": "313075",
+      "sku_id": "313075",
+      "brand": "Dia Al Punto",
+      "display_name": "Flautas de pollo y queso Gremlins Dia Al Punto 275 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/313075",
+      "thumbnail": "https://www.dia.es/product_images/313075/313075_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296200",
+      "sku_id": "296200",
+      "brand": "Dia Al Punto",
+      "display_name": "Flautas de bacon y 2 quesos Dia Al Punto 275 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/296200",
+      "thumbnail": "https://www.dia.es/product_images/296200/296200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "74730",
+      "sku_id": "74730",
+      "brand": "Casa Tarradellas",
+      "display_name": "Sándwich mixto Casa Tarradellas 240 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/74730",
+      "thumbnail": "https://www.dia.es/product_images/74730/74730_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 8.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310737",
+      "sku_id": "310737",
+      "brand": "Dia Al Punto",
+      "display_name": "Hamburguesa con pan brioche y salsa dulce de bacon Dia Al Punto 210 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/310737",
+      "thumbnail": "https://www.dia.es/product_images/310737/310737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 16.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284380",
+      "sku_id": "284380",
+      "brand": "Lm",
+      "display_name": "Sándwich con palitos de mar Lm 150 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/284380",
+      "thumbnail": "https://www.dia.es/product_images/284380/284380_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284379",
+      "sku_id": "284379",
+      "brand": "Lm",
+      "display_name": "Sándwich mixto cremoso Lm 150 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/284379",
+      "thumbnail": "https://www.dia.es/product_images/284379/284379_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "164095",
+      "sku_id": "164095",
+      "brand": "Ñaming",
+      "display_name": "Sándwich con pollo César Ñaming 200 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/164095",
+      "thumbnail": "https://www.dia.es/product_images/164095/164095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 12.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296202",
+      "sku_id": "296202",
+      "brand": "Dia Al Punto",
+      "display_name": "Fajitas de pollo con verduras Dia Al Punto 275 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/296202",
+      "thumbnail": "https://www.dia.es/product_images/296202/296202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190038",
+      "sku_id": "190038",
+      "brand": "Palacios",
+      "display_name": "Hamburguesa con queso Palacios 2 x 125 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/190038",
+      "thumbnail": "https://www.dia.es/product_images/190038/190038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 12.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311480",
+      "sku_id": "311480",
+      "brand": "Brooklyng town",
+      "display_name": "Hamburguesa con queso Brooklyng Town 210 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/311480",
+      "thumbnail": "https://www.dia.es/product_images/311480/311480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209287",
+      "sku_id": "209287",
+      "brand": "Ñaming",
+      "display_name": "Sándwich con atún Ñaming 200 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/209287",
+      "thumbnail": "https://www.dia.es/product_images/209287/209287_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 12.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291820",
+      "sku_id": "291820",
+      "brand": "Garden Gourmet",
+      "display_name": "Hamburguesa vegana Garden Gourmet 150 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/291820",
+      "thumbnail": "https://www.dia.es/product_images/291820/291820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 24.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250595",
+      "sku_id": "250595",
+      "brand": "Garden Gourmet",
+      "display_name": "Empanado vegetal de soja y trigo Garden Gourmet 180 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/250595",
+      "thumbnail": "https://www.dia.es/product_images/250595/250595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 19.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

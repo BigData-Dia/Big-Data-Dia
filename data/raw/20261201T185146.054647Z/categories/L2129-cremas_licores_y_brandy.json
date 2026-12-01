@@ -1,0 +1,626 @@
+{
+  "id": "L2129",
+  "name": "Cremas, licores y brandy",
+  "products": [
+    {
+      "id": "28858",
+      "sku_id": "28858",
+      "brand": "Castle Loan",
+      "display_name": "Licor de crema whisky Castle loan 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/28858",
+      "thumbnail": "https://www.dia.es/product_images/28858/28858_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 5.85,
+      "price_per_unit": 8.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "142499",
+      "sku_id": "142499",
+      "brand": "Gladiador",
+      "display_name": "Bebida espirituosa Gladiador 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/142499",
+      "thumbnail": "https://www.dia.es/product_images/142499/142499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 5.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272408",
+      "sku_id": "272408",
+      "brand": "Mourama",
+      "display_name": "Crema de orujo Mourama 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272408",
+      "thumbnail": "https://www.dia.es/product_images/272408/272408_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 6.25,
+      "price_per_unit": 8.93,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303649",
+      "sku_id": "303649",
+      "brand": "Quetzalina",
+      "display_name": "Licor crema de fresa Quetzalina 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/303649",
+      "thumbnail": "https://www.dia.es/product_images/303649/303649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303650",
+      "sku_id": "303650",
+      "brand": "Quetzalina",
+      "display_name": "Licor crema de mango Quetzalina 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/303650",
+      "thumbnail": "https://www.dia.es/product_images/303650/303650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "7389",
+      "sku_id": "7389",
+      "brand": "Baileys",
+      "display_name": "Baileys 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/7389",
+      "thumbnail": "https://www.dia.es/product_images/7389/7389_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 14.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "129569",
+      "sku_id": "129569",
+      "brand": "Veterano",
+      "display_name": "Brandy Veterano 1 l",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/129569",
+      "thumbnail": "https://www.dia.es/product_images/129569/129569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 9.69,
+      "price_per_unit": 9.69,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272409",
+      "sku_id": "272409",
+      "brand": "Mourama",
+      "display_name": "Licor de café Mourama 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272409",
+      "thumbnail": "https://www.dia.es/product_images/272409/272409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 9.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189722",
+      "sku_id": "189722",
+      "brand": "Jägermeister",
+      "display_name": "Jägermeister 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/189722",
+      "thumbnail": "https://www.dia.es/product_images/189722/189722_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 14.29,
+      "price_per_unit": 20.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275856",
+      "sku_id": "275856",
+      "brand": "Alvini",
+      "display_name": "Limoncello Alvini 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/275856",
+      "thumbnail": "https://www.dia.es/product_images/275856/275856_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 4.72,
+      "price_per_unit": 9.44,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "137105",
+      "sku_id": "137105",
+      "brand": "Ruavieja",
+      "display_name": "Crema de orujo Ruavieja 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/137105",
+      "thumbnail": "https://www.dia.es/product_images/137105/137105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 15.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16579",
+      "sku_id": "16579",
+      "brand": "La estepa",
+      "display_name": "Anís dulce La Estepa 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/16579",
+      "thumbnail": "https://www.dia.es/product_images/16579/16579_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 7.39,
+      "price_per_unit": 7.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "279226",
+      "sku_id": "279226",
+      "brand": "Soñador",
+      "display_name": "Licor de manzana sin alcohol Soñador 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/279226",
+      "thumbnail": "https://www.dia.es/product_images/279226/279226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 3.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "79597",
+      "sku_id": "79597",
+      "brand": "Del mono",
+      "display_name": "Anís dulce Del mono 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/79597",
+      "thumbnail": "https://www.dia.es/product_images/79597/79597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 8.89,
+      "price_per_unit": 12.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272407",
+      "sku_id": "272407",
+      "brand": "Mourama",
+      "display_name": "Licor de hierbas Mourama 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272407",
+      "thumbnail": "https://www.dia.es/product_images/272407/272407_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 8.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272410",
+      "sku_id": "272410",
+      "brand": "Alvini",
+      "display_name": "Crema de limoncello Alvini 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272410",
+      "thumbnail": "https://www.dia.es/product_images/272410/272410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "55935",
+      "sku_id": "55935",
+      "brand": "Ruavieja",
+      "display_name": "Licor de hierbas Ruavieja 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/55935",
+      "thumbnail": "https://www.dia.es/product_images/55935/55935_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 12.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119278",
+      "sku_id": "119278",
+      "brand": "Torres (bebida)",
+      "display_name": "Brandy Torres 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/119278",
+      "thumbnail": "https://www.dia.es/product_images/119278/119278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 11.03,
+      "price_per_unit": 15.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "248455",
+      "sku_id": "248455",
+      "brand": "Zoco",
+      "display_name": "Pacharán Zoco 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/248455",
+      "thumbnail": "https://www.dia.es/product_images/248455/248455_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 9.25,
+      "price_per_unit": 13.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "205046",
+      "sku_id": "205046",
+      "brand": "La castellana",
+      "display_name": "Anís dulce La castellana 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/205046",
+      "thumbnail": "https://www.dia.es/product_images/205046/205046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 8.28,
+      "price_per_unit": 11.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313165",
+      "sku_id": "313165",
+      "brand": "Blade",
+      "display_name": "Piña colada Blade 27,5 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/313165",
+      "thumbnail": "https://www.dia.es/product_images/313165/313165_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 5.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313567",
+      "sku_id": "313567",
+      "brand": "Hermano",
+      "display_name": "Pisco Hermano 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/313567",
+      "thumbnail": "https://www.dia.es/product_images/313567/313567_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 21.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305824",
+      "sku_id": "305824",
+      "brand": "Marie brizard",
+      "display_name": "Anisette Marie brizard 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/305824",
+      "thumbnail": "https://www.dia.es/product_images/305824/305824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 5.09,
+      "price_per_unit": 10.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "51152",
+      "sku_id": "51152",
+      "brand": "Soberano",
+      "display_name": "Brandy Soberano 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/51152",
+      "thumbnail": "https://www.dia.es/product_images/51152/51152_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 8.09,
+      "price_per_unit": 11.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "279227",
+      "sku_id": "279227",
+      "brand": "1902",
+      "display_name": "Licor de ginebra 1902 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/279227",
+      "thumbnail": "https://www.dia.es/product_images/279227/279227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 11.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "141941",
+      "sku_id": "141941",
+      "brand": "Centenario",
+      "display_name": "Brandy Centenario 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/141941",
+      "thumbnail": "https://www.dia.es/product_images/141941/141941_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 9.75,
+      "price_per_unit": 9.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302598",
+      "sku_id": "302598",
+      "brand": "Alma de magno",
+      "display_name": "Brandy de Jerez solera gran reserva Alma de magno 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/302598",
+      "thumbnail": "https://www.dia.es/product_images/302598/302598_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 16.99,
+      "price_per_unit": 24.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "161",
+      "sku_id": "161",
+      "brand": "Magno",
+      "display_name": "Brandy Magno 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/161",
+      "thumbnail": "https://www.dia.es/product_images/161/161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 12.65,
+      "price_per_unit": 18.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275359",
+      "sku_id": "275359",
+      "brand": "Chinchon",
+      "display_name": "Anís dulce Chinchon 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/275359",
+      "thumbnail": "https://www.dia.es/product_images/275359/275359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 12.75,
+      "price_per_unit": 12.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308227",
+      "sku_id": "308227",
+      "brand": "Del mono",
+      "display_name": "Licor de hierbas Del mono 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/308227",
+      "thumbnail": "https://www.dia.es/product_images/308227/308227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 14.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283046",
+      "sku_id": "283046",
+      "brand": "La castellana",
+      "display_name": "Licor de crema de cacao La castellana 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/283046",
+      "thumbnail": "https://www.dia.es/product_images/283046/283046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 15.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

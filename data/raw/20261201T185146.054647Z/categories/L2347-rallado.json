@@ -1,0 +1,266 @@
+{
+  "id": "L2347",
+  "name": "Rallado",
+  "products": [
+    {
+      "id": "13096",
+      "sku_id": "13096",
+      "brand": "Dia Láctea",
+      "display_name": "Queso mozzarella rallado Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/13096",
+      "thumbnail": "https://www.dia.es/product_images/13096/13096_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50652",
+      "sku_id": "50652",
+      "brand": "Dia Láctea",
+      "display_name": "Queso rallado 4 quesos Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/50652",
+      "thumbnail": "https://www.dia.es/product_images/50652/50652_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263635",
+      "sku_id": "263635",
+      "brand": "Dia Láctea",
+      "display_name": "Queso en polvo Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/263635",
+      "thumbnail": "https://www.dia.es/product_images/263635/263635_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308981",
+      "sku_id": "308981",
+      "brand": "Selección de Dia",
+      "display_name": "Queso rallado pecorino D.O.P Selección de Dia 60 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/308981",
+      "thumbnail": "https://www.dia.es/product_images/308981/308981_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 29.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20423",
+      "sku_id": "20423",
+      "brand": "Dia Láctea",
+      "display_name": "Queso rallado para gratinar Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/20423",
+      "thumbnail": "https://www.dia.es/product_images/20423/20423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 7.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182969",
+      "sku_id": "182969",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso rallado Grana Padano D.O.P. Dia Selección Mundial 100 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/182969",
+      "thumbnail": "https://www.dia.es/product_images/182969/182969_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 16.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290034",
+      "sku_id": "290034",
+      "brand": "Dia Láctea",
+      "display_name": "Dados de queso para ensalada Dia Láctea 100 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/290034",
+      "thumbnail": "https://www.dia.es/product_images/290034/290034_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 13.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292470",
+      "sku_id": "292470",
+      "brand": "Dia Láctea",
+      "display_name": "Queso gouda rallado Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/292470",
+      "thumbnail": "https://www.dia.es/product_images/292470/292470_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263634",
+      "sku_id": "263634",
+      "brand": "Dia Láctea",
+      "display_name": "Queso rallado sin lactosa Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/263634",
+      "thumbnail": "https://www.dia.es/product_images/263634/263634_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303978",
+      "sku_id": "303978",
+      "brand": "Dia Láctea",
+      "display_name": "Queso rallado tex-mex picante Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/303978",
+      "thumbnail": "https://www.dia.es/product_images/303978/303978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 9.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207456",
+      "sku_id": "207456",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso Parmesano D.O.P. en escamas Dia Selección Mundial 100 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/207456",
+      "thumbnail": "https://www.dia.es/product_images/207456/207456_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 29.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "106432",
+      "sku_id": "106432",
+      "brand": "El Caserío",
+      "display_name": "Queso rallado en polvo El Caserío 80 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/106432",
+      "thumbnail": "https://www.dia.es/product_images/106432/106432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.53,
+      "price_per_unit": 19.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305861",
+      "sku_id": "305861",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso cheddar rallado Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/rallado/p/305861",
+      "thumbnail": "https://www.dia.es/product_images/305861/305861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 11.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

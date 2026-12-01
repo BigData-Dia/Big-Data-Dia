@@ -1,0 +1,406 @@
+{
+  "id": "L2112",
+  "name": "Tónica, gaseosa y bitter",
+  "products": [
+    {
+      "id": "110097",
+      "sku_id": "110097",
+      "brand": "Bobby Bitter de Dia",
+      "display_name": "Bitter Dia Bobbi Bitter 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/110097",
+      "thumbnail": "https://www.dia.es/product_images/110097/110097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 1.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "194",
+      "sku_id": "194",
+      "brand": "Dia",
+      "display_name": "Gaseosa cero Dia 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/194",
+      "thumbnail": "https://www.dia.es/product_images/194/194_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.55,
+      "price_per_unit": 0.37,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "56781",
+      "sku_id": "56781",
+      "brand": "Schweppes",
+      "display_name": "Tónica zero Schweppes 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/56781",
+      "thumbnail": "https://www.dia.es/product_images/56781/56781_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.96,
+      "price_per_unit": 2.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47500",
+      "sku_id": "47500",
+      "brand": "Schweppes",
+      "display_name": "Tónica Schweppes 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/47500",
+      "thumbnail": "https://www.dia.es/product_images/47500/47500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.96,
+      "price_per_unit": 2.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43891",
+      "sku_id": "43891",
+      "brand": "Dia",
+      "display_name": "Gaseosa cero Dia 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/43891",
+      "thumbnail": "https://www.dia.es/product_images/43891/43891_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.34,
+      "price_per_unit": 0.68,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "60725",
+      "sku_id": "60725",
+      "brand": "Kas",
+      "display_name": "Bitter Kas 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/60725",
+      "thumbnail": "https://www.dia.es/product_images/60725/60725_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "301838",
+      "sku_id": "301838",
+      "brand": "Dia Toni Tónico",
+      "display_name": "Tónica zero Dia Toni Tónico 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/301838",
+      "thumbnail": "https://www.dia.es/product_images/301838/301838_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.3,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43684P8",
+      "sku_id": "43684P8",
+      "brand": "Dia Toni Tónico",
+      "display_name": "Tónica Dia Toni Tónico pack 8 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/43684P8",
+      "thumbnail": "https://www.dia.es/product_images/43684P8/43684P8_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 2.96,
+      "price_per_unit": 1.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1792",
+      "sku_id": "1792",
+      "brand": "La casera",
+      "display_name": "Gaseosa La Casera 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/1792",
+      "thumbnail": "https://www.dia.es/product_images/1792/1792_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.86,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43684",
+      "sku_id": "43684",
+      "brand": "Dia Toni Tónico",
+      "display_name": "Tónica Dia Toni Tónico 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/43684",
+      "thumbnail": "https://www.dia.es/product_images/43684/43684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.37,
+      "price_per_unit": 1.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "56334",
+      "sku_id": "56334",
+      "brand": "La casera",
+      "display_name": "Gaseosa La Casera 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/56334",
+      "thumbnail": "https://www.dia.es/product_images/56334/56334_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.92,
+      "price_per_unit": 1.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "60099",
+      "sku_id": "60099",
+      "brand": "Geiser",
+      "display_name": "Sifón Geiser 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/60099",
+      "thumbnail": "https://www.dia.es/product_images/60099/60099_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 1.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "72661",
+      "sku_id": "72661",
+      "brand": "Schweppes",
+      "display_name": "Tónica Schweppes 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/72661",
+      "thumbnail": "https://www.dia.es/product_images/72661/72661_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302899",
+      "sku_id": "302899",
+      "brand": "Schweppes",
+      "display_name": "Tónica zero pink Schweppes 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/302899",
+      "thumbnail": "https://www.dia.es/product_images/302899/302899_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 3.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "183142",
+      "sku_id": "183142",
+      "brand": "Nordic Mist",
+      "display_name": "Tónica Nordic Mist 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/183142",
+      "thumbnail": "https://www.dia.es/product_images/183142/183142_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 2.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310420",
+      "sku_id": "310420",
+      "brand": "Dia Toni Tónico",
+      "display_name": "Tónica Dia Toni Tónico 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/310420",
+      "thumbnail": "https://www.dia.es/product_images/310420/310420_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293947",
+      "sku_id": "293947",
+      "brand": "Royal Bliss",
+      "display_name": "Tónica aromatic berry Royal Bliss 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/293947",
+      "thumbnail": "https://www.dia.es/product_images/293947/293947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 3.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "241284",
+      "sku_id": "241284",
+      "brand": "Schweppes",
+      "display_name": "Ginger ale Schweppes 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/241284",
+      "thumbnail": "https://www.dia.es/product_images/241284/241284_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "115688",
+      "sku_id": "115688",
+      "brand": "Schweppes",
+      "display_name": "Tónica zero Schweppes 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/115688",
+      "thumbnail": "https://www.dia.es/product_images/115688/115688_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295082",
+      "sku_id": "295082",
+      "brand": "Royal Bliss",
+      "display_name": "Tónica signature Royal Bliss 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/tonica-gaseosa-y-bitter/p/295082",
+      "thumbnail": "https://www.dia.es/product_images/295082/295082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 3.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

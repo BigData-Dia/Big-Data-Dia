@@ -1,0 +1,506 @@
+{
+  "id": "L2249",
+  "name": "Congelado",
+  "products": [
+    {
+      "id": "72170",
+      "sku_id": "72170",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza del cabo sin piel MSC Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/72170",
+      "thumbnail": "https://www.dia.es/product_images/72170/72170_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 5.6,
+      "price_per_unit": 9.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274390",
+      "sku_id": "274390",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Lomos de salmón Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/274390",
+      "thumbnail": "https://www.dia.es/product_images/274390/274390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 23.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310742",
+      "sku_id": "310742",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bacalao troceado MSC Dia Mari Marinera 360 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/310742",
+      "thumbnail": "https://www.dia.es/product_images/310742/310742_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310710",
+      "sku_id": "310710",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Solomillo de bacalao sin piel MSC Dia Mari Marinera 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/310710",
+      "thumbnail": "https://www.dia.es/product_images/310710/310710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 23.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288633",
+      "sku_id": "288633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Solomillo de atún MSC Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/288633",
+      "thumbnail": "https://www.dia.es/product_images/288633/288633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 17.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "31437",
+      "sku_id": "31437",
+      "brand": null,
+      "display_name": "Filetes de panga ASC 480 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/31437",
+      "thumbnail": "https://www.dia.es/product_images/31437/31437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 5.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17384",
+      "sku_id": "17384",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza Argentina sin piel Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/17384",
+      "thumbnail": "https://www.dia.es/product_images/17384/17384_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 9.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26442",
+      "sku_id": "26442",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Medallones de merluza del cabo MSC Dia Mari Marinera 475 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/26442",
+      "thumbnail": "https://www.dia.es/product_images/26442/26442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 10.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.475,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293405",
+      "sku_id": "293405",
+      "brand": "Dia Al Punto",
+      "display_name": "Pimientos rellenos de bacalao MSC Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/293405",
+      "thumbnail": "https://www.dia.es/product_images/293405/293405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300998",
+      "sku_id": "300998",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Porciones de merluza del cabo MSC Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/300998",
+      "thumbnail": "https://www.dia.es/product_images/300998/300998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "69088",
+      "sku_id": "69088",
+      "brand": "Pescanova",
+      "display_name": "Corazones de merluza Pescanova 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/69088",
+      "thumbnail": "https://www.dia.es/product_images/69088/69088_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 5.87,
+      "price_per_unit": 11.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274389",
+      "sku_id": "274389",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Salmón salvaje MSC Dia Mari Marinera 360 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/274389",
+      "thumbnail": "https://www.dia.es/product_images/274389/274389_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 18.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309492",
+      "sku_id": "309492",
+      "brand": "Norway seafood",
+      "display_name": "Salmón en porciones Norway seafood 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/309492",
+      "thumbnail": "https://www.dia.es/product_images/309492/309492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 7.89,
+      "price_per_unit": 15.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298229",
+      "sku_id": "298229",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Dorada ASC Dia Mari Marinera 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/298229",
+      "thumbnail": "https://www.dia.es/product_images/298229/298229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 26.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298228",
+      "sku_id": "298228",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Lubina ASC Dia Mari Marinera 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/298228",
+      "thumbnail": "https://www.dia.es/product_images/298228/298228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 26.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "4542",
+      "sku_id": "4542",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de bacalao MSC Dia Mari Marinera 360 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/4542",
+      "thumbnail": "https://www.dia.es/product_images/4542/4542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 7.1,
+      "price_per_unit": 19.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "251481",
+      "sku_id": "251481",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bogavante crudo MSC Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/251481",
+      "thumbnail": "https://www.dia.es/product_images/251481/251481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 31.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266554",
+      "sku_id": "266554",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Nécoras cocidas Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/266554",
+      "thumbnail": "https://www.dia.es/product_images/266554/266554_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 13.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313703",
+      "sku_id": "313703",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Buey de mar cocido Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/313703",
+      "thumbnail": "https://www.dia.es/product_images/313703/313703_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 13.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188892",
+      "sku_id": "188892",
+      "brand": "Marvanejo",
+      "display_name": "Bacalao dorado Marvanejo 240 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/188892",
+      "thumbnail": "https://www.dia.es/product_images/188892/188892_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 13.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310201",
+      "sku_id": "310201",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gamba blanca cruda Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/310201",
+      "thumbnail": "https://www.dia.es/product_images/310201/310201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 14.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309058",
+      "sku_id": "309058",
+      "brand": "Pescanova",
+      "display_name": "Filetes de merluza Argentina sin piel grandes Pescanova 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/309058",
+      "thumbnail": "https://www.dia.es/product_images/309058/309058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 13.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266548",
+      "sku_id": "266548",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Cigalas crudas MSC Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/266548",
+      "thumbnail": "https://www.dia.es/product_images/266548/266548_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 17.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315374",
+      "sku_id": "315374",
+      "brand": "Exkimo",
+      "display_name": "Salmón marinado estilo teriyaki Exkimo 230 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/315374",
+      "thumbnail": "https://www.dia.es/product_images/315374/315374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 27.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19539",
+      "sku_id": "19539",
+      "brand": "Pescanova",
+      "display_name": "Lomos de merluza del Cabo Pescanova 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/19539",
+      "thumbnail": "https://www.dia.es/product_images/19539/19539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        }
+      ],
+      "price": 7.69,
+      "price_per_unit": 19.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

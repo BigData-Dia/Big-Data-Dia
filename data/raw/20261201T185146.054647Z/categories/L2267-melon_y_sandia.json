@@ -1,0 +1,86 @@
+{
+  "id": "L2267",
+  "name": "Melón y sandía",
+  "products": [
+    {
+      "id": "265125",
+      "sku_id": "265125",
+      "brand": null,
+      "display_name": "Medio melón piel de sapo unidad 2.5 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/melon-y-sandia/p/265125",
+      "thumbnail": "https://www.dia.es/product_images/265125/265125_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2267",
+          "name": "Melón y sandía"
+        }
+      ],
+      "price": 6.23,
+      "price_per_unit": 2.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283354",
+      "sku_id": "283354",
+      "brand": "Bollo",
+      "display_name": "Melón premium Bollo unidad 4 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/melon-y-sandia/p/283354",
+      "thumbnail": "https://www.dia.es/product_images/283354/283354_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2267",
+          "name": "Melón y sandía"
+        }
+      ],
+      "price": 11.96,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 4.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "28887",
+      "sku_id": "28887",
+      "brand": null,
+      "display_name": "Melón piel de sapo unidad 5 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/melon-y-sandia/p/28887",
+      "thumbnail": "https://www.dia.es/product_images/28887/28887_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2267",
+          "name": "Melón y sandía"
+        }
+      ],
+      "price": 11.45,
+      "price_per_unit": 2.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 5.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283367",
+      "sku_id": "283367",
+      "brand": null,
+      "display_name": "Medio melón premium Bollo unidad 2 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/melon-y-sandia/p/283367",
+      "thumbnail": "https://www.dia.es/product_images/283367/283367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2267",
+          "name": "Melón y sandía"
+        }
+      ],
+      "price": 6.38,
+      "price_per_unit": 3.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

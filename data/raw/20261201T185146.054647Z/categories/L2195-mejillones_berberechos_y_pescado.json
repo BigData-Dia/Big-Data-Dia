@@ -1,0 +1,646 @@
+{
+  "id": "L2195",
+  "name": "Mejillones, berberechos y pescado",
+  "products": [
+    {
+      "id": "50597",
+      "sku_id": "50597",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en escabeche Dia Mari Marinera 3 x 43 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/50597",
+      "thumbnail": "https://www.dia.es/product_images/50597/50597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 18.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50596",
+      "sku_id": "50596",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en escabeche 14/18 piezas Dia Mari Marinera 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/50596",
+      "thumbnail": "https://www.dia.es/product_images/50596/50596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 26.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "110474",
+      "sku_id": "110474",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Berberechos al natural 60/90 piezas Dia Mari Marinera 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/110474",
+      "thumbnail": "https://www.dia.es/product_images/110474/110474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 51.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41798",
+      "sku_id": "41798",
+      "brand": "Dani",
+      "display_name": "Berberechos al natural Dani 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/41798",
+      "thumbnail": "https://www.dia.es/product_images/41798/41798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 63.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275472",
+      "sku_id": "275472",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Tacos de potón al ajillo Dia Mari Marinera 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/275472",
+      "thumbnail": "https://www.dia.es/product_images/275472/275472_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 22.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "117162",
+      "sku_id": "117162",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en escabeche picantes 14/18 piezas Dia Mari Marinera 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/117162",
+      "thumbnail": "https://www.dia.es/product_images/117162/117162_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 26.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "145495",
+      "sku_id": "145495",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones al natural 13/18 piezas Dia Mari Marinera 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/145495",
+      "thumbnail": "https://www.dia.es/product_images/145495/145495_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 26.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "62631",
+      "sku_id": "62631",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Potón del Pacífico en su tinta Dia Mari Marinera 3 x 51 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/62631",
+      "thumbnail": "https://www.dia.es/product_images/62631/62631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.68,
+      "price_per_unit": 17.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "51264",
+      "sku_id": "51264",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Trozos de potón en salsa americana Dia Mari Marinera 3 x 51 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/51264",
+      "thumbnail": "https://www.dia.es/product_images/51264/51264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.33,
+      "price_per_unit": 15.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304828",
+      "sku_id": "304828",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Salmón al natural alto en proteínas Dia mari marinera 2 x 50 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/304828",
+      "thumbnail": "https://www.dia.es/product_images/304828/304828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 29.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268129",
+      "sku_id": "268129",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Berberechos al natural Dia Mari Marinera 90 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/268129",
+      "thumbnail": "https://www.dia.es/product_images/268129/268129_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 38.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "139082",
+      "sku_id": "139082",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Zamburiñas en salsa vieira Dia Mari Marinera 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/139082",
+      "thumbnail": "https://www.dia.es/product_images/139082/139082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 32.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "51262",
+      "sku_id": "51262",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Chipirones rellenos en salsa americana Dia Mari Marinera 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/51262",
+      "thumbnail": "https://www.dia.es/product_images/51262/51262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 35.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26914",
+      "sku_id": "26914",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Almejones al natural Dia Mari Marinera 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/26914",
+      "thumbnail": "https://www.dia.es/product_images/26914/26914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 23.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "72491",
+      "sku_id": "72491",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Chipirones rellenos en su tinta Dia Mari Marinera 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/72491",
+      "thumbnail": "https://www.dia.es/product_images/72491/72491_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 34.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286022",
+      "sku_id": "286022",
+      "brand": "Dani",
+      "display_name": "Almejas blancas del norte al natural Dani 90 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/286022",
+      "thumbnail": "https://www.dia.es/product_images/286022/286022_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16527",
+      "sku_id": "16527",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en escabeche 8/12 piezas Dia Mari Marinera 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/16527",
+      "thumbnail": "https://www.dia.es/product_images/16527/16527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 40.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147678",
+      "sku_id": "147678",
+      "brand": "Albo",
+      "display_name": "Trozos de calamar en su tinta Albo 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/147678",
+      "thumbnail": "https://www.dia.es/product_images/147678/147678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 40.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310535",
+      "sku_id": "310535",
+      "brand": "Orbe",
+      "display_name": "Navajuelas del Pacífico al natural Orbe 63 g ",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/310535",
+      "thumbnail": "https://www.dia.es/product_images/310535/310535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 37.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "176765",
+      "sku_id": "176765",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en salsa vieira 13/18 piezas Dia Mari Marinera 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/176765",
+      "thumbnail": "https://www.dia.es/product_images/176765/176765_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 28.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307250",
+      "sku_id": "307250",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Mejillones en salsa marinera Dia Mari Marinera 65 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/307250",
+      "thumbnail": "https://www.dia.es/product_images/307250/307250_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 39.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41491",
+      "sku_id": "41491",
+      "brand": "Calvo",
+      "display_name": "Mejillones en escabeche Calvo 3 x 40 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/41491",
+      "thumbnail": "https://www.dia.es/product_images/41491/41491_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 3.73,
+      "price_per_unit": 31.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "31178",
+      "sku_id": "31178",
+      "brand": "Pay pay",
+      "display_name": "Chipirones rellenos en aceite girasol Pay pay 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/31178",
+      "thumbnail": "https://www.dia.es/product_images/31178/31178_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 38.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "89983",
+      "sku_id": "89983",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Maravillas de mar al ajillo Dia Mari Marinera 50 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/89983",
+      "thumbnail": "https://www.dia.es/product_images/89983/89983_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "24344",
+      "sku_id": "24344",
+      "brand": "Ubago",
+      "display_name": "Hígado de bacalao Ubago 115 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/24344",
+      "thumbnail": "https://www.dia.es/product_images/24344/24344_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "175329",
+      "sku_id": "175329",
+      "brand": "Albo",
+      "display_name": "Trozos de calamar en salsa americana Albo 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/175329",
+      "thumbnail": "https://www.dia.es/product_images/175329/175329_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 40.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "134115",
+      "sku_id": "134115",
+      "brand": "Cabo de Hornos",
+      "display_name": "Navajas al natural Cabo de Hornos 63 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/134115",
+      "thumbnail": "https://www.dia.es/product_images/134115/134115_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 50,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.063,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1158",
+      "sku_id": "1158",
+      "brand": "Calvo",
+      "display_name": "Mejillones en escabeche 13/18 piezas Calvo 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/1158",
+      "thumbnail": "https://www.dia.es/product_images/1158/1158_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 36.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "28245",
+      "sku_id": "28245",
+      "brand": "Isabel",
+      "display_name": "Mejillones en escabeche 13/18 piezas Isabel 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/28245",
+      "thumbnail": "https://www.dia.es/product_images/28245/28245_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 39.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "52097",
+      "sku_id": "52097",
+      "brand": "Isabel",
+      "display_name": "Mejillones en salsa vieira 13/18 piezas Isabel 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/52097",
+      "thumbnail": "https://www.dia.es/product_images/52097/52097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 39.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "30706",
+      "sku_id": "30706",
+      "brand": "Calvo",
+      "display_name": "Mejillones en escabeche 8/12 piezas Calvo 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/30706",
+      "thumbnail": "https://www.dia.es/product_images/30706/30706_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 65.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273251",
+      "sku_id": "273251",
+      "brand": "Isabel",
+      "display_name": "Mejillones picantes 13/18 piezas Isabel 69 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/273251",
+      "thumbnail": "https://www.dia.es/product_images/273251/273251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 37.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.069,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

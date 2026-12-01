@@ -1,0 +1,726 @@
+{
+  "id": "L2060",
+  "name": "Azúcar, miel y edulcorantes",
+  "products": [
+    {
+      "id": "81798",
+      "sku_id": "81798",
+      "brand": "Dia",
+      "display_name": "Azúcar blanco Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/81798",
+      "thumbnail": "https://www.dia.es/product_images/81798/81798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178",
+      "sku_id": "178",
+      "brand": "Azucarera",
+      "display_name": "Azúcar blanco Azucarera 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/178",
+      "thumbnail": "https://www.dia.es/product_images/178/178_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.12,
+      "price_per_unit": 1.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304818",
+      "sku_id": "304818",
+      "brand": "Dia",
+      "display_name": "Azúcar moreno de caña integral Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/304818",
+      "thumbnail": "https://www.dia.es/product_images/304818/304818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "133109",
+      "sku_id": "133109",
+      "brand": "Dia Mielove",
+      "display_name": "Miel de flores antigoteo Dia Mielove 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/133109",
+      "thumbnail": "https://www.dia.es/product_images/133109/133109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 6.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222956",
+      "sku_id": "222956",
+      "brand": "Dia Mielove",
+      "display_name": "Miel de eucalipto Dia Mielove 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/222956",
+      "thumbnail": "https://www.dia.es/product_images/222956/222956_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 9.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "198631",
+      "sku_id": "198631",
+      "brand": "Dia",
+      "display_name": "Edulcorante líquido Dia 200 ml",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/198631",
+      "thumbnail": "https://www.dia.es/product_images/198631/198631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.13,
+      "price_per_unit": 5.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "108416",
+      "sku_id": "108416",
+      "brand": "Dia",
+      "display_name": "Edulcorante Dia 50 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/108416",
+      "thumbnail": "https://www.dia.es/product_images/108416/108416_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.11,
+      "price_per_unit": 22.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265464",
+      "sku_id": "265464",
+      "brand": "Dia",
+      "display_name": "Azúcar blanco en sobres Dia 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/265464",
+      "thumbnail": "https://www.dia.es/product_images/265464/265464_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 4.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222282",
+      "sku_id": "222282",
+      "brand": "Dia",
+      "display_name": "Estevia líquida Dia 125 ml",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/222282",
+      "thumbnail": "https://www.dia.es/product_images/222282/222282_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.71,
+      "price_per_unit": 13.68,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "256649",
+      "sku_id": "256649",
+      "brand": "Azucarera",
+      "display_name": "Panela Azucarera 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/256649",
+      "thumbnail": "https://www.dia.es/product_images/256649/256649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 4.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265466",
+      "sku_id": "265466",
+      "brand": "Dia",
+      "display_name": "Azúcar moreno en sobres Dia 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/265466",
+      "thumbnail": "https://www.dia.es/product_images/265466/265466_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297",
+      "sku_id": "297",
+      "brand": "Dia Mielove",
+      "display_name": "Miel de flores Dia Mielove 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/297",
+      "thumbnail": "https://www.dia.es/product_images/297/297_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 4.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294594",
+      "sku_id": "294594",
+      "brand": "Natur Wassy",
+      "display_name": "Eritritol Natur Wassy 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/294594",
+      "thumbnail": "https://www.dia.es/product_images/294594/294594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 15.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300200",
+      "sku_id": "300200",
+      "brand": "Bonsweet",
+      "display_name": "Edulcorante en comprimidos Bonsweet 650 unidades",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/300200",
+      "thumbnail": "https://www.dia.es/product_images/300200/300200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 51.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17255",
+      "sku_id": "17255",
+      "brand": "Granja san fancisco",
+      "display_name": "Miel de flores antigoteo Granja San Francisco 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/17255",
+      "thumbnail": "https://www.dia.es/product_images/17255/17255_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 5.5,
+      "price_per_unit": 15.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274320",
+      "sku_id": "274320",
+      "brand": "Ramiflor",
+      "display_name": "Sirope de caña antigoteo Ramiflor 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/274320",
+      "thumbnail": "https://www.dia.es/product_images/274320/274320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250209",
+      "sku_id": "250209",
+      "brand": "Azucarera",
+      "display_name": "Sirope de agave Azucarera 360 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/250209",
+      "thumbnail": "https://www.dia.es/product_images/250209/250209_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314783",
+      "sku_id": "314783",
+      "brand": "Primo",
+      "display_name": "Miel de flores cruda Primo 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/314783",
+      "thumbnail": "https://www.dia.es/product_images/314783/314783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 5.25,
+      "price_per_unit": 10.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42570",
+      "sku_id": "42570",
+      "brand": "Azucarera",
+      "display_name": "Azúcar moreno de caña integral Azucarera 800 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/42570",
+      "thumbnail": "https://www.dia.es/product_images/42570/42570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 2.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203426",
+      "sku_id": "203426",
+      "brand": "Azucarera",
+      "display_name": "Azúcar moreno en sobres Azucarera 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/203426",
+      "thumbnail": "https://www.dia.es/product_images/203426/203426_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 5.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222953",
+      "sku_id": "222953",
+      "brand": "Dia Mielove",
+      "display_name": "Miel de romero Dia Mielove 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/222953",
+      "thumbnail": "https://www.dia.es/product_images/222953/222953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "168448",
+      "sku_id": "168448",
+      "brand": "Azucarera",
+      "display_name": "Azúcar blanco en sobres Azucarera 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/168448",
+      "thumbnail": "https://www.dia.es/product_images/168448/168448_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.36,
+      "price_per_unit": 4.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215452",
+      "sku_id": "215452",
+      "brand": "Azucarera",
+      "display_name": "Azúcar glacé seda Azucarera 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/215452",
+      "thumbnail": "https://www.dia.es/product_images/215452/215452_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246320",
+      "sku_id": "246320",
+      "brand": "Green panela",
+      "display_name": "Panela ecológica Green panela 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/246320",
+      "thumbnail": "https://www.dia.es/product_images/246320/246320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300198",
+      "sku_id": "300198",
+      "brand": "Bonsweet",
+      "display_name": "Edulcorante en sobres Bonsweet 102 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/300198",
+      "thumbnail": "https://www.dia.es/product_images/300198/300198_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 30.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.102,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302704",
+      "sku_id": "302704",
+      "brand": "Dia Mielove",
+      "display_name": "Miel de montaña Dia Mielove 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/302704",
+      "thumbnail": "https://www.dia.es/product_images/302704/302704_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 5.25,
+      "price_per_unit": 10.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147768",
+      "sku_id": "147768",
+      "brand": "Truvia",
+      "display_name": "Estevia en sobres Truvia 40 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/147768",
+      "thumbnail": "https://www.dia.es/product_images/147768/147768_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "34828",
+      "sku_id": "34828",
+      "brand": "Azucarera",
+      "display_name": "Azúcar blanco Azucarera 800 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/34828",
+      "thumbnail": "https://www.dia.es/product_images/34828/34828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222283",
+      "sku_id": "222283",
+      "brand": "Dia",
+      "display_name": "Edulcorante stevia en polvo Dia 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/222283",
+      "thumbnail": "https://www.dia.es/product_images/222283/222283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 14.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189181",
+      "sku_id": "189181",
+      "brand": "Azucarera",
+      "display_name": "Azúcar moreno integral en terrones Azucarera 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/189181",
+      "thumbnail": "https://www.dia.es/product_images/189181/189181_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189182",
+      "sku_id": "189182",
+      "brand": "Azucarera",
+      "display_name": "Azúcar blanco en terrones Azucarera 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/189182",
+      "thumbnail": "https://www.dia.es/product_images/189182/189182_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 2.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "210776",
+      "sku_id": "210776",
+      "brand": "Dia",
+      "display_name": "Estevia en comprimidos Dia 150 uds",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/210776",
+      "thumbnail": "https://www.dia.es/product_images/210776/210776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "307278",
+      "sku_id": "307278",
+      "brand": "Sidul",
+      "display_name": "Azúcar amarillo Sidul 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/307278",
+      "thumbnail": "https://www.dia.es/product_images/307278/307278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265465",
+      "sku_id": "265465",
+      "brand": "Dia",
+      "display_name": "Azúcar glacé Dia 300 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/265465",
+      "thumbnail": "https://www.dia.es/product_images/265465/265465_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 5.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300415",
+      "sku_id": "300415",
+      "brand": "Azucarera",
+      "display_name": "Azúcar moreno de caña integral Azucarera 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/300415",
+      "thumbnail": "https://www.dia.es/product_images/300415/300415_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222955",
+      "sku_id": "222955",
+      "brand": "Dia Mielove",
+      "display_name": "Miel de azahar Dia Mielove 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/222955",
+      "thumbnail": "https://www.dia.es/product_images/222955/222955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 9.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

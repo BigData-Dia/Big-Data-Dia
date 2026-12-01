@@ -1,0 +1,306 @@
+{
+  "id": "L2081",
+  "name": "De sabores y frutas",
+  "products": [
+    {
+      "id": "100604",
+      "sku_id": "100604",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur sabores Dia Láctea 16 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/100604",
+      "thumbnail": "https://www.dia.es/product_images/100604/100604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 1.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14277",
+      "sku_id": "14277",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur con frutas Dia Láctea 8 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/14277",
+      "thumbnail": "https://www.dia.es/product_images/14277/14277_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275849",
+      "sku_id": "275849",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur sabor limón Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/275849",
+      "thumbnail": "https://www.dia.es/product_images/275849/275849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 1.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187603",
+      "sku_id": "187603",
+      "brand": "Danone",
+      "display_name": "Yogur sabor coco, fresa, frutos del bosque y macedonia Danone 8 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/187603",
+      "thumbnail": "https://www.dia.es/product_images/187603/187603_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275251",
+      "sku_id": "275251",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur sabor plátano Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/275251",
+      "thumbnail": "https://www.dia.es/product_images/275251/275251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 1.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5114",
+      "sku_id": "5114",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur sabor fresa Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/5114",
+      "thumbnail": "https://www.dia.es/product_images/5114/5114_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 1.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "204987",
+      "sku_id": "204987",
+      "brand": "Danone",
+      "display_name": "Yogur sabor fresa Danone 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/204987",
+      "thumbnail": "https://www.dia.es/product_images/204987/204987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "131232",
+      "sku_id": "131232",
+      "brand": "Nestlé",
+      "display_name": "Yogur con trozos de KitKat Nestlé 2 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/131232",
+      "thumbnail": "https://www.dia.es/product_images/131232/131232_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 8.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "204986",
+      "sku_id": "204986",
+      "brand": "Danone",
+      "display_name": "Yogur sabor coco Danone 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/204986",
+      "thumbnail": "https://www.dia.es/product_images/204986/204986_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132719",
+      "sku_id": "132719",
+      "brand": "Nestlé",
+      "display_name": "Yogur con Smarties Nestlé 2 x 128 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/132719",
+      "thumbnail": "https://www.dia.es/product_images/132719/132719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 7.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "204985",
+      "sku_id": "204985",
+      "brand": "Danone",
+      "display_name": "Yogur sabor limón Danone 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/204985",
+      "thumbnail": "https://www.dia.es/product_images/204985/204985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295739",
+      "sku_id": "295739",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur cremoso con cereza y granola Dia Láctea 230 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/295739",
+      "thumbnail": "https://www.dia.es/product_images/295739/295739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 6.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5684",
+      "sku_id": "5684",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur desnatado con frutas Dia Láctea 8 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/5684",
+      "thumbnail": "https://www.dia.es/product_images/5684/5684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50719",
+      "sku_id": "50719",
+      "brand": "Activia",
+      "display_name": "Bífidus con pera Activia 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/50719",
+      "thumbnail": "https://www.dia.es/product_images/50719/50719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "145652",
+      "sku_id": "145652",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur desnatado sabor limón, fresa y piña Dia Láctea 6 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/145652",
+      "thumbnail": "https://www.dia.es/product_images/145652/145652_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

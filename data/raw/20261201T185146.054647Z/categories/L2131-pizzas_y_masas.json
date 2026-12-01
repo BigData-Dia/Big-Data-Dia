@@ -1,0 +1,506 @@
+{
+  "id": "L2131",
+  "name": "Pizzas y masas",
+  "products": [
+    {
+      "id": "203958",
+      "sku_id": "203958",
+      "brand": "Dia Al Punto",
+      "display_name": "Bases de pizza 3 unidades Dia Al Punto 420 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/203958",
+      "thumbnail": "https://www.dia.es/product_images/203958/203958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313105",
+      "sku_id": "313105",
+      "brand": "Dia Al Punto",
+      "display_name": "Baguette de jamón y queso Gremlins Dia al Punto 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/313105",
+      "thumbnail": "https://www.dia.es/product_images/313105/313105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130615",
+      "sku_id": "130615",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza jamón y queso Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/130615",
+      "thumbnail": "https://www.dia.es/product_images/130615/130615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313106",
+      "sku_id": "313106",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza 4 quesos Gremlins Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/313106",
+      "thumbnail": "https://www.dia.es/product_images/313106/313106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 6.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "81020",
+      "sku_id": "81020",
+      "brand": "Dia Al Punto",
+      "display_name": "Mini pizzas de jamón y queso Dia Al Punto 270 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/81020",
+      "thumbnail": "https://www.dia.es/product_images/81020/81020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250252",
+      "sku_id": "250252",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza barbacoa Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/250252",
+      "thumbnail": "https://www.dia.es/product_images/250252/250252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "80000",
+      "sku_id": "80000",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza reina 2 unidades Dia Al Punto 700 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/80000",
+      "thumbnail": "https://www.dia.es/product_images/80000/80000_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 4.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266016",
+      "sku_id": "266016",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza crispy bacon Dia Al Punto 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/266016",
+      "thumbnail": "https://www.dia.es/product_images/266016/266016_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 8.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "54213",
+      "sku_id": "54213",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza bacon y atún Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/54213",
+      "thumbnail": "https://www.dia.es/product_images/54213/54213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266017",
+      "sku_id": "266017",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza carbonara Dia Al Punto 465 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/266017",
+      "thumbnail": "https://www.dia.es/product_images/266017/266017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.465,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266018",
+      "sku_id": "266018",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza seis quesos Dia Al Punto 471 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/266018",
+      "thumbnail": "https://www.dia.es/product_images/266018/266018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 8.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.471,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "73456",
+      "sku_id": "73456",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza boloñesa Dia Al Punto 375 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/73456",
+      "thumbnail": "https://www.dia.es/product_images/73456/73456_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298449",
+      "sku_id": "298449",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza burger Dia Al Punto 445 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/298449",
+      "thumbnail": "https://www.dia.es/product_images/298449/298449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.445,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "79522",
+      "sku_id": "79522",
+      "brand": "Dr. Oetker",
+      "display_name": "Pizza mozzarella Dr. Oetker Ristorante 355 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/79522",
+      "thumbnail": "https://www.dia.es/product_images/79522/79522_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.355,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "52351",
+      "sku_id": "52351",
+      "brand": "Dr. oetker",
+      "display_name": "Pannini jamón y queso 2 unidades Dr. Oetker 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/52351",
+      "thumbnail": "https://www.dia.es/product_images/52351/52351_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 13.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313249",
+      "sku_id": "313249",
+      "brand": "Italpizza",
+      "display_name": "Pizza margarita número uno Italpizza 410 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/313249",
+      "thumbnail": "https://www.dia.es/product_images/313249/313249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 8.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215666",
+      "sku_id": "215666",
+      "brand": "Dr. Oetker",
+      "display_name": "Pizza spinaci Dr. Oetker Ristorante 390 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/215666",
+      "thumbnail": "https://www.dia.es/product_images/215666/215666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183533",
+      "sku_id": "183533",
+      "brand": "Dr. Oetker",
+      "display_name": "Pizza barbacoa Dr. Oetker Ristorante 340 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/183533",
+      "thumbnail": "https://www.dia.es/product_images/183533/183533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265234",
+      "sku_id": "265234",
+      "brand": "Dr. oetker",
+      "display_name": "Pizza rústica doble pepperoni Dr. Oetker Ristorante 565 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/265234",
+      "thumbnail": "https://www.dia.es/product_images/265234/265234_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 5.76,
+      "price_per_unit": 10.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.565,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "88841",
+      "sku_id": "88841",
+      "brand": "Dr. Oetker",
+      "display_name": "Pizza speciale Dr. Oetker Ristorante 345 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/88841",
+      "thumbnail": "https://www.dia.es/product_images/88841/88841_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.345,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183532",
+      "sku_id": "183532",
+      "brand": "Dr. Oetker",
+      "display_name": "Pizza prosciutto Dr. Oetker Ristorante 340 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/183532",
+      "thumbnail": "https://www.dia.es/product_images/183532/183532_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284308",
+      "sku_id": "284308",
+      "brand": "Dr. oetker",
+      "display_name": "Pizza prosciutto sin gluten Dr. Oetker Ristorante 345 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/284308",
+      "thumbnail": "https://www.dia.es/product_images/284308/284308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 4.82,
+      "price_per_unit": 13.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.345,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "25978",
+      "sku_id": "25978",
+      "brand": "Dr. Oetker",
+      "display_name": "Pannini barbacoa 2 unidades Dr. Oetker 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/25978",
+      "thumbnail": "https://www.dia.es/product_images/25978/25978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 13.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305909",
+      "sku_id": "305909",
+      "brand": "Dr. Oetker",
+      "display_name": "Mini pizzas de jamón y queso Dr. Oetker Ristorante 288 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/305909",
+      "thumbnail": "https://www.dia.es/product_images/305909/305909_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 14.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.288,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "149215",
+      "sku_id": "149215",
+      "brand": "Dr. Oetker",
+      "display_name": "Pizza cuatro quesos Dr. Oetker Ristorante 340 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/149215",
+      "thumbnail": "https://www.dia.es/product_images/149215/149215_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

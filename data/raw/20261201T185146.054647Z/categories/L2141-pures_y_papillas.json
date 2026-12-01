@@ -1,0 +1,526 @@
+{
+  "id": "L2141",
+  "name": "Purés y papillas",
+  "products": [
+    {
+      "id": "304122",
+      "sku_id": "304122",
+      "brand": "Dia Fruticampo",
+      "display_name": "Puré de frutas con galleta Dia Fruticampo 2 x 130 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/304122",
+      "thumbnail": "https://www.dia.es/product_images/304122/304122_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 6.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1024",
+      "sku_id": "1024",
+      "brand": "Hero solo",
+      "display_name": "Puré de verduritas con pollo y ternera Hero Solo 235 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/1024",
+      "thumbnail": "https://www.dia.es/product_images/1024/1024_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304121",
+      "sku_id": "304121",
+      "brand": "Dia Fruticampo",
+      "display_name": "Puré de manzana, pera y melocotón Dia Fruticampo 2 x 130 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/304121",
+      "thumbnail": "https://www.dia.es/product_images/304121/304121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 5.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1931",
+      "sku_id": "1931",
+      "brand": "Hero solo",
+      "display_name": "Puré de menestra de verduras con ternera y jamón Hero Solo 235 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/1931",
+      "thumbnail": "https://www.dia.es/product_images/1931/1931_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 7.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39480",
+      "sku_id": "39480",
+      "brand": "Hero solo",
+      "display_name": "Puré de verduritas con merluza Hero Solo 235 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/39480",
+      "thumbnail": "https://www.dia.es/product_images/39480/39480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268318",
+      "sku_id": "268318",
+      "brand": "Nestlé",
+      "display_name": "Puré de verduritas con pavo Nestlé 190 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/268318",
+      "thumbnail": "https://www.dia.es/product_images/268318/268318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 9.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130098",
+      "sku_id": "130098",
+      "brand": "Hero solo",
+      "display_name": "Puré de verduritas con delicias de pavo Hero Solo 235 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/130098",
+      "thumbnail": "https://www.dia.es/product_images/130098/130098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1027",
+      "sku_id": "1027",
+      "brand": "Hero solo",
+      "display_name": "Crema de bechamel con lenguado Hero Solo 235 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/1027",
+      "thumbnail": "https://www.dia.es/product_images/1027/1027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1932",
+      "sku_id": "1932",
+      "brand": "Hero solo",
+      "display_name": "Puré de arroz con pollo Hero Solo 235 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/1932",
+      "thumbnail": "https://www.dia.es/product_images/1932/1932_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296343",
+      "sku_id": "296343",
+      "brand": "Hero solo",
+      "display_name": "Puré de frutas variadas Hero Solo 190 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/296343",
+      "thumbnail": "https://www.dia.es/product_images/296343/296343_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.38,
+      "price_per_unit": 7.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315068",
+      "sku_id": "315068",
+      "brand": "Nestlé",
+      "display_name": "Papilla de 8 cereales y galleta doble 0% Nestlé 330 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/315068",
+      "thumbnail": "https://www.dia.es/product_images/315068/315068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 11.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289578",
+      "sku_id": "289578",
+      "brand": "Smileat",
+      "display_name": "Puré de pavo y verduras 100% ecológico Smileat 220 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/289578",
+      "thumbnail": "https://www.dia.es/product_images/289578/289578_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 11.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308293",
+      "sku_id": "308293",
+      "brand": "Smileat",
+      "display_name": "Puré de cocido con ternera y jamón Smileat 220 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/308293",
+      "thumbnail": "https://www.dia.es/product_images/308293/308293_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 1.24,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "74399",
+      "sku_id": "74399",
+      "brand": "Hero solo",
+      "display_name": "Puré de verduritas con pollo Hero Solo 2 x 190 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/74399",
+      "thumbnail": "https://www.dia.es/product_images/74399/74399_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 3.13,
+      "price_per_unit": 8.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309766",
+      "sku_id": "309766",
+      "brand": "Nestlé",
+      "display_name": "Papilla de 8 cereales doble 0% Nestlé 330 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/309766",
+      "thumbnail": "https://www.dia.es/product_images/309766/309766_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 11.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268320",
+      "sku_id": "268320",
+      "brand": "Nestlé",
+      "display_name": "Puré jardinera de ternera Nestlé 190 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/268320",
+      "thumbnail": "https://www.dia.es/product_images/268320/268320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 9.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304123",
+      "sku_id": "304123",
+      "brand": "Dia Fruticampo",
+      "display_name": "Puré de fruta variada con avena Dia Fruticampo 2 x 130 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/304123",
+      "thumbnail": "https://www.dia.es/product_images/304123/304123_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 6.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290615",
+      "sku_id": "290615",
+      "brand": "Hero solo",
+      "display_name": "Papilla de crema de arroz 0% azúcares añadidos Hero 220 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/290615",
+      "thumbnail": "https://www.dia.es/product_images/290615/290615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 13.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315067",
+      "sku_id": "315067",
+      "brand": "Nestlé",
+      "display_name": "Papilla de 8 cereales con miel 0% azúcares añadidos Nestlé 480 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/315067",
+      "thumbnail": "https://www.dia.es/product_images/315067/315067_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 5.29,
+      "price_per_unit": 11.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "221601",
+      "sku_id": "221601",
+      "brand": "Hero solo",
+      "display_name": "Puré de pera y manzana bio Hero Solo 120 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/221601",
+      "thumbnail": "https://www.dia.es/product_images/221601/221601_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 13.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268319",
+      "sku_id": "268319",
+      "brand": "Nestlé",
+      "display_name": "Puré de espaguetis con pollo Nestlé 190 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/268319",
+      "thumbnail": "https://www.dia.es/product_images/268319/268319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 9.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83913",
+      "sku_id": "83913",
+      "brand": "Nestlé",
+      "display_name": "Papilla líquida galleta Nestlé pack2 x 250 ml",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/83913",
+      "thumbnail": "https://www.dia.es/product_images/83913/83913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 5.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298220",
+      "sku_id": "298220",
+      "brand": "Nestlé",
+      "display_name": "Puré de arroz con pollo Nestlé 190 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/298220",
+      "thumbnail": "https://www.dia.es/product_images/298220/298220_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 9.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "230570",
+      "sku_id": "230570",
+      "brand": "Smileat",
+      "display_name": "Puré de ternera con verduras 100% ecológico Smileat 220 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/230570",
+      "thumbnail": "https://www.dia.es/product_images/230570/230570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 11.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "257968",
+      "sku_id": "257968",
+      "brand": "Hero solo",
+      "display_name": "Papilla de 8 cereales 0% azúcares añadidos Hero 410 g",
+      "share_url": "https://www.dia.es/infantil/pures-y-papillas/p/257968",
+      "thumbnail": "https://www.dia.es/product_images/257968/257968_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 3.9,
+      "price_per_unit": 9.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315242",
+      "sku_id": "315242",
+      "brand": "Nestlé",
+      "display_name": "Cereales con miel Nestlé 100 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/315242",
+      "thumbnail": "https://www.dia.es/product_images/315242/315242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 29.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

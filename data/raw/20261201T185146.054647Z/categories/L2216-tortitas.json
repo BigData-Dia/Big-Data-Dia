@@ -1,0 +1,526 @@
+{
+  "id": "L2216",
+  "name": "Tortitas",
+  "products": [
+    {
+      "id": "166802",
+      "sku_id": "166802",
+      "brand": "Dia Naturmundo",
+      "display_name": "Tortitas de maíz Dia Naturmundo 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/166802",
+      "thumbnail": "https://www.dia.es/product_images/166802/166802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 9.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161622",
+      "sku_id": "161622",
+      "brand": "Dia Naturmundo",
+      "display_name": "Tortitas de maíz con chocolate negro Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/161622",
+      "thumbnail": "https://www.dia.es/product_images/161622/161622_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.32,
+      "price_per_unit": 14.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247479",
+      "sku_id": "247479",
+      "brand": "Dia Naturmundo",
+      "display_name": "Tortitas de arroz integral con chocolate negro Dia Naturmundo 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/247479",
+      "thumbnail": "https://www.dia.es/product_images/247479/247479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 14.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305629",
+      "sku_id": "305629",
+      "brand": "Dia Naturmundo",
+      "display_name": "Tortitas sabor jamón Dia Naturmundo 123 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/305629",
+      "thumbnail": "https://www.dia.es/product_images/305629/305629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 14.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.123,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289920",
+      "sku_id": "289920",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mini tortitas sabor campesina Dia Naturmundo 75 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/289920",
+      "thumbnail": "https://www.dia.es/product_images/289920/289920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 18.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161620",
+      "sku_id": "161620",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mini tortitas de maíz y arroz sabor queso Dia Naturmundo 75 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/161620",
+      "thumbnail": "https://www.dia.es/product_images/161620/161620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 18.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161621",
+      "sku_id": "161621",
+      "brand": "Dia Naturmundo",
+      "display_name": "Tortitas de arroz integral con chocolate blanco Dia Naturmundo 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/161621",
+      "thumbnail": "https://www.dia.es/product_images/161621/161621_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161619",
+      "sku_id": "161619",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mini tortitas de maíz y arroz sabor jamón Dia Naturmundo 75 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/161619",
+      "thumbnail": "https://www.dia.es/product_images/161619/161619_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 18.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "61475",
+      "sku_id": "61475",
+      "brand": "Dia Naturmundo",
+      "display_name": "Tortitas de arroz integral Dia Naturmundo 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/61475",
+      "thumbnail": "https://www.dia.es/product_images/61475/61475_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 8.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "258470",
+      "sku_id": "258470",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz sabor barbacoa Bicentury 123,5 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/258470",
+      "thumbnail": "https://www.dia.es/product_images/258470/258470_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 16.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244936",
+      "sku_id": "244936",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz con chocolate con leche y avellanas Bicentury 142 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/244936",
+      "thumbnail": "https://www.dia.es/product_images/244936/244936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 22.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.142,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269876",
+      "sku_id": "269876",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz integral con chocolate negro 0% azúcares Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/269876",
+      "thumbnail": "https://www.dia.es/product_images/269876/269876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 24.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307898",
+      "sku_id": "307898",
+      "brand": "Bicentury",
+      "display_name": "Mini tortitas de maíz Bicentury 65 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/307898",
+      "thumbnail": "https://www.dia.es/product_images/307898/307898_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 19.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "234226",
+      "sku_id": "234226",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz con chocolate con leche Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/234226",
+      "thumbnail": "https://www.dia.es/product_images/234226/234226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244935",
+      "sku_id": "244935",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz con chocolate blanco y frutos rojos Bicentury 132 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/244935",
+      "thumbnail": "https://www.dia.es/product_images/244935/244935_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 24.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.132,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "235039",
+      "sku_id": "235039",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz sabor jamón ibérico Bicentury 123.5 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/235039",
+      "thumbnail": "https://www.dia.es/product_images/235039/235039_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 19.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1235,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "84027",
+      "sku_id": "84027",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/84027",
+      "thumbnail": "https://www.dia.es/product_images/84027/84027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 14.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155479",
+      "sku_id": "155479",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz integral sabor yogur Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/155479",
+      "thumbnail": "https://www.dia.es/product_images/155479/155479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 2.22,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "239441",
+      "sku_id": "239441",
+      "brand": "Ecocesta",
+      "display_name": "Tortitas de arroz y quinoa Ecocesta 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/239441",
+      "thumbnail": "https://www.dia.es/product_images/239441/239441_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 16.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "257255",
+      "sku_id": "257255",
+      "brand": "Ecocesta",
+      "display_name": "Tortitas de espelta bio Ecocesta 108 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/257255",
+      "thumbnail": "https://www.dia.es/product_images/257255/257255_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.108,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313094",
+      "sku_id": "313094",
+      "brand": "Bicentury",
+      "display_name": "Mini tortitas sabor barbacoa Bicentury 60 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/313094",
+      "thumbnail": "https://www.dia.es/product_images/313094/313094_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 33.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "205539",
+      "sku_id": "205539",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz sabor setas, trufa y queso Bicentury 124 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/205539",
+      "thumbnail": "https://www.dia.es/product_images/205539/205539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 20.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.124,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "164210",
+      "sku_id": "164210",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz sabor jamón ibérico Bicentury 70 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/164210",
+      "thumbnail": "https://www.dia.es/product_images/164210/164210_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "68890",
+      "sku_id": "68890",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz integral con chocolate negro Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/68890",
+      "thumbnail": "https://www.dia.es/product_images/68890/68890_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 2.19,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "164211",
+      "sku_id": "164211",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz receta mediterránea Bicentury 70 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/164211",
+      "thumbnail": "https://www.dia.es/product_images/164211/164211_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "205532",
+      "sku_id": "205532",
+      "brand": "Bicentury",
+      "display_name": "Mini tortitas pop corn Bicentury 70 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/205532",
+      "thumbnail": "https://www.dia.es/product_images/205532/205532_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 25.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

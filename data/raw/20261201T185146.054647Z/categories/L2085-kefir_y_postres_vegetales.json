@@ -1,0 +1,426 @@
+{
+  "id": "L2085",
+  "name": "Kéfir y postres vegetales",
+  "products": [
+    {
+      "id": "253810",
+      "sku_id": "253810",
+      "brand": "Dia Láctea",
+      "display_name": "Kéfir Dia Láctea 500 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/253810",
+      "thumbnail": "https://www.dia.es/product_images/253810/253810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 2.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308602",
+      "sku_id": "308602",
+      "brand": "Dia Láctea",
+      "display_name": "Kéfir con arándanos Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/308602",
+      "thumbnail": "https://www.dia.es/product_images/308602/308602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302721",
+      "sku_id": "302721",
+      "brand": "Dia Láctea",
+      "display_name": "Kéfir cremoso suave Dia Láctea 250 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/302721",
+      "thumbnail": "https://www.dia.es/product_images/302721/302721_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307309",
+      "sku_id": "307309",
+      "brand": "Dia Láctea",
+      "display_name": "Kéfir natural desnatado Dia Láctea 4 x 180 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307309",
+      "thumbnail": "https://www.dia.es/product_images/307309/307309_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 2.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304786",
+      "sku_id": "304786",
+      "brand": "Activia",
+      "display_name": "Kéfir Activia 345 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/304786",
+      "thumbnail": "https://www.dia.es/product_images/304786/304786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.345,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307166",
+      "sku_id": "307166",
+      "brand": "Alpro",
+      "display_name": "Yogur de soja lima limón Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307166",
+      "thumbnail": "https://www.dia.es/product_images/307166/307166_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "248783",
+      "sku_id": "248783",
+      "brand": "Alpro",
+      "display_name": "Postre natural de soja con coco Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/248783",
+      "thumbnail": "https://www.dia.es/product_images/248783/248783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274008",
+      "sku_id": "274008",
+      "brand": "Alpro",
+      "display_name": "Postre de soja con arándanos Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/274008",
+      "thumbnail": "https://www.dia.es/product_images/274008/274008_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283606",
+      "sku_id": "283606",
+      "brand": "Alpro",
+      "display_name": "Postre de soja fresa tipo skyr alto en proteína Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/283606",
+      "thumbnail": "https://www.dia.es/product_images/283606/283606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310850",
+      "sku_id": "310850",
+      "brand": "Dia Vegedia",
+      "display_name": "Postre vegetal con caramelo salado Dia Vegedia 150 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/310850",
+      "thumbnail": "https://www.dia.es/product_images/310850/310850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 5.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119585",
+      "sku_id": "119585",
+      "brand": "Dia Vegedia",
+      "display_name": "Postre vegetal de soja con chocolate Dia Vegedia 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/119585",
+      "thumbnail": "https://www.dia.es/product_images/119585/119585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283428",
+      "sku_id": "283428",
+      "brand": "Alpro",
+      "display_name": "Postre vegetal de coco natural Alpro 350 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/283428",
+      "thumbnail": "https://www.dia.es/product_images/283428/283428_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 6.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278516",
+      "sku_id": "278516",
+      "brand": "Alpro",
+      "display_name": "Postre de soja sabor mango sin azúcar Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/278516",
+      "thumbnail": "https://www.dia.es/product_images/278516/278516_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278517",
+      "sku_id": "278517",
+      "brand": "Alpro",
+      "display_name": "Postre de soja sabor frutos rojos sin azúcar Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/278517",
+      "thumbnail": "https://www.dia.es/product_images/278517/278517_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260027",
+      "sku_id": "260027",
+      "brand": "Alpro",
+      "display_name": "Postre de soja sabor vainilla Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/260027",
+      "thumbnail": "https://www.dia.es/product_images/260027/260027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307385",
+      "sku_id": "307385",
+      "brand": "Activia",
+      "display_name": "Kéfir sabor arándanos Activia 280 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307385",
+      "thumbnail": "https://www.dia.es/product_images/307385/307385_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313222",
+      "sku_id": "313222",
+      "brand": "Activia",
+      "display_name": "Kéfir de fresa y frambuesa Activia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/313222",
+      "thumbnail": "https://www.dia.es/product_images/313222/313222_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "248781",
+      "sku_id": "248781",
+      "brand": "Alpro",
+      "display_name": "Postre de soja sabor arándanos y frutos rojos Alpro 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/248781",
+      "thumbnail": "https://www.dia.es/product_images/248781/248781_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 5.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275738",
+      "sku_id": "275738",
+      "brand": "Suerte Ampanera",
+      "display_name": "Kéfir de cabra ecológico Suerte Ampanera 420 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/275738",
+      "thumbnail": "https://www.dia.es/product_images/275738/275738_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307396",
+      "sku_id": "307396",
+      "brand": "Danone",
+      "display_name": "Skyr natural alto en proteínas Danone 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307396",
+      "thumbnail": "https://www.dia.es/product_images/307396/307396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 6.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313226",
+      "sku_id": "313226",
+      "brand": "Activia",
+      "display_name": "Kéfir Activia 280 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/313226",
+      "thumbnail": "https://www.dia.es/product_images/313226/313226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

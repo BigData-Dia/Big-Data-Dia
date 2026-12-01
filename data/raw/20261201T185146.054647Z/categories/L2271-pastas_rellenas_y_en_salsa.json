@@ -1,0 +1,266 @@
+{
+  "id": "L2271",
+  "name": "Pastas rellenas y en salsa",
+  "products": [
+    {
+      "id": "309970",
+      "sku_id": "309970",
+      "brand": "Dia Al Diante",
+      "display_name": "Tortelloni 4 quesos Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/309970",
+      "thumbnail": "https://www.dia.es/product_images/309970/309970_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 5.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306663",
+      "sku_id": "306663",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Pasta fresca Tortello rellena de carne Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/306663",
+      "thumbnail": "https://www.dia.es/product_images/306663/306663_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "140744",
+      "sku_id": "140744",
+      "brand": "Dia Al Punto",
+      "display_name": "Volantinas con queso Dia Al Punto 145 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/140744",
+      "thumbnail": "https://www.dia.es/product_images/140744/140744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.145,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309969",
+      "sku_id": "309969",
+      "brand": "Dia Al Diante",
+      "display_name": "Tortelloni prosciutto Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/309969",
+      "thumbnail": "https://www.dia.es/product_images/309969/309969_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 5.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285827",
+      "sku_id": "285827",
+      "brand": "Dia Al Punto",
+      "display_name": "Fusilli a la carbonara Dia Al Punto 145 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/285827",
+      "thumbnail": "https://www.dia.es/product_images/285827/285827_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.14,
+      "price_per_unit": 7.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.145,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306664",
+      "sku_id": "306664",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Pasta fresca media luna rellena de queso Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/306664",
+      "thumbnail": "https://www.dia.es/product_images/306664/306664_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280178",
+      "sku_id": "280178",
+      "brand": "Rana",
+      "display_name": "Ravioli de pollo asado Rana 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/280178",
+      "thumbnail": "https://www.dia.es/product_images/280178/280178_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 15.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314812",
+      "sku_id": "314812",
+      "brand": "Rana",
+      "display_name": "Ravioli de calabaza y cebolla caramelizada Rana 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/314812",
+      "thumbnail": "https://www.dia.es/product_images/314812/314812_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 15.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314813",
+      "sku_id": "314813",
+      "brand": "Rana",
+      "display_name": "Ravioli de carrilleras de ternera Rana 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/314813",
+      "thumbnail": "https://www.dia.es/product_images/314813/314813_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 17.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306665",
+      "sku_id": "306665",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Pasta fresca Tortello rellena de prosciutto Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/306665",
+      "thumbnail": "https://www.dia.es/product_images/306665/306665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1466",
+      "sku_id": "1466",
+      "brand": "Gallina Blanca",
+      "display_name": "Tallarines parmesana Gallina Blanca 143 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/1466",
+      "thumbnail": "https://www.dia.es/product_images/1466/1466_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 18.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.143,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1467",
+      "sku_id": "1467",
+      "brand": "Gallina Blanca",
+      "display_name": "Tallarines carbonara Gallina Blanca 143 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/1467",
+      "thumbnail": "https://www.dia.es/product_images/1467/1467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 18.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.143,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189487",
+      "sku_id": "189487",
+      "brand": "Gallo",
+      "display_name": "Tortelloni de queso Gallo 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/pastas-rellenas-y-en-salsa/p/189487",
+      "thumbnail": "https://www.dia.es/product_images/189487/189487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 7.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

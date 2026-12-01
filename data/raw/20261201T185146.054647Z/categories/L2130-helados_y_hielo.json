@@ -1,0 +1,1086 @@
+{
+  "id": "L2130",
+  "name": "Helados y hielo",
+  "products": [
+    {
+      "id": "80803",
+      "sku_id": "80803",
+      "brand": null,
+      "display_name": "Hielo en cubitos 2 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/80803",
+      "thumbnail": "https://www.dia.es/product_images/80803/80803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26450",
+      "sku_id": "26450",
+      "brand": null,
+      "display_name": "Cubitos de hielo 1 kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/26450",
+      "thumbnail": "https://www.dia.es/product_images/26450/26450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 0.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "243252",
+      "sku_id": "243252",
+      "brand": null,
+      "display_name": "Hielo picado 2 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/243252",
+      "thumbnail": "https://www.dia.es/product_images/243252/243252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 0.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313089",
+      "sku_id": "313089",
+      "brand": "Pure ice",
+      "display_name": "Vaso con cubitos de hielo Pure ice 130 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/313089",
+      "thumbnail": "https://www.dia.es/product_images/313089/313089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 7.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271062",
+      "sku_id": "271062",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de choco brownie con salsa chocolate Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/271062",
+      "thumbnail": "https://www.dia.es/product_images/271062/271062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310599",
+      "sku_id": "310599",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de helado estilo Artesano de vainilla Dia Temptation 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/310599",
+      "thumbnail": "https://www.dia.es/product_images/310599/310599_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 8.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310597",
+      "sku_id": "310597",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de helado estilo Artesano de nata Dia Temptation 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/310597",
+      "thumbnail": "https://www.dia.es/product_images/310597/310597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 8.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310598",
+      "sku_id": "310598",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de helado estilo Artesano de cacao Dia Temptation 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/310598",
+      "thumbnail": "https://www.dia.es/product_images/310598/310598_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 8.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13200",
+      "sku_id": "13200",
+      "brand": "Dia Temptation",
+      "display_name": "Barqueta de chocolate con trozos Dia Temptation 540 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/13200",
+      "thumbnail": "https://www.dia.es/product_images/13200/13200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261946",
+      "sku_id": "261946",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de cookie dough Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/261946",
+      "thumbnail": "https://www.dia.es/product_images/261946/261946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304896",
+      "sku_id": "304896",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de pistacho cheesecake Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/304896",
+      "thumbnail": "https://www.dia.es/product_images/304896/304896_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271096",
+      "sku_id": "271096",
+      "brand": "Dia Temptation",
+      "display_name": "Sándwich maxi duo Dia Temptation 4 x 100 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/271096",
+      "thumbnail": "https://www.dia.es/product_images/271096/271096_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271097",
+      "sku_id": "271097",
+      "brand": "Dia Temptation",
+      "display_name": "Sándwich cookie y vainilla Dia Temptation 4 x 60 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/271097",
+      "thumbnail": "https://www.dia.es/product_images/271097/271097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 11.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "118822",
+      "sku_id": "118822",
+      "brand": "Dia Temptation",
+      "display_name": "Barqueta de dulce de leche Dia Temptation 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/118822",
+      "thumbnail": "https://www.dia.es/product_images/118822/118822_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44142",
+      "sku_id": "44142",
+      "brand": "Dia Temptation",
+      "display_name": "Conos de nata y chocolate Dia Temptation 4 x 68 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/44142",
+      "thumbnail": "https://www.dia.es/product_images/44142/44142_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "174731",
+      "sku_id": "174731",
+      "brand": "Dia Temptation",
+      "display_name": "Helado bombón mini surtido Dia Temptation 8 x 36 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/174731",
+      "thumbnail": "https://www.dia.es/product_images/174731/174731_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291267",
+      "sku_id": "291267",
+      "brand": "Dia Temptation",
+      "display_name": "Helado mini bombón sin azúcar clásico y almendrado Dia Temptation 6 x 36 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/291267",
+      "thumbnail": "https://www.dia.es/product_images/291267/291267_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 12.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256189",
+      "sku_id": "256189",
+      "brand": "Dia Temptation",
+      "display_name": "Barqueta de vainilla Dia Temptation 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/256189",
+      "thumbnail": "https://www.dia.es/product_images/256189/256189_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246232",
+      "sku_id": "246232",
+      "brand": "Dia Temptation",
+      "display_name": "Helado corte turrón Dia Temptation 520 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/246232",
+      "thumbnail": "https://www.dia.es/product_images/246232/246232_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.52,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256380",
+      "sku_id": "256380",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de menta con chocolate Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/256380",
+      "thumbnail": "https://www.dia.es/product_images/256380/256380_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44140",
+      "sku_id": "44140",
+      "brand": "Dia Temptation",
+      "display_name": "Conos de nata Dia Temptation 4 x 68 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/44140",
+      "thumbnail": "https://www.dia.es/product_images/44140/44140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19507",
+      "sku_id": "19507",
+      "brand": "Dia Temptation",
+      "display_name": "Helado bombón almendrado Dia Temptation 4 x 90 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/19507",
+      "thumbnail": "https://www.dia.es/product_images/19507/19507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271064",
+      "sku_id": "271064",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de vainilla con nueces de macadamia Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/271064",
+      "thumbnail": "https://www.dia.es/product_images/271064/271064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271108",
+      "sku_id": "271108",
+      "brand": "Dia Temptation",
+      "display_name": "Sándwich de nata Dia Temptation 6 x 50 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/271108",
+      "thumbnail": "https://www.dia.es/product_images/271108/271108_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13201",
+      "sku_id": "13201",
+      "brand": "Dia Temptation",
+      "display_name": "Barqueta sorbete de limón Dia Temptation 540 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/13201",
+      "thumbnail": "https://www.dia.es/product_images/13201/13201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "40976",
+      "sku_id": "40976",
+      "brand": "Dia Temptation",
+      "display_name": "Tarta whisky Dia Temptation 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/40976",
+      "thumbnail": "https://www.dia.es/product_images/40976/40976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129278",
+      "sku_id": "129278",
+      "brand": "Dia Temptation",
+      "display_name": "Tarta laminada nata y chocolate Dia Temptation 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/129278",
+      "thumbnail": "https://www.dia.es/product_images/129278/129278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309599",
+      "sku_id": "309599",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de lemon cake Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/309599",
+      "thumbnail": "https://www.dia.es/product_images/309599/309599_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310529",
+      "sku_id": "310529",
+      "brand": "Oreo",
+      "display_name": "Tarrina helado de Oreo mini bites 14 unidades 72 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/310529",
+      "thumbnail": "https://www.dia.es/product_images/310529/310529_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 28.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44145",
+      "sku_id": "44145",
+      "brand": "Dia Temptation",
+      "display_name": "Barqueta de stracciatella Dia Temptation 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/44145",
+      "thumbnail": "https://www.dia.es/product_images/44145/44145_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283701",
+      "sku_id": "283701",
+      "brand": "Cornetto",
+      "display_name": "Cornetto de chocolate 4 x 60 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/283701",
+      "thumbnail": "https://www.dia.es/product_images/283701/283701_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 12.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261947",
+      "sku_id": "261947",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de strawberry cheesecake Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/261947",
+      "thumbnail": "https://www.dia.es/product_images/261947/261947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301404",
+      "sku_id": "301404",
+      "brand": "Carte D'Or",
+      "display_name": "Barqueta de yogur y frutos del bosque Carte D'Or 480 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/301404",
+      "thumbnail": "https://www.dia.es/product_images/301404/301404_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 10.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272243",
+      "sku_id": "272243",
+      "brand": "Ben & Jerry's",
+      "display_name": "Tarrina de helado cookie dough Ben&Jerry's 406 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/272243",
+      "thumbnail": "https://www.dia.es/product_images/272243/272243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 6.89,
+      "price_per_unit": 16.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.406,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19520",
+      "sku_id": "19520",
+      "brand": "Dia Temptation",
+      "display_name": "Helado bombón chocolate negro Dia Temptation 4 x 83 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/19520",
+      "thumbnail": "https://www.dia.es/product_images/19520/19520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309600",
+      "sku_id": "309600",
+      "brand": "Dia Temptation",
+      "display_name": "Tarrina de frosty pop - dough Dia Temptation 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/309600",
+      "thumbnail": "https://www.dia.es/product_images/309600/309600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "15828",
+      "sku_id": "15828",
+      "brand": "Somosierra",
+      "display_name": "Sándwich de nata y chocolate Somosierra 6 x 50 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/15828",
+      "thumbnail": "https://www.dia.es/product_images/15828/15828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 11.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301399",
+      "sku_id": "301399",
+      "brand": "Magnum",
+      "display_name": "Magnum after dinner classic 8 x 29 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/301399",
+      "thumbnail": "https://www.dia.es/product_images/301399/301399_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 24.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310510",
+      "sku_id": "310510",
+      "brand": "Magnum",
+      "display_name": "Magnum Signature pistacho 3 x 69,5 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/310510",
+      "thumbnail": "https://www.dia.es/product_images/310510/310510_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 19.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55446",
+      "sku_id": "55446",
+      "brand": "Magnum",
+      "display_name": "Magnum almendrado 4 x 75 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/55446",
+      "thumbnail": "https://www.dia.es/product_images/55446/55446_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 15.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "65364",
+      "sku_id": "65364",
+      "brand": "Magnum",
+      "display_name": "Magnum mini mix 8 x 44 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/65364",
+      "thumbnail": "https://www.dia.es/product_images/65364/65364_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 13.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101153",
+      "sku_id": "101153",
+      "brand": "Nestlé",
+      "display_name": "Fantasmikos Nestlé 15 unidades 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/101153",
+      "thumbnail": "https://www.dia.es/product_images/101153/101153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 5.25,
+      "price_per_unit": 21.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "120001",
+      "sku_id": "120001",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Mix polos para congelar Dia Marcelo Caramelo 12 x 50 ml",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/120001",
+      "thumbnail": "https://www.dia.es/product_images/120001/120001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306565",
+      "sku_id": "306565",
+      "brand": "Cornetto",
+      "display_name": "Cornetto 4 x 60 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/306565",
+      "thumbnail": "https://www.dia.es/product_images/306565/306565_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 12.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301396",
+      "sku_id": "301396",
+      "brand": "Magnum",
+      "display_name": "Magnum after dinner frac 8 x 29 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/301396",
+      "thumbnail": "https://www.dia.es/product_images/301396/301396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 24.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307028",
+      "sku_id": "307028",
+      "brand": "Magnum",
+      "display_name": "Tarrina Magnum bon bon salted caramel 12 unidades 168 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/307028",
+      "thumbnail": "https://www.dia.es/product_images/307028/307028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 29.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.168,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87939",
+      "sku_id": "87939",
+      "brand": "Magnum",
+      "display_name": "Magnum mini almendrado 6 x 44 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/87939",
+      "thumbnail": "https://www.dia.es/product_images/87939/87939_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 18.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293052",
+      "sku_id": "293052",
+      "brand": "Frigo",
+      "display_name": "Sándwich Filipinos XXL Frigo 4 x 77 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/293052",
+      "thumbnail": "https://www.dia.es/product_images/293052/293052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 18.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142973",
+      "sku_id": "142973",
+      "brand": "Nestlé",
+      "display_name": "Maxibon cookies Nestlé 4 x 90 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/142973",
+      "thumbnail": "https://www.dia.es/product_images/142973/142973_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 6.59,
+      "price_per_unit": 18.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292332",
+      "sku_id": "292332",
+      "brand": "Haagen Dazs",
+      "display_name": "Mini tarrinas Haagen Dazs chocolate belga 4 unidades Haagen Dazs 326 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/292332",
+      "thumbnail": "https://www.dia.es/product_images/292332/292332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 7.86,
+      "price_per_unit": 24.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.326,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279117",
+      "sku_id": "279117",
+      "brand": "Haagen Dazs",
+      "display_name": "Mini tarrinas Haagen Dazs caramel collection 4 unidades 321 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/279117",
+      "thumbnail": "https://www.dia.es/product_images/279117/279117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 7.86,
+      "price_per_unit": 24.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.321,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189889",
+      "sku_id": "189889",
+      "brand": "Cornetto",
+      "display_name": "Cornetto mini 8 x 36 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/189889",
+      "thumbnail": "https://www.dia.es/product_images/189889/189889_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 17.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14439",
+      "sku_id": "14439",
+      "brand": "Somosierra",
+      "display_name": "Nata montada congelada Somosierra 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/14439",
+      "thumbnail": "https://www.dia.es/product_images/14439/14439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 11.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311278",
+      "sku_id": "311278",
+      "brand": "Dr. Oetker",
+      "display_name": "Preparado para helado de vainilla Dr. Oetker 82 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/311278",
+      "thumbnail": "https://www.dia.es/product_images/311278/311278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 22.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.082,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

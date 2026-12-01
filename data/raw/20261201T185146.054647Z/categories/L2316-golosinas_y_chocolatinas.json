@@ -1,0 +1,1086 @@
+{
+  "id": "L2316",
+  "name": "Golosinas y chocolatinas",
+  "products": [
+    {
+      "id": "301335",
+      "sku_id": "301335",
+      "brand": "Fini",
+      "display_name": "Nubes rellenas Fini 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/301335",
+      "thumbnail": "https://www.dia.es/product_images/301335/301335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 14.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308089",
+      "sku_id": "308089",
+      "brand": "Nestlé",
+      "display_name": "Chocolatinas + Elfo Nestlé Extrafino 79.2 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308089",
+      "thumbnail": "https://www.dia.es/product_images/308089/308089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 88.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0792,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253743",
+      "sku_id": "253743",
+      "brand": "Palotes",
+      "display_name": "Palotes masticables de frutas Palotes 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/253743",
+      "thumbnail": "https://www.dia.es/product_images/253743/253743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 11.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306400",
+      "sku_id": "306400",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas surtidas mix brillo Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306400",
+      "thumbnail": "https://www.dia.es/product_images/306400/306400_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "71366",
+      "sku_id": "71366",
+      "brand": "Kinder",
+      "display_name": "Barritas de chocolate con leche Kinder 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/71366",
+      "thumbnail": "https://www.dia.es/product_images/71366/71366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 18.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306395",
+      "sku_id": "306395",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas lagrimones  Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306395",
+      "thumbnail": "https://www.dia.es/product_images/306395/306395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "149165",
+      "sku_id": "149165",
+      "brand": "Haribo",
+      "display_name": "Nubes de chocolate soft kiss Haribo 175 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/149165",
+      "thumbnail": "https://www.dia.es/product_images/149165/149165_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 11.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308090",
+      "sku_id": "308090",
+      "brand": "Nestlé",
+      "display_name": "Chocolatinas + Peluche Nestlé Jungly 158 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308090",
+      "thumbnail": "https://www.dia.es/product_images/308090/308090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 70.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.158,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306068",
+      "sku_id": "306068",
+      "brand": "Dia Temptation",
+      "display_name": "Mini barritas de chocolate con leche Dia Temptation 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/306068",
+      "thumbnail": "https://www.dia.es/product_images/306068/306068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132928",
+      "sku_id": "132928",
+      "brand": "Kinder",
+      "display_name": "Kinder Schoko-Bons 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/132928",
+      "thumbnail": "https://www.dia.es/product_images/132928/132928_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 26.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308904",
+      "sku_id": "308904",
+      "brand": "Kinder",
+      "display_name": "Kinder mini friends 122 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308904",
+      "thumbnail": "https://www.dia.es/product_images/308904/308904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 22.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.122,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306396",
+      "sku_id": "306396",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas moras Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306396",
+      "thumbnail": "https://www.dia.es/product_images/306396/306396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "33080",
+      "sku_id": "33080",
+      "brand": "Dia Temptation",
+      "display_name": "Huevo de chocolate con sorpresa Dia Temptation 60 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/33080",
+      "thumbnail": "https://www.dia.es/product_images/33080/33080_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 31.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "34769",
+      "sku_id": "34769",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Nubes Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/34769",
+      "thumbnail": "https://www.dia.es/product_images/34769/34769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.33,
+      "price_per_unit": 6.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303540",
+      "sku_id": "303540",
+      "brand": "Nestlé",
+      "display_name": "Huevos de chocolate + peluche Nestlé 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/303540",
+      "thumbnail": "https://www.dia.es/product_images/303540/303540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 62.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306389",
+      "sku_id": "306389",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas pulpos pica Dia Marcelo Caramelo 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306389",
+      "thumbnail": "https://www.dia.es/product_images/306389/306389_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "224975",
+      "sku_id": "224975",
+      "brand": "Fini",
+      "display_name": "Golosinas de fresas con nata Fini 75 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/224975",
+      "thumbnail": "https://www.dia.es/product_images/224975/224975_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 14.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32791",
+      "sku_id": "32791",
+      "brand": "Lacasa",
+      "display_name": "Paraguas de chocolate Lacasa 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/32791",
+      "thumbnail": "https://www.dia.es/product_images/32791/32791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 62.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306387",
+      "sku_id": "306387",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas gusanos pica Dia Marcelo Caramelo 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306387",
+      "thumbnail": "https://www.dia.es/product_images/306387/306387_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303499",
+      "sku_id": "303499",
+      "brand": "Trolli",
+      "display_name": "Golosinas mini pizzas Trolli 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/303499",
+      "thumbnail": "https://www.dia.es/product_images/303499/303499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 10.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306385",
+      "sku_id": "306385",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas botellas de cola Dia Marcelo Caramelo 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306385",
+      "thumbnail": "https://www.dia.es/product_images/306385/306385_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271236",
+      "sku_id": "271236",
+      "brand": "Dulciora",
+      "display_name": "Caramelo de goma relleno sabor cereza Dulciora Pikotas 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/271236",
+      "thumbnail": "https://www.dia.es/product_images/271236/271236_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 13.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306383",
+      "sku_id": "306383",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas sandías Dia Marcelo Caramelo 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306383",
+      "thumbnail": "https://www.dia.es/product_images/306383/306383_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161765",
+      "sku_id": "161765",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Tronquitos pica relleno Dia Marcelo Caramelo 225 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/161765",
+      "thumbnail": "https://www.dia.es/product_images/161765/161765_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315058",
+      "sku_id": "315058",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat minis mix 182 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/315058",
+      "thumbnail": "https://www.dia.es/product_images/315058/315058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 21.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.182,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "231490",
+      "sku_id": "231490",
+      "brand": "Trolli",
+      "display_name": "Golosinas gatos sabor regaliz Trolli 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/231490",
+      "thumbnail": "https://www.dia.es/product_images/231490/231490_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 10.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306397",
+      "sku_id": "306397",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Regaliz rueda rojo Dia Marcelo Caramelo 225 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306397",
+      "thumbnail": "https://www.dia.es/product_images/306397/306397_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306401",
+      "sku_id": "306401",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas surtidas mix pica Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306401",
+      "thumbnail": "https://www.dia.es/product_images/306401/306401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306390",
+      "sku_id": "306390",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas surtidas mix azúcar Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306390",
+      "thumbnail": "https://www.dia.es/product_images/306390/306390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314131",
+      "sku_id": "314131",
+      "brand": null,
+      "display_name": "Monedas de chocolate 70 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/314131",
+      "thumbnail": "https://www.dia.es/product_images/314131/314131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 24.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306382",
+      "sku_id": "306382",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas besitos de fresa Dia Marcelo Caramelo 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306382",
+      "thumbnail": "https://www.dia.es/product_images/306382/306382_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260081",
+      "sku_id": "260081",
+      "brand": "Fiesta",
+      "display_name": "Piruletas corazón Fiesta 91 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/260081",
+      "thumbnail": "https://www.dia.es/product_images/260081/260081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 22.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.091,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303592",
+      "sku_id": "303592",
+      "brand": "Damel",
+      "display_name": "Golosinas shiny mix Damel 135 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/303592",
+      "thumbnail": "https://www.dia.es/product_images/303592/303592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 9.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306392",
+      "sku_id": "306392",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas fruta tropical con 8% zumo Dia Marcelo Caramelo 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306392",
+      "thumbnail": "https://www.dia.es/product_images/306392/306392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 9.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306393",
+      "sku_id": "306393",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas ositos Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306393",
+      "thumbnail": "https://www.dia.es/product_images/306393/306393_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222325",
+      "sku_id": "222325",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Regalices pica mix Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/222325",
+      "thumbnail": "https://www.dia.es/product_images/222325/222325_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.07,
+      "price_per_unit": 5.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295316",
+      "sku_id": "295316",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Caramelos masticables sabor a frutas Dia Marcelo Caramelo 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/295316",
+      "thumbnail": "https://www.dia.es/product_images/295316/295316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161772",
+      "sku_id": "161772",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Regaliz negro torcidas Dia Marcelo Caramelo 225 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/161772",
+      "thumbnail": "https://www.dia.es/product_images/161772/161772_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "8192",
+      "sku_id": "8192",
+      "brand": "Kinder",
+      "display_name": "Huevo de chocolate con sorpresa joy Kinder 20 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/8192",
+      "thumbnail": "https://www.dia.es/product_images/8192/8192_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 79.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306394",
+      "sku_id": "306394",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas fresas Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306394",
+      "thumbnail": "https://www.dia.es/product_images/306394/306394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188690",
+      "sku_id": "188690",
+      "brand": "Haribo",
+      "display_name": "Golosinas ositos de oro Haribo 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/188690",
+      "thumbnail": "https://www.dia.es/product_images/188690/188690_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306391",
+      "sku_id": "306391",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Golosinas de regaliz pica Dia Marcelo Caramelo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/306391",
+      "thumbnail": "https://www.dia.es/product_images/306391/306391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184718",
+      "sku_id": "184718",
+      "brand": "Kinder",
+      "display_name": "Kinder Bueno mini 108 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/184718",
+      "thumbnail": "https://www.dia.es/product_images/184718/184718_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 27.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.108,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144409",
+      "sku_id": "144409",
+      "brand": "Lacasitos",
+      "display_name": "Grageas de chocolate con leche Lacasitos 190 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/144409",
+      "thumbnail": "https://www.dia.es/product_images/144409/144409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11951",
+      "sku_id": "11951",
+      "brand": "M&M's",
+      "display_name": "Cacahuete recubierto de chocolate con leche M&M's 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/11951",
+      "thumbnail": "https://www.dia.es/product_images/11951/11951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 21.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "204478",
+      "sku_id": "204478",
+      "brand": "Fini",
+      "display_name": "Golosinas beans Fini 165 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/204478",
+      "thumbnail": "https://www.dia.es/product_images/204478/204478_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 12.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41749",
+      "sku_id": "41749",
+      "brand": "Kinder",
+      "display_name": "Kinder Schoko-Bons 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/41749",
+      "thumbnail": "https://www.dia.es/product_images/41749/41749_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 22.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277298",
+      "sku_id": "277298",
+      "brand": "Kinder",
+      "display_name": "Kinder casita Navidad 76 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/277298",
+      "thumbnail": "https://www.dia.es/product_images/277298/277298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 45.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "227028",
+      "sku_id": "227028",
+      "brand": "Kinder",
+      "display_name": "Kinder sorpresa Papá Noel 75 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/227028",
+      "thumbnail": "https://www.dia.es/product_images/227028/227028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 46.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "243901",
+      "sku_id": "243901",
+      "brand": "Lacasitos",
+      "display_name": "Grageas de chocolate con leche Lacasitos 20 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/243901",
+      "thumbnail": "https://www.dia.es/product_images/243901/243901_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 142.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188069",
+      "sku_id": "188069",
+      "brand": "Chupa Chups",
+      "display_name": "Caramelos con palo Chupa Chups 120 gr",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/188069",
+      "thumbnail": "https://www.dia.es/product_images/188069/188069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 17.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313833",
+      "sku_id": "313833",
+      "brand": "Nestlé",
+      "display_name": "Surtido de chocolatinas Nestlé 160 g + peluche (modelos diferentes)",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313833",
+      "thumbnail": "https://www.dia.es/product_images/313833/313833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 68.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311793",
+      "sku_id": "311793",
+      "brand": "Huesitos",
+      "display_name": "Mini huesitos 270 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/311793",
+      "thumbnail": "https://www.dia.es/product_images/311793/311793_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 14.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301336",
+      "sku_id": "301336",
+      "brand": "Fini",
+      "display_name": "Regaliz tubes inside out Fini 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/golosinas/p/301336",
+      "thumbnail": "https://www.dia.es/product_images/301336/301336_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 11.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

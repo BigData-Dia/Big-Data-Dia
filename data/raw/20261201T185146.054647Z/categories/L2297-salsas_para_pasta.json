@@ -1,0 +1,1066 @@
+{
+  "id": "L2297",
+  "name": "Salsas para pasta",
+  "products": [
+    {
+      "id": "128657",
+      "sku_id": "128657",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito Dia Vegecampo 3 x 390 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/128657",
+      "thumbnail": "https://www.dia.es/product_images/128657/128657_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.32,
+      "price_per_unit": 1.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1221",
+      "sku_id": "1221",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito Dia Vegecampo 3 x 215 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/1221",
+      "thumbnail": "https://www.dia.es/product_images/1221/1221_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 1.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "326",
+      "sku_id": "326",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate triturado Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/326",
+      "thumbnail": "https://www.dia.es/product_images/326/326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 0.55,
+      "price_per_unit": 1.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310294",
+      "sku_id": "310294",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa amatriciana Dia Salseo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/310294",
+      "thumbnail": "https://www.dia.es/product_images/310294/310294_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "111055",
+      "sku_id": "111055",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pisto con aceite de oliva Dia Vegecampo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/111055",
+      "thumbnail": "https://www.dia.es/product_images/111055/111055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 3.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10677",
+      "sku_id": "10677",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito Dia Vegecampo 550 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/10677",
+      "thumbnail": "https://www.dia.es/product_images/10677/10677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 1.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105554",
+      "sku_id": "105554",
+      "brand": "Dia Al Diante",
+      "display_name": "Bechamel Dia Al Diante 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/105554",
+      "thumbnail": "https://www.dia.es/product_images/105554/105554_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "13105",
+      "sku_id": "13105",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate triturado Dia Vegecampo 800 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/13105",
+      "thumbnail": "https://www.dia.es/product_images/13105/13105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285506",
+      "sku_id": "285506",
+      "brand": "Dia Salseo",
+      "display_name": "Pesto verde Dia Salseo 185 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/285506",
+      "thumbnail": "https://www.dia.es/product_images/285506/285506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 10.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280064",
+      "sku_id": "280064",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito receta tradicional Dia Vegecampo 550 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/280064",
+      "thumbnail": "https://www.dia.es/product_images/280064/280064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.96,
+      "price_per_unit": 3.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285530",
+      "sku_id": "285530",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa boloñesa Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/285530",
+      "thumbnail": "https://www.dia.es/product_images/285530/285530_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 5.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10687",
+      "sku_id": "10687",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate troceado Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/10687",
+      "thumbnail": "https://www.dia.es/product_images/10687/10687_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 0.68,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253537",
+      "sku_id": "253537",
+      "brand": "Gallo",
+      "display_name": "Salsa carbonara Gallo 330 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/253537",
+      "thumbnail": "https://www.dia.es/product_images/253537/253537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310285",
+      "sku_id": "310285",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito con aceite de oliva Dia Vegecampo 3 x 215 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/310285",
+      "thumbnail": "https://www.dia.es/product_images/310285/310285_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 2.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285505",
+      "sku_id": "285505",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa ricotta Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/285505",
+      "thumbnail": "https://www.dia.es/product_images/285505/285505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285507",
+      "sku_id": "285507",
+      "brand": "Dia Salseo",
+      "display_name": "Pesto rojo Dia Salseo 185 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/285507",
+      "thumbnail": "https://www.dia.es/product_images/285507/285507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 10.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285460",
+      "sku_id": "285460",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa arrabbiata Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/285460",
+      "thumbnail": "https://www.dia.es/product_images/285460/285460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "118433",
+      "sku_id": "118433",
+      "brand": "Barilla",
+      "display_name": "Pesto genovese Barilla 190 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/118433",
+      "thumbnail": "https://www.dia.es/product_images/118433/118433_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 16.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "114545",
+      "sku_id": "114545",
+      "brand": "Orlando",
+      "display_name": "Tomate frito Orlando 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/114545",
+      "thumbnail": "https://www.dia.es/product_images/114545/114545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285462",
+      "sku_id": "285462",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa napolitana Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/285462",
+      "thumbnail": "https://www.dia.es/product_images/285462/285462_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101722",
+      "sku_id": "101722",
+      "brand": "Hida",
+      "display_name": "Tomate frito estilo casero Hida 340 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/101722",
+      "thumbnail": "https://www.dia.es/product_images/101722/101722_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.57,
+      "price_per_unit": 4.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5616",
+      "sku_id": "5616",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate entero pelado Dia Vegecampo 480 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/5616",
+      "thumbnail": "https://www.dia.es/product_images/5616/5616_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 2.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "241206",
+      "sku_id": "241206",
+      "brand": "Hida",
+      "display_name": "Tomate doble concentrado Hida 170 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/241206",
+      "thumbnail": "https://www.dia.es/product_images/241206/241206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 8.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303714",
+      "sku_id": "303714",
+      "brand": "Hida",
+      "display_name": "Tomate frito 0% azúcares añadidos Hida 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/303714",
+      "thumbnail": "https://www.dia.es/product_images/303714/303714_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "221537",
+      "sku_id": "221537",
+      "brand": "Dia Vegecampo",
+      "display_name": "Sofrito con cebolla Dia Vegecampo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/221537",
+      "thumbnail": "https://www.dia.es/product_images/221537/221537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 4.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "78731",
+      "sku_id": "78731",
+      "brand": "Solís",
+      "display_name": "Tomate frito Solís 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/78731",
+      "thumbnail": "https://www.dia.es/product_images/78731/78731_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 2.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64276",
+      "sku_id": "64276",
+      "brand": "Helios",
+      "display_name": "Tomate frito Helios 570 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/64276",
+      "thumbnail": "https://www.dia.es/product_images/64276/64276_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.57,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312578",
+      "sku_id": "312578",
+      "brand": "Barilla",
+      "display_name": "Pesto basílico y pistacho Barilla 190 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/312578",
+      "thumbnail": "https://www.dia.es/product_images/312578/312578_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 16.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302308",
+      "sku_id": "302308",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito 0% azúcares añadidos Dia Vegecampo 390 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/302308",
+      "thumbnail": "https://www.dia.es/product_images/302308/302308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 1.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307512",
+      "sku_id": "307512",
+      "brand": "Barilla",
+      "display_name": "Salsa para pizza Barilla 400 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/307512",
+      "thumbnail": "https://www.dia.es/product_images/307512/307512_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "113716",
+      "sku_id": "113716",
+      "brand": "Solís",
+      "display_name": "Tomate frito estilo casero Solís 3 x 100 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/113716",
+      "thumbnail": "https://www.dia.es/product_images/113716/113716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312612",
+      "sku_id": "312612",
+      "brand": "Barilla",
+      "display_name": "Pesto calabrese Barilla 190 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/312612",
+      "thumbnail": "https://www.dia.es/product_images/312612/312612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 15.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132345",
+      "sku_id": "132345",
+      "brand": "Gallo",
+      "display_name": "Salsa boloñesa Gallo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/132345",
+      "thumbnail": "https://www.dia.es/product_images/132345/132345_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282402",
+      "sku_id": "282402",
+      "brand": "Gallina Blanca",
+      "display_name": "Pisto de verduras Gallina Blanca 325 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/282402",
+      "thumbnail": "https://www.dia.es/product_images/282402/282402_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 7.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "198553",
+      "sku_id": "198553",
+      "brand": "Gallo",
+      "display_name": "Pesto Gallo 190 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/198553",
+      "thumbnail": "https://www.dia.es/product_images/198553/198553_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 14.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253536",
+      "sku_id": "253536",
+      "brand": "Gallo",
+      "display_name": "Pesto rojo Gallo 190 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/253536",
+      "thumbnail": "https://www.dia.es/product_images/253536/253536_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 14.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "115525",
+      "sku_id": "115525",
+      "brand": "Orlando",
+      "display_name": "Tomate frito Orlando 3 x 212 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/115525",
+      "thumbnail": "https://www.dia.es/product_images/115525/115525_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 3.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280065",
+      "sku_id": "280065",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate frito bio Dia Vegecampo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/280065",
+      "thumbnail": "https://www.dia.es/product_images/280065/280065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 4.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270697",
+      "sku_id": "270697",
+      "brand": "Gallo",
+      "display_name": "Salsa napolitana Gallo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/270697",
+      "thumbnail": "https://www.dia.es/product_images/270697/270697_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309135",
+      "sku_id": "309135",
+      "brand": "Orlando",
+      "display_name": "Tomate frito con chili picante Orlando 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/309135",
+      "thumbnail": "https://www.dia.es/product_images/309135/309135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305883",
+      "sku_id": "305883",
+      "brand": "Barilla",
+      "display_name": "Salsa boloñesa Barilla 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/305883",
+      "thumbnail": "https://www.dia.es/product_images/305883/305883_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 4.08,
+      "price_per_unit": 13.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1748",
+      "sku_id": "1748",
+      "brand": "Solís",
+      "display_name": "Tomate frito Solís 360 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/1748",
+      "thumbnail": "https://www.dia.es/product_images/1748/1748_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 4.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188861",
+      "sku_id": "188861",
+      "brand": "Hida",
+      "display_name": "Pisto de tomate frito con verduras Hida 340 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/188861",
+      "thumbnail": "https://www.dia.es/product_images/188861/188861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129986",
+      "sku_id": "129986",
+      "brand": "Solís",
+      "display_name": "Tomate frito Solís 2 x 460 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/129986",
+      "thumbnail": "https://www.dia.es/product_images/129986/129986_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 3.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "138138",
+      "sku_id": "138138",
+      "brand": "Barilla",
+      "display_name": "Salsa basílico Barilla 400 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/138138",
+      "thumbnail": "https://www.dia.es/product_images/138138/138138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 7.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "102923",
+      "sku_id": "102923",
+      "brand": "Solís",
+      "display_name": "Tomate frito estilo casero Solís 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/102923",
+      "thumbnail": "https://www.dia.es/product_images/102923/102923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "85943",
+      "sku_id": "85943",
+      "brand": "Gallina Blanca",
+      "display_name": "Sofrito de tomate y cebolla Gallina Blanca 325 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/85943",
+      "thumbnail": "https://www.dia.es/product_images/85943/85943_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.51,
+      "price_per_unit": 7.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119817",
+      "sku_id": "119817",
+      "brand": "Solís",
+      "display_name": "Tomate frito con aceite de oliva Solís 360 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/119817",
+      "thumbnail": "https://www.dia.es/product_images/119817/119817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "114671",
+      "sku_id": "114671",
+      "brand": "Orlando",
+      "display_name": "Tomate frito con aceite oliva Orlando 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/114671",
+      "thumbnail": "https://www.dia.es/product_images/114671/114671_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "125629",
+      "sku_id": "125629",
+      "brand": "Knorr",
+      "display_name": "Bechamel Knorr 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/125629",
+      "thumbnail": "https://www.dia.es/product_images/125629/125629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 5.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188057",
+      "sku_id": "188057",
+      "brand": "Helios",
+      "display_name": "Tomate frito con aceite de oliva Helios 560 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/188057",
+      "thumbnail": "https://www.dia.es/product_images/188057/188057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 4.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.56,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "133503",
+      "sku_id": "133503",
+      "brand": "Gallina Blanca",
+      "display_name": "Sofrito de tomate y verduras Gallina Blanca 325 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/133503",
+      "thumbnail": "https://www.dia.es/product_images/133503/133503_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 7.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187244",
+      "sku_id": "187244",
+      "brand": "Orlando",
+      "display_name": "Tomate triturado Orlando 400 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/187244",
+      "thumbnail": "https://www.dia.es/product_images/187244/187244_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

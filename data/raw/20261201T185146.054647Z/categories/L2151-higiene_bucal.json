@@ -1,0 +1,1086 @@
+{
+  "id": "L2151",
+  "name": "Higiene bucal",
+  "products": [
+    {
+      "id": "302017",
+      "sku_id": "302017",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes Colgate Triple Action 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/302017",
+      "thumbnail": "https://www.dia.es/product_images/302017/302017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295767",
+      "sku_id": "295767",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes medio Imaqe blister 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295767",
+      "thumbnail": "https://www.dia.es/product_images/295767/295767_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "294282",
+      "sku_id": "294282",
+      "brand": "Imaqe",
+      "display_name": "Pasta de dientes herbal Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294282",
+      "thumbnail": "https://www.dia.es/product_images/294282/294282_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 1.05,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "284059",
+      "sku_id": "284059",
+      "brand": "Imaqe",
+      "display_name": "Enjuague bucal acción total Imaqe 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/284059",
+      "thumbnail": "https://www.dia.es/product_images/284059/284059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "284058",
+      "sku_id": "284058",
+      "brand": "Imaqe",
+      "display_name": "Enjuague bucal protección dientes y encías Imaqe 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/284058",
+      "thumbnail": "https://www.dia.es/product_images/284058/284058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "149981",
+      "sku_id": "149981",
+      "brand": "Oral-B",
+      "display_name": "Pasta de dientes multiprotección Oral-B Pro-Expert 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/149981",
+      "thumbnail": "https://www.dia.es/product_images/149981/149981_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 3.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "134025",
+      "sku_id": "134025",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes blanqueadora Colgate Max White One 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/134025",
+      "thumbnail": "https://www.dia.es/product_images/134025/134025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 3.47,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "284062",
+      "sku_id": "284062",
+      "brand": "Imaqe",
+      "display_name": "Enjuague bucal zero alcohol Imaqe 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/284062",
+      "thumbnail": "https://www.dia.es/product_images/284062/284062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 0.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295777",
+      "sku_id": "295777",
+      "brand": "Imaqe",
+      "display_name": "Hilo dental menta Imaqe blister 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295777",
+      "thumbnail": "https://www.dia.es/product_images/295777/295777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283092",
+      "sku_id": "283092",
+      "brand": "Dia Botikit",
+      "display_name": "Tabletas limpiadoras para prótesis dentales Dia Botikit 30 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/283092",
+      "thumbnail": "https://www.dia.es/product_images/283092/283092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "294278",
+      "sku_id": "294278",
+      "brand": "Imaqe",
+      "display_name": "Pasta de dientes blanqueadora Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294278",
+      "thumbnail": "https://www.dia.es/product_images/294278/294278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294316",
+      "sku_id": "294316",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Pasta de dientes infantil +2 años fresa Dia Planeta Bebé 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294316",
+      "thumbnail": "https://www.dia.es/product_images/294316/294316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 1.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295780",
+      "sku_id": "295780",
+      "brand": "Imaqe",
+      "display_name": "Arcos dentales sabor menta Imaqe blister 30 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295780",
+      "thumbnail": "https://www.dia.es/product_images/295780/295780_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "302016",
+      "sku_id": "302016",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes Colgate 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/302016",
+      "thumbnail": "https://www.dia.es/product_images/302016/302016_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295768",
+      "sku_id": "295768",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes duro Imaqe blister 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295768",
+      "thumbnail": "https://www.dia.es/product_images/295768/295768_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "52036",
+      "sku_id": "52036",
+      "brand": "Listerine",
+      "display_name": "Enjuague bucal cuidado total Listerine 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/52036",
+      "thumbnail": "https://www.dia.es/product_images/52036/52036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 5.15,
+      "price_per_unit": 1.03,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309794",
+      "sku_id": "309794",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes Bluey Colgate 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/309794",
+      "thumbnail": "https://www.dia.es/product_images/309794/309794_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295769",
+      "sku_id": "295769",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes suave Imaqe blister 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295769",
+      "thumbnail": "https://www.dia.es/product_images/295769/295769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310197",
+      "sku_id": "310197",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes refrescante Colgate Max Fresh 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/310197",
+      "thumbnail": "https://www.dia.es/product_images/310197/310197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 2.85,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294280",
+      "sku_id": "294280",
+      "brand": "Imaqe",
+      "display_name": "Pasta de dientes ultra gel fresh Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294280",
+      "thumbnail": "https://www.dia.es/product_images/294280/294280_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 1.47,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "262369",
+      "sku_id": "262369",
+      "brand": "Parodontax",
+      "display_name": "Pasta de dientes frescor diario Parodontax 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/262369",
+      "thumbnail": "https://www.dia.es/product_images/262369/262369_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 6.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294279",
+      "sku_id": "294279",
+      "brand": "Imaqe",
+      "display_name": "Pasta de dientes acción total Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294279",
+      "thumbnail": "https://www.dia.es/product_images/294279/294279_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "76715",
+      "sku_id": "76715",
+      "brand": "Colgate",
+      "display_name": "Cepillo de dientes medio Colgate Extra Clean 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/76715",
+      "thumbnail": "https://www.dia.es/product_images/76715/76715_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.79,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "294317",
+      "sku_id": "294317",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Pasta de dientes infantil +6 años menta suave Dia Planeta Junior 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294317",
+      "thumbnail": "https://www.dia.es/product_images/294317/294317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.53,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295347",
+      "sku_id": "295347",
+      "brand": "Parodontax",
+      "display_name": "Pasta de dientes reparación activa de encías menta fresca Parodontax 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295347",
+      "thumbnail": "https://www.dia.es/product_images/295347/295347_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 6.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "154982",
+      "sku_id": "154982",
+      "brand": "Sensodyne",
+      "display_name": "Pasta de dientes repair & protect Sensodyne 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/154982",
+      "thumbnail": "https://www.dia.es/product_images/154982/154982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 6.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294276",
+      "sku_id": "294276",
+      "brand": "Imaqe",
+      "display_name": "Pasta de dientes blanqueadora carbón vegetal Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294276",
+      "thumbnail": "https://www.dia.es/product_images/294276/294276_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 2.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294281",
+      "sku_id": "294281",
+      "brand": "Imaqe",
+      "display_name": "Pasta de dientes sensibles Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/294281",
+      "thumbnail": "https://www.dia.es/product_images/294281/294281_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "254483",
+      "sku_id": "254483",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes original Colgate Total 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/254483",
+      "thumbnail": "https://www.dia.es/product_images/254483/254483_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 3.85,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "76063",
+      "sku_id": "76063",
+      "brand": "Signal",
+      "display_name": "Pasta de dientes blanqueadora bicarbonato Signal 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/76063",
+      "thumbnail": "https://www.dia.es/product_images/76063/76063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "59167",
+      "sku_id": "59167",
+      "brand": "Sensodyne",
+      "display_name": "Pasta de dientes protección diaria Sensodyne 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/59167",
+      "thumbnail": "https://www.dia.es/product_images/59167/59167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 5.59,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295770",
+      "sku_id": "295770",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes suave x-action Imaqe blister 2 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295770",
+      "thumbnail": "https://www.dia.es/product_images/295770/295770_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.65,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "78564",
+      "sku_id": "78564",
+      "brand": "Colgate",
+      "display_name": "Cepillo de dientes suave 360º Colgate 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/78564",
+      "thumbnail": "https://www.dia.es/product_images/78564/78564_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "284063",
+      "sku_id": "284063",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Enjuague bucal infantil +6 años Dia Planeta Junior 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/284063",
+      "thumbnail": "https://www.dia.es/product_images/284063/284063_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 0.28,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "276703",
+      "sku_id": "276703",
+      "brand": "Oral-B",
+      "display_name": "Pasta de dientes luxe Oral-B 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/276703",
+      "thumbnail": "https://www.dia.es/product_images/276703/276703_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.35,
+      "price_per_unit": 5.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295775",
+      "sku_id": "295775",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Cepillo de dientes suave infantil 3-6 años Dia Planeta Bebé 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295775",
+      "thumbnail": "https://www.dia.es/product_images/295775/295775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.9,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "148509",
+      "sku_id": "148509",
+      "brand": "Listerine",
+      "display_name": "Enjuague bucal mentol Listerine 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/148509",
+      "thumbnail": "https://www.dia.es/product_images/148509/148509_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 1.12,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "180304",
+      "sku_id": "180304",
+      "brand": "Listerine",
+      "display_name": "Enjuague bucal mentol suave sin alcohol Listerine 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/180304",
+      "thumbnail": "https://www.dia.es/product_images/180304/180304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 11.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "254484",
+      "sku_id": "254484",
+      "brand": "Colgate",
+      "display_name": "Pasta de dientes blanqueadora Colgate Total 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/254484",
+      "thumbnail": "https://www.dia.es/product_images/254484/254484_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 4.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "56052",
+      "sku_id": "56052",
+      "brand": "Licor del Polo",
+      "display_name": "Pasta de dientes clorofila Licor del Polo 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/56052",
+      "thumbnail": "https://www.dia.es/product_images/56052/56052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 2.64,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "87363",
+      "sku_id": "87363",
+      "brand": "Sensodyne",
+      "display_name": "Pasta de dientes blanqueante Sensodyne 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/87363",
+      "thumbnail": "https://www.dia.es/product_images/87363/87363_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295773",
+      "sku_id": "295773",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes sensibles Imaqe blister 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295773",
+      "thumbnail": "https://www.dia.es/product_images/295773/295773_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 1.3,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "108974",
+      "sku_id": "108974",
+      "brand": "Listerine",
+      "display_name": "Enjuague bucal dientes y encías Listerine 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/108974",
+      "thumbnail": "https://www.dia.es/product_images/108974/108974_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 5.15,
+      "price_per_unit": 1.03,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "15724",
+      "sku_id": "15724",
+      "brand": "Licor del Polo",
+      "display_name": "Pasta de dientes dos en uno menta fresca Licor del Polo 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/15724",
+      "thumbnail": "https://www.dia.es/product_images/15724/15724_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 3.13,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295771",
+      "sku_id": "295771",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes medio x-action Imaqe blister 2 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295771",
+      "thumbnail": "https://www.dia.es/product_images/295771/295771_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.65,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "267818",
+      "sku_id": "267818",
+      "brand": "Oral-B",
+      "display_name": "Cepillo eléctrico + pack regalo Oral-B 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/267818",
+      "thumbnail": "https://www.dia.es/product_images/267818/267818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 24.99,
+      "price_per_unit": 24.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "78565",
+      "sku_id": "78565",
+      "brand": "Colgate",
+      "display_name": "Cepillo de dientes medio 360º Colgate 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/78565",
+      "thumbnail": "https://www.dia.es/product_images/78565/78565_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 4.19,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "301639",
+      "sku_id": "301639",
+      "brand": "Polident",
+      "display_name": "Crema fijadora para prótesis dentales sin sabor Polident 44 g",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/301639",
+      "thumbnail": "https://www.dia.es/product_images/301639/301639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 11.34,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "296910",
+      "sku_id": "296910",
+      "brand": "Oral-B",
+      "display_name": "Recambio cabezal para cepillo de dientes pro precision clean Oral-B 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/296910",
+      "thumbnail": "https://www.dia.es/product_images/296910/296910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 14.49,
+      "price_per_unit": 3.62,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295774",
+      "sku_id": "295774",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Cepillo de dientes suave niños + 6 años Dia Planeta Junior 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295774",
+      "thumbnail": "https://www.dia.es/product_images/295774/295774_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.9,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295776",
+      "sku_id": "295776",
+      "brand": "Imaqe",
+      "display_name": "Cepillo de dientes de viaje Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/295776",
+      "thumbnail": "https://www.dia.es/product_images/295776/295776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 1.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288616",
+      "sku_id": "288616",
+      "brand": "Parodontax",
+      "display_name": "Enjuague bucal cuidado de las encías Parodontax 500 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/288616",
+      "thumbnail": "https://www.dia.es/product_images/288616/288616_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 1.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "315186",
+      "sku_id": "315186",
+      "brand": "Sensodyne",
+      "display_name": "Pasta de dientes anticaries Sensodyne 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/315186",
+      "thumbnail": "https://www.dia.es/product_images/315186/315186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "289185",
+      "sku_id": "289185",
+      "brand": "Sp berner",
+      "display_name": "Cepillo de dientes eléctrico junior super hero girls Sp berner 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/higiene-bucal/p/289185",
+      "thumbnail": "https://www.dia.es/product_images/289185/289185_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 4.95,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

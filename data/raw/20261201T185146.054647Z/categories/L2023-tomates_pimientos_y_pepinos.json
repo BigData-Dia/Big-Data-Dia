@@ -1,0 +1,546 @@
+{
+  "id": "L2023",
+  "name": "Tomates, pimientos y pepinos",
+  "products": [
+    {
+      "id": "191011",
+      "sku_id": "191011",
+      "brand": null,
+      "display_name": "Tomate pera bandeja 500 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/191011",
+      "thumbnail": "https://www.dia.es/product_images/191011/191011_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "116",
+      "sku_id": "116",
+      "brand": null,
+      "display_name": "Pimiento verde freír granel 500 g aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/116",
+      "thumbnail": "https://www.dia.es/product_images/116/116_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161628",
+      "sku_id": "161628",
+      "brand": null,
+      "display_name": "Tomates cherry pera bandeja 250 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/161628",
+      "thumbnail": "https://www.dia.es/product_images/161628/161628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 5.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "74",
+      "sku_id": "74",
+      "brand": null,
+      "display_name": "Pimiento rojo unidad 350 g aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/74",
+      "thumbnail": "https://www.dia.es/product_images/74/74_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190815",
+      "sku_id": "190815",
+      "brand": "Tomati&co",
+      "display_name": "Tomates cherry Tomati&co 200 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/190815",
+      "thumbnail": "https://www.dia.es/product_images/190815/190815_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "102283",
+      "sku_id": "102283",
+      "brand": null,
+      "display_name": "Pimientos tricolor 500 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/102283",
+      "thumbnail": "https://www.dia.es/product_images/102283/102283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272355",
+      "sku_id": "272355",
+      "brand": null,
+      "display_name": "Pepino granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/272355",
+      "thumbnail": "https://www.dia.es/product_images/272355/272355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "110",
+      "sku_id": "110",
+      "brand": null,
+      "display_name": "Tomate ensalada granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/110",
+      "thumbnail": "https://www.dia.es/product_images/110/110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 2.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272686",
+      "sku_id": "272686",
+      "brand": null,
+      "display_name": "Tomate canario malla 750 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/272686",
+      "thumbnail": "https://www.dia.es/product_images/272686/272686_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307915",
+      "sku_id": "307915",
+      "brand": null,
+      "display_name": "Tomate Monterosa bandeja 500 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/307915",
+      "thumbnail": "https://www.dia.es/product_images/307915/307915_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283127",
+      "sku_id": "283127",
+      "brand": "Dia Vegecampo",
+      "display_name": "Mezcla de pimientos Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/283127",
+      "thumbnail": "https://www.dia.es/product_images/283127/283127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.07,
+      "price_per_unit": 2.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1015",
+      "sku_id": "1015",
+      "brand": null,
+      "display_name": "Pepino holandés 1 unidad",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/1015",
+      "thumbnail": "https://www.dia.es/product_images/1015/1015_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250070",
+      "sku_id": "250070",
+      "brand": null,
+      "display_name": "Pepino snack bandeja 250 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/250070",
+      "thumbnail": "https://www.dia.es/product_images/250070/250070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "109",
+      "sku_id": "109",
+      "brand": null,
+      "display_name": "Tomate en rama granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/109",
+      "thumbnail": "https://www.dia.es/product_images/109/109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311945",
+      "sku_id": "311945",
+      "brand": "Verleal",
+      "display_name": "Mezcla para sofrito Verleal 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/311945",
+      "thumbnail": "https://www.dia.es/product_images/311945/311945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45863",
+      "sku_id": "45863",
+      "brand": null,
+      "display_name": "Tomate pera granel 900 g aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/45863",
+      "thumbnail": "https://www.dia.es/product_images/45863/45863_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.24,
+      "price_per_unit": 2.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310378",
+      "sku_id": "310378",
+      "brand": null,
+      "display_name": "Tomate Bárbaro 400 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/310378",
+      "thumbnail": "https://www.dia.es/product_images/310378/310378_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309792",
+      "sku_id": "309792",
+      "brand": null,
+      "display_name": "Tomate mini chocmato bandeja 250 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/309792",
+      "thumbnail": "https://www.dia.es/product_images/309792/309792_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190752",
+      "sku_id": "190752",
+      "brand": "Maravilla",
+      "display_name": "Tomate maravilla 750 g aprox.",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/190752",
+      "thumbnail": "https://www.dia.es/product_images/190752/190752_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "243337",
+      "sku_id": "243337",
+      "brand": "Findus",
+      "display_name": "Verduras para sofrito Findus 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/243337",
+      "thumbnail": "https://www.dia.es/product_images/243337/243337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 11.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277976",
+      "sku_id": "277976",
+      "brand": null,
+      "display_name": "Tomates cherry pera bandeja 200 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/277976",
+      "thumbnail": "https://www.dia.es/product_images/277976/277976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279682",
+      "sku_id": "279682",
+      "brand": null,
+      "display_name": "Tomate azul bandeja 400 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/279682",
+      "thumbnail": "https://www.dia.es/product_images/279682/279682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16549",
+      "sku_id": "16549",
+      "brand": null,
+      "display_name": "Pimiento semipicante 200 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/16549",
+      "thumbnail": "https://www.dia.es/product_images/16549/16549_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 5.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301318",
+      "sku_id": "301318",
+      "brand": "Murice",
+      "display_name": "Tomate Murice bandeja 400 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/301318",
+      "thumbnail": "https://www.dia.es/product_images/301318/301318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310379",
+      "sku_id": "310379",
+      "brand": null,
+      "display_name": "Tomate maravilla 500 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/310379",
+      "thumbnail": "https://www.dia.es/product_images/310379/310379_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190883",
+      "sku_id": "190883",
+      "brand": null,
+      "display_name": "Tomate chocmato bandeja 400 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/190883",
+      "thumbnail": "https://www.dia.es/product_images/190883/190883_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285848",
+      "sku_id": "285848",
+      "brand": "Sweet palermo",
+      "display_name": "Pimientos Sweet Palermo 250 g",
+      "share_url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/285848",
+      "thumbnail": "https://www.dia.es/product_images/285848/285848_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

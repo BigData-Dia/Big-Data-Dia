@@ -1,0 +1,406 @@
+{
+  "id": "L2078",
+  "name": "Bífidus",
+  "products": [
+    {
+      "id": "186089",
+      "sku_id": "186089",
+      "brand": "Dia",
+      "display_name": "Bífidus con mango Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/186089",
+      "thumbnail": "https://www.dia.es/product_images/186089/186089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252335",
+      "sku_id": "252335",
+      "brand": "Dia",
+      "display_name": "Bífidus con nueces y cereales doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/252335",
+      "thumbnail": "https://www.dia.es/product_images/252335/252335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42065",
+      "sku_id": "42065",
+      "brand": "Dia",
+      "display_name": "Bífidus con fresa doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/42065",
+      "thumbnail": "https://www.dia.es/product_images/42065/42065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305841",
+      "sku_id": "305841",
+      "brand": "Dia Láctea",
+      "display_name": "Bífidus natural doble 0% Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/305841",
+      "thumbnail": "https://www.dia.es/product_images/305841/305841_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 1.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262835",
+      "sku_id": "262835",
+      "brand": "Dia",
+      "display_name": "Bífidus con piña y coco doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262835",
+      "thumbnail": "https://www.dia.es/product_images/262835/262835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262830",
+      "sku_id": "262830",
+      "brand": "Dia",
+      "display_name": "Bífidus con melocotón doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262830",
+      "thumbnail": "https://www.dia.es/product_images/262830/262830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262831",
+      "sku_id": "262831",
+      "brand": "Dia",
+      "display_name": "Bífidus con kiwi y ciruela doble 0% Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262831",
+      "thumbnail": "https://www.dia.es/product_images/262831/262831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "117866",
+      "sku_id": "117866",
+      "brand": "Activia",
+      "display_name": "Bífidus natural desnatado edulcorado Activia 8 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/117866",
+      "thumbnail": "https://www.dia.es/product_images/117866/117866_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 4.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262839",
+      "sku_id": "262839",
+      "brand": "Dia",
+      "display_name": "Bífidus con fresas y nueces Dia 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/262839",
+      "thumbnail": "https://www.dia.es/product_images/262839/262839_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305839",
+      "sku_id": "305839",
+      "brand": "Dia Láctea",
+      "display_name": "Bífidus natural Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/305839",
+      "thumbnail": "https://www.dia.es/product_images/305839/305839_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 1.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50692",
+      "sku_id": "50692",
+      "brand": "Activia",
+      "display_name": "Bífidus con frutos del bosque Activia 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/50692",
+      "thumbnail": "https://www.dia.es/product_images/50692/50692_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178095",
+      "sku_id": "178095",
+      "brand": "Activia",
+      "display_name": "Bífidus cremoso de lima-limón Activia 4 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/178095",
+      "thumbnail": "https://www.dia.es/product_images/178095/178095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50719",
+      "sku_id": "50719",
+      "brand": "Activia",
+      "display_name": "Bífidus con pera Activia 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/50719",
+      "thumbnail": "https://www.dia.es/product_images/50719/50719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "117865",
+      "sku_id": "117865",
+      "brand": "Activia",
+      "display_name": "Bífidus natural Activia 8 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/117865",
+      "thumbnail": "https://www.dia.es/product_images/117865/117865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 4.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313225",
+      "sku_id": "313225",
+      "brand": "Activia",
+      "display_name": "Bífidus sabor stracciatella Activia 4 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/313225",
+      "thumbnail": "https://www.dia.es/product_images/313225/313225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300743",
+      "sku_id": "300743",
+      "brand": "Activia",
+      "display_name": "Bífidus natural desnatado Activia 8 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/300743",
+      "thumbnail": "https://www.dia.es/product_images/300743/300743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 4.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300787",
+      "sku_id": "300787",
+      "brand": "Activia",
+      "display_name": "Bífidus cremoso con fresa Activia 4 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/300787",
+      "thumbnail": "https://www.dia.es/product_images/300787/300787_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55658",
+      "sku_id": "55658",
+      "brand": "Activia",
+      "display_name": "Bífidus con muesli desnatado Activia 4 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/55658",
+      "thumbnail": "https://www.dia.es/product_images/55658/55658_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "221417",
+      "sku_id": "221417",
+      "brand": "Activia",
+      "display_name": "Bífidus con avena y nueces Activia 4 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/221417",
+      "thumbnail": "https://www.dia.es/product_images/221417/221417_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132567",
+      "sku_id": "132567",
+      "brand": "Activia",
+      "display_name": "Bífidus desnatado con melocotón Activia 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/bifidus/p/132567",
+      "thumbnail": "https://www.dia.es/product_images/132567/132567_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

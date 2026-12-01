@@ -1,0 +1,1086 @@
+{
+  "id": "L2108",
+  "name": "Cola",
+  "products": [
+    {
+      "id": "130617P4",
+      "sku_id": "130617P4",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola pack 4 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/130617P4",
+      "thumbnail": "https://www.dia.es/product_images/130617P4/130617P4_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "659",
+      "sku_id": "659",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/659",
+      "thumbnail": "https://www.dia.es/product_images/659/659_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 1.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "107157P12",
+      "sku_id": "107157P12",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/107157P12",
+      "thumbnail": "https://www.dia.es/product_images/107157P12/107157P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305553",
+      "sku_id": "305553",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero sabor cítrico Dia Hola Cola 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/305553",
+      "thumbnail": "https://www.dia.es/product_images/305553/305553_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.37,
+      "price_per_unit": 1.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "107157",
+      "sku_id": "107157",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/107157",
+      "thumbnail": "https://www.dia.es/product_images/107157/107157_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.35,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "82492",
+      "sku_id": "82492",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/82492",
+      "thumbnail": "https://www.dia.es/product_images/82492/82492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.36,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312937",
+      "sku_id": "312937",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero sin cafeína Gremlins Dia Hola Cola 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/312937",
+      "thumbnail": "https://www.dia.es/product_images/312937/312937_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5392",
+      "sku_id": "5392",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola Dia Hola Cola 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/5392",
+      "thumbnail": "https://www.dia.es/product_images/5392/5392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.35,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "79802",
+      "sku_id": "79802",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/79802",
+      "thumbnail": "https://www.dia.es/product_images/79802/79802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 11.64,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38406",
+      "sku_id": "38406",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/38406",
+      "thumbnail": "https://www.dia.es/product_images/38406/38406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.36,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222479P6",
+      "sku_id": "222479P6",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero sin cafeína Dia Hola Cola 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/222479P6",
+      "thumbnail": "https://www.dia.es/product_images/222479P6/222479P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "30319",
+      "sku_id": "30319",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/30319",
+      "thumbnail": "https://www.dia.es/product_images/30319/30319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 11.64,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "10065P4",
+      "sku_id": "10065P4",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola Dia Hola Cola pack 4 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/10065P4",
+      "thumbnail": "https://www.dia.es/product_images/10065P4/10065P4_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "28236",
+      "sku_id": "28236",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/28236",
+      "thumbnail": "https://www.dia.es/product_images/28236/28236_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 1.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5392P12",
+      "sku_id": "5392P12",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola Dia Hola Cola 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/5392P12",
+      "thumbnail": "https://www.dia.es/product_images/5392P12/5392P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250113",
+      "sku_id": "250113",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/250113",
+      "thumbnail": "https://www.dia.es/product_images/250113/250113_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 1.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "10065",
+      "sku_id": "10065",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola Dia Hola Cola 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/10065",
+      "thumbnail": "https://www.dia.es/product_images/10065/10065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280018",
+      "sku_id": "280018",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 2 x 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/280018",
+      "thumbnail": "https://www.dia.es/product_images/280018/280018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "126847",
+      "sku_id": "126847",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/126847",
+      "thumbnail": "https://www.dia.es/product_images/126847/126847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "660",
+      "sku_id": "660",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/660",
+      "thumbnail": "https://www.dia.es/product_images/660/660_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "28235",
+      "sku_id": "28235",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/28235",
+      "thumbnail": "https://www.dia.es/product_images/28235/28235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250112",
+      "sku_id": "250112",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/250112",
+      "thumbnail": "https://www.dia.es/product_images/250112/250112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 11.64,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "268555",
+      "sku_id": "268555",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola mini zero azúcar 6 x 200 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/268555",
+      "thumbnail": "https://www.dia.es/product_images/268555/268555_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 3.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305553P6",
+      "sku_id": "305553P6",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero sabor cítrico Dia Hola Cola pack 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/305553P6",
+      "thumbnail": "https://www.dia.es/product_images/305553P6/305553P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.22,
+      "price_per_unit": 1.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130617",
+      "sku_id": "130617",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/130617",
+      "thumbnail": "https://www.dia.es/product_images/130617/130617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280017",
+      "sku_id": "280017",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 2 x 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/280017",
+      "thumbnail": "https://www.dia.es/product_images/280017/280017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250047",
+      "sku_id": "250047",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola mini 6 x 200 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/250047",
+      "thumbnail": "https://www.dia.es/product_images/250047/250047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 3.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "7492",
+      "sku_id": "7492",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/7492",
+      "thumbnail": "https://www.dia.es/product_images/7492/7492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296290",
+      "sku_id": "296290",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 2 x 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/296290",
+      "thumbnail": "https://www.dia.es/product_images/296290/296290_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "124639",
+      "sku_id": "124639",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/124639",
+      "thumbnail": "https://www.dia.es/product_images/124639/124639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 1.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "214844",
+      "sku_id": "214844",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar 2 x 1,75 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/214844",
+      "thumbnail": "https://www.dia.es/product_images/214844/214844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311109",
+      "sku_id": "311109",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar sabor lima 1,75 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/311109",
+      "thumbnail": "https://www.dia.es/product_images/311109/311109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "83180",
+      "sku_id": "83180",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/83180",
+      "thumbnail": "https://www.dia.es/product_images/83180/83180_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 3.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272913",
+      "sku_id": "272913",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/272913",
+      "thumbnail": "https://www.dia.es/product_images/272913/272913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "203768P6",
+      "sku_id": "203768P6",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 6 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/203768P6",
+      "thumbnail": "https://www.dia.es/product_images/203768P6/203768P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.48,
+      "price_per_unit": 1.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283126",
+      "sku_id": "283126",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar sabor lima 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/283126",
+      "thumbnail": "https://www.dia.es/product_images/283126/283126_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "276989",
+      "sku_id": "276989",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/276989",
+      "thumbnail": "https://www.dia.es/product_images/276989/276989_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222479",
+      "sku_id": "222479",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero sin cafeína Dia Hola Cola 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/222479",
+      "thumbnail": "https://www.dia.es/product_images/222479/222479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.35,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5168",
+      "sku_id": "5168",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/5168",
+      "thumbnail": "https://www.dia.es/product_images/5168/5168_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "697",
+      "sku_id": "697",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola sin cafeína 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/697",
+      "thumbnail": "https://www.dia.es/product_images/697/697_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303023",
+      "sku_id": "303023",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar lima 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/303023",
+      "thumbnail": "https://www.dia.es/product_images/303023/303023_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "15524",
+      "sku_id": "15524",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/15524",
+      "thumbnail": "https://www.dia.es/product_images/15524/15524_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 3.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272911",
+      "sku_id": "272911",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar zero cafeína 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/272911",
+      "thumbnail": "https://www.dia.es/product_images/272911/272911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "81844",
+      "sku_id": "81844",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/81844",
+      "thumbnail": "https://www.dia.es/product_images/81844/81844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "696",
+      "sku_id": "696",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola light 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/696",
+      "thumbnail": "https://www.dia.es/product_images/696/696_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "7658",
+      "sku_id": "7658",
+      "brand": "Pepsi",
+      "display_name": "Pepsi 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/7658",
+      "thumbnail": "https://www.dia.es/product_images/7658/7658_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "242648",
+      "sku_id": "242648",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/242648",
+      "thumbnail": "https://www.dia.es/product_images/242648/242648_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 3.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5167",
+      "sku_id": "5167",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar 1,75 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/5167",
+      "thumbnail": "https://www.dia.es/product_images/5167/5167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "61876",
+      "sku_id": "61876",
+      "brand": "Pepsi",
+      "display_name": "Pepsi 2 x 1,75 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/61876",
+      "thumbnail": "https://www.dia.es/product_images/61876/61876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "17736",
+      "sku_id": "17736",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola light 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/17736",
+      "thumbnail": "https://www.dia.es/product_images/17736/17736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1797",
+      "sku_id": "1797",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola light 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/1797",
+      "thumbnail": "https://www.dia.es/product_images/1797/1797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1798",
+      "sku_id": "1798",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola sin cafeína 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/1798",
+      "thumbnail": "https://www.dia.es/product_images/1798/1798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 2.27,
+      "price_per_unit": 1.14,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "203768",
+      "sku_id": "203768",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/203768",
+      "thumbnail": "https://www.dia.es/product_images/203768/203768_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 0.58,
+      "price_per_unit": 1.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272820",
+      "sku_id": "272820",
+      "brand": "Pepsi",
+      "display_name": "Pepsi 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/272820",
+      "thumbnail": "https://www.dia.es/product_images/272820/272820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2108",
+          "name": "Cola"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

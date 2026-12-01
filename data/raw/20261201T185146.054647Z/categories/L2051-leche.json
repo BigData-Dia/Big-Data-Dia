@@ -1,0 +1,946 @@
+{
+  "id": "L2051",
+  "name": "Leche",
+  "products": [
+    {
+      "id": "504P6",
+      "sku_id": "504P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504P6",
+      "thumbnail": "https://www.dia.es/product_images/504P6/504P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 4.98,
+      "price_per_unit": 0.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "608P6",
+      "sku_id": "608P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/608P6",
+      "thumbnail": "https://www.dia.es/product_images/608P6/608P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 5.76,
+      "price_per_unit": 0.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "607P6",
+      "sku_id": "607P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/607P6",
+      "thumbnail": "https://www.dia.es/product_images/607P6/607P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 4.86,
+      "price_per_unit": 0.81,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "504",
+      "sku_id": "504",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504",
+      "thumbnail": "https://www.dia.es/product_images/504/504_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 0.83,
+      "price_per_unit": 0.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "271329",
+      "sku_id": "271329",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera pasteurizada Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/271329",
+      "thumbnail": "https://www.dia.es/product_images/271329/271329_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "608",
+      "sku_id": "608",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/608",
+      "thumbnail": "https://www.dia.es/product_images/608/608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 0.96,
+      "price_per_unit": 0.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312953",
+      "sku_id": "312953",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera Gremlins Dia Láctea 3 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/312953",
+      "thumbnail": "https://www.dia.es/product_images/312953/312953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 0.92,
+      "price_per_unit": 1.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "271330",
+      "sku_id": "271330",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada pasteurizada Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/271330",
+      "thumbnail": "https://www.dia.es/product_images/271330/271330_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "607",
+      "sku_id": "607",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/607",
+      "thumbnail": "https://www.dia.es/product_images/607/607_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 0.81,
+      "price_per_unit": 0.81,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "17548P6",
+      "sku_id": "17548P6",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/17548P6",
+      "thumbnail": "https://www.dia.es/product_images/17548P6/17548P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 7.02,
+      "price_per_unit": 1.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304739P6",
+      "sku_id": "304739P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada Dia Láctea pack 6 x 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/304739P6",
+      "thumbnail": "https://www.dia.es/product_images/304739P6/304739P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 8.7,
+      "price_per_unit": 0.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16065P6",
+      "sku_id": "16065P6",
+      "brand": "Asturiana",
+      "display_name": "Leche entera Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16065P6",
+      "thumbnail": "https://www.dia.es/product_images/16065P6/16065P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 7.74,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304738P6",
+      "sku_id": "304738P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera Dia Láctea pack 6 x 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/304738P6",
+      "thumbnail": "https://www.dia.es/product_images/304738P6/304738P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 9.36,
+      "price_per_unit": 1.04,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16066P6",
+      "sku_id": "16066P6",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada Asturiana pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16066P6",
+      "thumbnail": "https://www.dia.es/product_images/16066P6/16066P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 6.78,
+      "price_per_unit": 1.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "173903P6",
+      "sku_id": "173903P6",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada Asturiana pack 6 x 2.2 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/173903P6",
+      "thumbnail": "https://www.dia.es/product_images/173903P6/173903P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 13.62,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "17548",
+      "sku_id": "17548",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/17548",
+      "thumbnail": "https://www.dia.es/product_images/17548/17548_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 1.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73676P6",
+      "sku_id": "73676P6",
+      "brand": "Pascual",
+      "display_name": "Leche entera Pascual pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73676P6",
+      "thumbnail": "https://www.dia.es/product_images/73676P6/73676P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 8.34,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5716P6",
+      "sku_id": "5716P6",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada Asturiana pack 6 x 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/5716P6",
+      "thumbnail": "https://www.dia.es/product_images/5716P6/5716P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 10.74,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304738",
+      "sku_id": "304738",
+      "brand": "Dia Láctea",
+      "display_name": "Leche entera Dia Láctea botella 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/304738",
+      "thumbnail": "https://www.dia.es/product_images/304738/304738_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 1.04,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "74722P6",
+      "sku_id": "74722P6",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada Asturiana pack 6 x 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/74722P6",
+      "thumbnail": "https://www.dia.es/product_images/74722P6/74722P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 10.38,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1917P6",
+      "sku_id": "1917P6",
+      "brand": "Lauki",
+      "display_name": "Leche desnatada Lauki pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/1917P6",
+      "thumbnail": "https://www.dia.es/product_images/1917P6/1917P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 6.3,
+      "price_per_unit": 1.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73678P6",
+      "sku_id": "73678P6",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada Pascual pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73678P6",
+      "thumbnail": "https://www.dia.es/product_images/73678P6/73678P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 7.74,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304739",
+      "sku_id": "304739",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada Dia Láctea botella 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/304739",
+      "thumbnail": "https://www.dia.es/product_images/304739/304739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "74720P6",
+      "sku_id": "74720P6",
+      "brand": "Asturiana",
+      "display_name": "Leche entera Asturiana pack 6 x 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/74720P6",
+      "thumbnail": "https://www.dia.es/product_images/74720P6/74720P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 11.82,
+      "price_per_unit": 1.31,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16065",
+      "sku_id": "16065",
+      "brand": "Asturiana",
+      "display_name": "Leche entera Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16065",
+      "thumbnail": "https://www.dia.es/product_images/16065/16065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "184889",
+      "sku_id": "184889",
+      "brand": "Asturiana",
+      "display_name": "Leche entera Asturiana botella 2.2 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/184889",
+      "thumbnail": "https://www.dia.es/product_images/184889/184889_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 1.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16066",
+      "sku_id": "16066",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/16066",
+      "thumbnail": "https://www.dia.es/product_images/16066/16066_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.13,
+      "price_per_unit": 1.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "74720",
+      "sku_id": "74720",
+      "brand": "Asturiana",
+      "display_name": "Leche entera Asturiana botella 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/74720",
+      "thumbnail": "https://www.dia.es/product_images/74720/74720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.97,
+      "price_per_unit": 1.31,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1786",
+      "sku_id": "1786",
+      "brand": "Celta",
+      "display_name": "Leche entera Celta 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/1786",
+      "thumbnail": "https://www.dia.es/product_images/1786/1786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.62,
+      "price_per_unit": 1.08,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313032",
+      "sku_id": "313032",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada botella Asturiana 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/313032",
+      "thumbnail": "https://www.dia.es/product_images/313032/313032_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73676",
+      "sku_id": "73676",
+      "brand": "Pascual",
+      "display_name": "Leche entera Pascual 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73676",
+      "thumbnail": "https://www.dia.es/product_images/73676/73676_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "184889P6",
+      "sku_id": "184889P6",
+      "brand": "Asturiana",
+      "display_name": "Leche entera Asturiana pack 6 x 2.2 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/184889P6",
+      "thumbnail": "https://www.dia.es/product_images/184889P6/184889P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 15.3,
+      "price_per_unit": 1.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "173903",
+      "sku_id": "173903",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada Asturiana botella 2.2 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/173903",
+      "thumbnail": "https://www.dia.es/product_images/173903/173903_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 2.27,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "31961",
+      "sku_id": "31961",
+      "brand": "Celta",
+      "display_name": "Leche semidesnatada Celta 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/31961",
+      "thumbnail": "https://www.dia.es/product_images/31961/31961_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.57,
+      "price_per_unit": 1.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5716",
+      "sku_id": "5716",
+      "brand": "Asturiana",
+      "display_name": "Leche semidesnatada Asturiana botella 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/5716",
+      "thumbnail": "https://www.dia.es/product_images/5716/5716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307404",
+      "sku_id": "307404",
+      "brand": "Madriz",
+      "display_name": "Leche entera Madriz 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/307404",
+      "thumbnail": "https://www.dia.es/product_images/307404/307404_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "34578P6",
+      "sku_id": "34578P6",
+      "brand": "Lauki",
+      "display_name": "Leche semidesnatada Lauki pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/34578P6",
+      "thumbnail": "https://www.dia.es/product_images/34578P6/34578P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 6.54,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73677",
+      "sku_id": "73677",
+      "brand": "Pascual",
+      "display_name": "Leche semidesnatada Pascual 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73677",
+      "thumbnail": "https://www.dia.es/product_images/73677/73677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "19814P6",
+      "sku_id": "19814P6",
+      "brand": "Lauki",
+      "display_name": "Leche entera Lauki pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/19814P6",
+      "thumbnail": "https://www.dia.es/product_images/19814P6/19814P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 6.9,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "74722",
+      "sku_id": "74722",
+      "brand": "Asturiana",
+      "display_name": "Leche desnatada Asturiana botella 1.5 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/74722",
+      "thumbnail": "https://www.dia.es/product_images/74722/74722_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.73,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1917",
+      "sku_id": "1917",
+      "brand": "Lauki",
+      "display_name": "Leche desnatada Lauki 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/1917",
+      "thumbnail": "https://www.dia.es/product_images/1917/1917_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188442",
+      "sku_id": "188442",
+      "brand": "Covap",
+      "display_name": "Leche semidesnatada de cabra Covap 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/188442",
+      "thumbnail": "https://www.dia.es/product_images/188442/188442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73677P6",
+      "sku_id": "73677P6",
+      "brand": "Pascual",
+      "display_name": "Leche semidesnatada Pascual pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73677P6",
+      "thumbnail": "https://www.dia.es/product_images/73677P6/73677P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 8.1,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73678",
+      "sku_id": "73678",
+      "brand": "Pascual",
+      "display_name": "Leche desnatada Pascual 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/73678",
+      "thumbnail": "https://www.dia.es/product_images/73678/73678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "19814",
+      "sku_id": "19814",
+      "brand": "Lauki",
+      "display_name": "Leche entera Lauki 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/19814",
+      "thumbnail": "https://www.dia.es/product_images/19814/19814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "34578",
+      "sku_id": "34578",
+      "brand": "Lauki",
+      "display_name": "Leche semidesnatada Lauki 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/34578",
+      "thumbnail": "https://www.dia.es/product_images/34578/34578_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307406",
+      "sku_id": "307406",
+      "brand": "Madriz",
+      "display_name": "Leche semidesnatada Madriz 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/307406",
+      "thumbnail": "https://www.dia.es/product_images/307406/307406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2051",
+          "name": "Leche"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

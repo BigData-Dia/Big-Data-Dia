@@ -1,0 +1,406 @@
+{
+  "id": "L2075",
+  "name": "Harinas y levaduras",
+  "products": [
+    {
+      "id": "505",
+      "sku_id": "505",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de trigo El Molino de Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/505",
+      "thumbnail": "https://www.dia.es/product_images/505/505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 0.72,
+      "price_per_unit": 0.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303736",
+      "sku_id": "303736",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina para repostería El Molino de Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303736",
+      "thumbnail": "https://www.dia.es/product_images/303736/303736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207695",
+      "sku_id": "207695",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de fuerza El Molino de Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/207695",
+      "thumbnail": "https://www.dia.es/product_images/207695/207695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "197503",
+      "sku_id": "197503",
+      "brand": "Dia Delimagic",
+      "display_name": "Preparado para hornear en polvo Dia Delimagic 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/197503",
+      "thumbnail": "https://www.dia.es/product_images/197503/197503_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 7.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247514",
+      "sku_id": "247514",
+      "brand": "Levanova",
+      "display_name": "Levadura fresca Levanova 2 x 25 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/247514",
+      "thumbnail": "https://www.dia.es/product_images/247514/247514_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 0.51,
+      "price_per_unit": 10.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "164944",
+      "sku_id": "164944",
+      "brand": "Maizena",
+      "display_name": "Levadura de panadería Maizena 28 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/164944",
+      "thumbnail": "https://www.dia.es/product_images/164944/164944_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 74.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.028,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132110",
+      "sku_id": "132110",
+      "brand": "Maizena",
+      "display_name": "Harina de maíz Maizena 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/132110",
+      "thumbnail": "https://www.dia.es/product_images/132110/132110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 7.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142625",
+      "sku_id": "142625",
+      "brand": "Royal",
+      "display_name": "Preparado para hornear en polvo Royal 96 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/142625",
+      "thumbnail": "https://www.dia.es/product_images/142625/142625_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 28.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.096,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167940",
+      "sku_id": "167940",
+      "brand": "Royal",
+      "display_name": "Levadura de panadería Royal 27.5 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/167940",
+      "thumbnail": "https://www.dia.es/product_images/167940/167940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 79.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161360",
+      "sku_id": "161360",
+      "brand": "Pan",
+      "display_name": "Harina de maíz blanco PAN 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/161360",
+      "thumbnail": "https://www.dia.es/product_images/161360/161360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 2.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216391",
+      "sku_id": "216391",
+      "brand": "Gallo",
+      "display_name": "Harina para bizcochos Gallo 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/216391",
+      "thumbnail": "https://www.dia.es/product_images/216391/216391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 1.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "163262",
+      "sku_id": "163262",
+      "brand": "Gallo",
+      "display_name": "Harina para repostería Gallo 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/163262",
+      "thumbnail": "https://www.dia.es/product_images/163262/163262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 1.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303734",
+      "sku_id": "303734",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de garbanzo El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303734",
+      "thumbnail": "https://www.dia.es/product_images/303734/303734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130618",
+      "sku_id": "130618",
+      "brand": "Gallo",
+      "display_name": "Harina de trigo Gallo 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/130618",
+      "thumbnail": "https://www.dia.es/product_images/130618/130618_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.52,
+      "price_per_unit": 1.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303735",
+      "sku_id": "303735",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de espelta integral El Molino de Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303735",
+      "thumbnail": "https://www.dia.es/product_images/303735/303735_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 1.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "52667",
+      "sku_id": "52667",
+      "brand": "El tigre",
+      "display_name": "Gasificante El tigre 39 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/52667",
+      "thumbnail": "https://www.dia.es/product_images/52667/52667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 25.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.039,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303732",
+      "sku_id": "303732",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de trigo integral El Molino de Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303732",
+      "thumbnail": "https://www.dia.es/product_images/303732/303732_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 0.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292171",
+      "sku_id": "292171",
+      "brand": "Gallo",
+      "display_name": "Harina mix sin gluten Gallo 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/292171",
+      "thumbnail": "https://www.dia.es/product_images/292171/292171_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 6.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303737",
+      "sku_id": "303737",
+      "brand": "El Molino de Dia",
+      "display_name": "Harina de trigo especial frituras El Molino de Dia 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/303737",
+      "thumbnail": "https://www.dia.es/product_images/303737/303737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190027",
+      "sku_id": "190027",
+      "brand": "Gallo",
+      "display_name": "Harina de trigo integral Gallo 1 Kg",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/190027",
+      "thumbnail": "https://www.dia.es/product_images/190027/190027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 1.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "L2054",
+  "name": "Nata",
+  "products": [
+    {
+      "id": "145042",
+      "sku_id": "145042",
+      "brand": "Dia Láctea",
+      "display_name": "Nata para cocinar 18% M.G. Dia Láctea 3 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/145042",
+      "thumbnail": "https://www.dia.es/product_images/145042/145042_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 3.08,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "294393",
+      "sku_id": "294393",
+      "brand": "Dia Láctea",
+      "display_name": "Nata para cocinar textura espesa Dia Láctea 500 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/294393",
+      "thumbnail": "https://www.dia.es/product_images/294393/294393_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "145041",
+      "sku_id": "145041",
+      "brand": "Dia Láctea",
+      "display_name": "Nata para montar Dia Láctea 3 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/145041",
+      "thumbnail": "https://www.dia.es/product_images/145041/145041_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 3.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "63568",
+      "sku_id": "63568",
+      "brand": "Dia Láctea",
+      "display_name": "Nata montada Dia Láctea 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/63568",
+      "thumbnail": "https://www.dia.es/product_images/63568/63568_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56937",
+      "sku_id": "56937",
+      "brand": "Asturiana",
+      "display_name": "Nata para cocinar Asturiana 500 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/56937",
+      "thumbnail": "https://www.dia.es/product_images/56937/56937_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314877",
+      "sku_id": "314877",
+      "brand": "Tulipán",
+      "display_name": "Preparado vegetal para montar Tulipán 250 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/314877",
+      "thumbnail": "https://www.dia.es/product_images/314877/314877_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 1.24,
+      "price_per_unit": 4.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53765",
+      "sku_id": "53765",
+      "brand": "Asturiana",
+      "display_name": "Nata para montar Asturiana 500 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/53765",
+      "thumbnail": "https://www.dia.es/product_images/53765/53765_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.38,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5691",
+      "sku_id": "5691",
+      "brand": "Asturiana",
+      "display_name": "Nata montada Asturiana 250 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/5691",
+      "thumbnail": "https://www.dia.es/product_images/5691/5691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 11.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314876",
+      "sku_id": "314876",
+      "brand": "Tulipán",
+      "display_name": "Preparado vegetal para cocinar Tulipán 250 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/nata/p/314876",
+      "thumbnail": "https://www.dia.es/product_images/314876/314876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "14439",
+      "sku_id": "14439",
+      "brand": "Somosierra",
+      "display_name": "Nata montada congelada Somosierra 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/14439",
+      "thumbnail": "https://www.dia.es/product_images/14439/14439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 11.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

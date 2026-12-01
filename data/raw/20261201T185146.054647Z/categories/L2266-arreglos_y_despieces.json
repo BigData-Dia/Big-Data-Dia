@@ -1,0 +1,26 @@
+{
+  "id": "L2266",
+  "name": "Arreglos y despieces",
+  "products": [
+    {
+      "id": "159422",
+      "sku_id": "159422",
+      "brand": "Vallina",
+      "display_name": "Compango asturiano Vallina 250 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/159422",
+      "thumbnail": "https://www.dia.es/product_images/159422/159422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2266",
+          "name": "Arreglos y despieces"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 10.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

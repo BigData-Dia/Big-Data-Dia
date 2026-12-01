@@ -1,0 +1,686 @@
+{
+  "id": "L2145",
+  "name": "Acondicionadores y mascarillas",
+  "products": [
+    {
+      "id": "144666",
+      "sku_id": "144666",
+      "brand": "Pantene",
+      "display_name": "Mascarilla protector de keratina repara y protege Pantene 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/144666",
+      "thumbnail": "https://www.dia.es/product_images/144666/144666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.22,
+      "price_per_unit": 1.07,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "291560",
+      "sku_id": "291560",
+      "brand": "Noname",
+      "display_name": "Acondicionador Noname 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/291560",
+      "thumbnail": "https://www.dia.es/product_images/291560/291560_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304615",
+      "sku_id": "304615",
+      "brand": "Pantene",
+      "display_name": "Acondicionador repara y protege Pantene 275 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/304615",
+      "thumbnail": "https://www.dia.es/product_images/304615/304615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 1.56,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305189",
+      "sku_id": "305189",
+      "brand": "Imaqe",
+      "display_name": "Mascarilla con extracto de cebolla Imaqe 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/305189",
+      "thumbnail": "https://www.dia.es/product_images/305189/305189_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "264212",
+      "sku_id": "264212",
+      "brand": "Elvive",
+      "display_name": "Mascarilla glycolic gloss Elvive 310 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/264212",
+      "thumbnail": "https://www.dia.es/product_images/264212/264212_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 1.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290122",
+      "sku_id": "290122",
+      "brand": "Imaqe",
+      "display_name": "Mascarilla platáno Imaqe 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/290122",
+      "thumbnail": "https://www.dia.es/product_images/290122/290122_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 0.96,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297148",
+      "sku_id": "297148",
+      "brand": "Imaqe",
+      "display_name": "Mascarilla rizos perfectos método curly Imaqe 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/297148",
+      "thumbnail": "https://www.dia.es/product_images/297148/297148_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301823",
+      "sku_id": "301823",
+      "brand": "Dia Planeta Junior",
+      "display_name": "Desenredante bifásico infantil Dia Planeta Junior 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/301823",
+      "thumbnail": "https://www.dia.es/product_images/301823/301823_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 0.68,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305190",
+      "sku_id": "305190",
+      "brand": "Imaqe",
+      "display_name": "Mascarilla hidratante Imaqe 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/305190",
+      "thumbnail": "https://www.dia.es/product_images/305190/305190_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309271",
+      "sku_id": "309271",
+      "brand": "Pantene",
+      "display_name": "Mascarilla hydra revitaliza Pantene 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/309271",
+      "thumbnail": "https://www.dia.es/product_images/309271/309271_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.65,
+      "price_per_unit": 1.55,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "262316",
+      "sku_id": "262316",
+      "brand": "Fructis",
+      "display_name": "Crema capilar nutri rizos sin aclarado Fructis 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/262316",
+      "thumbnail": "https://www.dia.es/product_images/262316/262316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 1.57,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231510",
+      "sku_id": "231510",
+      "brand": "Fructis",
+      "display_name": "Mascarilla reparadora hair bomb keratina adios daños Fructis 320 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/231510",
+      "thumbnail": "https://www.dia.es/product_images/231510/231510_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.93,
+      "price_per_unit": 1.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231507",
+      "sku_id": "231507",
+      "brand": "Fructis",
+      "display_name": "Mascarilla nutritiva hair bomb proteína Fructis 320 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/231507",
+      "thumbnail": "https://www.dia.es/product_images/231507/231507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.93,
+      "price_per_unit": 1.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304611",
+      "sku_id": "304611",
+      "brand": "Pantene",
+      "display_name": "Acondicionador repara y protege Pantene 220 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/304611",
+      "thumbnail": "https://www.dia.es/product_images/304611/304611_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 2.38,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305191",
+      "sku_id": "305191",
+      "brand": "Imaqe",
+      "display_name": "Acondicionador bifásico nutritivo Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/305191",
+      "thumbnail": "https://www.dia.es/product_images/305191/305191_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.83,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "155612",
+      "sku_id": "155612",
+      "brand": "Elvive",
+      "display_name": "Sérum nutritivo multiusos Elvive 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/155612",
+      "thumbnail": "https://www.dia.es/product_images/155612/155612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 10.49,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304640",
+      "sku_id": "304640",
+      "brand": "Imaqe",
+      "display_name": "Sérum reparador VPlex Imaqe 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/304640",
+      "thumbnail": "https://www.dia.es/product_images/304640/304640_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 2.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "291573",
+      "sku_id": "291573",
+      "brand": "Imaqe",
+      "display_name": "Aceite capilar de argán nutre y repara Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/291573",
+      "thumbnail": "https://www.dia.es/product_images/291573/291573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.45,
+      "price_per_unit": 4.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "66167",
+      "sku_id": "66167",
+      "brand": "Elvive",
+      "display_name": "Acondicionador protector de color Elvive 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/66167",
+      "thumbnail": "https://www.dia.es/product_images/66167/66167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.4,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "144667",
+      "sku_id": "144667",
+      "brand": "Pantene",
+      "display_name": "Mascarilla protector de keratina keratina suave y liso Pantene 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/144667",
+      "thumbnail": "https://www.dia.es/product_images/144667/144667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 1.43,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301435",
+      "sku_id": "301435",
+      "brand": "Tresemmé",
+      "display_name": "Acondicionador hidratación intensa Tresemmé 685 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/301435",
+      "thumbnail": "https://www.dia.es/product_images/301435/301435_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 0.92,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "247208",
+      "sku_id": "247208",
+      "brand": "Fructis",
+      "display_name": "Mascarilla reparadora hair food papaya Fructis 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/247208",
+      "thumbnail": "https://www.dia.es/product_images/247208/247208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 1.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "247207",
+      "sku_id": "247207",
+      "brand": "Fructis",
+      "display_name": "Mascarilla nutritiva hair food banana Fructis 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/247207",
+      "thumbnail": "https://www.dia.es/product_images/247207/247207_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 1.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "175140",
+      "sku_id": "175140",
+      "brand": "Pantene",
+      "display_name": "Aceite capilar protector de keratina repara y protege Pantene 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/175140",
+      "thumbnail": "https://www.dia.es/product_images/175140/175140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 8.39,
+      "price_per_unit": 8.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "206499",
+      "sku_id": "206499",
+      "brand": "Original Remedies",
+      "display_name": "Aceite capilar en crema sin aclarado oliva mítica Original Remedies 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/206499",
+      "thumbnail": "https://www.dia.es/product_images/206499/206499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.08,
+      "price_per_unit": 2.04,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "285593",
+      "sku_id": "285593",
+      "brand": "Revlon",
+      "display_name": "Crema capilar magic flash sin aclarado Revlon 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/285593",
+      "thumbnail": "https://www.dia.es/product_images/285593/285593_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 2.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "237683",
+      "sku_id": "237683",
+      "brand": "Flex",
+      "display_name": "Acondicionador bifásico nutritivo Flex 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/237683",
+      "thumbnail": "https://www.dia.es/product_images/237683/237683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 1.37,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304614",
+      "sku_id": "304614",
+      "brand": "Pantene",
+      "display_name": "Acondicionador suave y liso Pantene 275 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/304614",
+      "thumbnail": "https://www.dia.es/product_images/304614/304614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 1.63,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309270",
+      "sku_id": "309270",
+      "brand": "Pantene",
+      "display_name": "Acondicionador hydra revitaliza Pantene 275 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/309270",
+      "thumbnail": "https://www.dia.es/product_images/309270/309270_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 1.63,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304639",
+      "sku_id": "304639",
+      "brand": "Imaqe",
+      "display_name": "Mascarilla reparadora VPlex Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/304639",
+      "thumbnail": "https://www.dia.es/product_images/304639/304639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 1.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "236225",
+      "sku_id": "236225",
+      "brand": "Got2b",
+      "display_name": "Pasta mate fijadora beach boy Got2b 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/236225",
+      "thumbnail": "https://www.dia.es/product_images/236225/236225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 4.95,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "298606",
+      "sku_id": "298606",
+      "brand": "Imaqe",
+      "display_name": "Protector solar capilar Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/acondicionadores-y-mascarillas/p/298606",
+      "thumbnail": "https://www.dia.es/product_images/298606/298606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "223208",
+      "sku_id": "223208",
+      "brand": "Original Remedies",
+      "display_name": "Mascarilla délicatesse todo tipo de cabello Original Remedies 300 ml",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/acondicionadores-y-mascarillas/p/223208",
+      "thumbnail": "https://www.dia.es/product_images/223208/223208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 1.66,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "288712",
+      "sku_id": "288712",
+      "brand": "Nelly",
+      "display_name": "Mascarilla capilar para cabellos blancos Nelly 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-perfumeria/acondicionadores-y-mascarillas/p/288712",
+      "thumbnail": "https://www.dia.es/product_images/288712/288712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 2.53,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

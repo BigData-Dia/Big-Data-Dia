@@ -1,0 +1,366 @@
+{
+  "id": "L2039",
+  "name": "Frutas tropicales",
+  "products": [
+    {
+      "id": "270541",
+      "sku_id": "270541",
+      "brand": null,
+      "display_name": "Kiwi bandeja 700 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/270541",
+      "thumbnail": "https://www.dia.es/product_images/270541/270541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314993",
+      "sku_id": "314993",
+      "brand": null,
+      "display_name": "Aguacate 700 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/314993",
+      "thumbnail": "https://www.dia.es/product_images/314993/314993_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 3.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "166057",
+      "sku_id": "166057",
+      "brand": null,
+      "display_name": "Mango bandeja 2 unidades",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/166057",
+      "thumbnail": "https://www.dia.es/product_images/166057/166057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "237458",
+      "sku_id": "237458",
+      "brand": "Zespri",
+      "display_name": "Kiwi amarillo Zespri bandeja 500 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/237458",
+      "thumbnail": "https://www.dia.es/product_images/237458/237458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 7.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190710",
+      "sku_id": "190710",
+      "brand": null,
+      "display_name": "Piña dulce tropical unidad 1.5 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/190710",
+      "thumbnail": "https://www.dia.es/product_images/190710/190710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.84,
+      "price_per_unit": 1.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "245089",
+      "sku_id": "245089",
+      "brand": null,
+      "display_name": "Aguacate bio bandeja 400 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/245089",
+      "thumbnail": "https://www.dia.es/product_images/245089/245089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42069",
+      "sku_id": "42069",
+      "brand": null,
+      "display_name": "Aguacate granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/42069",
+      "thumbnail": "https://www.dia.es/product_images/42069/42069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 5.59,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32070",
+      "sku_id": "32070",
+      "brand": null,
+      "display_name": "Aguacate light unidad",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/32070",
+      "thumbnail": "https://www.dia.es/product_images/32070/32070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280342",
+      "sku_id": "280342",
+      "brand": "Genuine coconut",
+      "display_name": "Coco troceado bio Genuine coconut 56 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/280342",
+      "thumbnail": "https://www.dia.es/product_images/280342/280342_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 17.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.056,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312764",
+      "sku_id": "312764",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mango congelado Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/312764",
+      "thumbnail": "https://www.dia.es/product_images/312764/312764_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 5.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "255913",
+      "sku_id": "255913",
+      "brand": "Zespri",
+      "display_name": "Kiwi verde Zespri 700 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/255913",
+      "thumbnail": "https://www.dia.es/product_images/255913/255913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 5.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289184",
+      "sku_id": "289184",
+      "brand": "Dia Al Punto",
+      "display_name": "Pulpa de aguacate Dia Al Punto 125 g",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/289184",
+      "thumbnail": "https://www.dia.es/product_images/289184/289184_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 11.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "78",
+      "sku_id": "78",
+      "brand": "Zespri",
+      "display_name": "Kiwi Zespri granel 500 g aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/78",
+      "thumbnail": "https://www.dia.es/product_images/78/78_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 5.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50001",
+      "sku_id": "50001",
+      "brand": null,
+      "display_name": "Mango unidad 650 g aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/50001",
+      "thumbnail": "https://www.dia.es/product_images/50001/50001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191377",
+      "sku_id": "191377",
+      "brand": null,
+      "display_name": "Papaya canaria unidad 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/191377",
+      "thumbnail": "https://www.dia.es/product_images/191377/191377_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42095",
+      "sku_id": "42095",
+      "brand": null,
+      "display_name": "Piña unidad 1.5 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/42095",
+      "thumbnail": "https://www.dia.es/product_images/42095/42095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 2.54,
+      "price_per_unit": 1.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "4054",
+      "sku_id": "4054",
+      "brand": null,
+      "display_name": "Papaya unidad 1.35 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/4054",
+      "thumbnail": "https://www.dia.es/product_images/4054/4054_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 6.74,
+      "price_per_unit": 4.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310340",
+      "sku_id": "310340",
+      "brand": null,
+      "display_name": "Pitahaya unidad",
+      "share_url": "https://www.dia.es/frutas/frutas-tropicales/p/310340",
+      "thumbnail": "https://www.dia.es/product_images/310340/310340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 12.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

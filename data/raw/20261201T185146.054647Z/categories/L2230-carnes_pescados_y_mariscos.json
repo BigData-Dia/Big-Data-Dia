@@ -1,0 +1,686 @@
+{
+  "id": "L2230",
+  "name": "Carnes, pescados y mariscos",
+  "products": [
+    {
+      "id": "313454",
+      "sku_id": "313454",
+      "brand": "Selección de Dia",
+      "display_name": "Costillar de cochinillo preasado Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/313454",
+      "thumbnail": "https://www.dia.es/product_images/313454/313454_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 12.95,
+      "price_per_unit": 32.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313398",
+      "sku_id": "313398",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillo de pollo con ñoquis Selección de Dia 375 g",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313398",
+      "thumbnail": "https://www.dia.es/product_images/313398/313398_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 12.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313399",
+      "sku_id": "313399",
+      "brand": "Selección de Dia",
+      "display_name": "Contramuslo de pollo con patatas Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313399",
+      "thumbnail": "https://www.dia.es/product_images/313399/313399_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 11.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276321",
+      "sku_id": "276321",
+      "brand": "Selección de Dia",
+      "display_name": "Entrecot de lomo bajo de vacuno Selección de Dia 420 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/276321",
+      "thumbnail": "https://www.dia.es/product_images/276321/276321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 11.42,
+      "price_per_unit": 27.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277913",
+      "sku_id": "277913",
+      "brand": "Selección de Dia",
+      "display_name": "Medallón de vacuno Selección de Dia 320 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/277913",
+      "thumbnail": "https://www.dia.es/product_images/277913/277913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 7.04,
+      "price_per_unit": 21.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309666",
+      "sku_id": "309666",
+      "brand": "Selección de Dia",
+      "display_name": "Steak tartar Selección de Dia 160 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309666",
+      "thumbnail": "https://www.dia.es/product_images/309666/309666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 43.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309665",
+      "sku_id": "309665",
+      "brand": "Selección de Dia",
+      "display_name": "Carpaccio Selección de Dia 120 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309665",
+      "thumbnail": "https://www.dia.es/product_images/309665/309665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 41.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11077",
+      "sku_id": "11077",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillo de cerdo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/11077",
+      "thumbnail": "https://www.dia.es/product_images/11077/11077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 5.8,
+      "price_per_unit": 8.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261350",
+      "sku_id": "261350",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillo de pavo Selección de Dia 500 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/261350",
+      "thumbnail": "https://www.dia.es/product_images/261350/261350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 8.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314649",
+      "sku_id": "314649",
+      "brand": "La Carloteña",
+      "display_name": "Redondo de pollo asado La Carloteña 320 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/314649",
+      "thumbnail": "https://www.dia.es/product_images/314649/314649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 12.34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304867",
+      "sku_id": "304867",
+      "brand": "Selección de Dia",
+      "display_name": "Filetes de lubina Selección de Dia 300 g aprox.",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/304867",
+      "thumbnail": "https://www.dia.es/product_images/304867/304867_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 7.65,
+      "price_per_unit": 25.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269628",
+      "sku_id": "269628",
+      "brand": "Selección de Dia",
+      "display_name": "Escalopines de salmón Selección de Dia 500 g aprox.",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/269628",
+      "thumbnail": "https://www.dia.es/product_images/269628/269628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 12,
+      "price_per_unit": 24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162012",
+      "sku_id": "162012",
+      "brand": "Selección de Dia",
+      "display_name": "Filete de salmón Selección de Dia 450 g aprox.",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/162012",
+      "thumbnail": "https://www.dia.es/product_images/162012/162012_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 10.35,
+      "price_per_unit": 23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306213",
+      "sku_id": "306213",
+      "brand": "Selección de Dia",
+      "display_name": "Salpicón de marisco Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/306213",
+      "thumbnail": "https://www.dia.es/product_images/306213/306213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 12.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "251481",
+      "sku_id": "251481",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Bogavante crudo MSC Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/251481",
+      "thumbnail": "https://www.dia.es/product_images/251481/251481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 31.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266554",
+      "sku_id": "266554",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Nécoras cocidas Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/266554",
+      "thumbnail": "https://www.dia.es/product_images/266554/266554_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 13.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313703",
+      "sku_id": "313703",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Buey de mar cocido Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/313703",
+      "thumbnail": "https://www.dia.es/product_images/313703/313703_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 13.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266548",
+      "sku_id": "266548",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Cigalas crudas MSC Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/266548",
+      "thumbnail": "https://www.dia.es/product_images/266548/266548_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 17.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273235",
+      "sku_id": "273235",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambón crudo Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/273235",
+      "thumbnail": "https://www.dia.es/product_images/273235/273235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 13.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148888",
+      "sku_id": "148888",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Colas de gambón pelado crudo Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/148888",
+      "thumbnail": "https://www.dia.es/product_images/148888/148888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.92,
+      "price_per_unit": 24.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "117788",
+      "sku_id": "117788",
+      "brand": "Selección de Dia",
+      "display_name": "Langostino cocido Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/117788",
+      "thumbnail": "https://www.dia.es/product_images/117788/117788_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 10.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310201",
+      "sku_id": "310201",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gamba blanca cruda Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/310201",
+      "thumbnail": "https://www.dia.es/product_images/310201/310201_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 14.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "47405",
+      "sku_id": "47405",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Langostino crudo grande 32/48 piezas Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/47405",
+      "thumbnail": "https://www.dia.es/product_images/47405/47405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "47403",
+      "sku_id": "47403",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Langostino cocido grande 32/48 piezas Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/47403",
+      "thumbnail": "https://www.dia.es/product_images/47403/47403_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269304",
+      "sku_id": "269304",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Pata de pulpo cocido Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/269304",
+      "thumbnail": "https://www.dia.es/product_images/269304/269304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 39.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303182",
+      "sku_id": "303182",
+      "brand": "Embumar",
+      "display_name": "Pulpo cocido Embumar 150 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/303182",
+      "thumbnail": "https://www.dia.es/product_images/303182/303182_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 5.19,
+      "price_per_unit": 34.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298040",
+      "sku_id": "298040",
+      "brand": "Selección de Dia",
+      "display_name": "Sepia Selección de Dia 400 g aprox.",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/298040",
+      "thumbnail": "https://www.dia.es/product_images/298040/298040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 7.12,
+      "price_per_unit": 17.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298228",
+      "sku_id": "298228",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Lubina ASC Dia Mari Marinera 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/298228",
+      "thumbnail": "https://www.dia.es/product_images/298228/298228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 26.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274390",
+      "sku_id": "274390",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Lomos de salmón Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/274390",
+      "thumbnail": "https://www.dia.es/product_images/274390/274390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 23.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288633",
+      "sku_id": "288633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Solomillo de atún MSC Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/288633",
+      "thumbnail": "https://www.dia.es/product_images/288633/288633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 17.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300998",
+      "sku_id": "300998",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Porciones de merluza del cabo MSC Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/300998",
+      "thumbnail": "https://www.dia.es/product_images/300998/300998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256038",
+      "sku_id": "256038",
+      "brand": "Aguinamar",
+      "display_name": "Mejillones en salsa de tomate Aguinamar 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/surimi-y-elaborados/p/256038",
+      "thumbnail": "https://www.dia.es/product_images/256038/256038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.65,
+      "price_per_unit": 9.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "81922",
+      "sku_id": "81922",
+      "brand": "Aguinamar",
+      "display_name": "Mejillones cocidos en su jugo Aguinamar 1 Kg",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/81922",
+      "thumbnail": "https://www.dia.es/product_images/81922/81922_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 4.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309022",
+      "sku_id": "309022",
+      "brand": "Angomar",
+      "display_name": "Salpicón de marisco Angomar 180 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/309022",
+      "thumbnail": "https://www.dia.es/product_images/309022/309022_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

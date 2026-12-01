@@ -1,0 +1,326 @@
+{
+  "id": "L2307",
+  "name": "Botiquín",
+  "products": [
+    {
+      "id": "285800",
+      "sku_id": "285800",
+      "brand": "Dia Botikit",
+      "display_name": "Agua oxigenada Dia Botikit 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/285800",
+      "thumbnail": "https://www.dia.es/product_images/285800/285800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 0.28,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "285801",
+      "sku_id": "285801",
+      "brand": "Dia Botikit",
+      "display_name": "Alcohol 96º Dia Botikit 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/285801",
+      "thumbnail": "https://www.dia.es/product_images/285801/285801_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 0.34,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297945",
+      "sku_id": "297945",
+      "brand": "Dia Botikit",
+      "display_name": "Apósitos surtidos Dia Botikit 30 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/297945",
+      "thumbnail": "https://www.dia.es/product_images/297945/297945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "297948",
+      "sku_id": "297948",
+      "brand": "Dia Botikit",
+      "display_name": "Esparadrapo hipoalergénico en tejido sin tejer Dia Botikit 5 m",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/297948",
+      "thumbnail": "https://www.dia.es/product_images/297948/297948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.26,
+      "measure_unit": "METRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "METRO"
+    },
+    {
+      "id": "301594",
+      "sku_id": "301594",
+      "brand": "Dia Botikit",
+      "display_name": "Gasas estériles Dia Botikit 10 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/301594",
+      "thumbnail": "https://www.dia.es/product_images/301594/301594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.12,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303439",
+      "sku_id": "303439",
+      "brand": "Dia Botikit",
+      "display_name": "Clorhexidina 2% Dia Botikit 50 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/303439",
+      "thumbnail": "https://www.dia.es/product_images/303439/303439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "298707",
+      "sku_id": "298707",
+      "brand": "Dia Botikit",
+      "display_name": "Gasas no tejidas Dia Botikit 100 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/298707",
+      "thumbnail": "https://www.dia.es/product_images/298707/298707_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 1.97,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "297951",
+      "sku_id": "297951",
+      "brand": "Dia Botikit",
+      "display_name": "Apósitos resistentes al agua Dia Botikit 10 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/297951",
+      "thumbnail": "https://www.dia.es/product_images/297951/297951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 0.11,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "183099",
+      "sku_id": "183099",
+      "brand": "Hansaplast",
+      "display_name": "Apósitos resistentes al agua Hansaplast 40 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/183099",
+      "thumbnail": "https://www.dia.es/product_images/183099/183099_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "275204",
+      "sku_id": "275204",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Suero fisiológico Dia Planeta Bebé 30 unidades",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/275204",
+      "thumbnail": "https://www.dia.es/product_images/275204/275204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 3.23,
+      "price_per_unit": 0.11,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "285802",
+      "sku_id": "285802",
+      "brand": "Dia Botikit",
+      "display_name": "Povidona iodada 10% Dia Botikit 125 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/285802",
+      "thumbnail": "https://www.dia.es/product_images/285802/285802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 1.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "245812",
+      "sku_id": "245812",
+      "brand": "Hansaplast",
+      "display_name": "Apósitos para niños Frozen Hansaplast 20 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/245812",
+      "thumbnail": "https://www.dia.es/product_images/245812/245812_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 0.14,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "297953",
+      "sku_id": "297953",
+      "brand": "Dia Botikit",
+      "display_name": "Stick de árnica Dia Botikit 1 unidad",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/297953",
+      "thumbnail": "https://www.dia.es/product_images/297953/297953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 4,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "208590",
+      "sku_id": "208590",
+      "brand": "Autan",
+      "display_name": "No + pick postpicadura Autan 25 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/208590",
+      "thumbnail": "https://www.dia.es/product_images/208590/208590_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 23.96,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "285172",
+      "sku_id": "285172",
+      "brand": "Salvelox",
+      "display_name": "Apósitos Patrulla Canina Salvelox 20 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/285172",
+      "thumbnail": "https://www.dia.es/product_images/285172/285172_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "179839",
+      "sku_id": "179839",
+      "brand": "Bloom",
+      "display_name": "Gel post picadura con aloe vera Bloom 1 unidad",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/botiquin/p/179839",
+      "thumbnail": "https://www.dia.es/product_images/179839/179839_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 6.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

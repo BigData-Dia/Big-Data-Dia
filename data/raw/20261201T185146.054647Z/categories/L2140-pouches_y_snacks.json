@@ -1,0 +1,646 @@
+{
+  "id": "L2140",
+  "name": "Pouches y snacks",
+  "products": [
+    {
+      "id": "313182",
+      "sku_id": "313182",
+      "brand": "Be plus",
+      "display_name": "Pouch infantil de frutas con galleta Be Plus 120 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/313182",
+      "thumbnail": "https://www.dia.es/product_images/313182/313182_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 7.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60325",
+      "sku_id": "60325",
+      "brand": "Babybel",
+      "display_name": "Queso mini Babybel 120 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/60325",
+      "thumbnail": "https://www.dia.es/product_images/60325/60325_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 24.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310408",
+      "sku_id": "310408",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de mango , plátano, leche y avena Nestlé 110 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/310408",
+      "thumbnail": "https://www.dia.es/product_images/310408/310408_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 11.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305826",
+      "sku_id": "305826",
+      "brand": "Smileat",
+      "display_name": "Snack infantil con fresa y plátano smilitos Smileat 25 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/305826",
+      "thumbnail": "https://www.dia.es/product_images/305826/305826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312794",
+      "sku_id": "312794",
+      "brand": "Nickelodeon",
+      "display_name": "Sticks con crema de cacao Nickelodeon 25 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/cremas-de-cacao-y-de-untar/p/312794",
+      "thumbnail": "https://www.dia.es/product_images/312794/312794_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 31.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "88287",
+      "sku_id": "88287",
+      "brand": "La Vaca que ríe",
+      "display_name": "Queso fundido con palitos de pan La Vaca que ríe 140 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/88287",
+      "thumbnail": "https://www.dia.es/product_images/88287/88287_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 18.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303702",
+      "sku_id": "303702",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de arándanos, manzana y plátano funny fruits Nestlé 110 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/303702",
+      "thumbnail": "https://www.dia.es/product_images/303702/303702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 11.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264064",
+      "sku_id": "264064",
+      "brand": "Dia Láctea",
+      "display_name": "Quesitos Dia Láctea 375 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/264064",
+      "thumbnail": "https://www.dia.es/product_images/264064/264064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310407",
+      "sku_id": "310407",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de manzana, fresa, plátano y avena Nestlé 90 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/310407",
+      "thumbnail": "https://www.dia.es/product_images/310407/310407_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 11.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274107",
+      "sku_id": "274107",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de 4 frutas happy fruits Nestlé 110 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/274107",
+      "thumbnail": "https://www.dia.es/product_images/274107/274107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 12.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127523",
+      "sku_id": "127523",
+      "brand": "La Vaca que ríe",
+      "display_name": "Queso en porciones La Vaca que ríe 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/127523",
+      "thumbnail": "https://www.dia.es/product_images/127523/127523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "196824",
+      "sku_id": "196824",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de plátano y manzana Nestlé 90 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/196824",
+      "thumbnail": "https://www.dia.es/product_images/196824/196824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 14.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274109",
+      "sku_id": "274109",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de plátano y fresa cool fruits Nestlé 110 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/274109",
+      "thumbnail": "https://www.dia.es/product_images/274109/274109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 12.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291008",
+      "sku_id": "291008",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil multifrutas crazy fruits Nestlé 110 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/291008",
+      "thumbnail": "https://www.dia.es/product_images/291008/291008_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 12.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295285",
+      "sku_id": "295285",
+      "brand": "Hero",
+      "display_name": "Snack infantil de maíz y avena puffs bio Hero Solo 25 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/295285",
+      "thumbnail": "https://www.dia.es/product_images/295285/295285_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.62,
+      "price_per_unit": 6.48,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "310409",
+      "sku_id": "310409",
+      "brand": "Nestlé",
+      "display_name": "PequeCrackers tomate Nestlé 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/310409",
+      "thumbnail": "https://www.dia.es/product_images/310409/310409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 25.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312172",
+      "sku_id": "312172",
+      "brand": "Goodies",
+      "display_name": "Snack infantil dino puffs pizza Goodies 12 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/312172",
+      "thumbnail": "https://www.dia.es/product_images/312172/312172_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 83.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.012,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162850",
+      "sku_id": "162850",
+      "brand": "Hero",
+      "display_name": "Pouch infantil de naranja, plátano, pera y galleta Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/162850",
+      "thumbnail": "https://www.dia.es/product_images/162850/162850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.21,
+      "price_per_unit": 12.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155755",
+      "sku_id": "155755",
+      "brand": "Hero",
+      "display_name": "Pouch infantil de plátano, fresa y manzana Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/155755",
+      "thumbnail": "https://www.dia.es/product_images/155755/155755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.21,
+      "price_per_unit": 12.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309493",
+      "sku_id": "309493",
+      "brand": "Hero",
+      "display_name": "Pouch infantil de mango, manzana, leche de coco y avena Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/309493",
+      "thumbnail": "https://www.dia.es/product_images/309493/309493_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 12.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313544",
+      "sku_id": "313544",
+      "brand": "Tortolines",
+      "display_name": "Snack de plátano con sal Tortolines 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-vegetales/p/313544",
+      "thumbnail": "https://www.dia.es/product_images/313544/313544_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 16.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "174311",
+      "sku_id": "174311",
+      "brand": "Hero",
+      "display_name": "Pouch infantil de yogur, plátano y fresa Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/174311",
+      "thumbnail": "https://www.dia.es/product_images/174311/174311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.21,
+      "price_per_unit": 12.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "218991",
+      "sku_id": "218991",
+      "brand": "Hero",
+      "display_name": "Pouch infantil multifrutas con galleta Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/218991",
+      "thumbnail": "https://www.dia.es/product_images/218991/218991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 10.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "186795",
+      "sku_id": "186795",
+      "brand": "Hero",
+      "display_name": "Pouch infantil mediterráneo Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/186795",
+      "thumbnail": "https://www.dia.es/product_images/186795/186795_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.21,
+      "price_per_unit": 12.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269527",
+      "sku_id": "269527",
+      "brand": "Hero",
+      "display_name": "Snack infantil de zanahoria y maíz bio Hero Solo 40 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/269527",
+      "thumbnail": "https://www.dia.es/product_images/269527/269527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 69.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1776",
+      "sku_id": "1776",
+      "brand": "La Vaca que ríe",
+      "display_name": "Queso en porciones light La Vaca que ríe 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/1776",
+      "thumbnail": "https://www.dia.es/product_images/1776/1776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310410",
+      "sku_id": "310410",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil de manzana, plátano y avena Nestlé 90 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/310410",
+      "thumbnail": "https://www.dia.es/product_images/310410/310410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 11.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308139",
+      "sku_id": "308139",
+      "brand": "Nesquik",
+      "display_name": "Pouch infantil lácteo con cacao Nesquik 110 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/308139",
+      "thumbnail": "https://www.dia.es/product_images/308139/308139_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "208914",
+      "sku_id": "208914",
+      "brand": "Nestlé",
+      "display_name": "Pouch infantil lácteo con fresa y manzana Nestlé Yogolino 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/208914",
+      "thumbnail": "https://www.dia.es/product_images/208914/208914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 13.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247782",
+      "sku_id": "247782",
+      "brand": "Smileat",
+      "display_name": "Pouch infantil de fresa y plátano Smileat 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/247782",
+      "thumbnail": "https://www.dia.es/product_images/247782/247782_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.81,
+      "price_per_unit": 18.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "234339",
+      "sku_id": "234339",
+      "brand": "Hero",
+      "display_name": "Pouch infantil de manzana, plátano y zanahoria 100% ecológico Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/234339",
+      "thumbnail": "https://www.dia.es/product_images/234339/234339_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 16.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "234340",
+      "sku_id": "234340",
+      "brand": "Hero",
+      "display_name": "Pouch infantil de plátano, pera y naranja 100% ecológico Hero 100 g",
+      "share_url": "https://www.dia.es/infantil/pouches-y-snacks/p/234340",
+      "thumbnail": "https://www.dia.es/product_images/234340/234340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        }
+      ],
+      "price": 1.57,
+      "price_per_unit": 15.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

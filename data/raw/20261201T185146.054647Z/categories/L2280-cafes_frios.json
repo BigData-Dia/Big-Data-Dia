@@ -1,0 +1,286 @@
+{
+  "id": "L2280",
+  "name": "Cafés fríos",
+  "products": [
+    {
+      "id": "308137",
+      "sku_id": "308137",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte cappuccino Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/308137",
+      "thumbnail": "https://www.dia.es/product_images/308137/308137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 3.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308135",
+      "sku_id": "308135",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte espresso Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/308135",
+      "thumbnail": "https://www.dia.es/product_images/308135/308135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 3.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308136",
+      "sku_id": "308136",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte macchiato Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/308136",
+      "thumbnail": "https://www.dia.es/product_images/308136/308136_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 3.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310646",
+      "sku_id": "310646",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte alto en proteínas Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/310646",
+      "thumbnail": "https://www.dia.es/product_images/310646/310646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 3.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310647",
+      "sku_id": "310647",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte light Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/310647",
+      "thumbnail": "https://www.dia.es/product_images/310647/310647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 3.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311430",
+      "sku_id": "311430",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café cappuccino avena Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/311430",
+      "thumbnail": "https://www.dia.es/product_images/311430/311430_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 3.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "284686",
+      "sku_id": "284686",
+      "brand": "Puleva",
+      "display_name": "Café con leche Puleva 1 L",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/284686",
+      "thumbnail": "https://www.dia.es/product_images/284686/284686_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 2.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "147919",
+      "sku_id": "147919",
+      "brand": "Kaiku",
+      "display_name": "Café latte cappuccino Kaiku 230 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/147919",
+      "thumbnail": "https://www.dia.es/product_images/147919/147919_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 1.86,
+      "price_per_unit": 8.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310648",
+      "sku_id": "310648",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte descafeinado Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/310648",
+      "thumbnail": "https://www.dia.es/product_images/310648/310648_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 3.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "164912",
+      "sku_id": "164912",
+      "brand": "Starbucks",
+      "display_name": "Café caramel macchiato Starbucks 220 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/164912",
+      "thumbnail": "https://www.dia.es/product_images/164912/164912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313135",
+      "sku_id": "313135",
+      "brand": "Kaiku",
+      "display_name": "Matcha latte Kaiku 230 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/313135",
+      "thumbnail": "https://www.dia.es/product_images/313135/313135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 8.43,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188395",
+      "sku_id": "188395",
+      "brand": "Kaiku",
+      "display_name": "Café latte light Kaiku 230 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/188395",
+      "thumbnail": "https://www.dia.es/product_images/188395/188395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 1.86,
+      "price_per_unit": 8.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "165077",
+      "sku_id": "165077",
+      "brand": "Starbucks",
+      "display_name": "Café latte Starbucks 220 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/165077",
+      "thumbnail": "https://www.dia.es/product_images/165077/165077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309195",
+      "sku_id": "309195",
+      "brand": "Pascual",
+      "display_name": "Bebida láctea de café arábica Pascual 230 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/309195",
+      "thumbnail": "https://www.dia.es/product_images/309195/309195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 4.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

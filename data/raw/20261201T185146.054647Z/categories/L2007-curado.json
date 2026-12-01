@@ -1,0 +1,366 @@
+{
+  "id": "L2007",
+  "name": "Curado",
+  "products": [
+    {
+      "id": "304214",
+      "sku_id": "304214",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja curado Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/304214",
+      "thumbnail": "https://www.dia.es/product_images/304214/304214_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "108589",
+      "sku_id": "108589",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso curado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/108589",
+      "thumbnail": "https://www.dia.es/product_images/108589/108589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 11.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263675",
+      "sku_id": "263675",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso curado cortado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/263675",
+      "thumbnail": "https://www.dia.es/product_images/263675/263675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 14.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309173",
+      "sku_id": "309173",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla viejo Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/309173",
+      "thumbnail": "https://www.dia.es/product_images/309173/309173_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263575",
+      "sku_id": "263575",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso parmesano D.O.P. Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/263575",
+      "thumbnail": "https://www.dia.es/product_images/263575/263575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 33.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263574",
+      "sku_id": "263574",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso curado Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/263574",
+      "thumbnail": "https://www.dia.es/product_images/263574/263574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 13.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295594",
+      "sku_id": "295594",
+      "brand": "Dia Láctea",
+      "display_name": "Rulo de queso de vaca Dia Láctea 140 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/295594",
+      "thumbnail": "https://www.dia.es/product_images/295594/295594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 11.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304006",
+      "sku_id": "304006",
+      "brand": "García Baquero",
+      "display_name": "Queso mezcla tostado mezcla García Baquero 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/304006",
+      "thumbnail": "https://www.dia.es/product_images/304006/304006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299617",
+      "sku_id": "299617",
+      "brand": null,
+      "display_name": "Queso de oveja con trufa blanca Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/299617",
+      "thumbnail": "https://www.dia.es/product_images/299617/299617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 28.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292092",
+      "sku_id": "292092",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja curado Insólito Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/292092",
+      "thumbnail": "https://www.dia.es/product_images/292092/292092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312981",
+      "sku_id": "312981",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso cheddar vintage Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/312981",
+      "thumbnail": "https://www.dia.es/product_images/312981/312981_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309789",
+      "sku_id": "309789",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja añejo en aceite Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/309789",
+      "thumbnail": "https://www.dia.es/product_images/309789/309789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309174",
+      "sku_id": "309174",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de oveja añejo con leche cruda Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/309174",
+      "thumbnail": "https://www.dia.es/product_images/309174/309174_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303984",
+      "sku_id": "303984",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla Evolución Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/303984",
+      "thumbnail": "https://www.dia.es/product_images/303984/303984_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.98,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247155",
+      "sku_id": "247155",
+      "brand": "García Baquero",
+      "display_name": "Queso curado La Cava Barus García Baquero 250 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/247155",
+      "thumbnail": "https://www.dia.es/product_images/247155/247155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 5.25,
+      "price_per_unit": 21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304082",
+      "sku_id": "304082",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mezcla Descarado Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/304082",
+      "thumbnail": "https://www.dia.es/product_images/304082/304082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308405",
+      "sku_id": "308405",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso de vaca Canalla Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/308405",
+      "thumbnail": "https://www.dia.es/product_images/308405/308405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 16.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282774",
+      "sku_id": "282774",
+      "brand": "Vega Sotuélamos",
+      "display_name": "Queso de oveja curado con trufa Vega Sotuélamos 170 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/282774",
+      "thumbnail": "https://www.dia.es/product_images/282774/282774_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        }
+      ],
+      "price": 4.85,
+      "price_per_unit": 28.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

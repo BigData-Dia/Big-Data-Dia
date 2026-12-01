@@ -1,0 +1,666 @@
+{
+  "id": "L2308",
+  "name": "Gato comida húmeda",
+  "products": [
+    {
+      "id": "297532",
+      "sku_id": "297532",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gato bocaditos en salsa Dia Deligato pack 12 x 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297532",
+      "thumbnail": "https://www.dia.es/product_images/297532/297532_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 3.8,
+      "price_per_unit": 3.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297531",
+      "sku_id": "297531",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos bocaditos en gelatina Dia Deligato pack 12 x 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297531",
+      "thumbnail": "https://www.dia.es/product_images/297531/297531_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 2.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297217",
+      "sku_id": "297217",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos bocaditos con buey y verduras Dia Deligato 400 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297217",
+      "thumbnail": "https://www.dia.es/product_images/297217/297217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 1.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297218",
+      "sku_id": "297218",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos bocaditos con trucha, salmón y verduras Dia Deligato 400 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297218",
+      "thumbnail": "https://www.dia.es/product_images/297218/297218_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 1.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283040",
+      "sku_id": "283040",
+      "brand": "Felix",
+      "display_name": "Alimento para gatos en gelatina con pollo y buey Felix 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/283040",
+      "thumbnail": "https://www.dia.es/product_images/283040/283040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297338",
+      "sku_id": "297338",
+      "brand": "Dia Deligato",
+      "display_name": "Paté para gato esterilizado con pollo Dia Deligato 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297338",
+      "thumbnail": "https://www.dia.es/product_images/297338/297338_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 5.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283042",
+      "sku_id": "283042",
+      "brand": "Felix",
+      "display_name": "Alimento para gatos fantastic con pollo, conejo, cordero y buey Felix 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/283042",
+      "thumbnail": "https://www.dia.es/product_images/283042/283042_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297315",
+      "sku_id": "297315",
+      "brand": "Dia Deligato",
+      "display_name": "Mousse para gatos con atún Dia Deligato 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297315",
+      "thumbnail": "https://www.dia.es/product_images/297315/297315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 7.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297317",
+      "sku_id": "297317",
+      "brand": "Dia Deligato",
+      "display_name": "Mousse para gatos con pollo Dia Deligato 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297317",
+      "thumbnail": "https://www.dia.es/product_images/297317/297317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 7.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283041",
+      "sku_id": "283041",
+      "brand": "Felix",
+      "display_name": "Alimento para gatos en gelatina atún y salmón Felix 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/283041",
+      "thumbnail": "https://www.dia.es/product_images/283041/283041_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283043",
+      "sku_id": "283043",
+      "brand": "Felix",
+      "display_name": "Alimento para gatos fantastic sabor festín del mar Felix 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/283043",
+      "thumbnail": "https://www.dia.es/product_images/283043/283043_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 2.84,
+      "price_per_unit": 8.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297337",
+      "sku_id": "297337",
+      "brand": "Dia Deligato",
+      "display_name": "Paté para gato con salmón y trucha Dia Deligato 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297337",
+      "thumbnail": "https://www.dia.es/product_images/297337/297337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 5.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297339",
+      "sku_id": "297339",
+      "brand": "Dia Deligato",
+      "display_name": "Paté para gato junior con pollo y pavo Dia Deligato 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297339",
+      "thumbnail": "https://www.dia.es/product_images/297339/297339_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 5.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297533",
+      "sku_id": "297533",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos bocaditos en gelatina Dia Deligato 12 x 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297533",
+      "thumbnail": "https://www.dia.es/product_images/297533/297533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 3.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312010",
+      "sku_id": "312010",
+      "brand": "Brekkies",
+      "display_name": "Alimento para gatos en gelatina atún y salmón Brekkies 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/312010",
+      "thumbnail": "https://www.dia.es/product_images/312010/312010_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184832",
+      "sku_id": "184832",
+      "brand": "Gourmet",
+      "display_name": "Alimento para gatos con buey, ternera y cordero Gourmet 6 x 50 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/184832",
+      "thumbnail": "https://www.dia.es/product_images/184832/184832_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 3.22,
+      "price_per_unit": 10.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310426",
+      "sku_id": "310426",
+      "brand": "Whiskas",
+      "display_name": "Alimento para gatos junior aves en gelatina Whiskas 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/310426",
+      "thumbnail": "https://www.dia.es/product_images/310426/310426_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 7.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297336",
+      "sku_id": "297336",
+      "brand": "Dia Deligato",
+      "display_name": "Paté para gato con buey Dia Deligato 100 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297336",
+      "thumbnail": "https://www.dia.es/product_images/297336/297336_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 5.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292640",
+      "sku_id": "292640",
+      "brand": "Whiskas",
+      "display_name": "Alimento para gatos en salsa con pescado Whiskas 4 x 85 g + 2 gratis",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/292640",
+      "thumbnail": "https://www.dia.es/product_images/292640/292640_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 7.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "254321",
+      "sku_id": "254321",
+      "brand": "Gourmet",
+      "display_name": "Alimento para gatos con pollo fondant Gourmet 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/254321",
+      "thumbnail": "https://www.dia.es/product_images/254321/254321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 12.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292975",
+      "sku_id": "292975",
+      "brand": "Whiskas",
+      "display_name": "Alimento para gatos en salsa con pollo y pavo Whiskas 4 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/292975",
+      "thumbnail": "https://www.dia.es/product_images/292975/292975_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 7.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297886",
+      "sku_id": "297886",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos paté de ternera Dia Deligato 400 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/297886",
+      "thumbnail": "https://www.dia.es/product_images/297886/297886_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283122",
+      "sku_id": "283122",
+      "brand": "Vitakraft",
+      "display_name": "Mousse para gatos de salmón Vitakraft 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/283122",
+      "thumbnail": "https://www.dia.es/product_images/283122/283122_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 9.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37161",
+      "sku_id": "37161",
+      "brand": "Gourmet",
+      "display_name": "Mousse para gatos con pescado Gourmet 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/37161",
+      "thumbnail": "https://www.dia.es/product_images/37161/37161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 12.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130337",
+      "sku_id": "130337",
+      "brand": "Gourmet",
+      "display_name": "Mousse para gatos mix Gourmet 8 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/130337",
+      "thumbnail": "https://www.dia.es/product_images/130337/130337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 7.35,
+      "price_per_unit": 10.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280224",
+      "sku_id": "280224",
+      "brand": "Gourmet",
+      "display_name": "Alimento para gatos tartalette Gourmet 8 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/280224",
+      "thumbnail": "https://www.dia.es/product_images/280224/280224_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 7.35,
+      "price_per_unit": 10.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283121",
+      "sku_id": "283121",
+      "brand": "Vitakraft",
+      "display_name": "Mousse para gatos con pollo Vitakraft 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/283121",
+      "thumbnail": "https://www.dia.es/product_images/283121/283121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 9.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "168697",
+      "sku_id": "168697",
+      "brand": "Gourmet",
+      "display_name": "Alimento para gatos doble placer Gourmet 8 x 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/168697",
+      "thumbnail": "https://www.dia.es/product_images/168697/168697_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 7.35,
+      "price_per_unit": 10.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184840",
+      "sku_id": "184840",
+      "brand": "Gourmet",
+      "display_name": "Alimento para gatos con atún, salmón y trucha Gourmet 6 x 50 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/184840",
+      "thumbnail": "https://www.dia.es/product_images/184840/184840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 3.22,
+      "price_per_unit": 10.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292974",
+      "sku_id": "292974",
+      "brand": "Whiskas",
+      "display_name": "Alimento para gatos en salsa con pollo y buey Whiskas 4 x 85 g + 2 gratis",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/292974",
+      "thumbnail": "https://www.dia.es/product_images/292974/292974_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 7.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161138",
+      "sku_id": "161138",
+      "brand": "Gourmet",
+      "display_name": "Alimento para gatos con pollo terrine Gourmet 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/161138",
+      "thumbnail": "https://www.dia.es/product_images/161138/161138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 12.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284384",
+      "sku_id": "284384",
+      "brand": "Gourmet",
+      "display_name": "Mousse para gatos con pollo Gourmet 4 x 57 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/284384",
+      "thumbnail": "https://www.dia.es/product_images/284384/284384_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 15.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303473",
+      "sku_id": "303473",
+      "brand": "Vitakraft",
+      "display_name": "Alimento para gatos con pollo en salsa Vitakraft 85 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-humeda/p/303473",
+      "thumbnail": "https://www.dia.es/product_images/303473/303473_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 9.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,766 @@
+{
+  "id": "L2117",
+  "name": "Cervezas prémium y especiales",
+  "products": [
+    {
+      "id": "254526",
+      "sku_id": "254526",
+      "brand": "Alhambra",
+      "display_name": "Cerveza reserva 1925 Alhambra pack 6 x 22,5 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/254526",
+      "thumbnail": "https://www.dia.es/product_images/254526/254526_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 4.44,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300378P6",
+      "sku_id": "300378P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin gluten Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/300378P6",
+      "thumbnail": "https://www.dia.es/product_images/300378P6/300378P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 2.88,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38148",
+      "sku_id": "38148",
+      "brand": "1906",
+      "display_name": "Cerveza reserva 1906 pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/38148",
+      "thumbnail": "https://www.dia.es/product_images/38148/38148_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 7.15,
+      "price_per_unit": 3.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310505",
+      "sku_id": "310505",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza blanche Dia Ramblers 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/310505",
+      "thumbnail": "https://www.dia.es/product_images/310505/310505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.6,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "292471",
+      "sku_id": "292471",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza de trigo Dia Ramblers 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/292471",
+      "thumbnail": "https://www.dia.es/product_images/292471/292471_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 1.38,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277268",
+      "sku_id": "277268",
+      "brand": "8.6",
+      "display_name": "Cerveza extreme 8.6 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/277268",
+      "thumbnail": "https://www.dia.es/product_images/277268/277268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "49740",
+      "sku_id": "49740",
+      "brand": "Alhambra",
+      "display_name": "Cerveza reserva 1925 Alhambra pack 4 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/49740",
+      "thumbnail": "https://www.dia.es/product_images/49740/49740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 4.46,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300378",
+      "sku_id": "300378",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin gluten Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/300378",
+      "thumbnail": "https://www.dia.es/product_images/300378/300378_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.48,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277265",
+      "sku_id": "277265",
+      "brand": "8.6",
+      "display_name": "Cerveza original 8.6 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/277265",
+      "thumbnail": "https://www.dia.es/product_images/277265/277265_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280089P6",
+      "sku_id": "280089P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza tostada Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/280089P6",
+      "thumbnail": "https://www.dia.es/product_images/280089P6/280089P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 2.76,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308036",
+      "sku_id": "308036",
+      "brand": "1906",
+      "display_name": "Cerveza reserva 1906 pack 6 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/308036",
+      "thumbnail": "https://www.dia.es/product_images/308036/308036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 4.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54570P6",
+      "sku_id": "54570P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza doble malta Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/54570P6",
+      "thumbnail": "https://www.dia.es/product_images/54570P6/54570P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 3.18,
+      "price_per_unit": 1.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "227622",
+      "sku_id": "227622",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin gluten Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/227622",
+      "thumbnail": "https://www.dia.es/product_images/227622/227622_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "206131",
+      "sku_id": "206131",
+      "brand": "Amstel",
+      "display_name": "Cerveza tostada Amstel Oro 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/206131",
+      "thumbnail": "https://www.dia.es/product_images/206131/206131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40102",
+      "sku_id": "40102",
+      "brand": "Franz",
+      "display_name": "Cerveza Franziskaner 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/40102",
+      "thumbnail": "https://www.dia.es/product_images/40102/40102_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 3.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "206131P24",
+      "sku_id": "206131P24",
+      "brand": "Amstel",
+      "display_name": "Cerveza tostada Amstel pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/206131P24",
+      "thumbnail": "https://www.dia.es/product_images/206131P24/206131P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 16.56,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5855",
+      "sku_id": "5855",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza pilsner 1516 Dia Ramblers 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/5855",
+      "thumbnail": "https://www.dia.es/product_images/5855/5855_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.6,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312808",
+      "sku_id": "312808",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza sin gluten Estrella Galicia 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/312808",
+      "thumbnail": "https://www.dia.es/product_images/312808/312808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "88004P6",
+      "sku_id": "88004P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza negra Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/88004P6",
+      "thumbnail": "https://www.dia.es/product_images/88004P6/88004P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "25220",
+      "sku_id": "25220",
+      "brand": "Voll Damm",
+      "display_name": "Cerveza doble malta Voll Damm 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/25220",
+      "thumbnail": "https://www.dia.es/product_images/25220/25220_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 3.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303032",
+      "sku_id": "303032",
+      "brand": "Alhambra",
+      "display_name": "Cerveza reserva 1925 Alhambra 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/303032",
+      "thumbnail": "https://www.dia.es/product_images/303032/303032_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.08,
+      "price_per_unit": 3.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308081",
+      "sku_id": "308081",
+      "brand": "Mahou",
+      "display_name": "Cerveza tostada 0,0% alcohol sin gluten Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-sin-alcohol/p/308081",
+      "thumbnail": "https://www.dia.es/product_images/308081/308081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280089",
+      "sku_id": "280089",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza tostada Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/280089",
+      "thumbnail": "https://www.dia.es/product_images/280089/280089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.46,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "195167",
+      "sku_id": "195167",
+      "brand": "Paulaner",
+      "display_name": "Cerveza de trigo Paulaner 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/195167",
+      "thumbnail": "https://www.dia.es/product_images/195167/195167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 4.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125144",
+      "sku_id": "125144",
+      "brand": "1906",
+      "display_name": "Cerveza reserva 1906 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/125144",
+      "thumbnail": "https://www.dia.es/product_images/125144/125144_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.21,
+      "price_per_unit": 3.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295266",
+      "sku_id": "295266",
+      "brand": "Mahou",
+      "display_name": "Cerveza rosé Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/295266",
+      "thumbnail": "https://www.dia.es/product_images/295266/295266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.97,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "220326",
+      "sku_id": "220326",
+      "brand": "Mahou",
+      "display_name": "Cerveza Maestra Mahou Maestra 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/220326",
+      "thumbnail": "https://www.dia.es/product_images/220326/220326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 3.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307562",
+      "sku_id": "307562",
+      "brand": "Madri",
+      "display_name": "Cerveza excepcional Madri 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/307562",
+      "thumbnail": "https://www.dia.es/product_images/307562/307562_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307029",
+      "sku_id": "307029",
+      "brand": "Mahou",
+      "display_name": "Cerveza reserva Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/307029",
+      "thumbnail": "https://www.dia.es/product_images/307029/307029_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 3.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295946",
+      "sku_id": "295946",
+      "brand": "La Rubia",
+      "display_name": "Cerveza 18/70 La Rubia 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/295946",
+      "thumbnail": "https://www.dia.es/product_images/295946/295946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54570",
+      "sku_id": "54570",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza doble malta Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/54570",
+      "thumbnail": "https://www.dia.es/product_images/54570/54570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.53,
+      "price_per_unit": 1.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313200",
+      "sku_id": "313200",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin gluten Mahou pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/313200",
+      "thumbnail": "https://www.dia.es/product_images/313200/313200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "88004",
+      "sku_id": "88004",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza negra Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/88004",
+      "thumbnail": "https://www.dia.es/product_images/88004/88004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.55,
+      "price_per_unit": 1.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "242751",
+      "sku_id": "242751",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin gluten Mahou 5 Estrellas 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/242751",
+      "thumbnail": "https://www.dia.es/product_images/242751/242751_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 3.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263959",
+      "sku_id": "263959",
+      "brand": "Mahou",
+      "display_name": "Cerveza IPA Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/263959",
+      "thumbnail": "https://www.dia.es/product_images/263959/263959_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 3.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295980",
+      "sku_id": "295980",
+      "brand": "Pilsner Urquell",
+      "display_name": "Cerveza Pilsner Urquell 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/295980",
+      "thumbnail": "https://www.dia.es/product_images/295980/295980_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187040",
+      "sku_id": "187040",
+      "brand": "Ambar",
+      "display_name": "Cerveza sin gluten Ambar 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/187040",
+      "thumbnail": "https://www.dia.es/product_images/187040/187040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 3.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "282647",
+      "sku_id": "282647",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza reserva artesana Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/282647",
+      "thumbnail": "https://www.dia.es/product_images/282647/282647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

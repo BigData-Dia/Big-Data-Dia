@@ -1,0 +1,226 @@
+{
+  "id": "L2196",
+  "name": "Naranjas, mandarinas y limones",
+  "products": [
+    {
+      "id": "11464",
+      "sku_id": "11464",
+      "brand": null,
+      "display_name": "Mandarina malla 1 Kg",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11464",
+      "thumbnail": "https://www.dia.es/product_images/11464/11464_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11463",
+      "sku_id": "11463",
+      "brand": null,
+      "display_name": "Limones malla 750 g",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11463",
+      "thumbnail": "https://www.dia.es/product_images/11463/11463_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "84",
+      "sku_id": "84",
+      "brand": null,
+      "display_name": "Mandarina granel 500 g aprox.",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/84",
+      "thumbnail": "https://www.dia.es/product_images/84/84_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 2.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270377",
+      "sku_id": "270377",
+      "brand": null,
+      "display_name": "Mandarina hoja 1 Kg",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/270377",
+      "thumbnail": "https://www.dia.es/product_images/270377/270377_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13627",
+      "sku_id": "13627",
+      "brand": null,
+      "display_name": "Naranja malla 4 Kg",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/13627",
+      "thumbnail": "https://www.dia.es/product_images/13627/13627_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 1.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 4.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11467",
+      "sku_id": "11467",
+      "brand": null,
+      "display_name": "Naranja de mesa malla 2 Kg",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/11467",
+      "thumbnail": "https://www.dia.es/product_images/11467/11467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 1.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32375",
+      "sku_id": "32375",
+      "brand": null,
+      "display_name": "Limón bio malla 500 g",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/32375",
+      "thumbnail": "https://www.dia.es/product_images/32375/32375_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244559",
+      "sku_id": "244559",
+      "brand": null,
+      "display_name": "Lima 3 unidades malla 200 g",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/244559",
+      "thumbnail": "https://www.dia.es/product_images/244559/244559_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "175058",
+      "sku_id": "175058",
+      "brand": null,
+      "display_name": "Naranja selección granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/175058",
+      "thumbnail": "https://www.dia.es/product_images/175058/175058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 2.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "257840",
+      "sku_id": "257840",
+      "brand": "Torres",
+      "display_name": "Naranja Torres malla 1.5 Kg",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/257840",
+      "thumbnail": "https://www.dia.es/product_images/257840/257840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "79",
+      "sku_id": "79",
+      "brand": null,
+      "display_name": "Limón granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/79",
+      "thumbnail": "https://www.dia.es/product_images/79/79_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

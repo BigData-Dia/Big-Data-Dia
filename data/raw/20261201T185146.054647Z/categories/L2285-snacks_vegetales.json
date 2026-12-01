@@ -1,0 +1,66 @@
+{
+  "id": "L2285",
+  "name": "Snacks vegetales",
+  "products": [
+    {
+      "id": "301906",
+      "sku_id": "301906",
+      "brand": "Dia Naturmundo",
+      "display_name": "Snack multicereal sour cream & onion Dia Naturmundo 95 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-vegetales/p/301906",
+      "thumbnail": "https://www.dia.es/product_images/301906/301906_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2285",
+          "name": "Snacks vegetales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 13.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.095,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307088",
+      "sku_id": "307088",
+      "brand": "Dia Naturmundo",
+      "display_name": "Snack de lenteja sabor aceituna negra y especias Dia Naturmundo 95 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-vegetales/p/307088",
+      "thumbnail": "https://www.dia.es/product_images/307088/307088_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2285",
+          "name": "Snacks vegetales"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 14.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.095,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313544",
+      "sku_id": "313544",
+      "brand": "Tortolines",
+      "display_name": "Snack de plátano con sal Tortolines 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-vegetales/p/313544",
+      "thumbnail": "https://www.dia.es/product_images/313544/313544_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2285",
+          "name": "Snacks vegetales"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 16.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

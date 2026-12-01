@@ -1,0 +1,786 @@
+{
+  "id": "L2217",
+  "name": "Bebidas energéticas",
+  "products": [
+    {
+      "id": "64449",
+      "sku_id": "64449",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética Dia El diablo 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/64449",
+      "thumbnail": "https://www.dia.es/product_images/64449/64449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.4,
+      "price_per_unit": 1.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "86976",
+      "sku_id": "86976",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética zero Dia El diablo 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/86976",
+      "thumbnail": "https://www.dia.es/product_images/86976/86976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.4,
+      "price_per_unit": 1.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "301574",
+      "sku_id": "301574",
+      "brand": "Monster Energy",
+      "display_name": "Monster zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/301574",
+      "thumbnail": "https://www.dia.es/product_images/301574/301574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313371",
+      "sku_id": "313371",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética zero zero Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/313371",
+      "thumbnail": "https://www.dia.es/product_images/313371/313371_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310405",
+      "sku_id": "310405",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética candy zero Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/310405",
+      "thumbnail": "https://www.dia.es/product_images/310405/310405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "259560",
+      "sku_id": "259560",
+      "brand": "Red Bull",
+      "display_name": "Red Bull sin azúcar pack 4 x 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/259560",
+      "thumbnail": "https://www.dia.es/product_images/259560/259560_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207358",
+      "sku_id": "207358",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética con guaraná Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/207358",
+      "thumbnail": "https://www.dia.es/product_images/207358/207358_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "144030",
+      "sku_id": "144030",
+      "brand": "Burn",
+      "display_name": "Bebida energética Burn 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/144030",
+      "thumbnail": "https://www.dia.es/product_images/144030/144030_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305552",
+      "sku_id": "305552",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética cítrica zero Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/305552",
+      "thumbnail": "https://www.dia.es/product_images/305552/305552_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "261395",
+      "sku_id": "261395",
+      "brand": "Monster Energy",
+      "display_name": "Monster mango loco 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/261395",
+      "thumbnail": "https://www.dia.es/product_images/261395/261395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "230828",
+      "sku_id": "230828",
+      "brand": "Monster Energy",
+      "display_name": "Monster ultra white zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/230828",
+      "thumbnail": "https://www.dia.es/product_images/230828/230828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310630",
+      "sku_id": "310630",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética fusión zero Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/310630",
+      "thumbnail": "https://www.dia.es/product_images/310630/310630_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293743",
+      "sku_id": "293743",
+      "brand": "Monster Energy",
+      "display_name": "Monster full throttle zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/293743",
+      "thumbnail": "https://www.dia.es/product_images/293743/293743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53079",
+      "sku_id": "53079",
+      "brand": "Red Bull",
+      "display_name": "Red Bull pack 4 x 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/53079",
+      "thumbnail": "https://www.dia.es/product_images/53079/53079_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16056",
+      "sku_id": "16056",
+      "brand": "Red Bull",
+      "display_name": "Red Bull 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/16056",
+      "thumbnail": "https://www.dia.es/product_images/16056/16056_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293434",
+      "sku_id": "293434",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética de mango Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/293434",
+      "thumbnail": "https://www.dia.es/product_images/293434/293434_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "271471",
+      "sku_id": "271471",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de sandía 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/271471",
+      "thumbnail": "https://www.dia.es/product_images/271471/271471_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307691",
+      "sku_id": "307691",
+      "brand": "Monster Energy",
+      "display_name": "Monster ultra strawberry dreams zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/307691",
+      "thumbnail": "https://www.dia.es/product_images/307691/307691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "141190",
+      "sku_id": "141190",
+      "brand": "Monster Energy",
+      "display_name": "Monster 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/141190",
+      "thumbnail": "https://www.dia.es/product_images/141190/141190_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310465",
+      "sku_id": "310465",
+      "brand": "Dia El diablo",
+      "display_name": "Bebida energética de mojito zero Dia El diablo 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/310465",
+      "thumbnail": "https://www.dia.es/product_images/310465/310465_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306607",
+      "sku_id": "306607",
+      "brand": "Monster Energy",
+      "display_name": "Monster rio punch 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/306607",
+      "thumbnail": "https://www.dia.es/product_images/306607/306607_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "268167",
+      "sku_id": "268167",
+      "brand": "Red Bull",
+      "display_name": "Red Bull zero 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/268167",
+      "thumbnail": "https://www.dia.es/product_images/268167/268167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285829",
+      "sku_id": "285829",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de albaricoque 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/285829",
+      "thumbnail": "https://www.dia.es/product_images/285829/285829_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "258642",
+      "sku_id": "258642",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de coco y arándanos 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/258642",
+      "thumbnail": "https://www.dia.es/product_images/258642/258642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306656",
+      "sku_id": "306656",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de pomelo 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/306656",
+      "thumbnail": "https://www.dia.es/product_images/306656/306656_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "289941",
+      "sku_id": "289941",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de cereza 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/289941",
+      "thumbnail": "https://www.dia.es/product_images/289941/289941_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "174148",
+      "sku_id": "174148",
+      "brand": "Monster Energy",
+      "display_name": "Monster pack 4 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/174148",
+      "thumbnail": "https://www.dia.es/product_images/174148/174148_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 7.08,
+      "price_per_unit": 3.54,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "287462",
+      "sku_id": "287462",
+      "brand": "Monster Energy",
+      "display_name": "Monster ultra sandía zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/287462",
+      "thumbnail": "https://www.dia.es/product_images/287462/287462_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "198457",
+      "sku_id": "198457",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de baya de junio 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/198457",
+      "thumbnail": "https://www.dia.es/product_images/198457/198457_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304819",
+      "sku_id": "304819",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de vainilla y bayas 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/304819",
+      "thumbnail": "https://www.dia.es/product_images/304819/304819_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314804",
+      "sku_id": "314804",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de pistacho y frutos rojos 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/314804",
+      "thumbnail": "https://www.dia.es/product_images/314804/314804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304249",
+      "sku_id": "304249",
+      "brand": "Monster Energy",
+      "display_name": "Monster ultra paradise zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/304249",
+      "thumbnail": "https://www.dia.es/product_images/304249/304249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54604",
+      "sku_id": "54604",
+      "brand": "Red Bull",
+      "display_name": "Red Bull sin azúcar 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/54604",
+      "thumbnail": "https://www.dia.es/product_images/54604/54604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "141191",
+      "sku_id": "141191",
+      "brand": "Monster Energy",
+      "display_name": "Monster absolutely zero 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/141191",
+      "thumbnail": "https://www.dia.es/product_images/141191/141191_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274678",
+      "sku_id": "274678",
+      "brand": "Monster Energy",
+      "display_name": "Monster ultra fiesta mango zero500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/274678",
+      "thumbnail": "https://www.dia.es/product_images/274678/274678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "87367",
+      "sku_id": "87367",
+      "brand": "Red Bull",
+      "display_name": "Red Bull 355 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/87367",
+      "thumbnail": "https://www.dia.es/product_images/87367/87367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 6.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313112",
+      "sku_id": "313112",
+      "brand": "Red Bull",
+      "display_name": "Red Bull de sudachi y lima 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/313112",
+      "thumbnail": "https://www.dia.es/product_images/313112/313112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "147140",
+      "sku_id": "147140",
+      "brand": "Red Bull",
+      "display_name": "Red Bull 473 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/147140",
+      "thumbnail": "https://www.dia.es/product_images/147140/147140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 6.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "289695",
+      "sku_id": "289695",
+      "brand": "Red Bull",
+      "display_name": "Red Bull sin azúcar 355 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/289695",
+      "thumbnail": "https://www.dia.es/product_images/289695/289695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 6.17,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

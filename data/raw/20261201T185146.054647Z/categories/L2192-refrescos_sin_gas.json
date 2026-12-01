@@ -1,0 +1,306 @@
+{
+  "id": "L2192",
+  "name": "Refrescos sin gas",
+  "products": [
+    {
+      "id": "16288",
+      "sku_id": "16288",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de manzana sin gas Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/16288",
+      "thumbnail": "https://www.dia.es/product_images/16288/16288_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "35488",
+      "sku_id": "35488",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de naranja sin gas Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/35488",
+      "thumbnail": "https://www.dia.es/product_images/35488/35488_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "35487",
+      "sku_id": "35487",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de limón sin gas Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/35487",
+      "thumbnail": "https://www.dia.es/product_images/35487/35487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310400",
+      "sku_id": "310400",
+      "brand": "Dia Upss",
+      "display_name": "Refresco multrifrutas sin gas zero Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/310400",
+      "thumbnail": "https://www.dia.es/product_images/310400/310400_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283609",
+      "sku_id": "283609",
+      "brand": "Dia Saborfera",
+      "display_name": "Refresco de mojito Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/283609",
+      "thumbnail": "https://www.dia.es/product_images/283609/283609_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280278",
+      "sku_id": "280278",
+      "brand": "San Benedetto",
+      "display_name": "Refresco de frutos rojos zero sin gas San Benedetto 400 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/280278",
+      "thumbnail": "https://www.dia.es/product_images/280278/280278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 2.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312938",
+      "sku_id": "312938",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de naranja y zanahoria sin gas Gremlins Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/312938",
+      "thumbnail": "https://www.dia.es/product_images/312938/312938_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "65305",
+      "sku_id": "65305",
+      "brand": "Tang",
+      "display_name": "Tang sabor naranja 30 g",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/65305",
+      "thumbnail": "https://www.dia.es/product_images/65305/65305_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 0.87,
+      "price_per_unit": 29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207817",
+      "sku_id": "207817",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo Hawaii Dia Saborfera 1,5 L",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/207817",
+      "thumbnail": "https://www.dia.es/product_images/207817/207817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.86,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "65254",
+      "sku_id": "65254",
+      "brand": "Tang",
+      "display_name": "Tang sabor tropical 30 g",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/65254",
+      "thumbnail": "https://www.dia.es/product_images/65254/65254_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 0.87,
+      "price_per_unit": 29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276610",
+      "sku_id": "276610",
+      "brand": "Enjoy",
+      "display_name": "Refresco de fresa sin gas Enjoy 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/276610",
+      "thumbnail": "https://www.dia.es/product_images/276610/276610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.86,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263608",
+      "sku_id": "263608",
+      "brand": "Enjoy",
+      "display_name": "Refresco tropical sin gas Enjoy 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/263608",
+      "thumbnail": "https://www.dia.es/product_images/263608/263608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.86,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43868",
+      "sku_id": "43868",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de naranja sin gas Dia Upss 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/43868",
+      "thumbnail": "https://www.dia.es/product_images/43868/43868_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 1.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263611",
+      "sku_id": "263611",
+      "brand": "San Benedetto",
+      "display_name": "Refresco de frutas mix zero sin gas San Benedetto 400 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/263611",
+      "thumbnail": "https://www.dia.es/product_images/263611/263611_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 2.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313400",
+      "sku_id": "313400",
+      "brand": "Enjoy",
+      "display_name": "Refresco de lima exotic Enjoy 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/refrescos-sin-gas/p/313400",
+      "thumbnail": "https://www.dia.es/product_images/313400/313400_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

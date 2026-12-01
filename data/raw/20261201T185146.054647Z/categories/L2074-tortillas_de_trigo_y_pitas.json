@@ -1,0 +1,206 @@
+{
+  "id": "L2074",
+  "name": "Tortillas de trigo y pitas",
+  "products": [
+    {
+      "id": "13356",
+      "sku_id": "13356",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/13356",
+      "thumbnail": "https://www.dia.es/product_images/13356/13356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 1.02,
+      "price_per_unit": 3.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285410",
+      "sku_id": "285410",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo integral Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/285410",
+      "thumbnail": "https://www.dia.es/product_images/285410/285410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 1.38,
+      "price_per_unit": 4.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312939",
+      "sku_id": "312939",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo maxi Gremlins Dia Al Punto 360 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/312939",
+      "thumbnail": "https://www.dia.es/product_images/312939/312939_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 4.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14461",
+      "sku_id": "14461",
+      "brand": "Star",
+      "display_name": "Pan de pita precocido Star 400 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/14461",
+      "thumbnail": "https://www.dia.es/product_images/14461/14461_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87036",
+      "sku_id": "87036",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas de trigo Old El Paso 244 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/87036",
+      "thumbnail": "https://www.dia.es/product_images/87036/87036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 8.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.244,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288723",
+      "sku_id": "288723",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas de trigo integral Old El Paso 350 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/288723",
+      "thumbnail": "https://www.dia.es/product_images/288723/288723_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20647",
+      "sku_id": "20647",
+      "brand": "Mexifoods",
+      "display_name": "Tortillas de maíz Mexifoods 250 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/20647",
+      "thumbnail": "https://www.dia.es/product_images/20647/20647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250632",
+      "sku_id": "250632",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas sin gluten Old El Paso 216 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/250632",
+      "thumbnail": "https://www.dia.es/product_images/250632/250632_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.216,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310260",
+      "sku_id": "310260",
+      "brand": "Dulcesol",
+      "display_name": "Mini tortillas de trigo Dulcesol 300 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/310260",
+      "thumbnail": "https://www.dia.es/product_images/310260/310260_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225923",
+      "sku_id": "225923",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas wraps Old El Paso 350 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/225923",
+      "thumbnail": "https://www.dia.es/product_images/225923/225923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "L2013",
+  "name": "Vacuno",
+  "products": [
+    {
+      "id": "261241",
+      "sku_id": "261241",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno y cerdo Selección de Dia 500 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/261241",
+      "thumbnail": "https://www.dia.es/product_images/261241/261241_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 8.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261242",
+      "sku_id": "261242",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno y cerdo Selección de Dia 900 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/261242",
+      "thumbnail": "https://www.dia.es/product_images/261242/261242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 7.49,
+      "price_per_unit": 8.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261239",
+      "sku_id": "261239",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno Selección de Dia 500 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/261239",
+      "thumbnail": "https://www.dia.es/product_images/261239/261239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 5.59,
+      "price_per_unit": 11.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294355",
+      "sku_id": "294355",
+      "brand": "Elpozo",
+      "display_name": "Escalopín de vacuno Elpozo Extratiernos 400 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/294355",
+      "thumbnail": "https://www.dia.es/product_images/294355/294355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 7.48,
+      "price_per_unit": 18.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277913",
+      "sku_id": "277913",
+      "brand": "Selección de Dia",
+      "display_name": "Medallón de vacuno Selección de Dia 320 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/277913",
+      "thumbnail": "https://www.dia.es/product_images/277913/277913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 7.04,
+      "price_per_unit": 21.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276318",
+      "sku_id": "276318",
+      "brand": "Selección de Dia",
+      "display_name": "Carne de vacuno en tacos Selección de Dia 550 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/276318",
+      "thumbnail": "https://www.dia.es/product_images/276318/276318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 9.07,
+      "price_per_unit": 16.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181288",
+      "sku_id": "181288",
+      "brand": "Selección de Dia",
+      "display_name": "Filete 1º de vacuno Selección de Dia 480 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/181288",
+      "thumbnail": "https://www.dia.es/product_images/181288/181288_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 9.21,
+      "price_per_unit": 19.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "170629",
+      "sku_id": "170629",
+      "brand": "Selección de Dia",
+      "display_name": "Escalopines de vacuno Selección de Dia 450 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/170629",
+      "thumbnail": "https://www.dia.es/product_images/170629/170629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 8.55,
+      "price_per_unit": 18.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303270",
+      "sku_id": "303270",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno ecológico baja en grasa Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/303270",
+      "thumbnail": "https://www.dia.es/product_images/303270/303270_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 15.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276321",
+      "sku_id": "276321",
+      "brand": "Selección de Dia",
+      "display_name": "Entrecot de lomo bajo de vacuno Selección de Dia 420 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/276321",
+      "thumbnail": "https://www.dia.es/product_images/276321/276321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 11.42,
+      "price_per_unit": 27.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261240",
+      "sku_id": "261240",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno Selección de Dia 900 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/261240",
+      "thumbnail": "https://www.dia.es/product_images/261240/261240_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 11.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309665",
+      "sku_id": "309665",
+      "brand": "Selección de Dia",
+      "display_name": "Carpaccio Selección de Dia 120 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309665",
+      "thumbnail": "https://www.dia.es/product_images/309665/309665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 41.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309666",
+      "sku_id": "309666",
+      "brand": "Selección de Dia",
+      "display_name": "Steak tartar Selección de Dia 160 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/309666",
+      "thumbnail": "https://www.dia.es/product_images/309666/309666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 43.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306545",
+      "sku_id": "306545",
+      "brand": "Aldelis",
+      "display_name": "Cachopo con jamón curado y queso Aldelis 350 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/306545",
+      "thumbnail": "https://www.dia.es/product_images/306545/306545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        }
+      ],
+      "price": 6.23,
+      "price_per_unit": 17.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

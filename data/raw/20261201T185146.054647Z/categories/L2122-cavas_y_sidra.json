@@ -1,0 +1,306 @@
+{
+  "id": "L2122",
+  "name": "Cavas y sidra",
+  "products": [
+    {
+      "id": "116160",
+      "sku_id": "116160",
+      "brand": "Jaume Serra",
+      "display_name": "Cava brut nature Jaume Serra 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/116160",
+      "thumbnail": "https://www.dia.es/product_images/116160/116160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "3311",
+      "sku_id": "3311",
+      "brand": "Grand Astoria",
+      "display_name": "Cava semiseco Grand Astoria 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/3311",
+      "thumbnail": "https://www.dia.es/product_images/3311/3311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "248121",
+      "sku_id": "248121",
+      "brand": "Ladrón de manzanas",
+      "display_name": "Cider Ladrón de manzanas 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/248121",
+      "thumbnail": "https://www.dia.es/product_images/248121/248121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "186871",
+      "sku_id": "186871",
+      "brand": "Cortina",
+      "display_name": "Sidra natural Cortina 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/186871",
+      "thumbnail": "https://www.dia.es/product_images/186871/186871_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 4.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273424",
+      "sku_id": "273424",
+      "brand": "Dia sidrallero",
+      "display_name": "Sidra espumosa Sidrallero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/273424",
+      "thumbnail": "https://www.dia.es/product_images/273424/273424_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 2.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43171",
+      "sku_id": "43171",
+      "brand": "Codorníu",
+      "display_name": "Cava seco Codorníu pack 3 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/43171",
+      "thumbnail": "https://www.dia.es/product_images/43171/43171_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 8.39,
+      "price_per_unit": 13.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54531",
+      "sku_id": "54531",
+      "brand": "Grand Astoria",
+      "display_name": "Cava brut Grand Astoria 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/54531",
+      "thumbnail": "https://www.dia.es/product_images/54531/54531_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 4.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187062",
+      "sku_id": "187062",
+      "brand": "El Gaitero",
+      "display_name": "Sidra El Gaitero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/187062",
+      "thumbnail": "https://www.dia.es/product_images/187062/187062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 3.92,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "137101",
+      "sku_id": "137101",
+      "brand": "Codorníu",
+      "display_name": "Cava brut nature Anna Codorníu 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/137101",
+      "thumbnail": "https://www.dia.es/product_images/137101/137101_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 9.59,
+      "price_per_unit": 12.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "105395",
+      "sku_id": "105395",
+      "brand": "Champin",
+      "display_name": "Champán infantil Champín 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/105395",
+      "thumbnail": "https://www.dia.es/product_images/105395/105395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 3.62,
+      "price_per_unit": 4.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "87666",
+      "sku_id": "87666",
+      "brand": "Freixenet",
+      "display_name": "Cava semiseco Freixenet Carta Nevada pack 3 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/87666",
+      "thumbnail": "https://www.dia.es/product_images/87666/87666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 7.45,
+      "price_per_unit": 12.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187064",
+      "sku_id": "187064",
+      "brand": "El Gaitero",
+      "display_name": "Sidra extra El Gaitero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/187064",
+      "thumbnail": "https://www.dia.es/product_images/187064/187064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 4.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "84786",
+      "sku_id": "84786",
+      "brand": "Freixenet",
+      "display_name": "Cava semiseco Freixenet Carta Nevada 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/84786",
+      "thumbnail": "https://www.dia.es/product_images/84786/84786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46452",
+      "sku_id": "46452",
+      "brand": "Codorníu",
+      "display_name": "Cava brut Anna Codorníu 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/46452",
+      "thumbnail": "https://www.dia.es/product_images/46452/46452_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 9.95,
+      "price_per_unit": 13.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50408",
+      "sku_id": "50408",
+      "brand": "Bach",
+      "display_name": "Cava brut nature Bach 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/50408",
+      "thumbnail": "https://www.dia.es/product_images/50408/50408_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        }
+      ],
+      "price": 4.6,
+      "price_per_unit": 6.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

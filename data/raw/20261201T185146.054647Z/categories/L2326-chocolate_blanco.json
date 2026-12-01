@@ -1,0 +1,246 @@
+{
+  "id": "L2326",
+  "name": "Chocolate blanco",
+  "products": [
+    {
+      "id": "300066",
+      "sku_id": "300066",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate blanco Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/300066",
+      "thumbnail": "https://www.dia.es/product_images/300066/300066_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 10.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300059",
+      "sku_id": "300059",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate blanco con galleta Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/300059",
+      "thumbnail": "https://www.dia.es/product_images/300059/300059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.23,
+      "price_per_unit": 12.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288256",
+      "sku_id": "288256",
+      "brand": "Trapa",
+      "display_name": "Chocolate blanco sin azúcar añadido Trapa 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/288256",
+      "thumbnail": "https://www.dia.es/product_images/288256/288256_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311808",
+      "sku_id": "311808",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate Japanese cheesecake Dia Temptation 145 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/311808",
+      "thumbnail": "https://www.dia.es/product_images/311808/311808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 16.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.145,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "205513",
+      "sku_id": "205513",
+      "brand": "Lacasitos",
+      "display_name": "Chocolate blanco con lacasitos Lacasitos 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/205513",
+      "thumbnail": "https://www.dia.es/product_images/205513/205513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "226055",
+      "sku_id": "226055",
+      "brand": "Toblerone",
+      "display_name": "Chocolate blanco Toblerone 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/226055",
+      "thumbnail": "https://www.dia.es/product_images/226055/226055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 34.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83727",
+      "sku_id": "83727",
+      "brand": "Milka",
+      "display_name": "Chocolate blanco Milka 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/83727",
+      "thumbnail": "https://www.dia.es/product_images/83727/83727_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 18.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278202",
+      "sku_id": "278202",
+      "brand": "Milka",
+      "display_name": "Chocolate blanco con trozos de oreo Milka 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/278202",
+      "thumbnail": "https://www.dia.es/product_images/278202/278202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 20.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "241803",
+      "sku_id": "241803",
+      "brand": "Nestlé",
+      "display_name": "Chocolate blanco Nestlé Milkybar 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/241803",
+      "thumbnail": "https://www.dia.es/product_images/241803/241803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 21.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297962",
+      "sku_id": "297962",
+      "brand": "Nestlé",
+      "display_name": "Chocolate blanco con relleno de galleta filipinos Nestlé Extrafino 84 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/297962",
+      "thumbnail": "https://www.dia.es/product_images/297962/297962_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 23.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.084,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148474",
+      "sku_id": "148474",
+      "brand": "Nestlé",
+      "display_name": "Chocolate blanco para postres Nestlé 170 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/148474",
+      "thumbnail": "https://www.dia.es/product_images/148474/148474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307164",
+      "sku_id": "307164",
+      "brand": "Nestlé",
+      "display_name": "Chocolate blanco y galleta Nestlé Jungly 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/307164",
+      "thumbnail": "https://www.dia.es/product_images/307164/307164_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 19.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "id": "L2008",
+  "name": "Fresco",
+  "products": [
+    {
+      "id": "115669",
+      "sku_id": "115669",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco de Burgos Dia Láctea 4 x 62.5 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/115669",
+      "thumbnail": "https://www.dia.es/product_images/115669/115669_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 0.92,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "108698",
+      "sku_id": "108698",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Mozzarella fior di latte Dia Selección Mundial 125 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/108698",
+      "thumbnail": "https://www.dia.es/product_images/108698/108698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 7.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "115196",
+      "sku_id": "115196",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso fresco de vaca Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/115196",
+      "thumbnail": "https://www.dia.es/product_images/115196/115196_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 6.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309066",
+      "sku_id": "309066",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco cottage Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/309066",
+      "thumbnail": "https://www.dia.es/product_images/309066/309066_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263576",
+      "sku_id": "263576",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Burrata fresca Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/263576",
+      "thumbnail": "https://www.dia.es/product_images/263576/263576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 14.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265592",
+      "sku_id": "265592",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso fresco de cabra Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/265592",
+      "thumbnail": "https://www.dia.es/product_images/265592/265592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 11.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310747",
+      "sku_id": "310747",
+      "brand": "Philadelphia",
+      "display_name": "Philadelphia cottage 175 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/310747",
+      "thumbnail": "https://www.dia.es/product_images/310747/310747_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 8.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "223231",
+      "sku_id": "223231",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco de Burgos sin lactosa Dia Láctea 4 x 62.5 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/223231",
+      "thumbnail": "https://www.dia.es/product_images/223231/223231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 5.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26824",
+      "sku_id": "26824",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco natural Dia Láctea 2 x 250 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/26824",
+      "thumbnail": "https://www.dia.es/product_images/26824/26824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 4.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293265",
+      "sku_id": "293265",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso feta D.O.P. Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/293265",
+      "thumbnail": "https://www.dia.es/product_images/293265/293265_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309064",
+      "sku_id": "309064",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso feta D.O.P. en dados Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/309064",
+      "thumbnail": "https://www.dia.es/product_images/309064/309064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 17.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308965",
+      "sku_id": "308965",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Mozzarella light Dia Selección Mundial 125 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/308965",
+      "thumbnail": "https://www.dia.es/product_images/308965/308965_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 7.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302349",
+      "sku_id": "302349",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Ricotta Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/302349",
+      "thumbnail": "https://www.dia.es/product_images/302349/302349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "73062",
+      "sku_id": "73062",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco de Burgos 0% M.G. Dia Láctea 4 x 62.5 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/73062",
+      "thumbnail": "https://www.dia.es/product_images/73062/73062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 4.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294203",
+      "sku_id": "294203",
+      "brand": "Dia El Cencerro",
+      "display_name": "Requesón Dia El Cencerro 200 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/294203",
+      "thumbnail": "https://www.dia.es/product_images/294203/294203_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 4.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274204",
+      "sku_id": "274204",
+      "brand": "Granja Rinya",
+      "display_name": "Queso fresco batido rico en proteínas Granja Rinya 400 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/274204",
+      "thumbnail": "https://www.dia.es/product_images/274204/274204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37869",
+      "sku_id": "37869",
+      "brand": "Burgo de Arias",
+      "display_name": "Queso fresco Burgo de Arias 3 x 72 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/37869",
+      "thumbnail": "https://www.dia.es/product_images/37869/37869_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 15.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "255335",
+      "sku_id": "255335",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco de Burgos bajo en sal Dia Láctea 4 x 62.5 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/255335",
+      "thumbnail": "https://www.dia.es/product_images/255335/255335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207455",
+      "sku_id": "207455",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Perlas de mozzarella Dia Selección Mundial 125 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/207455",
+      "thumbnail": "https://www.dia.es/product_images/207455/207455_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.58,
+      "price_per_unit": 12.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314048",
+      "sku_id": "314048",
+      "brand": "Yester farm",
+      "display_name": "Queso fresco cottage Yester Farm 300 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/314048",
+      "thumbnail": "https://www.dia.es/product_images/314048/314048_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 9.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57737",
+      "sku_id": "57737",
+      "brand": "Burgo de Arias",
+      "display_name": "Queso fresco 0% M.G. Burgo de Arias 3 x 72 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/57737",
+      "thumbnail": "https://www.dia.es/product_images/57737/57737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 3.4,
+      "price_per_unit": 15.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263621",
+      "sku_id": "263621",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Mozzarella di bufala campana D.O.P. Dia Selección Mundial 125 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/263621",
+      "thumbnail": "https://www.dia.es/product_images/263621/263621_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 14.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292414",
+      "sku_id": "292414",
+      "brand": "Burgo de Arias",
+      "display_name": "Queso fresco protein plus Burgo de Arias 3 x 70 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/292414",
+      "thumbnail": "https://www.dia.es/product_images/292414/292414_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 12.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "48095",
+      "sku_id": "48095",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso mascarpone Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/48095",
+      "thumbnail": "https://www.dia.es/product_images/48095/48095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308665",
+      "sku_id": "308665",
+      "brand": "Dia Láctea",
+      "display_name": "Queso quark con fresa alto en proteínas Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/308665",
+      "thumbnail": "https://www.dia.es/product_images/308665/308665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

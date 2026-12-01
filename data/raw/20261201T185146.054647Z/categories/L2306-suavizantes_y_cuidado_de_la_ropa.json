@@ -1,0 +1,806 @@
+{
+  "id": "L2306",
+  "name": "Suavizantes y cuidado de la ropa",
+  "products": [
+    {
+      "id": "300986",
+      "sku_id": "300986",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante azul Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300986",
+      "thumbnail": "https://www.dia.es/product_images/300986/300986_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.02,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "303704",
+      "sku_id": "303704",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante tiaré Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/303704",
+      "thumbnail": "https://www.dia.es/product_images/303704/303704_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.02,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "300977",
+      "sku_id": "300977",
+      "brand": "Dia Super Paco",
+      "display_name": "Percarbonato blanqueante Dia Super Paco 750 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300977",
+      "thumbnail": "https://www.dia.es/product_images/300977/300977_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.22,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "313280",
+      "sku_id": "313280",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante dulce hogar Dia Super Paco 80 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/313280",
+      "thumbnail": "https://www.dia.es/product_images/313280/313280_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 0.03,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "300978",
+      "sku_id": "300978",
+      "brand": "Dia Super Paco",
+      "display_name": "Perfumador oriental Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300978",
+      "thumbnail": "https://www.dia.es/product_images/300978/300978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 5.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300988",
+      "sku_id": "300988",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante talco Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300988",
+      "thumbnail": "https://www.dia.es/product_images/300988/300988_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.02,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "305590",
+      "sku_id": "305590",
+      "brand": "Dia Super Paco",
+      "display_name": "Quitamanchas Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/305590",
+      "thumbnail": "https://www.dia.es/product_images/305590/305590_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 3.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300985",
+      "sku_id": "300985",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante floral Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300985",
+      "thumbnail": "https://www.dia.es/product_images/300985/300985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 0.02,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "51527",
+      "sku_id": "51527",
+      "brand": "Dia",
+      "display_name": "Lejía densa perfumada Dia 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/51527",
+      "thumbnail": "https://www.dia.es/product_images/51527/51527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296944",
+      "sku_id": "296944",
+      "brand": "Dia Super Paco",
+      "display_name": "Toallitas atrapacolor Dia Super Paco 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/296944",
+      "thumbnail": "https://www.dia.es/product_images/296944/296944_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 0.11,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305589",
+      "sku_id": "305589",
+      "brand": "Dia Super Paco",
+      "display_name": "Eliminador de olores textil Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/305589",
+      "thumbnail": "https://www.dia.es/product_images/305589/305589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303659",
+      "sku_id": "303659",
+      "brand": "Dia Super Paco",
+      "display_name": "Perfumador azul Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/303659",
+      "thumbnail": "https://www.dia.es/product_images/303659/303659_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 5.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303703",
+      "sku_id": "303703",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante aqua Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/303703",
+      "thumbnail": "https://www.dia.es/product_images/303703/303703_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.03,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "274845",
+      "sku_id": "274845",
+      "brand": "Dia Super Paco",
+      "display_name": "Oxígeno activo blanco Dia Super Paco 1 Kg",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/274845",
+      "thumbnail": "https://www.dia.es/product_images/274845/274845_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 3.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "217670",
+      "sku_id": "217670",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante para la ropa Sanytol 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/217670",
+      "thumbnail": "https://www.dia.es/product_images/217670/217670_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274794",
+      "sku_id": "274794",
+      "brand": "Dia Super Paco",
+      "display_name": "Activador del lavado color Dia Super Paco 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/274794",
+      "thumbnail": "https://www.dia.es/product_images/274794/274794_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 0.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "301841",
+      "sku_id": "301841",
+      "brand": "Mimosin",
+      "display_name": "Suavizante azul Mimosin 69 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/301841",
+      "thumbnail": "https://www.dia.es/product_images/301841/301841_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 0.05,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "303705",
+      "sku_id": "303705",
+      "brand": "Dia Super Paco",
+      "display_name": "Suavizante hipoalergénico Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/303705",
+      "thumbnail": "https://www.dia.es/product_images/303705/303705_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.03,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "305588",
+      "sku_id": "305588",
+      "brand": "Dia Super Paco",
+      "display_name": "Planchado fácil Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/305588",
+      "thumbnail": "https://www.dia.es/product_images/305588/305588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274844",
+      "sku_id": "274844",
+      "brand": "Dia Super Paco",
+      "display_name": "Oxígeno activo color Dia Super Paco 1 Kg",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/274844",
+      "thumbnail": "https://www.dia.es/product_images/274844/274844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 3.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269276",
+      "sku_id": "269276",
+      "brand": "Flor",
+      "display_name": "Suavizante azul Flor 70 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/269276",
+      "thumbnail": "https://www.dia.es/product_images/269276/269276_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 0.05,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "300992",
+      "sku_id": "300992",
+      "brand": "Dia Super Paco",
+      "display_name": "Agua destilada Dia Super Paco 2 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300992",
+      "thumbnail": "https://www.dia.es/product_images/300992/300992_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300869",
+      "sku_id": "300869",
+      "brand": "KH-7",
+      "display_name": "Quitamanchas KH-7 780 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300869",
+      "thumbnail": "https://www.dia.es/product_images/300869/300869_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 6.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309323",
+      "sku_id": "309323",
+      "brand": "Lenor",
+      "display_name": "Suavizante aire fresco alpino Lenor 50 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/309323",
+      "thumbnail": "https://www.dia.es/product_images/309323/309323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "290037",
+      "sku_id": "290037",
+      "brand": "Vernel",
+      "display_name": "Suavizante lirio Vernel 55 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/290037",
+      "thumbnail": "https://www.dia.es/product_images/290037/290037_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.07,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "265460",
+      "sku_id": "265460",
+      "brand": "Lenor",
+      "display_name": "Perlas de perfume frescor de abril Lenor 195 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/265460",
+      "thumbnail": "https://www.dia.es/product_images/265460/265460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 30.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.195,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "151828",
+      "sku_id": "151828",
+      "brand": "Blanco Nuclear",
+      "display_name": "Blanqueador Blanco Nuclear 120 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/151828",
+      "thumbnail": "https://www.dia.es/product_images/151828/151828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 24.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306506",
+      "sku_id": "306506",
+      "brand": "Vanish",
+      "display_name": "Quitamanchas para ropa de color gold Vanish 400 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/306506",
+      "thumbnail": "https://www.dia.es/product_images/306506/306506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 11.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289192",
+      "sku_id": "289192",
+      "brand": "Neutrex",
+      "display_name": "Quitamanchas oxy blanco puro Neutrex 950 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/289192",
+      "thumbnail": "https://www.dia.es/product_images/289192/289192_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 4.27,
+      "price_per_unit": 4.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274025",
+      "sku_id": "274025",
+      "brand": "Dia Super Paco",
+      "display_name": "Pastillas antical para lavadora Dia Super Paco 30 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/274025",
+      "thumbnail": "https://www.dia.es/product_images/274025/274025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "274589",
+      "sku_id": "274589",
+      "brand": "Dia Super Paco",
+      "display_name": "Agua de plancha Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/274589",
+      "thumbnail": "https://www.dia.es/product_images/274589/274589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313283",
+      "sku_id": "313283",
+      "brand": "Dia Super Paco",
+      "display_name": "Jabón potásico multiusos Dia Super Paco 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-suelos-cristales-y-muebles/p/313283",
+      "thumbnail": "https://www.dia.es/product_images/313283/313283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305545",
+      "sku_id": "305545",
+      "brand": "Neutrex",
+      "display_name": "Blanqueador Futura Neutrex 960 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/305545",
+      "thumbnail": "https://www.dia.es/product_images/305545/305545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 2.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290036",
+      "sku_id": "290036",
+      "brand": "Vernel",
+      "display_name": "Suavizante cielo azul Vernel 55 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/290036",
+      "thumbnail": "https://www.dia.es/product_images/290036/290036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.07,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "289191",
+      "sku_id": "289191",
+      "brand": "Neutrex",
+      "display_name": "Quitamanchas oxy color Neutrex 950 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/289191",
+      "thumbnail": "https://www.dia.es/product_images/289191/289191_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 4.27,
+      "price_per_unit": 4.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309322",
+      "sku_id": "309322",
+      "brand": "Lenor",
+      "display_name": "Suavizante aire fresco flores Lenor 50 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/309322",
+      "thumbnail": "https://www.dia.es/product_images/309322/309322_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "308024",
+      "sku_id": "308024",
+      "brand": "Lenor",
+      "display_name": "Perlas de perfume orquídea dorada Lenor 195 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/308024",
+      "thumbnail": "https://www.dia.es/product_images/308024/308024_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 28.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.195,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295003",
+      "sku_id": "295003",
+      "brand": "Lenor",
+      "display_name": "Perlas de perfume Flores de Algodón Lenor 195 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/295003",
+      "thumbnail": "https://www.dia.es/product_images/295003/295003_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 30.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.195,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306507",
+      "sku_id": "306507",
+      "brand": "Vanish",
+      "display_name": "Quitamanchas para ropa blanca gold Vanish 400 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/306507",
+      "thumbnail": "https://www.dia.es/product_images/306507/306507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 11.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222443",
+      "sku_id": "222443",
+      "brand": "Colon",
+      "display_name": "Limpialavadoras Colon 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/222443",
+      "thumbnail": "https://www.dia.es/product_images/222443/222443_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 20.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

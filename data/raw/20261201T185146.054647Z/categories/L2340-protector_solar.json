@@ -1,0 +1,386 @@
+{
+  "id": "L2340",
+  "name": "Protector solar",
+  "products": [
+    {
+      "id": "306388",
+      "sku_id": "306388",
+      "brand": "Imaqe",
+      "display_name": "Crema de manos SPF 20 Caribbean Secret Imaqe 50 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/306388",
+      "thumbnail": "https://www.dia.es/product_images/306388/306388_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 2.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274453",
+      "sku_id": "274453",
+      "brand": "Imaqe",
+      "display_name": "Crema solar facial anti edad spf 50+ Imaqe 50 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/274453",
+      "thumbnail": "https://www.dia.es/product_images/274453/274453_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 10.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305208",
+      "sku_id": "305208",
+      "brand": "Imaqe",
+      "display_name": "Leche solar pediátrica pieles sensibles spf 50+ Imaqe 200 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/305208",
+      "thumbnail": "https://www.dia.es/product_images/305208/305208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 2.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "120271",
+      "sku_id": "120271",
+      "brand": "Delial",
+      "display_name": "Aceite solar protector dorado sublime spf 20 Delial 150 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/120271",
+      "thumbnail": "https://www.dia.es/product_images/120271/120271_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 11.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274482",
+      "sku_id": "274482",
+      "brand": "Imaqe",
+      "display_name": "Leche solar spf 50+ Imaqe 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/274482",
+      "thumbnail": "https://www.dia.es/product_images/274482/274482_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 2.4,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274484",
+      "sku_id": "274484",
+      "brand": "Imaqe",
+      "display_name": "Protector solar spf 30 Imaqe 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/274484",
+      "thumbnail": "https://www.dia.es/product_images/274484/274484_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 6.25,
+      "price_per_unit": 2.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274491",
+      "sku_id": "274491",
+      "brand": "Imaqe",
+      "display_name": "solar pediátrico pieles sensibles SPF 50+ Imaqe 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/274491",
+      "thumbnail": "https://www.dia.es/product_images/274491/274491_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 3.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "310773",
+      "sku_id": "310773",
+      "brand": "Nivea",
+      "display_name": "Protector solar infantil en spray protege & cuida SPF 50+ Nivea 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/310773",
+      "thumbnail": "https://www.dia.es/product_images/310773/310773_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.95,
+      "price_per_unit": 5.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306291",
+      "sku_id": "306291",
+      "brand": "Nivea",
+      "display_name": "Leche solar protege & hidrata spf 50+ Nivea 200 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/306291",
+      "thumbnail": "https://www.dia.es/product_images/306291/306291_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 13.95,
+      "price_per_unit": 6.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309203",
+      "sku_id": "309203",
+      "brand": "Imaqe",
+      "display_name": "Aceite solar seco en SPF 15 Imaqe 200 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/309203",
+      "thumbnail": "https://www.dia.es/product_images/309203/309203_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 2.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "310776",
+      "sku_id": "310776",
+      "brand": "Nivea",
+      "display_name": "Protector solar en spray protege & broncea SPF 30 Nivea 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/310776",
+      "thumbnail": "https://www.dia.es/product_images/310776/310776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.95,
+      "price_per_unit": 5.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274481",
+      "sku_id": "274481",
+      "brand": "Imaqe",
+      "display_name": "Leche solar spf 30 Imaqe 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/274481",
+      "thumbnail": "https://www.dia.es/product_images/274481/274481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 5.29,
+      "price_per_unit": 2.12,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "178492",
+      "sku_id": "178492",
+      "brand": "Nivea",
+      "display_name": "Protector solar invisible protege & refresca spf 30 Nivea 200 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/178492",
+      "thumbnail": "https://www.dia.es/product_images/178492/178492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 7.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "161650",
+      "sku_id": "161650",
+      "brand": "Delial",
+      "display_name": "Leche solar niños sensitive advanced spf 50 Delial 270 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/161650",
+      "thumbnail": "https://www.dia.es/product_images/161650/161650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 5.55,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306135",
+      "sku_id": "306135",
+      "brand": "Delial",
+      "display_name": "Leche solar hydra 24 spf 30 Delial 175 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/306135",
+      "thumbnail": "https://www.dia.es/product_images/306135/306135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 13.49,
+      "price_per_unit": 7.71,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "161727",
+      "sku_id": "161727",
+      "brand": "Nivea",
+      "display_name": "Leche solar protege & hidrata spf 30 Nivea 200 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/161727",
+      "thumbnail": "https://www.dia.es/product_images/161727/161727_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 6.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "81864",
+      "sku_id": "81864",
+      "brand": "Delial",
+      "display_name": "Protector solar spf 30 Delial 270 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/81864",
+      "thumbnail": "https://www.dia.es/product_images/81864/81864_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 5.55,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293271",
+      "sku_id": "293271",
+      "brand": "Nivea",
+      "display_name": "Protector solar protege & hidrata spf 30 Nivea 270 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/293271",
+      "thumbnail": "https://www.dia.es/product_images/293271/293271_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.49,
+      "price_per_unit": 5.37,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "245501",
+      "sku_id": "245501",
+      "brand": "Nivea",
+      "display_name": "Protector solar protege y broncea spf 30 Nivea 300 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/245501",
+      "thumbnail": "https://www.dia.es/product_images/245501/245501_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ],
+      "price": 14.95,
+      "price_per_unit": 4.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

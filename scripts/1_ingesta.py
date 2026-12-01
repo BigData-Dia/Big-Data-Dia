@@ -1,613 +1,441 @@
-
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
 """
-Ingesta de productos de las categorías principales de DIA.
+Captura de categorías y productos de DIA.
 
-Python >= 3.10
-Dependencia: requests
+Requiere Python >= 3.10 y la biblioteca requests.
 
-Códigos de salida:
-  0 = captura completa
-  1 = captura parcial o incompleta
-  2 = fallo total
-
-Se genera un único archivo:
-data/raw/<fecha_hora>/productos_dia.json
+Salida:
+  data/raw/<fecha-hora>/categories.json                 menú de DIA, con las categorías y subcategorías
+  data/raw/<fecha-hora>/categories/<id>-<nombre>.json   una subcategoría con todos sus productos, paginados y unidos
+  data/raw/<fecha-hora>/metadata.json                   registro de la captura
 """
 
-import hashlib
-import json
-import time
+# Permite obtener fechas y usar la zona horaria UTC.
 from datetime import datetime, timezone
+# Permite calcular huellas de contenido para detectar páginas repetidas.
+import hashlib
+# Permite leer y guardar JSON.
+import json
+# Permite buscar patrones de texto y validar identificadores.
+import re
+# Permite quitar tildes de los nombres de archivo.
+import unicodedata
+# Permite construir rutas y trabajar con archivos y carpetas.
 from pathlib import Path
-from typing import Any
+# Permite introducir pausas entre peticiones.
+import time
+# Permite codificar identificadores para usarlos dentro de una URL.
 from urllib.parse import quote
-
+# Biblioteca externa que realiza las peticiones HTTP.
 import requests
 
 
-# ============================================================
-# 1. CONFIGURACIÓN
-# ============================================================
+BASE_URL = "https://www.dia.es"
+MENU_URL = f"{BASE_URL}/api/v1/common-aggregator/menu-data"
+PRODUCTS_URL = f"{BASE_URL}/api/v1/plp-back/l1/all/{{parent_id}}/reduced"
 
-MENU_URL = "https://www.dia.es/api/v1/common-aggregator/menu-data"
+CABECERAS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/157.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "es-ES,es;q=0.9",
+    "Referer": f"{BASE_URL}/",
+    "Origin": BASE_URL,
+}
 
-PRODUCTS_URL = (
-    "https://www.dia.es/api/v1/plp-back/l1/all/{category_id}/reduced"
-)
-
-USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/157.0.0.0 Safari/537.36"
-)
-
-# Parámetros fijos de las peticiones
-TIMEOUT = 30
+# Timeout: 10 s para conectar y 30 s sin recibir datos.
+TIMEOUT = (10, 30)
+# Pausa antes de cada petición.
 PAUSE = 1
-RETRIES = 2
-
-# Máximo de páginas por categoría.
-# Para probar: 2. Para la extracción completa: 100.
+# Máximo de páginas por subcategoría. Para probar: 2. Para la extracción completa: 100.
 MAX_PAGES = 100
+# __file__ es este script; resolve() obtiene su ruta absoluta, el primer parent es scripts/ y el segundo, la raíz del proyecto.
+PROJECT_DIR = Path(__file__).resolve().parent.parent
 
-# Carpeta donde se guardarán los datos
-RAW_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
+# Si es True, se omiten los nodos "Todo X" (agregados de toda la categoría).
+# Incluirlos duplicaría productos al descargar las subcategorías.
+OMITIR_AGREGADOS = True
 
+# Unidades de peso que se reconocen en el nombre, con el factor para pasarlas a kilos.
+# Solo se usan cuando measure_unit es KILO.
+FACTORES_PESO = {
+    "kg": 1,
+    "g": 0.001,
+}
 
-# ============================================================
-# 2. FECHAS Y ARCHIVOS
-# ============================================================
+# Medidas de DIA cuyo nombre se puede interpretar con FACTORES_PESO.
+MEDIDAS_PESO = {"KILO"}
 
-def utc_now() -> datetime:
-    return datetime.now(timezone.utc)
-
-
-def create_output_directory() -> Path:
-    """Crea una carpeta identificada por la fecha y hora."""
-    timestamp = utc_now().strftime("%Y%m%dT%H%M%S.%fZ")
-
-    output_dir = RAW_DIR / timestamp
-    output_dir.mkdir(parents=True, exist_ok=False)
-
-    return output_dir
-
-
-def write_json(path: Path, data: Any) -> None:
-    """Guarda los datos en un archivo JSON."""
-    with path.open("x", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=2)
-        file.write("\n")
+# Busca un número (con coma o punto decimal) seguido de una unidad de peso.
+PATRON_CANTIDAD = re.compile(r"(\d+(?:[.,]\d+)?)\s*(kg|g)\b", re.IGNORECASE)
+# Detecta multipacks como "6 x 330 g" o "pack"; en esos casos el contenido es ambiguo.
+PATRON_MULTIPACK = re.compile(r"\d\s*[x×]\s*\d|\bpacks?\b", re.IGNORECASE)
 
 
-# ============================================================
-# 3. CONEXIÓN HTTP
-# ============================================================
+# Hace una petición GET y devuelve el JSON y el registro de la petición. No guarda nada.
+def pedir_json(sesion, url, params=None):
 
-def create_session() -> requests.Session:
-    """Crea una sesión HTTP reutilizable."""
-    session = requests.Session()
+    registro = {"url": url, "file": None, "http_status": None, "error": None}
 
-    session.headers.update({
-        "User-Agent": USER_AGENT,
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "es-ES,es;q=0.9",
-        "Referer": "https://www.dia.es/",
-        "Origin": "https://www.dia.es",
-    })
-
-    return session
-
-
-def initialize_session(session: requests.Session) -> None:
-    """Visita la página principal para establecer la sesión con DIA."""
-    last_error = None
-
-    for attempt in range(RETRIES + 1):
-
+    try:
+        # Espera antes de la petición para no saturar el servidor.
         time.sleep(PAUSE)
+        respuesta = sesion.get(url, params=params, timeout=TIMEOUT)
 
-        try:
-            response = session.get(
-                "https://www.dia.es/",
-                timeout=TIMEOUT,
-            )
+        # Guarda la URL final y el código HTTP.
+        registro.update(url=respuesta.url, http_status=respuesta.status_code)
 
-            if (
-                response.status_code in (408, 429)
-                or 500 <= response.status_code <= 599
-            ):
-                if attempt < RETRIES:
-                    time.sleep(2 * (attempt + 1))
-                    continue
+        # Lanza HTTPError si el código indica un error 4xx o 5xx.
+        respuesta.raise_for_status()
+        return respuesta.json(), registro
 
-            response.raise_for_status()
-            return
-
-        except requests.RequestException as exc:
-            last_error = exc
-
-            if attempt == RETRIES:
-                break
-
-    raise RuntimeError(
-        f"No se pudo establecer la sesión con DIA: {last_error}"
-    )
+    # Captura errores de conexión, timeout, HTTP o JSON inválido.
+    except (requests.RequestException, ValueError) as error:
+        registro["error"] = f"{type(error).__name__}: {error}"
+        return None, registro
 
 
-def fetch_json(
-    session: requests.Session,
-    url: str,
-    params: dict[str, Any] | None = None,
-) -> Any:
-    """Realiza una petición HTTP con reintentos y devuelve el JSON."""
-    last_error = None
+# Escribe el contenido en un archivo nuevo, con sangría, y anota su ruta en el registro.
+def guardar_json(destino, captura, contenido, registro):
 
-    for attempt in range(RETRIES + 1):
+    # x crea un archivo nuevo sin sobrescribir; encoding UTF-8 para escribir texto.
+    # indent=2 lo deja con sangría; ensure_ascii=False conserva tildes y ñ.
+    with destino.open("x", encoding="utf-8") as archivo:
+        json.dump(contenido, archivo, ensure_ascii=False, indent=2)
 
-        time.sleep(PAUSE)
-
-        try:
-            response = session.get(
-                url,
-                params=params,
-                timeout=TIMEOUT,
-            )
-
-            if (
-                response.status_code in (408, 429)
-                or 500 <= response.status_code <= 599
-            ):
-                if attempt < RETRIES:
-                    retry_after = response.headers.get("Retry-After")
-
-                    try:
-                        delay = (
-                            min(float(retry_after), 60)
-                            if retry_after
-                            else 2 * (attempt + 1)
-                        )
-                    except ValueError:
-                        delay = 2 * (attempt + 1)
-
-                    time.sleep(delay)
-                    continue
-
-            response.raise_for_status()
-
-            return response.json()
-
-        except (requests.RequestException, ValueError) as exc:
-            last_error = exc
-
-            if attempt == RETRIES:
-                break
-
-    raise RuntimeError(
-        f"No se pudo completar la petición {url}: {last_error}"
-    )
+    # Guarda la ruta relativa del archivo dentro de la captura.
+    registro["file"] = destino.relative_to(captura).as_posix()
 
 
-# ============================================================
-# 4. EXTRACCIÓN DE CATEGORÍAS
-# ============================================================
+# Convierte un nombre en un fragmento seguro para nombres de archivo:
+# sin tildes, en minúsculas y con cualquier carácter que no sea letra o número sustituido por "_".
+def nombre_seguro(texto):
 
-def extract_categories(menu: Any) -> list[dict[str, str]]:
-    """Obtiene las categorías principales del menú de DIA."""
+    sin_tildes = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode("ascii")
+    seguro = re.sub(r"[^a-z0-9]+", "_", sin_tildes.lower()).strip("_")
+    return seguro or "sin_nombre"
 
-    if not isinstance(menu, dict):
-        raise ValueError("El menú JSON no es un objeto.")
 
-    categories = menu.get("categories")
+# Extrae el peso del nombre del producto, en kilos, solo si la medida de DIA es de peso.
+# Devuelve None si el nombre no permite una lectura clara.
+def extraer_cantidad(nombre, medida):
 
-    if not isinstance(categories, list):
+    if not isinstance(nombre, str) or medida not in MEDIDAS_PESO:
+        return None
+
+    # Los multipacks no se interpretan: "6 x 330 g" es ambiguo.
+    if PATRON_MULTIPACK.search(nombre):
+        return None
+
+    coincidencias = PATRON_CANTIDAD.findall(nombre)
+
+    # Si hay más de una cantidad, el nombre es ambiguo.
+    if len(coincidencias) != 1:
+        return None
+
+    numero, unidad = coincidencias[0]
+
+    # La coma decimal se cambia por punto antes de convertir a número.
+    cantidad = float(numero.replace(",", ".")) * FACTORES_PESO[unidad.lower()]
+
+    if cantidad <= 0:
+        return None
+
+    # Redondea para eliminar errores de coma flotante, por ejemplo 0.21000000000000002.
+    return round(cantidad, 6)
+
+
+# Convierte el menú de DIA a una lista de categorías con sus subcategorías.
+def normalizar_menu(datos):
+
+    resultados = []
+
+    for categoria in datos["categories"]:
+
+        subcategorias = []
+        for hijo in categoria.get("children", []):
+            if OMITIR_AGREGADOS and hijo.get("name", "").startswith("Todo "):
+                continue
+            subcategorias.append({"id": hijo["id"], "name": hijo["name"]})
+
+        resultados.append({
+            "id": categoria["id"],
+            "name": categoria["name"],
+            "icon_url": f"{BASE_URL}{categoria['icon']}" if categoria.get("icon") else None,
+            "categories": subcategorias,
+        })
+
+    return {"count": len(resultados), "results": resultados}
+
+
+# Recibe el JSON original del menú de DIA y devuelve la lista de subcategorías a consultar.
+# Cada subcategoría incluye el id de su categoría principal, necesario para la URL de productos.
+def obtener_subcategorias(datos):
+
+    if not isinstance(datos, dict) or not isinstance(datos.get("categories"), list):
         raise ValueError("El menú no contiene un array 'categories'.")
 
-    result = []
-    seen_ids = set()
+    subcategorias = []
+    vistos = set()
 
-    for index, category in enumerate(categories):
+    for categoria in datos["categories"]:
 
-        if not isinstance(category, dict):
-            raise ValueError(
-                f"categories[{index}] no es un objeto."
-            )
+        if not isinstance(categoria, dict):
+            raise ValueError("Una categoría principal no es un objeto.")
 
-        category_id = category.get("id")
-        name = category.get("name")
+        identificador_padre = categoria.get("id")
+        if not isinstance(identificador_padre, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", identificador_padre):
+            raise ValueError(f"ID de categoría no válido: {identificador_padre!r}")
 
-        if not isinstance(category_id, str) or not category_id.strip():
-            raise ValueError(
-                f"categories[{index}] no tiene un id válido."
-            )
+        # En DIA las subcategorías están en 'children'.
+        for subcategoria in categoria.get("children", []):
 
-        if not isinstance(name, str) or not name.strip():
-            name = category_id
+            if not isinstance(subcategoria, dict):
+                raise ValueError("Una subcategoría no es un objeto.")
 
-        category_id = category_id.strip()
+            identificador = subcategoria.get("id")
+            nombre = subcategoria.get("name", "")
 
-        if category_id not in seen_ids:
+            if not isinstance(identificador, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", identificador):
+                raise ValueError(f"ID de subcategoría no válido: {identificador!r}")
 
-            result.append({
-                "id": category_id,
-                "name": name.strip(),
-            })
-
-            seen_ids.add(category_id)
-
-    return result
-
-
-# ============================================================
-# 5. METADATOS DE PAGINACIÓN
-# ============================================================
-
-def find_pagination_objects(payload: dict[str, Any]) -> list[dict[str, Any]]:
-    """Busca objetos llamados pagination dentro de la respuesta."""
-
-    found = []
-
-    def walk(value: Any) -> None:
-
-        if isinstance(value, dict):
-
-            for key, child in value.items():
-
-                if key == "pagination" and isinstance(child, dict):
-                    found.append(child)
-                else:
-                    walk(child)
-
-        elif isinstance(value, list):
-
-            for child in value:
-                walk(child)
-
-    walk(payload)
-
-    return found
-
-
-def get_expected_item_count(payload: dict[str, Any]) -> int | None:
-    """Obtiene el total esperado de productos si está disponible."""
-
-    def valid_count(value: Any) -> int | None:
-        if isinstance(value, bool):
-            return None
-
-        try:
-            number = int(value)
-            return number if number >= 0 else None
-        except (TypeError, ValueError):
-            return None
-
-    # Primero comprobamos el total de la raíz.
-    total = valid_count(payload.get("total_items"))
-
-    if total is not None:
-        return total
-
-    # Si no existe, comprobamos los metadatos de paginación.
-    for pagination in find_pagination_objects(payload):
-
-        for key in ("total_items", "total"):
-
-            total = valid_count(pagination.get(key))
-
-            if total is not None:
-                return total
-
-    return None
-
-
-def get_expected_page_count(payload: dict[str, Any]) -> int | None:
-    """Obtiene el número total de páginas si está disponible."""
-
-    for pagination in find_pagination_objects(payload):
-
-        for key in ("total_pages", "last_page"):
-
-            try:
-                value = int(pagination.get(key))
-
-                if value > 0:
-                    return value
-
-            except (TypeError, ValueError):
+            if OMITIR_AGREGADOS and isinstance(nombre, str) and nombre.startswith("Todo "):
                 continue
 
-    return None
+            if identificador in vistos:
+                continue
+
+            vistos.add(identificador)
+            subcategorias.append({"parent_id": identificador_padre, "id": identificador, "name": nombre})
+
+    if not subcategorias:
+        raise ValueError("El menú no contiene subcategorías consultables.")
+
+    return subcategorias
 
 
-# ============================================================
-# 6. DESCARGA DE PRODUCTOS POR CATEGORÍA
-# ============================================================
+# Convierte un producto de DIA al formato guardado.
+# Los datos se guardan tal como vienen; la cantidad se extrae del nombre cuando es posible.
+def convertir_producto(item, subcategoria):
 
-def ingest_category(
-    category: dict[str, str],
-    session: requests.Session,
-) -> dict[str, Any]:
+    precios = item.get("prices") or {}
+    url = item.get("url")
+    imagen = item.get("image")
+    nombre = item.get("display_name")
+    medida = precios.get("measure_unit")
 
-    category_id = category["id"]
+    return {
+        "id": item.get("object_id"),
+        "sku_id": item.get("sku_id"),
+        "brand": item.get("brand"),
+        "display_name": nombre,
+        "share_url": f"{BASE_URL}{url}" if url else None,
+        "thumbnail": f"{BASE_URL}{imagen}" if imagen else None,
+        "categories": [{
+            "id": subcategoria["id"],
+            "name": subcategoria["name"],
+        }],
+        "price": precios.get("price"),
+        "price_per_unit": precios.get("price_per_unit"),
+        "measure_unit": medida,
+        "currency": precios.get("currency"),
+        "cantidad_contenido": extraer_cantidad(nombre, medida),
+        "unidad_contenido": medida,
+    }
 
-    result = {
-        "id": category_id,
-        "name": category["name"],
-        "complete": False,
-        "items": [],
-        "pages_requested": 0,
-        "pages_with_items": 0,
-        "warnings": [],
+
+# Organiza la respuesta de una subcategoría. Se guarda un único archivo por subcategoría.
+def normalizar_subcategoria(subcategoria, productos):
+
+    return {
+        "id": subcategoria["id"],
+        "name": subcategoria["name"],
+        "products": [convertir_producto(p, subcategoria) for p in productos],
+    }
+
+
+# Descarga todas las páginas de una subcategoría, las une y guarda un único archivo categories/<id>-<nombre>.json.
+def descargar_subcategoria(sesion, subcategoria, captura, metadata):
+
+    url = PRODUCTS_URL.format(parent_id=quote(subcategoria["parent_id"], safe=""))
+
+    resultado = {
+        "id": subcategoria["id"],
+        "name": subcategoria["name"],
+        "products": 0,
+        "success": False,
+        "bloqueado": False,
+    }
+
+    productos = []
+    firmas = set()
+    total_esperado = None
+    error = None
+    ultimo_registro = None
+
+    for pagina in range(1, MAX_PAGES + 1):
+
+        datos, registro = pedir_json(
+            sesion, url, params={"category_id": subcategoria["id"], "page": pagina},
+        )
+        metadata["requests"].append(registro)
+        ultimo_registro = registro
+
+        # Un 401, 403 o 429 indica permisos insuficientes o límite del servidor.
+        if registro["http_status"] in (401, 403, 429):
+            resultado["bloqueado"] = True
+
+        if datos is None:
+            error = registro["error"]
+            break
+
+        if not isinstance(datos, dict) or not isinstance(datos.get("items"), list):
+            error = f"Página {pagina}: falta el array 'items'."
+            break
+
+        # El total de la subcategoría se lee de la primera página.
+        if pagina == 1:
+            total_esperado = (datos.get("current_subcategory") or {}).get("total_items")
+
+        items = datos["items"]
+
+        # Una página vacía indica el final de la subcategoría.
+        if not items:
+            break
+
+        # Detecta si DIA devuelve una página repetida.
+        firma = hashlib.sha256(
+            json.dumps(items, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+        ).hexdigest()
+
+        if firma in firmas:
+            metadata["errors"].append(f"{subcategoria['id']}: la página {pagina} repite la anterior.")
+            break
+
+        firmas.add(firma)
+        productos.extend(items)
+
+        # Si ya se han recogido todos los productos anunciados, no hace falta pedir más páginas.
+        if isinstance(total_esperado, int) and len(productos) >= total_esperado:
+            break
+
+    if error is None and isinstance(total_esperado, int) and total_esperado != len(productos):
+        metadata["errors"].append(
+            f"{subcategoria['id']}: total esperado {total_esperado}, productos descargados {len(productos)}."
+        )
+
+    resultado["products"] = len(productos)
+
+    # Solo se guarda el archivo si la descarga de la subcategoría no ha tenido errores.
+    if error is None and ultimo_registro is not None:
+        nombre_archivo = f"{subcategoria['id']}-{nombre_seguro(subcategoria['name'])}.json"
+        destino = captura / "categories" / nombre_archivo
+        guardar_json(destino, captura, normalizar_subcategoria(subcategoria, productos), ultimo_registro)
+        resultado["success"] = True
+    elif error is not None:
+        print(f"  ERROR: {error}")
+
+    return resultado
+
+
+# Organiza la captura completa y guarda el registro.
+def main():
+
+    inicio = datetime.now(timezone.utc)
+    captura = PROJECT_DIR / "data" / "raw" / inicio.strftime("%Y%m%dT%H%M%S.%fZ")
+    (captura / "categories").mkdir(parents=True, exist_ok=False)
+
+    metadata = {
+        "source": BASE_URL,
+        "started_at": inicio.isoformat(),
+        "status": "in_progress",
+        "summary": {"expected_subcategories": 0, "successful_subcategories": 0},
+        "requests": [],
         "errors": [],
     }
 
-    seen_page_hashes = {}
-    expected_items = None
-    terminal_empty_page_seen = False
+    resumen = metadata["summary"]
+    print(f"Destino: {captura}")
 
-    for page in range(1, MAX_PAGES + 1):
+    try:
 
-        url = PRODUCTS_URL.format(
-            category_id=quote(category_id, safe="")
-        )
+        with requests.Session() as sesion:
 
-        params = {
-            "category_id": category_id,
-            "page": page,
-        }
+            sesion.headers.update(CABECERAS)
 
-        try:
-            payload = fetch_json(
-                session=session,
-                url=url,
-                params=params,
-            )
+            # Visita la página principal para establecer la sesión con DIA.
+            try:
+                time.sleep(PAUSE)
+                respuesta = sesion.get(f"{BASE_URL}/", timeout=TIMEOUT)
+                respuesta.raise_for_status()
+            except requests.RequestException as error:
+                raise ValueError(f"No se pudo establecer la sesión con DIA: {error}") from error
 
-            result["pages_requested"] += 1
+            # Descarga el menú, lo convierte al formato guardado y lo guarda como categories.json.
+            datos, registro = pedir_json(sesion, MENU_URL)
+            metadata["requests"].append(registro)
 
-        except Exception as exc:
+            if datos is None:
+                raise ValueError(f"No se pudo obtener el menú: {registro['error']}")
 
-            result["errors"].append(
-                f"Página {page}: {exc}"
-            )
+            guardar_json(captura / "categories.json", captura, normalizar_menu(datos), registro)
 
-            break
+            # Extrae las subcategorías a consultar, con el id de su categoría principal.
+            subcategorias = obtener_subcategorias(datos)
+            resumen["expected_subcategories"] = len(subcategorias)
 
-        if not isinstance(payload, dict):
+            for indice, subcategoria in enumerate(subcategorias, start=1):
 
-            result["errors"].append(
-                f"Página {page}: la respuesta no es un objeto JSON."
-            )
+                print(f"[{indice}/{len(subcategorias)}] {subcategoria['name']} ({subcategoria['id']})")
 
-            break
+                resultado = descargar_subcategoria(sesion, subcategoria, captura, metadata)
 
-        items = payload.get("items")
+                if resultado["success"]:
+                    resumen["successful_subcategories"] += 1
 
-        if not isinstance(items, list):
-
-            result["errors"].append(
-                f"Página {page}: falta el array 'items'."
-            )
-
-            break
-
-        # Obtenemos el total esperado en la primera página.
-        if page == 1:
-            expected_items = get_expected_item_count(payload)
-
-        # Una página vacía indica que hemos llegado al final.
-        if not items:
-
-            terminal_empty_page_seen = True
-
-            expected_pages = get_expected_page_count(payload)
-
-            if expected_pages is not None and page <= expected_pages:
-
-                result["warnings"].append(
-                    f"Los metadatos indican {expected_pages} páginas, "
-                    f"pero la página {page} está vacía."
+                print(
+                    f"  Productos: {resultado['products']} | "
+                    f"Guardada: {'Sí' if resultado['success'] else 'No'}"
                 )
 
-            break
+                # Si el servidor bloquea o limita, no se insiste con el resto de subcategorías.
+                if resultado["bloqueado"]:
+                    break
 
-        # Detectamos si DIA devuelve una página repetida.
-        canonical_items = json.dumps(
-            items,
-            ensure_ascii=False,
-            sort_keys=True,
-            separators=(",", ":"),
-        ).encode("utf-8")
+        if resumen["successful_subcategories"] == resumen["expected_subcategories"]:
+            metadata["status"] = "complete"
+        else:
+            metadata["status"] = "partial" if resumen["successful_subcategories"] else "failed"
 
-        page_hash = hashlib.sha256(canonical_items).hexdigest()
+    # Captura una interrupción solicitada desde el teclado, normalmente Ctrl+C.
+    except KeyboardInterrupt:
+        metadata["status"] = "interrupted"
+        metadata["errors"].append("Captura interrumpida por el usuario.")
 
-        if page_hash in seen_page_hashes:
+    # Captura valores inválidos, claves ausentes, tipos inesperados y errores de archivos.
+    except (ValueError, KeyError, TypeError, OSError) as error:
+        metadata["status"] = "failed"
+        metadata["errors"].append(str(error))
+        print(f"ERROR: {error}")
 
-            previous_page = seen_page_hashes[page_hash]
+    # Se escribe siempre el registro, incluso si la captura falla.
+    finally:
+        metadata["finished_at"] = datetime.now(timezone.utc).isoformat()
+        with (captura / "metadata.json").open("x", encoding="utf-8") as archivo:
+            json.dump(metadata, archivo, ensure_ascii=False, indent=2)
 
-            result["warnings"].append(
-                f"La página {page} repite el contenido "
-                f"de la página {previous_page}."
-            )
+    print(f"\nEstado: {metadata['status']}")
+    print(f"Subcategorías descargadas: {resumen['successful_subcategories']}/{resumen['expected_subcategories']}")
+    print(f"Registro de la captura: {captura / 'metadata.json'}")
 
-            break
-
-        seen_page_hashes[page_hash] = page
-
-        result["pages_with_items"] += 1
-
-        # Se añaden los productos sin modificar sus campos originales.
-        result["items"].extend(items)
-
-    else:
-
-        result["warnings"].append(
-            f"Se alcanzó el límite de {MAX_PAGES} páginas."
-        )
-
-    # Comprobamos si la categoría se ha descargado completamente.
-    result["complete"] = (
-        terminal_empty_page_seen
-        and not result["errors"]
-        and not result["warnings"]
-    )
-
-    downloaded_items = len(result["items"])
-
-    if (
-        expected_items is not None
-        and expected_items != downloaded_items
-    ):
-
-        result["warnings"].append(
-            f"Total esperado: {expected_items}. "
-            f"Productos descargados: {downloaded_items}."
-        )
-
-        result["complete"] = False
-
-    return result
+    return 0 if metadata["status"] == "complete" else 2
 
 
-# ============================================================
-# 7. PROCESO PRINCIPAL
-# ============================================================
-
-def main() -> int:
-
-    started_at = utc_now()
-
-    try:
-        output_dir = create_output_directory()
-
-    except OSError as exc:
-
-        print(
-            f"ERROR: no se pudo crear la carpeta de salida: {exc}"
-        )
-
-        return 2
-
-    session = create_session()
-
-    try:
-
-        # Establecemos la conexión con DIA.
-        initialize_session(session)
-
-        # Obtenemos las categorías principales.
-        menu = fetch_json(session, MENU_URL)
-
-        categories = extract_categories(menu)
-
-        if not categories:
-            raise ValueError("No se han encontrado categorías.")
-
-    except Exception as exc:
-
-        print(f"ERROR: no se pudo obtener el menú: {exc}")
-
-        session.close()
-        return 2
-
-    consolidated_categories = []
-
-    total_pages = 0
-    total_pages_with_items = 0
-    total_products = 0
-    complete_categories = 0
-    total_errors = 0
-
-    # Procesamos todas las categorías.
-    for index, category in enumerate(categories, start=1):
-
-        print(
-            f"\n[{index}/{len(categories)}] "
-            f"{category['name']} ({category['id']})...",
-            flush=True,
-        )
-
-        result = ingest_category(
-            category=category,
-            session=session,
-        )
-
-        total_pages += result["pages_requested"]
-        total_pages_with_items += result["pages_with_items"]
-        total_products += len(result["items"])
-        total_errors += len(result["errors"])
-
-        if result["complete"]:
-            complete_categories += 1
-
-        # Conservamos la información de la categoría y sus productos.
-        consolidated_categories.append({
-            "id": result["id"],
-            "name": result["name"],
-            "complete": result["complete"],
-            "items": result["items"],
-        })
-
-        print(
-            f"Productos: {len(result['items'])} | "
-            f"Páginas: {result['pages_requested']} | "
-            f"Completa: {'Sí' if result['complete'] else 'No'}"
-        )
-
-        for warning in result["warnings"]:
-            print(f"AVISO: {warning}")
-
-        for error in result["errors"]:
-            print(f"ERROR: {error}")
-
-    session.close()
-
-    finished_at = utc_now()
-
-    capture_complete = (
-        complete_categories == len(categories)
-        and total_errors == 0
-    )
-
-    # Construimos el JSON final.
-    final_data = {
-        "captured_at": finished_at.isoformat(
-            timespec="seconds"
-        ).replace("+00:00", "Z"),
-        "complete": capture_complete,
-        "categories": consolidated_categories,
-    }
-
-    output_path = output_dir / "productos_dia.json"
-
-    try:
-        write_json(output_path, final_data)
-
-    except (OSError, TypeError, ValueError) as exc:
-
-        print(f"ERROR: no se pudo guardar el JSON: {exc}")
-
-        return 2
-
-    # Resumen de la ejecución.
-    duration = (finished_at - started_at).total_seconds()
-
-    print("\n========== RESUMEN DE INGESTA ==========")
-    print(f"Categorías detectadas:    {len(categories)}")
-    print(f"Categorías completas:     {complete_categories}")
-    print(f"Categorías incompletas:   {len(categories) - complete_categories}")
-    print(f"Páginas solicitadas:      {total_pages}")
-    print(f"Páginas con productos:    {total_pages_with_items}")
-    print(f"Productos obtenidos:      {total_products}")
-    print(f"Errores:                  {total_errors}")
-    print(f"Duración:                 {duration:.2f} segundos")
-    print(f"Archivo generado:         {output_path}")
-    print(f"Captura completa:         {'SÍ' if capture_complete else 'NO'}")
-
-    return 0 if capture_complete else 1
-
-
+# Inicia la captura y devuelve el código de salida.
 if __name__ == "__main__":
     raise SystemExit(main())

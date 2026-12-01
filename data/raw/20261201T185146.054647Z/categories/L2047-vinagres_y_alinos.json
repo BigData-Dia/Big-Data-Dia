@@ -1,0 +1,326 @@
+{
+  "id": "L2047",
+  "name": "Vinagres y aliños",
+  "products": [
+    {
+      "id": "422",
+      "sku_id": "422",
+      "brand": "Aliña tu Dia",
+      "display_name": "Vinagre de vino blanco Aliña tu Dia 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/422",
+      "thumbnail": "https://www.dia.es/product_images/422/422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 0.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "84060",
+      "sku_id": "84060",
+      "brand": "Aliña tu Dia",
+      "display_name": "Vinagre de manzana Aliña tu Dia 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/84060",
+      "thumbnail": "https://www.dia.es/product_images/84060/84060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "106144",
+      "sku_id": "106144",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Vinagre balsámico de Módena Dia Selección Mundial 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/106144",
+      "thumbnail": "https://www.dia.es/product_images/106144/106144_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "107321",
+      "sku_id": "107321",
+      "brand": "Aliña tu Dia",
+      "display_name": "Crema de vinagre de Módena Aliña tu Dia 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/107321",
+      "thumbnail": "https://www.dia.es/product_images/107321/107321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "270283",
+      "sku_id": "270283",
+      "brand": "Riojavina",
+      "display_name": "Vinagre de manzana ecológico Riojavina 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/270283",
+      "thumbnail": "https://www.dia.es/product_images/270283/270283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 4.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "183217",
+      "sku_id": "183217",
+      "brand": "Aliña tu Dia",
+      "display_name": "Crema de vinagre de módena con frambuesa Aliña tu Dia 220 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/183217",
+      "thumbnail": "https://www.dia.es/product_images/183217/183217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273811",
+      "sku_id": "273811",
+      "brand": "Delicias de Dia",
+      "display_name": "Vinagre de Jerez reserva D.O.P. Delicias de Dia 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/273811",
+      "thumbnail": "https://www.dia.es/product_images/273811/273811_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40166",
+      "sku_id": "40166",
+      "brand": "Aliña tu Dia",
+      "display_name": "Aderezo de limón Aliña tu Dia 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/40166",
+      "thumbnail": "https://www.dia.es/product_images/40166/40166_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 2.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "237059",
+      "sku_id": "237059",
+      "brand": "Polenghi",
+      "display_name": "Aderezo de limón Polenghi 200 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/237059",
+      "thumbnail": "https://www.dia.es/product_images/237059/237059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 5.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "225061",
+      "sku_id": "225061",
+      "brand": "Borges",
+      "display_name": "Vinagre de vino blanco Borges 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/225061",
+      "thumbnail": "https://www.dia.es/product_images/225061/225061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283349",
+      "sku_id": "283349",
+      "brand": "Vulpi",
+      "display_name": "Crema vinagre de módena sin azúcares añadidos Vulpi 400 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/283349",
+      "thumbnail": "https://www.dia.es/product_images/283349/283349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207804",
+      "sku_id": "207804",
+      "brand": "Aliña tu Dia",
+      "display_name": "Crema de vinagre con Pedro Ximénez Aliña tu Dia 220 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/207804",
+      "thumbnail": "https://www.dia.es/product_images/207804/207804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "211412",
+      "sku_id": "211412",
+      "brand": "Borges",
+      "display_name": "Vinagre de vino tinto Borges 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/211412",
+      "thumbnail": "https://www.dia.es/product_images/211412/211412_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188810",
+      "sku_id": "188810",
+      "brand": "Ybarra",
+      "display_name": "Vinagre de vino blanco Ybarra 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/188810",
+      "thumbnail": "https://www.dia.es/product_images/188810/188810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "68383",
+      "sku_id": "68383",
+      "brand": "Borges",
+      "display_name": "Vinagre balsámico de Módena Borges 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/68383",
+      "thumbnail": "https://www.dia.es/product_images/68383/68383_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 9.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "292664",
+      "sku_id": "292664",
+      "brand": "Ybarra",
+      "display_name": "Vinagre de manzana Ybarra 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/vinagres-y-alinos/p/292664",
+      "thumbnail": "https://www.dia.es/product_images/292664/292664_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

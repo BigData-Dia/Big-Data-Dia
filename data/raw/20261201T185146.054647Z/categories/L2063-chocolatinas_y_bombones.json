@@ -1,0 +1,2226 @@
+{
+  "id": "L2063",
+  "name": "Chocolatinas y bombones",
+  "products": [
+    {
+      "id": "306068",
+      "sku_id": "306068",
+      "brand": "Dia Temptation",
+      "display_name": "Mini barritas de chocolate con leche Dia Temptation 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/306068",
+      "thumbnail": "https://www.dia.es/product_images/306068/306068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290813",
+      "sku_id": "290813",
+      "brand": "Dia Temptation",
+      "display_name": "Cacahuetes cubiertos de chocolate de colores Dia Temptation 180 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/290813",
+      "thumbnail": "https://www.dia.es/product_images/290813/290813_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "33076",
+      "sku_id": "33076",
+      "brand": "Dia Temptation",
+      "display_name": "Barrita de chocolate caramelo y galleta Dia Temptation 290 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/33076",
+      "thumbnail": "https://www.dia.es/product_images/33076/33076_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 8.34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.29,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311524",
+      "sku_id": "311524",
+      "brand": "Dia Temptation",
+      "display_name": "Barrita de chocolate con leche con pretzel Dia Temptation 40 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/311524",
+      "thumbnail": "https://www.dia.es/product_images/311524/311524_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 21.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132928",
+      "sku_id": "132928",
+      "brand": "Kinder",
+      "display_name": "Kinder Schoko-Bons 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/132928",
+      "thumbnail": "https://www.dia.es/product_images/132928/132928_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 26.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "71366",
+      "sku_id": "71366",
+      "brand": "Kinder",
+      "display_name": "Barritas de chocolate con leche Kinder 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/71366",
+      "thumbnail": "https://www.dia.es/product_images/71366/71366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 18.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "205200",
+      "sku_id": "205200",
+      "brand": "Dia Temptation",
+      "display_name": "Barritas de chocolate con leche y avellanas Dia Temptation 115 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/205200",
+      "thumbnail": "https://www.dia.es/product_images/205200/205200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 14.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "59046",
+      "sku_id": "59046",
+      "brand": "Dia Temptation",
+      "display_name": "Mini barritas de chocolate y cacahuete Dia Temptation 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/59046",
+      "thumbnail": "https://www.dia.es/product_images/59046/59046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.14,
+      "price_per_unit": 8.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "30432",
+      "sku_id": "30432",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat mini 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/30432",
+      "thumbnail": "https://www.dia.es/product_images/30432/30432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209656",
+      "sku_id": "209656",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate mints Dia Temptation 165 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/209656",
+      "thumbnail": "https://www.dia.es/product_images/209656/209656_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285248",
+      "sku_id": "285248",
+      "brand": "Reeses's",
+      "display_name": "Tartaletas de chocolate rellenas de crema de cacahuete Reeses's 39,5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/285248",
+      "thumbnail": "https://www.dia.es/product_images/285248/285248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 34.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0395,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "33080",
+      "sku_id": "33080",
+      "brand": "Dia Temptation",
+      "display_name": "Huevo de chocolate con sorpresa Dia Temptation 60 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/33080",
+      "thumbnail": "https://www.dia.es/product_images/33080/33080_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 31.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302908",
+      "sku_id": "302908",
+      "brand": "Dia Temptation",
+      "display_name": "Lenguas de gato Dia Temptation 60 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/302908",
+      "thumbnail": "https://www.dia.es/product_images/302908/302908_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 33.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "173500",
+      "sku_id": "173500",
+      "brand": "Ferrero",
+      "display_name": "Mon chéri 157,5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/173500",
+      "thumbnail": "https://www.dia.es/product_images/173500/173500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.79,
+      "price_per_unit": 36.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1575,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302911",
+      "sku_id": "302911",
+      "brand": "Dia Temptation",
+      "display_name": "Surtido de pralinés Dia Temptation 320 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/302911",
+      "thumbnail": "https://www.dia.es/product_images/302911/302911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 13.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "241610",
+      "sku_id": "241610",
+      "brand": "Lacasa",
+      "display_name": "Trufas al cacao puro Lacasa 85 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/241610",
+      "thumbnail": "https://www.dia.es/product_images/241610/241610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 14.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307217",
+      "sku_id": "307217",
+      "brand": "Dia Temptation",
+      "display_name": "Bomba de chocolate rellena de marshmallows Dia Temptation 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/307217",
+      "thumbnail": "https://www.dia.es/product_images/307217/307217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 59.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302677",
+      "sku_id": "302677",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Bites de pralinés Dia Dulce Noel 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/302677",
+      "thumbnail": "https://www.dia.es/product_images/302677/302677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 18.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "137505",
+      "sku_id": "137505",
+      "brand": "Dia Temptation",
+      "display_name": "Bombones frutos de mar Dia Temptation 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/137505",
+      "thumbnail": "https://www.dia.es/product_images/137505/137505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 15.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302910",
+      "sku_id": "302910",
+      "brand": "Dia Temptation",
+      "display_name": "Bombones rellenos de cereza y licor Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/302910",
+      "thumbnail": "https://www.dia.es/product_images/302910/302910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "70230",
+      "sku_id": "70230",
+      "brand": "Maltesers",
+      "display_name": "Bolitas de chocolate rellenas de leche malteada Maltesers 175 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/70230",
+      "thumbnail": "https://www.dia.es/product_images/70230/70230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 24.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "33077",
+      "sku_id": "33077",
+      "brand": "Dia Temptation",
+      "display_name": "Barritas de chocolate, turrón y caramelo Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/33077",
+      "thumbnail": "https://www.dia.es/product_images/33077/33077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 9.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278911",
+      "sku_id": "278911",
+      "brand": "Nestlé",
+      "display_name": "Barritas de galleta y chocolate con leche Nestlé Extrafino pack 108 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/278911",
+      "thumbnail": "https://www.dia.es/product_images/278911/278911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 16.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "91974",
+      "sku_id": "91974",
+      "brand": "Huesitos",
+      "display_name": "Barritas de barquillo recubierta de chocolate con leche Huesitos 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/91974",
+      "thumbnail": "https://www.dia.es/product_images/91974/91974_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184718",
+      "sku_id": "184718",
+      "brand": "Kinder",
+      "display_name": "Kinder Bueno mini 108 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/184718",
+      "thumbnail": "https://www.dia.es/product_images/184718/184718_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 27.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.108,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "156688",
+      "sku_id": "156688",
+      "brand": "Kit Kat",
+      "display_name": "Barritas de galleta recubiertas de chocolate con leche Kit Kat 41.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/156688",
+      "thumbnail": "https://www.dia.es/product_images/156688/156688_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 35.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0415,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144409",
+      "sku_id": "144409",
+      "brand": "Lacasitos",
+      "display_name": "Grageas de chocolate con leche Lacasitos 190 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/144409",
+      "thumbnail": "https://www.dia.es/product_images/144409/144409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32791",
+      "sku_id": "32791",
+      "brand": "Lacasa",
+      "display_name": "Paraguas de chocolate Lacasa 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/32791",
+      "thumbnail": "https://www.dia.es/product_images/32791/32791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 62.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284266",
+      "sku_id": "284266",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Bites crujientes de chocolate Dia Dulce Noel 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/284266",
+      "thumbnail": "https://www.dia.es/product_images/284266/284266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 18.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314131",
+      "sku_id": "314131",
+      "brand": null,
+      "display_name": "Monedas de chocolate 70 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/314131",
+      "thumbnail": "https://www.dia.es/product_images/314131/314131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 24.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307196",
+      "sku_id": "307196",
+      "brand": "Dia Temptation",
+      "display_name": "Bombones de chocolate con pistacho estilo Dubai Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/307196",
+      "thumbnail": "https://www.dia.es/product_images/307196/307196_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 23.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315058",
+      "sku_id": "315058",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat minis mix 182 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/315058",
+      "thumbnail": "https://www.dia.es/product_images/315058/315058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 21.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.182,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301379",
+      "sku_id": "301379",
+      "brand": "Twix",
+      "display_name": "Mini barritas de chocolate y galleta rellena de caramelo Twix 227 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/301379",
+      "thumbnail": "https://www.dia.es/product_images/301379/301379_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 18.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.227,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296112",
+      "sku_id": "296112",
+      "brand": "Nestlé",
+      "display_name": "Bombones de chocolate negro 70% Nestlé 142 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/296112",
+      "thumbnail": "https://www.dia.es/product_images/296112/296112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.75,
+      "price_per_unit": 33.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.142,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253602",
+      "sku_id": "253602",
+      "brand": "Kinder",
+      "display_name": "Kinder chocolate 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/253602",
+      "thumbnail": "https://www.dia.es/product_images/253602/253602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 18.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "18242",
+      "sku_id": "18242",
+      "brand": "Mars",
+      "display_name": "Barritas de chocolate y caramelo 3 unidades Mars 135 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/18242",
+      "thumbnail": "https://www.dia.es/product_images/18242/18242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 22.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "136921",
+      "sku_id": "136921",
+      "brand": "Ferrero",
+      "display_name": "Ferrero Rocher 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/136921",
+      "thumbnail": "https://www.dia.es/product_images/136921/136921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 33.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303177",
+      "sku_id": "303177",
+      "brand": "Nestlé",
+      "display_name": "Cereales crujientes con chocolate con leche choco chips Nestlé 115 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/303177",
+      "thumbnail": "https://www.dia.es/product_images/303177/303177_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 23.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304814",
+      "sku_id": "304814",
+      "brand": "Huesitos",
+      "display_name": "Barritas de barquillo combix Huesitos 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/304814",
+      "thumbnail": "https://www.dia.es/product_images/304814/304814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308086",
+      "sku_id": "308086",
+      "brand": "Tirma",
+      "display_name": "Ambrosías recubiertas de chocolate con leche Tirma 86 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308086",
+      "thumbnail": "https://www.dia.es/product_images/308086/308086_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 13.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.086,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263289",
+      "sku_id": "263289",
+      "brand": "Kinder",
+      "display_name": "Obleas con doble relleno Kinder 128 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/263289",
+      "thumbnail": "https://www.dia.es/product_images/263289/263289_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 26.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.128,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11951",
+      "sku_id": "11951",
+      "brand": "M&M's",
+      "display_name": "Cacahuete recubierto de chocolate con leche M&M's 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/11951",
+      "thumbnail": "https://www.dia.es/product_images/11951/11951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 21.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "55648",
+      "sku_id": "55648",
+      "brand": "Ferrero",
+      "display_name": "Ferrero Rocher 37.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/55648",
+      "thumbnail": "https://www.dia.es/product_images/55648/55648_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 40,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300055",
+      "sku_id": "300055",
+      "brand": "Snickers",
+      "display_name": "Mini barritas de chocolate con caramelo y cacahuetes Snickers 227 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/300055",
+      "thumbnail": "https://www.dia.es/product_images/300055/300055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 18.46,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.227,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "233828",
+      "sku_id": "233828",
+      "brand": "Kit Kat",
+      "display_name": "Barritas de galleta recubiertas de chocolate blanco Kit Kat 3 x 41.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/233828",
+      "thumbnail": "https://www.dia.es/product_images/233828/233828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 19.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "249501",
+      "sku_id": "249501",
+      "brand": "Dia Temptation",
+      "display_name": "Pétalos de chocolate con caramelo y sal Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/249501",
+      "thumbnail": "https://www.dia.es/product_images/249501/249501_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277298",
+      "sku_id": "277298",
+      "brand": "Kinder",
+      "display_name": "Kinder casita Navidad 76 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/277298",
+      "thumbnail": "https://www.dia.es/product_images/277298/277298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 45.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308046",
+      "sku_id": "308046",
+      "brand": "Cadbury",
+      "display_name": "Barrita de chocolate con leche flake Cadbury 32 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308046",
+      "thumbnail": "https://www.dia.es/product_images/308046/308046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.66,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "308904",
+      "sku_id": "308904",
+      "brand": "Kinder",
+      "display_name": "Kinder mini friends 122 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308904",
+      "thumbnail": "https://www.dia.es/product_images/308904/308904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 22.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.122,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "85341",
+      "sku_id": "85341",
+      "brand": "Nestlé",
+      "display_name": "Bombones Nestlé Caja Roja 398 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/85341",
+      "thumbnail": "https://www.dia.es/product_images/85341/85341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 12.95,
+      "price_per_unit": 32.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.398,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "3539",
+      "sku_id": "3539",
+      "brand": "Twix",
+      "display_name": "Barritas de chocolate y galleta rellena de caramelo Twix 3 x 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/3539",
+      "thumbnail": "https://www.dia.es/product_images/3539/3539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37004",
+      "sku_id": "37004",
+      "brand": "Kinder",
+      "display_name": "Barritas de chocolate con leche y avellanas Kinder 43 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/37004",
+      "thumbnail": "https://www.dia.es/product_images/37004/37004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 32.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.043,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "251845",
+      "sku_id": "251845",
+      "brand": "Nestlé",
+      "display_name": "Bombones Nestlé Caja Roja 3 x 103 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/251845",
+      "thumbnail": "https://www.dia.es/product_images/251845/251845_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 8.9,
+      "price_per_unit": 28.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310664",
+      "sku_id": "310664",
+      "brand": "Kit Kat",
+      "display_name": "Chocolate racing cars Kit Kat 66 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/310664",
+      "thumbnail": "https://www.dia.es/product_images/310664/310664_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 37.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.066,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "18373",
+      "sku_id": "18373",
+      "brand": "Kinder",
+      "display_name": "Barritas de chocolate blanco y avellanas Kinder Bueno 39 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/18373",
+      "thumbnail": "https://www.dia.es/product_images/18373/18373_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 35.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.039,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302926",
+      "sku_id": "302926",
+      "brand": "Kinder",
+      "display_name": "Obleas con doble relleno cards Kinder 26 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/302926",
+      "thumbnail": "https://www.dia.es/product_images/302926/302926_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 30.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.026,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311804",
+      "sku_id": "311804",
+      "brand": "Origen 194",
+      "display_name": "Piccola croccantis rellenos de caramelo Origen 1948 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/311804",
+      "thumbnail": "https://www.dia.es/product_images/311804/311804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 11.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290515",
+      "sku_id": "290515",
+      "brand": "Knoppers",
+      "display_name": "Barquillos rellenos de crema con leche y cacao Knoppers 75 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/290515",
+      "thumbnail": "https://www.dia.es/product_images/290515/290515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 19.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "8192",
+      "sku_id": "8192",
+      "brand": "Kinder",
+      "display_name": "Huevo de chocolate con sorpresa joy Kinder 20 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/8192",
+      "thumbnail": "https://www.dia.es/product_images/8192/8192_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 79.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13321",
+      "sku_id": "13321",
+      "brand": "Ferrero",
+      "display_name": "Ferrero Rocher 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/13321",
+      "thumbnail": "https://www.dia.es/product_images/13321/13321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 6.89,
+      "price_per_unit": 34.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26137",
+      "sku_id": "26137",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat pack 3 x 41.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/26137",
+      "thumbnail": "https://www.dia.es/product_images/26137/26137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 18.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "24020",
+      "sku_id": "24020",
+      "brand": "Nestlé",
+      "display_name": "Bombones Nestlé Caja Roja 198 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/24020",
+      "thumbnail": "https://www.dia.es/product_images/24020/24020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 35.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.198,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310718",
+      "sku_id": "310718",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat coche F1 29 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/310718",
+      "thumbnail": "https://www.dia.es/product_images/310718/310718_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 27.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.029,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308898",
+      "sku_id": "308898",
+      "brand": "Delicadore",
+      "display_name": "Chocolate relleno de pistacho Dubai Delicadore 40 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308898",
+      "thumbnail": "https://www.dia.es/product_images/308898/308898_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 34.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308059",
+      "sku_id": "308059",
+      "brand": "Kit Kat",
+      "display_name": "Barritas de galleta salted caramel Kit Kat 99 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308059",
+      "thumbnail": "https://www.dia.es/product_images/308059/308059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 18.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.099,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312604",
+      "sku_id": "312604",
+      "brand": "Kokoa",
+      "display_name": "Piruleta de chocolate Kokoa 30 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/312604",
+      "thumbnail": "https://www.dia.es/product_images/312604/312604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 33.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303540",
+      "sku_id": "303540",
+      "brand": "Nestlé",
+      "display_name": "Huevos de chocolate + peluche Nestlé 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/303540",
+      "thumbnail": "https://www.dia.es/product_images/303540/303540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 62.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "85754",
+      "sku_id": "85754",
+      "brand": "Ferrero",
+      "display_name": "Raffaello 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/85754",
+      "thumbnail": "https://www.dia.es/product_images/85754/85754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.59,
+      "price_per_unit": 30.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273493",
+      "sku_id": "273493",
+      "brand": "Dia Temptation",
+      "display_name": "Bombones crocanti Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/273493",
+      "thumbnail": "https://www.dia.es/product_images/273493/273493_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 23.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289450",
+      "sku_id": "289450",
+      "brand": "Nestlé",
+      "display_name": "Bombones Nestlé Caja Roja 43 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/289450",
+      "thumbnail": "https://www.dia.es/product_images/289450/289450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 53.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.043,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "18237",
+      "sku_id": "18237",
+      "brand": "Snickers",
+      "display_name": "Barritas de chocolate con caramelo y cacahuetes Snickers 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/18237",
+      "thumbnail": "https://www.dia.es/product_images/18237/18237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41749",
+      "sku_id": "41749",
+      "brand": "Kinder",
+      "display_name": "Kinder Schoko-Bons 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/41749",
+      "thumbnail": "https://www.dia.es/product_images/41749/41749_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 22.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297932",
+      "sku_id": "297932",
+      "brand": "Lindt",
+      "display_name": "Stick de chocolate con leche Lindt Lindor 37 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/297932",
+      "thumbnail": "https://www.dia.es/product_images/297932/297932_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 53.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.037,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308089",
+      "sku_id": "308089",
+      "brand": "Nestlé",
+      "display_name": "Chocolatinas + Elfo Nestlé Extrafino 79.2 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308089",
+      "thumbnail": "https://www.dia.es/product_images/308089/308089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 88.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0792,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107473",
+      "sku_id": "107473",
+      "brand": "Kinder",
+      "display_name": "Kinder bueno 3 x 43 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/107473",
+      "thumbnail": "https://www.dia.es/product_images/107473/107473_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 27.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313881",
+      "sku_id": "313881",
+      "brand": "Milka",
+      "display_name": "Milka favourites 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313881",
+      "thumbnail": "https://www.dia.es/product_images/313881/313881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 28.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "25315",
+      "sku_id": "25315",
+      "brand": "Snickers",
+      "display_name": "Barrita rellena de caramelo con cacahuetes Snickers 50 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/25315",
+      "thumbnail": "https://www.dia.es/product_images/25315/25315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 29.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310423",
+      "sku_id": "310423",
+      "brand": "Nestlé",
+      "display_name": "Barrita de chocolate con pistacho Nestlé 30 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/310423",
+      "thumbnail": "https://www.dia.es/product_images/310423/310423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307614",
+      "sku_id": "307614",
+      "brand": "Dia Temptation",
+      "display_name": "Surtido de pralinés Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/307614",
+      "thumbnail": "https://www.dia.es/product_images/307614/307614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 29.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "48912",
+      "sku_id": "48912",
+      "brand": "Nestlé",
+      "display_name": "Bombones Nestlé Caja Roja 103 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/48912",
+      "thumbnail": "https://www.dia.es/product_images/48912/48912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 4.45,
+      "price_per_unit": 43.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.103,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311802",
+      "sku_id": "311802",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolatinas de naranja y fresa Dia Temptation 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/311802",
+      "thumbnail": "https://www.dia.es/product_images/311802/311802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 19.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297860",
+      "sku_id": "297860",
+      "brand": "Kit Kat",
+      "display_name": "Barritas de galleta con doble chocolate Kit Kat 99 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/297860",
+      "thumbnail": "https://www.dia.es/product_images/297860/297860_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 18.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.099,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45440",
+      "sku_id": "45440",
+      "brand": "Lindt",
+      "display_name": "Bombones de chocolate con leche Lindt Lindor 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/45440",
+      "thumbnail": "https://www.dia.es/product_images/45440/45440_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 49.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144410",
+      "sku_id": "144410",
+      "brand": "Conguitos",
+      "display_name": "Cacahuetes cubiertos de chocolate Conguitos 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/144410",
+      "thumbnail": "https://www.dia.es/product_images/144410/144410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313087",
+      "sku_id": "313087",
+      "brand": "Delicadore",
+      "display_name": "Barquillo con té matcha y fresa Delicadore 35 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313087",
+      "thumbnail": "https://www.dia.es/product_images/313087/313087_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 25.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "243901",
+      "sku_id": "243901",
+      "brand": "Lacasitos",
+      "display_name": "Grageas de chocolate con leche Lacasitos 20 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/243901",
+      "thumbnail": "https://www.dia.es/product_images/243901/243901_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 142.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312583",
+      "sku_id": "312583",
+      "brand": "Trapa",
+      "display_name": "Bombones cortados avellana Trapa 40 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/312583",
+      "thumbnail": "https://www.dia.es/product_images/312583/312583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 23.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "146513",
+      "sku_id": "146513",
+      "brand": "Ferrero",
+      "display_name": "Bombones collection Ferrero caja 168 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/146513",
+      "thumbnail": "https://www.dia.es/product_images/146513/146513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 8.49,
+      "price_per_unit": 50.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.168,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313895",
+      "sku_id": "313895",
+      "brand": "Ferrero",
+      "display_name": "Mon chéri rellenos de vodka a la grosella negra 157 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313895",
+      "thumbnail": "https://www.dia.es/product_images/313895/313895_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.79,
+      "price_per_unit": 36.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.157,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313833",
+      "sku_id": "313833",
+      "brand": "Nestlé",
+      "display_name": "Surtido de chocolatinas Nestlé 160 g + peluche (modelos diferentes)",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313833",
+      "thumbnail": "https://www.dia.es/product_images/313833/313833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 68.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295439",
+      "sku_id": "295439",
+      "brand": "Nestlé",
+      "display_name": "Bombones creations Nestlé Caja Roja 192 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/295439",
+      "thumbnail": "https://www.dia.es/product_images/295439/295439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 41.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.192,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304149",
+      "sku_id": "304149",
+      "brand": "Celebrations",
+      "display_name": "Celebrations 196 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/304149",
+      "thumbnail": "https://www.dia.es/product_images/304149/304149_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 23.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.196,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308090",
+      "sku_id": "308090",
+      "brand": "Nestlé",
+      "display_name": "Chocolatinas + Peluche Nestlé Jungly 158 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308090",
+      "thumbnail": "https://www.dia.es/product_images/308090/308090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 70.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.158,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37008",
+      "sku_id": "37008",
+      "brand": "Kinder",
+      "display_name": "Kinder sorpresa 20 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/37008",
+      "thumbnail": "https://www.dia.es/product_images/37008/37008_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 74.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312731",
+      "sku_id": "312731",
+      "brand": "Tony's chocolonely",
+      "display_name": "Chocolatina con caramelo y sal Tony's chocolonely 47 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/312731",
+      "thumbnail": "https://www.dia.es/product_images/312731/312731_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 37.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.047,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283307",
+      "sku_id": "283307",
+      "brand": "Schär",
+      "display_name": "Barrita de chocolate con avellanas sin gluten ondulé Schär 30 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/283307",
+      "thumbnail": "https://www.dia.es/product_images/283307/283307_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 41.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311793",
+      "sku_id": "311793",
+      "brand": "Huesitos",
+      "display_name": "Mini huesitos 270 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/311793",
+      "thumbnail": "https://www.dia.es/product_images/311793/311793_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 14.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314167",
+      "sku_id": "314167",
+      "brand": "Nestlé",
+      "display_name": "Bombones creations con pistacho Nestlé Caja Roja 112 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/314167",
+      "thumbnail": "https://www.dia.es/product_images/314167/314167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 53.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.112,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273107",
+      "sku_id": "273107",
+      "brand": "Reese's",
+      "display_name": "Barrita de chocolate con leche nutrageous Reese's 47 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/273107",
+      "thumbnail": "https://www.dia.es/product_images/273107/273107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 34.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.047,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "85587",
+      "sku_id": "85587",
+      "brand": "Trapa",
+      "display_name": "Bombones cortados clásicos Trapa 115 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/85587",
+      "thumbnail": "https://www.dia.es/product_images/85587/85587_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 21.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222148",
+      "sku_id": "222148",
+      "brand": "Kit Kat",
+      "display_name": "Barritas de galleta con chocolate negro 70% Kit Kat 3 x 41.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/222148",
+      "thumbnail": "https://www.dia.es/product_images/222148/222148_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.51,
+      "price_per_unit": 20.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293025",
+      "sku_id": "293025",
+      "brand": "Nestlé",
+      "display_name": "Barritas de chocolate y galleta Nestlé Jungly 102 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/293025",
+      "thumbnail": "https://www.dia.es/product_images/293025/293025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 17.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.102,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311769",
+      "sku_id": "311769",
+      "brand": "Lindt",
+      "display_name": "Barrita de chocolate con avellanas Lindt 35 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/311769",
+      "thumbnail": "https://www.dia.es/product_images/311769/311769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 56.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313847",
+      "sku_id": "313847",
+      "brand": "Lindt",
+      "display_name": "Bombón de pistacho Lindt Lindor 100 g aprox.",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313847",
+      "thumbnail": "https://www.dia.es/product_images/313847/313847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 59.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148429",
+      "sku_id": "148429",
+      "brand": "Lindt",
+      "display_name": "Bombón chocolate negro 70% Lindt Lindor 100 g aprox.",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/148429",
+      "thumbnail": "https://www.dia.es/product_images/148429/148429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 59.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304178",
+      "sku_id": "304178",
+      "brand": "Lindt",
+      "display_name": "Bombón chocolate salted caramel Lindt Lindor 100 g aprox.",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/304178",
+      "thumbnail": "https://www.dia.es/product_images/304178/304178_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 59.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148430",
+      "sku_id": "148430",
+      "brand": "Lindt",
+      "display_name": "Bombón chocolate Lindt Lindor 100 g aprox.",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/148430",
+      "thumbnail": "https://www.dia.es/product_images/148430/148430_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 59.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "249495",
+      "sku_id": "249495",
+      "brand": "Dia Temptation",
+      "display_name": "Pétalos de chocolate con leche Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/249495",
+      "thumbnail": "https://www.dia.es/product_images/249495/249495_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "249493",
+      "sku_id": "249493",
+      "brand": "Dia Temptation",
+      "display_name": "Pétalos de chocolate negro Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/249493",
+      "thumbnail": "https://www.dia.es/product_images/249493/249493_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310480",
+      "sku_id": "310480",
+      "brand": "Nestlé",
+      "display_name": "Bombones de chocolate cuore Nestlé Caja Roja 24 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/310480",
+      "thumbnail": "https://www.dia.es/product_images/310480/310480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 66.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.024,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310479",
+      "sku_id": "310479",
+      "brand": "Nestlé",
+      "display_name": "Bombones 3 sabores Nestlé Caja Roja 24 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/310479",
+      "thumbnail": "https://www.dia.es/product_images/310479/310479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 66.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.024,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

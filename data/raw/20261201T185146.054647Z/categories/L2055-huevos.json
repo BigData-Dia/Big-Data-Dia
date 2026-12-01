@@ -1,0 +1,226 @@
+{
+  "id": "L2055",
+  "name": "Huevos",
+  "products": [
+    {
+      "id": "274009",
+      "sku_id": "274009",
+      "brand": "Dia",
+      "display_name": "Huevos medianos M Dia 24 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274009",
+      "thumbnail": "https://www.dia.es/product_images/274009/274009_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 5.25,
+      "price_per_unit": 2.63,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "306230",
+      "sku_id": "306230",
+      "brand": "Dia",
+      "display_name": "Huevos grandes L de gallinas criadas en suelo Dia 12 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/306230",
+      "thumbnail": "https://www.dia.es/product_images/306230/306230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 3.05,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "274010",
+      "sku_id": "274010",
+      "brand": "Dia",
+      "display_name": "Huevos medianos M de gallinas criadas en suelo Dia 12 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274010",
+      "thumbnail": "https://www.dia.es/product_images/274010/274010_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 2.85,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "307884",
+      "sku_id": "307884",
+      "brand": "Dia",
+      "display_name": "Huevos grandes L Dia 18 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/307884",
+      "thumbnail": "https://www.dia.es/product_images/307884/307884_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 2.93,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "305802",
+      "sku_id": "305802",
+      "brand": "Dia",
+      "display_name": "Huevos extragrandes L/XL de gallinas criadas en suelo Dia 6 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/305802",
+      "thumbnail": "https://www.dia.es/product_images/305802/305802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 4.4,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "274540",
+      "sku_id": "274540",
+      "brand": "Dia",
+      "display_name": "Huevos camperos medianos/grandes M/L Dia 10 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274540",
+      "thumbnail": "https://www.dia.es/product_images/274540/274540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 3.6,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "274541",
+      "sku_id": "274541",
+      "brand": "Dia",
+      "display_name": "Huevos ecológicos grandes/medianos M/L Dia 6 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274541",
+      "thumbnail": "https://www.dia.es/product_images/274541/274541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 5.9,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "230337",
+      "sku_id": "230337",
+      "brand": "Ovonatur",
+      "display_name": "Claras de huevo pasteurizadas Ovonatur botella 500 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/230337",
+      "thumbnail": "https://www.dia.es/product_images/230337/230337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 3.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "135425",
+      "sku_id": "135425",
+      "brand": "Grupo de lucas",
+      "display_name": "Huevos medianos/grandes M/L maíz Grupo de lucas 12 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/135425",
+      "thumbnail": "https://www.dia.es/product_images/135425/135425_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 3.69,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "241893",
+      "sku_id": "241893",
+      "brand": "Pazo de Vilane",
+      "display_name": "Huevos camperos Pazo de Vilane 12 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/241893",
+      "thumbnail": "https://www.dia.es/product_images/241893/241893_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 4.69,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "274011",
+      "sku_id": "274011",
+      "brand": "Dia",
+      "display_name": "Huevos medianos/grandes M/L de gallinas criadas en el suelo Dia 12 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274011",
+      "thumbnail": "https://www.dia.es/product_images/274011/274011_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 3.49,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    }
+  ]
+}

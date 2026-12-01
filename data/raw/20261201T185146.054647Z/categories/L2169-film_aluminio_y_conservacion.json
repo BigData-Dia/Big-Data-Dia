@@ -1,0 +1,266 @@
+{
+  "id": "L2169",
+  "name": "Film, aluminio y conservación",
+  "products": [
+    {
+      "id": "269324",
+      "sku_id": "269324",
+      "brand": "Dia Super Paco",
+      "display_name": "Papel de aluminio Dia Super Paco 30 m",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/269324",
+      "thumbnail": "https://www.dia.es/product_images/269324/269324_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 0.08,
+      "measure_unit": "METRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "METRO"
+    },
+    {
+      "id": "310020",
+      "sku_id": "310020",
+      "brand": "Dia Super Paco",
+      "display_name": "Film transparente Dia Super Paco 50 m",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/310020",
+      "thumbnail": "https://www.dia.es/product_images/310020/310020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.22,
+      "price_per_unit": 1.22,
+      "measure_unit": "METRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "METRO"
+    },
+    {
+      "id": "297913",
+      "sku_id": "297913",
+      "brand": "Dia Super Paco",
+      "display_name": "Bolsas de congelación doble zip 1 litro Dia Super Paco 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/297913",
+      "thumbnail": "https://www.dia.es/product_images/297913/297913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288355",
+      "sku_id": "288355",
+      "brand": "Dia Super Paco",
+      "display_name": "Papel de horno Dia Super Paco 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/288355",
+      "thumbnail": "https://www.dia.es/product_images/288355/288355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "301380",
+      "sku_id": "301380",
+      "brand": "Dia Super Paco",
+      "display_name": "Papel para freidora de aire Dia Super Paco 25 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/301380",
+      "thumbnail": "https://www.dia.es/product_images/301380/301380_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288352",
+      "sku_id": "288352",
+      "brand": "Dia Super Paco",
+      "display_name": "Bolsas de congelación 4 litros Dia Super Paco 30 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/288352",
+      "thumbnail": "https://www.dia.es/product_images/288352/288352_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 0.64,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "297915",
+      "sku_id": "297915",
+      "brand": "Dia Super Paco",
+      "display_name": "Bolsas de congelación doble zip 3 litros Dia Super Paco 15 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/297915",
+      "thumbnail": "https://www.dia.es/product_images/297915/297915_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313561",
+      "sku_id": "313561",
+      "brand": "Easyseal",
+      "display_name": "Recipiente de plástico rectangular 1 L Easyseal 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/313561",
+      "thumbnail": "https://www.dia.es/product_images/313561/313561_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 2.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313560",
+      "sku_id": "313560",
+      "brand": "Easyseal",
+      "display_name": "Recipiente de plástico cuadrado 0,6 L Easyseal 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/313560",
+      "thumbnail": "https://www.dia.es/product_images/313560/313560_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 1.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303591",
+      "sku_id": "303591",
+      "brand": "Cellofix",
+      "display_name": "Molde de aluminio 2,7 L Cellofix 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/303591",
+      "thumbnail": "https://www.dia.es/product_images/303591/303591_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 1.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310019",
+      "sku_id": "310019",
+      "brand": "Dia Super Paco",
+      "display_name": "Bolsas multiusos 5 L Dia Super Paco 10 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/310019",
+      "thumbnail": "https://www.dia.es/product_images/310019/310019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.12,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314165",
+      "sku_id": "314165",
+      "brand": "Quickpack",
+      "display_name": "Molde de aluminio rectangular 2,7 L Quickpack 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/314165",
+      "thumbnail": "https://www.dia.es/product_images/314165/314165_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 1.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "287943",
+      "sku_id": "287943",
+      "brand": "Conservers",
+      "display_name": "Recipiente hermético de plástico 1,9 L Conservers 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/287943",
+      "thumbnail": "https://www.dia.es/product_images/287943/287943_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 3.79,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

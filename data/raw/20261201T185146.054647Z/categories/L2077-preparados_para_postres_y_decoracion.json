@@ -1,0 +1,706 @@
+{
+  "id": "L2077",
+  "name": "Preparados para postres y decoración",
+  "products": [
+    {
+      "id": "106037",
+      "sku_id": "106037",
+      "brand": "Dia Delimagic",
+      "display_name": "Preparado para crepes Dia Delimagic 200 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/106037",
+      "thumbnail": "https://www.dia.es/product_images/106037/106037_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26640",
+      "sku_id": "26640",
+      "brand": "Flanin",
+      "display_name": "Preparado para flanes y natillas Flanin 192 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/26640",
+      "thumbnail": "https://www.dia.es/product_images/26640/26640_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 10.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.192,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "3266",
+      "sku_id": "3266",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 55% cacao para postres Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/3266",
+      "thumbnail": "https://www.dia.es/product_images/3266/3266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 11.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311279",
+      "sku_id": "311279",
+      "brand": "Dr. Oetker",
+      "display_name": "Preparado de bizcocho de cookie dough instantáneo Dr. Oetker 80 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/311279",
+      "thumbnail": "https://www.dia.es/product_images/311279/311279_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 21.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161789",
+      "sku_id": "161789",
+      "brand": "Dia Delimagic",
+      "display_name": "Sirope de fresa Dia Delimagic 295 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/161789",
+      "thumbnail": "https://www.dia.es/product_images/161789/161789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 6.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.295,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "245067",
+      "sku_id": "245067",
+      "brand": "Dr. Oetker",
+      "display_name": "Aroma de vainilla de Madagascar Dr. Oetker 35 ml",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/245067",
+      "thumbnail": "https://www.dia.es/product_images/245067/245067_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 149.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "147899",
+      "sku_id": "147899",
+      "brand": "Dr. Oetker",
+      "display_name": "Colorantes alimentarios Dr. Oetker 40 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/147899",
+      "thumbnail": "https://www.dia.es/product_images/147899/147899_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 97.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "21651",
+      "sku_id": "21651",
+      "brand": "Dia Delimagic",
+      "display_name": "Caramelo líquido Dia Delimagic 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/21651",
+      "thumbnail": "https://www.dia.es/product_images/21651/21651_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "150816",
+      "sku_id": "150816",
+      "brand": "Royal",
+      "display_name": "Preparado para tarta de chocolate Milka Royal 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/150816",
+      "thumbnail": "https://www.dia.es/product_images/150816/150816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 4.73,
+      "price_per_unit": 13.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178025",
+      "sku_id": "178025",
+      "brand": "Nestlé",
+      "display_name": "Chocolate con leche para postres Nestlé 170 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/178025",
+      "thumbnail": "https://www.dia.es/product_images/178025/178025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "140952",
+      "sku_id": "140952",
+      "brand": "Dr. Oetker",
+      "display_name": "Preparado de bizcocho de chocolate instantáneo Dr. Oetker 70 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/140952",
+      "thumbnail": "https://www.dia.es/product_images/140952/140952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 26.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161790",
+      "sku_id": "161790",
+      "brand": "Dia Delimagic",
+      "display_name": "Sirope de chocolate Dia Delimagic 295 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/161790",
+      "thumbnail": "https://www.dia.es/product_images/161790/161790_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 6.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.295,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303681",
+      "sku_id": "303681",
+      "brand": "Dr. Oetker",
+      "display_name": "Pepitas de chocolate blanco Dr. Oetker 100 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/303681",
+      "thumbnail": "https://www.dia.es/product_images/303681/303681_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 37.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "52725",
+      "sku_id": "52725",
+      "brand": "Royal",
+      "display_name": "Preparado para natillas Royal 100 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/52725",
+      "thumbnail": "https://www.dia.es/product_images/52725/52725_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.58,
+      "price_per_unit": 15.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "124236",
+      "sku_id": "124236",
+      "brand": "Dr. Oetker",
+      "display_name": "Gelatina en láminas Dr. Oetker 20 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/124236",
+      "thumbnail": "https://www.dia.es/product_images/124236/124236_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 119.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148474",
+      "sku_id": "148474",
+      "brand": "Nestlé",
+      "display_name": "Chocolate blanco para postres Nestlé 170 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-blanco/p/148474",
+      "thumbnail": "https://www.dia.es/product_images/148474/148474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44619",
+      "sku_id": "44619",
+      "brand": "Dia Delimagic",
+      "display_name": "Gelatina de fresa Dia Delimagic 170 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/44619",
+      "thumbnail": "https://www.dia.es/product_images/44619/44619_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 8.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5373",
+      "sku_id": "5373",
+      "brand": "Royal",
+      "display_name": "Preparado para pastel fresco sabor limón Royal 103 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/5373",
+      "thumbnail": "https://www.dia.es/product_images/5373/5373_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.68,
+      "price_per_unit": 16.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.103,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27367",
+      "sku_id": "27367",
+      "brand": "Royal",
+      "display_name": "Preparado para cuajada Royal 60 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/27367",
+      "thumbnail": "https://www.dia.es/product_images/27367/27367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 33.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1169",
+      "sku_id": "1169",
+      "brand": "Royal",
+      "display_name": "Caramelo líquido Royal 400 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/1169",
+      "thumbnail": "https://www.dia.es/product_images/1169/1169_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 7.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300061",
+      "sku_id": "300061",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro para postres sin azúcares añadidos Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/300061",
+      "thumbnail": "https://www.dia.es/product_images/300061/300061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308031",
+      "sku_id": "308031",
+      "brand": "Dekora",
+      "display_name": "Fideos de chocolate negro Dekora 100 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/308031",
+      "thumbnail": "https://www.dia.es/product_images/308031/308031_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 17.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "89785",
+      "sku_id": "89785",
+      "brand": "Royal",
+      "display_name": "Preparado para tarta con Oreo Royal 215 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/89785",
+      "thumbnail": "https://www.dia.es/product_images/89785/89785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 19.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.215,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188865",
+      "sku_id": "188865",
+      "brand": "Pan de ángel",
+      "display_name": "Obleas Pan de ángel 24 unidades",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/188865",
+      "thumbnail": "https://www.dia.es/product_images/188865/188865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "19092",
+      "sku_id": "19092",
+      "brand": "Nestlé",
+      "display_name": "Chocolate negro fondant para postres Nestlé 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/19092",
+      "thumbnail": "https://www.dia.es/product_images/19092/19092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308041",
+      "sku_id": "308041",
+      "brand": "Dia Delimagic",
+      "display_name": "Gelatina de fresa 0% azúcar añadido Dia Delimagic 28 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/308041",
+      "thumbnail": "https://www.dia.es/product_images/308041/308041_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 53.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.028,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "227497",
+      "sku_id": "227497",
+      "brand": "Dr. Oetker",
+      "display_name": "Coco rallado Dr. Oetker 125 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/227497",
+      "thumbnail": "https://www.dia.es/product_images/227497/227497_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 26.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275800",
+      "sku_id": "275800",
+      "brand": "Valor",
+      "display_name": "Cacao puro en polvo Valor 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/275800",
+      "thumbnail": "https://www.dia.es/product_images/275800/275800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 7.09,
+      "price_per_unit": 28.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "169734",
+      "sku_id": "169734",
+      "brand": "Valor",
+      "display_name": "Cacao puro en polvo 0% azúcares añadidos Valor 250 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/169734",
+      "thumbnail": "https://www.dia.es/product_images/169734/169734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 27.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311278",
+      "sku_id": "311278",
+      "brand": "Dr. Oetker",
+      "display_name": "Preparado para helado de vainilla Dr. Oetker 82 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/311278",
+      "thumbnail": "https://www.dia.es/product_images/311278/311278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 22.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.082,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "227498",
+      "sku_id": "227498",
+      "brand": "Dr. Oetker",
+      "display_name": "Almendras molidas Dr. Oetker 125 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/227498",
+      "thumbnail": "https://www.dia.es/product_images/227498/227498_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 32.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262263",
+      "sku_id": "262263",
+      "brand": "Royal",
+      "display_name": "Gelatina de limón Royal 114 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/262263",
+      "thumbnail": "https://www.dia.es/product_images/262263/262263_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.114,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262260",
+      "sku_id": "262260",
+      "brand": "Royal",
+      "display_name": "Gelatina de fresa Royal 114 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/262260",
+      "thumbnail": "https://www.dia.es/product_images/262260/262260_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 25.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.114,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315013",
+      "sku_id": "315013",
+      "brand": "Vertmont",
+      "display_name": "Sirope de arce Vertmont 187 ml",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/315013",
+      "thumbnail": "https://www.dia.es/product_images/315013/315013_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 32.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311277",
+      "sku_id": "311277",
+      "brand": "Dr. Oetker",
+      "display_name": "Velas de cumpleaños y bases Dr. Oetker 20 unidades",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/311277",
+      "thumbnail": "https://www.dia.es/product_images/311277/311277_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

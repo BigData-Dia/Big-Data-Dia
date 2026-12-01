@@ -1,0 +1,246 @@
+{
+  "id": "L2113",
+  "name": "Recién exprimido y fresco",
+  "products": [
+    {
+      "id": "180348",
+      "sku_id": "180348",
+      "brand": null,
+      "display_name": "Zumo de naranja recién exprimido 1 L",
+      "share_url": "https://www.dia.es/zumos/recien-exprimido-y-fresco/p/180348",
+      "thumbnail": "https://www.dia.es/product_images/180348/180348_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 4.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "176479",
+      "sku_id": "176479",
+      "brand": null,
+      "display_name": "Zumo de naranja recién exprimido 250 ml",
+      "share_url": "https://www.dia.es/zumos/recien-exprimido-y-fresco/p/176479",
+      "thumbnail": "https://www.dia.es/product_images/176479/176479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 7.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "176480",
+      "sku_id": "176480",
+      "brand": null,
+      "display_name": "Zumo de naranja recién exprimido 500 ml",
+      "share_url": "https://www.dia.es/zumos/recien-exprimido-y-fresco/p/176480",
+      "thumbnail": "https://www.dia.es/product_images/176480/176480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 5.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "109413",
+      "sku_id": "109413",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de naranja 100% exprimido sin pulpa Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/naranja/p/109413",
+      "thumbnail": "https://www.dia.es/product_images/109413/109413_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 2.1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310321",
+      "sku_id": "310321",
+      "brand": "Dia Saborfera",
+      "display_name": "Smoothie tropical con mango Dia Saborfera 250 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310321",
+      "thumbnail": "https://www.dia.es/product_images/310321/310321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310316",
+      "sku_id": "310316",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de frutos rojos Dia Saborfera 500 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310316",
+      "thumbnail": "https://www.dia.es/product_images/310316/310316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310748",
+      "sku_id": "310748",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo tropical Dia Saborfera 750 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310748",
+      "thumbnail": "https://www.dia.es/product_images/310748/310748_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310317",
+      "sku_id": "310317",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de naranja y zanahoria Dia Saborfera 750 ml",
+      "share_url": "https://www.dia.es/zumos/naranja/p/310317",
+      "thumbnail": "https://www.dia.es/product_images/310317/310317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310323",
+      "sku_id": "310323",
+      "brand": "Dia Saborfera",
+      "display_name": "Smoothie fresa y plátano Dia Saborfera 250 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310323",
+      "thumbnail": "https://www.dia.es/product_images/310323/310323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310322",
+      "sku_id": "310322",
+      "brand": "Dia Saborfera",
+      "display_name": "Smoothie de manzana y jengibre Dia Saborfera 250 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310322",
+      "thumbnail": "https://www.dia.es/product_images/310322/310322_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 4.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310315",
+      "sku_id": "310315",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de naranja 100% exprimido sin pulpa Dia Saborfera 330 ml",
+      "share_url": "https://www.dia.es/zumos/naranja/p/310315",
+      "thumbnail": "https://www.dia.es/product_images/310315/310315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310318",
+      "sku_id": "310318",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de fruta y verdura Dia Saborfera 500 ml",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/310318",
+      "thumbnail": "https://www.dia.es/product_images/310318/310318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

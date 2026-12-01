@@ -1,0 +1,266 @@
+{
+  "id": "L2188",
+  "name": "Depilación",
+  "products": [
+    {
+      "id": "289921",
+      "sku_id": "289921",
+      "brand": "Imaqe",
+      "display_name": "Maquinilla depilación 2 hojas Imaqe 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/289921",
+      "thumbnail": "https://www.dia.es/product_images/289921/289921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289922",
+      "sku_id": "289922",
+      "brand": "Imaqe",
+      "display_name": "Maquinilla depilación 3 hojas Imaqe 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/289922",
+      "thumbnail": "https://www.dia.es/product_images/289922/289922_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.62,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "285206",
+      "sku_id": "285206",
+      "brand": "Gillette",
+      "display_name": "Maquinilla depilación dragonfruit Gillette Venus 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/285206",
+      "thumbnail": "https://www.dia.es/product_images/285206/285206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273753",
+      "sku_id": "273753",
+      "brand": "Veet",
+      "display_name": "Bandas de cera faciales Veet 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/273753",
+      "thumbnail": "https://www.dia.es/product_images/273753/273753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 0.26,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "143654",
+      "sku_id": "143654",
+      "brand": "Veet",
+      "display_name": "Crema depilatoria para pieles sensibles Veet 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/143654",
+      "thumbnail": "https://www.dia.es/product_images/143654/143654_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 2.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "162332",
+      "sku_id": "162332",
+      "brand": "Veet",
+      "display_name": "Bandas de cera corporales Veet 16 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/162332",
+      "thumbnail": "https://www.dia.es/product_images/162332/162332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.31,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273754",
+      "sku_id": "273754",
+      "brand": "Veet",
+      "display_name": "Bandas de cera corporales para pieles sensibles Veet 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/273754",
+      "thumbnail": "https://www.dia.es/product_images/273754/273754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 5.29,
+      "price_per_unit": 0.26,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289925",
+      "sku_id": "289925",
+      "brand": "Dia Imaqe",
+      "display_name": "Maquinilla depilación 5 hojas formato viaje Dia Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/289925",
+      "thumbnail": "https://www.dia.es/product_images/289925/289925_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 4.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "152409",
+      "sku_id": "152409",
+      "brand": "Veet",
+      "display_name": "Crema depilatoria para pieles sensibles Veet Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/152409",
+      "thumbnail": "https://www.dia.es/product_images/152409/152409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 2.62,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "289924",
+      "sku_id": "289924",
+      "brand": "Dia Imaqe",
+      "display_name": "Recambio maquinilla de depilación 5 hojas Dia Imaqe 2 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/289924",
+      "thumbnail": "https://www.dia.es/product_images/289924/289924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 4.9,
+      "price_per_unit": 2.45,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "245060",
+      "sku_id": "245060",
+      "brand": "Wilkinson",
+      "display_name": "Maquinilla depilación 3 hojas Wilkinson 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/245060",
+      "thumbnail": "https://www.dia.es/product_images/245060/245060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "271814",
+      "sku_id": "271814",
+      "brand": "Gillette",
+      "display_name": "Maquinilla depilación comfortglide breeze Gillette Venus 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/271814",
+      "thumbnail": "https://www.dia.es/product_images/271814/271814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "267977",
+      "sku_id": "267977",
+      "brand": "Gillette",
+      "display_name": "Maquinilla comfortglide Gillette Venus 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/depilacion/p/267977",
+      "thumbnail": "https://www.dia.es/product_images/267977/267977_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 12.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

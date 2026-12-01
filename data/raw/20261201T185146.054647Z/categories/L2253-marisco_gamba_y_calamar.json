@@ -1,0 +1,346 @@
+{
+  "id": "L2253",
+  "name": "Marisco, gamba y calamar",
+  "products": [
+    {
+      "id": "47403",
+      "sku_id": "47403",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Langostino cocido grande 32/48 piezas Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/47403",
+      "thumbnail": "https://www.dia.es/product_images/47403/47403_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269059",
+      "sku_id": "269059",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambas peladas y crudas medianas Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/269059",
+      "thumbnail": "https://www.dia.es/product_images/269059/269059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 4.76,
+      "price_per_unit": 13.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301911",
+      "sku_id": "301911",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Preparado para fideuá y arroces sin cáscara Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/301911",
+      "thumbnail": "https://www.dia.es/product_images/301911/301911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 2.96,
+      "price_per_unit": 6.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "47405",
+      "sku_id": "47405",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Langostino crudo grande 32/48 piezas Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/47405",
+      "thumbnail": "https://www.dia.es/product_images/47405/47405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "233107",
+      "sku_id": "233107",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Carne de mejillón cocido Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/233107",
+      "thumbnail": "https://www.dia.es/product_images/233107/233107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 1.82,
+      "price_per_unit": 7.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269058",
+      "sku_id": "269058",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambas peladas y crudas grandes Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/269058",
+      "thumbnail": "https://www.dia.es/product_images/269058/269058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 5.79,
+      "price_per_unit": 16.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273235",
+      "sku_id": "273235",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambón crudo Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/273235",
+      "thumbnail": "https://www.dia.es/product_images/273235/273235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 13.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273563",
+      "sku_id": "273563",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Preparado para paellas y sopas Dia Mari Marinera 685 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/273563",
+      "thumbnail": "https://www.dia.es/product_images/273563/273563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 6.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.685,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286539",
+      "sku_id": "286539",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Calamar troceado Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/286539",
+      "thumbnail": "https://www.dia.es/product_images/286539/286539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 5.59,
+      "price_per_unit": 12.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293705",
+      "sku_id": "293705",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sepia faraónica Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/293705",
+      "thumbnail": "https://www.dia.es/product_images/293705/293705_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 5.79,
+      "price_per_unit": 14.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148888",
+      "sku_id": "148888",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Colas de gambón pelado crudo Dia Mari Marinera 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/148888",
+      "thumbnail": "https://www.dia.es/product_images/148888/148888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 4.92,
+      "price_per_unit": 24.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286537",
+      "sku_id": "286537",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Tiras de potón Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/286537",
+      "thumbnail": "https://www.dia.es/product_images/286537/286537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286538",
+      "sku_id": "286538",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anillas de pota Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/286538",
+      "thumbnail": "https://www.dia.es/product_images/286538/286538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 14.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300418",
+      "sku_id": "300418",
+      "brand": "Aligator",
+      "display_name": "Coquina del Mediterráneo Aligator 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/300418",
+      "thumbnail": "https://www.dia.es/product_images/300418/300418_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 23.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312508",
+      "sku_id": "312508",
+      "brand": "Dia Al Punto",
+      "display_name": "Twister de langostinos Dia Al Punto 120 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/312508",
+      "thumbnail": "https://www.dia.es/product_images/312508/312508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 33.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "175857",
+      "sku_id": "175857",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Rodajas de emperador Dia Mari Marinera 475 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/175857",
+      "thumbnail": "https://www.dia.es/product_images/175857/175857_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 11.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.475,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291763",
+      "sku_id": "291763",
+      "brand": "Cocinarte",
+      "display_name": "Colas de gamba rebozadas Cocinarte 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/291763",
+      "thumbnail": "https://www.dia.es/product_images/291763/291763_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 11.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

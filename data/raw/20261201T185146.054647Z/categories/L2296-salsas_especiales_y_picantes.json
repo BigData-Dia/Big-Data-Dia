@@ -1,0 +1,986 @@
+{
+  "id": "L2296",
+  "name": "Salsas especiales y picantes",
+  "products": [
+    {
+      "id": "79155",
+      "sku_id": "79155",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa barbacoa Dia Salseo 350 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/79155",
+      "thumbnail": "https://www.dia.es/product_images/79155/79155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 3.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287019",
+      "sku_id": "287019",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa de soja Dia Salseo 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/287019",
+      "thumbnail": "https://www.dia.es/product_images/287019/287019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 4.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "142034",
+      "sku_id": "142034",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa de yogur Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/142034",
+      "thumbnail": "https://www.dia.es/product_images/142034/142034_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 4.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284481",
+      "sku_id": "284481",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa de Pedro Ximénez Dia Salseo 210 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/284481",
+      "thumbnail": "https://www.dia.es/product_images/284481/284481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 8.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284483",
+      "sku_id": "284483",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa de boletus Dia Salseo 190 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/284483",
+      "thumbnail": "https://www.dia.es/product_images/284483/284483_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 9.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284482",
+      "sku_id": "284482",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa de mostaza y eneldo Dia Salseo 200 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/284482",
+      "thumbnail": "https://www.dia.es/product_images/284482/284482_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "211072",
+      "sku_id": "211072",
+      "brand": "Yang-tse",
+      "display_name": "Salsa agridulce Yang-tse 200 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/211072",
+      "thumbnail": "https://www.dia.es/product_images/211072/211072_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129425",
+      "sku_id": "129425",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa césar Dia Salseo 300 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/129425",
+      "thumbnail": "https://www.dia.es/product_images/129425/129425_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.36,
+      "price_per_unit": 4.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302722",
+      "sku_id": "302722",
+      "brand": "Orlando",
+      "display_name": "Salsa cheddar bacon Orlando 245 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/302722",
+      "thumbnail": "https://www.dia.es/product_images/302722/302722_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 9.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.245,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300739",
+      "sku_id": "300739",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa mayo sriracha Dia Salseo 300 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/300739",
+      "thumbnail": "https://www.dia.es/product_images/300739/300739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "282342",
+      "sku_id": "282342",
+      "brand": "Yang-tse",
+      "display_name": "Salsa de ostras Yang-tse 150 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/282342",
+      "thumbnail": "https://www.dia.es/product_images/282342/282342_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 18.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "45706",
+      "sku_id": "45706",
+      "brand": "Chovi",
+      "display_name": "Alioli Chovi 180 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/45706",
+      "thumbnail": "https://www.dia.es/product_images/45706/45706_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 8.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301293",
+      "sku_id": "301293",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salsa de soja sin gluten Dia Selección Mundial 150 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/301293",
+      "thumbnail": "https://www.dia.es/product_images/301293/301293_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 10,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1000",
+      "sku_id": "1000",
+      "brand": "Ybarra",
+      "display_name": "Salsa cocktail Ybarra 225 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/1000",
+      "thumbnail": "https://www.dia.es/product_images/1000/1000_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 8.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222650",
+      "sku_id": "222650",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa miel y mostaza Dia Salseo 310 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/222650",
+      "thumbnail": "https://www.dia.es/product_images/222650/222650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.32,
+      "price_per_unit": 4.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188051",
+      "sku_id": "188051",
+      "brand": "Salsas Asturianas",
+      "display_name": "Salsa picante Salsas Asturianas 100 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188051",
+      "thumbnail": "https://www.dia.es/product_images/188051/188051_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 16.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306187",
+      "sku_id": "306187",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa Alabama Dia Salseo 315 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/306187",
+      "thumbnail": "https://www.dia.es/product_images/306187/306187_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.315,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141593",
+      "sku_id": "141593",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa brava Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/141593",
+      "thumbnail": "https://www.dia.es/product_images/141593/141593_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "79156",
+      "sku_id": "79156",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa burger Dia Salseo 320 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/79156",
+      "thumbnail": "https://www.dia.es/product_images/79156/79156_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 4.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308326",
+      "sku_id": "308326",
+      "brand": "Maggi",
+      "display_name": "Salsa teriyaki Maggi 355 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/308326",
+      "thumbnail": "https://www.dia.es/product_images/308326/308326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "13125",
+      "sku_id": "13125",
+      "brand": "Ybarra",
+      "display_name": "Alioli Ybarra 225 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/13125",
+      "thumbnail": "https://www.dia.es/product_images/13125/13125_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 8.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "120184",
+      "sku_id": "120184",
+      "brand": "Tabasco",
+      "display_name": "Tabasco 60 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/120184",
+      "thumbnail": "https://www.dia.es/product_images/120184/120184_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.98,
+      "price_per_unit": 66.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "255253",
+      "sku_id": "255253",
+      "brand": "Heinz",
+      "display_name": "Salsa Lea & Perrins Heinz 150 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/255253",
+      "thumbnail": "https://www.dia.es/product_images/255253/255253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 23,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302180",
+      "sku_id": "302180",
+      "brand": "Prima",
+      "display_name": "Salsa cheddar cero Prima 260 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/302180",
+      "thumbnail": "https://www.dia.es/product_images/302180/302180_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306186",
+      "sku_id": "306186",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa Pampa Dia Salseo 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/306186",
+      "thumbnail": "https://www.dia.es/product_images/306186/306186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309236",
+      "sku_id": "309236",
+      "brand": "Poco loco",
+      "display_name": "Salsa dip hot picante Poco loco 310 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/309236",
+      "thumbnail": "https://www.dia.es/product_images/309236/309236_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 5.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "247528",
+      "sku_id": "247528",
+      "brand": "Orlando",
+      "display_name": "Salsa brava Orlando 290 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/247528",
+      "thumbnail": "https://www.dia.es/product_images/247528/247528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 5.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.29,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296094",
+      "sku_id": "296094",
+      "brand": "Ybarra",
+      "display_name": "Salsa kebab Ybarra 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/296094",
+      "thumbnail": "https://www.dia.es/product_images/296094/296094_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314429",
+      "sku_id": "314429",
+      "brand": "Can bech",
+      "display_name": "Maridajes para quesos Can Bech pack 3 x 43 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/314429",
+      "thumbnail": "https://www.dia.es/product_images/314429/314429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 20.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "248815",
+      "sku_id": "248815",
+      "brand": "Ybarra",
+      "display_name": "Salsa gaucha Ybarra 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/248815",
+      "thumbnail": "https://www.dia.es/product_images/248815/248815_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188324",
+      "sku_id": "188324",
+      "brand": "Heinz",
+      "display_name": "Salsa barbacoa Heinz 260 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188324",
+      "thumbnail": "https://www.dia.es/product_images/188324/188324_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 9.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "166529",
+      "sku_id": "166529",
+      "brand": "Kikkoman",
+      "display_name": "Salsa de soja Kikkoman 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/166529",
+      "thumbnail": "https://www.dia.es/product_images/166529/166529_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 18.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "22568",
+      "sku_id": "22568",
+      "brand": "Gallina Blanca",
+      "display_name": "Salsa pimienta verde Gallina Blanca 59 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/22568",
+      "thumbnail": "https://www.dia.es/product_images/22568/22568_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 33.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.059,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300716",
+      "sku_id": "300716",
+      "brand": "Go-tang",
+      "display_name": "Salsa sriracha hot chilli Go-tang 215 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/300716",
+      "thumbnail": "https://www.dia.es/product_images/300716/300716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 16.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188953",
+      "sku_id": "188953",
+      "brand": "Hellmann's",
+      "display_name": "Salsa barbacoa Hellmann's 285 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188953",
+      "thumbnail": "https://www.dia.es/product_images/188953/188953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 9.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.285,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308325",
+      "sku_id": "308325",
+      "brand": "Maggi",
+      "display_name": "Salsa tikka masala Maggi 340 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/308325",
+      "thumbnail": "https://www.dia.es/product_images/308325/308325_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 7.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216815",
+      "sku_id": "216815",
+      "brand": "Kikkoman",
+      "display_name": "Salsa de soja baja en sal Kikkoman 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/216815",
+      "thumbnail": "https://www.dia.es/product_images/216815/216815_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 19.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311456",
+      "sku_id": "311456",
+      "brand": "Don molinico",
+      "display_name": "Carne de pimiento choricero Don Molinico 140 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/311456",
+      "thumbnail": "https://www.dia.es/product_images/311456/311456_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 11.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "81337",
+      "sku_id": "81337",
+      "brand": "Heinz",
+      "display_name": "Salsa de soja Heinz 150 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/81337",
+      "thumbnail": "https://www.dia.es/product_images/81337/81337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.18,
+      "price_per_unit": 21.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308327",
+      "sku_id": "308327",
+      "brand": "Maggi",
+      "display_name": "Salsa agridulce Maggi 355 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/308327",
+      "thumbnail": "https://www.dia.es/product_images/308327/308327_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "150268",
+      "sku_id": "150268",
+      "brand": "La vieja fábrica",
+      "display_name": "Salsa dulce de pimiento asado La vieja fábrica 280 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/150268",
+      "thumbnail": "https://www.dia.es/product_images/150268/150268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 9.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302726",
+      "sku_id": "302726",
+      "brand": "Bull's eye",
+      "display_name": "Salsa barbacoa Bull's-Eye 355 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/302726",
+      "thumbnail": "https://www.dia.es/product_images/302726/302726_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.355,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14107",
+      "sku_id": "14107",
+      "brand": "Old El Paso",
+      "display_name": "Salsa de queso Old El Paso 320 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/14107",
+      "thumbnail": "https://www.dia.es/product_images/14107/14107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274859",
+      "sku_id": "274859",
+      "brand": "Pataks",
+      "display_name": "Salsa tikka masala Pataks 450 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/274859",
+      "thumbnail": "https://www.dia.es/product_images/274859/274859_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.52,
+      "price_per_unit": 7.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283119",
+      "sku_id": "283119",
+      "brand": "Doritos",
+      "display_name": "Salsa de queso Doritos 280 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/283119",
+      "thumbnail": "https://www.dia.es/product_images/283119/283119_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 10.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "54020",
+      "sku_id": "54020",
+      "brand": "Old El Paso",
+      "display_name": "Salsa suave Old El Paso 312 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/54020",
+      "thumbnail": "https://www.dia.es/product_images/54020/54020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 10.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.312,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188047",
+      "sku_id": "188047",
+      "brand": "Salsas Asturianas",
+      "display_name": "Salsa chimichurri Salsas Asturianas 295 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/188047",
+      "thumbnail": "https://www.dia.es/product_images/188047/188047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 9.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.295,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309135",
+      "sku_id": "309135",
+      "brand": "Orlando",
+      "display_name": "Tomate frito con chili picante Orlando 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/309135",
+      "thumbnail": "https://www.dia.es/product_images/309135/309135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302927",
+      "sku_id": "302927",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa picante Hellmann's 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/302927",
+      "thumbnail": "https://www.dia.es/product_images/302927/302927_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 11.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

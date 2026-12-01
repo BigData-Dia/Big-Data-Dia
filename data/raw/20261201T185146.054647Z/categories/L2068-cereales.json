@@ -1,0 +1,706 @@
+{
+  "id": "L2068",
+  "name": "Cereales",
+  "products": [
+    {
+      "id": "111278",
+      "sku_id": "111278",
+      "brand": "Gran Dia",
+      "display_name": "Cereales rellenos de leche Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/111278",
+      "thumbnail": "https://www.dia.es/product_images/111278/111278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 4.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37184",
+      "sku_id": "37184",
+      "brand": "Gran Dia",
+      "display_name": "Cereales rellenos con chocolate y avena Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/37184",
+      "thumbnail": "https://www.dia.es/product_images/37184/37184_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "74306",
+      "sku_id": "74306",
+      "brand": "Gran Dia",
+      "display_name": "Cereales de pétalos de trigo y chocolate Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/74306",
+      "thumbnail": "https://www.dia.es/product_images/74306/74306_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 3.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "66956",
+      "sku_id": "66956",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de maíz corn flakes Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/66956",
+      "thumbnail": "https://www.dia.es/product_images/66956/66956_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 2.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "67929",
+      "sku_id": "67929",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de trigo, arroz y cebada con chocolate negro Gran Dia 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/67929",
+      "thumbnail": "https://www.dia.es/product_images/67929/67929_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "169971",
+      "sku_id": "169971",
+      "brand": "Cuétara",
+      "display_name": "Galletas rellenas de arroz inflado chocolateado Cuétara Flakes 520 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/169971",
+      "thumbnail": "https://www.dia.es/product_images/169971/169971_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.52,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37190",
+      "sku_id": "37190",
+      "brand": "Gran Dia",
+      "display_name": "Cereales de trigo inflado con miel Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/37190",
+      "thumbnail": "https://www.dia.es/product_images/37190/37190_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37253",
+      "sku_id": "37253",
+      "brand": "Gran Dia",
+      "display_name": "Cereales de copos de maíz con azúcar Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/37253",
+      "thumbnail": "https://www.dia.es/product_images/37253/37253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37199",
+      "sku_id": "37199",
+      "brand": "Gran Dia",
+      "display_name": "Cereales de arroz inflado con chocolate Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/37199",
+      "thumbnail": "https://www.dia.es/product_images/37199/37199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37195",
+      "sku_id": "37195",
+      "brand": "Gran Dia",
+      "display_name": "Cereales de bolas de maíz con miel Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/37195",
+      "thumbnail": "https://www.dia.es/product_images/37195/37195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130840",
+      "sku_id": "130840",
+      "brand": "Kellogg's",
+      "display_name": "Cereales de arroz inflado Kellogg's Choco Krispies 420 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/130840",
+      "thumbnail": "https://www.dia.es/product_images/130840/130840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.65,
+      "price_per_unit": 8.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "76223",
+      "sku_id": "76223",
+      "brand": "Gran Dia",
+      "display_name": "Cereales de bolas con chocolate Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/76223",
+      "thumbnail": "https://www.dia.es/product_images/76223/76223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19372",
+      "sku_id": "19372",
+      "brand": "Kellogg's",
+      "display_name": "Cereales copos de maíz corn flakes Kellogg's Corn Flakes 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/19372",
+      "thumbnail": "https://www.dia.es/product_images/19372/19372_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310752",
+      "sku_id": "310752",
+      "brand": "Kellogg's",
+      "display_name": "Smacks Kellogg's 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/310752",
+      "thumbnail": "https://www.dia.es/product_images/310752/310752_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 9.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14643",
+      "sku_id": "14643",
+      "brand": "Kellogg's",
+      "display_name": "Cereales con chocolate Kellogg's Choco Krispies 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/14643",
+      "thumbnail": "https://www.dia.es/product_images/14643/14643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 9.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130842",
+      "sku_id": "130842",
+      "brand": "Kellogg's",
+      "display_name": "Cereales copos de maíz tostados Kellogg's Frosties 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/130842",
+      "thumbnail": "https://www.dia.es/product_images/130842/130842_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 4.57,
+      "price_per_unit": 11.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303998",
+      "sku_id": "303998",
+      "brand": "Gran Dia",
+      "display_name": "Cereales rellenos con cacao y avellana sin gluten Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/303998",
+      "thumbnail": "https://www.dia.es/product_images/303998/303998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305848",
+      "sku_id": "305848",
+      "brand": "Trix",
+      "display_name": "Cereales de desayuno trix Trix 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/305848",
+      "thumbnail": "https://www.dia.es/product_images/305848/305848_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.98,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310576",
+      "sku_id": "310576",
+      "brand": "Kellogg's",
+      "display_name": "Cereales cookies & cream Kellogg's Krave 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/310576",
+      "thumbnail": "https://www.dia.es/product_images/310576/310576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 12.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263535",
+      "sku_id": "263535",
+      "brand": "Nestlé",
+      "display_name": "Cereales de desayuno surtidos mix Nestlé 190 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/263535",
+      "thumbnail": "https://www.dia.es/product_images/263535/263535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 24.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314829",
+      "sku_id": "314829",
+      "brand": "Nestlé",
+      "display_name": "Cereales de trigo Nestlé 370 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/314829",
+      "thumbnail": "https://www.dia.es/product_images/314829/314829_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 9.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310548",
+      "sku_id": "310548",
+      "brand": "Kellogg's",
+      "display_name": "Cereales granola con avena Kellogg's Special K 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/310548",
+      "thumbnail": "https://www.dia.es/product_images/310548/310548_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37176",
+      "sku_id": "37176",
+      "brand": "Gran Dia",
+      "display_name": "Cereales copos de trigo con fruta y fibra Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/37176",
+      "thumbnail": "https://www.dia.es/product_images/37176/37176_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310573",
+      "sku_id": "310573",
+      "brand": "Kellogg's",
+      "display_name": "Cereales Crunchy Nut Kellogg's 460 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/310573",
+      "thumbnail": "https://www.dia.es/product_images/310573/310573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 8.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.46,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12333",
+      "sku_id": "12333",
+      "brand": "Kellogg's",
+      "display_name": "Cereales con chocolate negro Kellogg's Special K 325 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/12333",
+      "thumbnail": "https://www.dia.es/product_images/12333/12333_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312595",
+      "sku_id": "312595",
+      "brand": "Cuétara",
+      "display_name": "Flakes crema de leche Cuétara 480 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/312595",
+      "thumbnail": "https://www.dia.es/product_images/312595/312595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 8.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119449",
+      "sku_id": "119449",
+      "brand": "Kellogg's",
+      "display_name": "Cereales con chocolate y avellana Kellogg's Krave 410 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/119449",
+      "thumbnail": "https://www.dia.es/product_images/119449/119449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 9.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293811",
+      "sku_id": "293811",
+      "brand": "Kit Kat",
+      "display_name": "Cereales con chocolate Kit Kat 330 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/293811",
+      "thumbnail": "https://www.dia.es/product_images/293811/293811_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 11.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283093",
+      "sku_id": "283093",
+      "brand": "Kellogg's",
+      "display_name": "Cereales granola de avena con chocolate negro Kellogg's Special K 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/283093",
+      "thumbnail": "https://www.dia.es/product_images/283093/283093_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.87,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261554",
+      "sku_id": "261554",
+      "brand": "Kellogg's",
+      "display_name": "Cereales de desayuno surtidos variety Kellogg's 220 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/261554",
+      "thumbnail": "https://www.dia.es/product_images/261554/261554_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 18.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191844",
+      "sku_id": "191844",
+      "brand": "Nestlé",
+      "display_name": "Cereales copos de maíz corn flakes sin gluten Nestlé 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/191844",
+      "thumbnail": "https://www.dia.es/product_images/191844/191844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 11.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313316",
+      "sku_id": "313316",
+      "brand": "Nesquik",
+      "display_name": "Cereales integrales con fresa Nesquik 310 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/313316",
+      "thumbnail": "https://www.dia.es/product_images/313316/313316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 11.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "242982",
+      "sku_id": "242982",
+      "brand": "Kellogg's",
+      "display_name": "Cereales de desayuno Kellogg's Froot Loops 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/242982",
+      "thumbnail": "https://www.dia.es/product_images/242982/242982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 13.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225816",
+      "sku_id": "225816",
+      "brand": "Kellogg's",
+      "display_name": "Cereales extra original Kellogg's Extra 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/225816",
+      "thumbnail": "https://www.dia.es/product_images/225816/225816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 14.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315242",
+      "sku_id": "315242",
+      "brand": "Nestlé",
+      "display_name": "Cereales con miel Nestlé 100 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/315242",
+      "thumbnail": "https://www.dia.es/product_images/315242/315242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 29.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

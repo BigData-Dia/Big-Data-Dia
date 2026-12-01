@@ -1,0 +1,2929 @@
+{
+  "source": "https://www.dia.es",
+  "started_at": "2026-12-01T18:51:46.054647+00:00",
+  "status": "complete",
+  "summary": {
+    "expected_subcategories": 265,
+    "successful_subcategories": 265
+  },
+  "requests": [
+    {
+      "url": "https://www.dia.es/api/v1/common-aggregator/menu-data",
+      "file": "categories.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2225&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2225&page=2",
+      "file": "categories/L2225-entrantes_y_aperitivos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2222&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2222&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2222&page=3",
+      "file": "categories/L2222-ibericos_y_quesos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2230&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2230&page=2",
+      "file": "categories/L2230-carnes_pescados_y_mariscos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2255&page=1",
+      "file": "categories/L2255-platos_especiales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2355&page=1",
+      "file": "categories/L2355-caldos_y_cremas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2257&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2257&page=2",
+      "file": "categories/L2257-panettones_roscones_y_postres.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2356&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2356&page=2",
+      "file": "categories/L2356-bombones_chocolates_y_trufas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2219&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2219&page=2",
+      "file": "categories/L2219-chocolatinas_galletas_y_barquillos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2218&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2218&page=2",
+      "file": "categories/L2218-turrones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2221&page=1",
+      "file": "categories/L2221-polvorones_y_mantecados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2256&page=1",
+      "file": "categories/L2256-frutos_secos_y_deshidratados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2224&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2224&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2224&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2224&page=4",
+      "file": "categories/L2224-vinos_cavas_y_licores.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2258&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L124/reduced?category_id=L2258&page=2",
+      "file": "categories/L2258-mesa_y_hogar.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2302&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2302&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2302&page=3",
+      "file": "categories/L2302-novedades.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2328&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2328&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2328&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2328&page=4",
+      "file": "categories/L2328-freidora_de_aire_airfryer.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2350&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2350&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2350&page=3",
+      "file": "categories/L2350-seleccion_sin_gluten.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2351&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2351&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2351&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2351&page=4",
+      "file": "categories/L2351-nutricion_deportiva.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2303&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2303&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L128/reduced?category_id=L2303&page=3",
+      "file": "categories/L2303-mejor_valorados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2040&page=1",
+      "file": "categories/L2040-frutas_de_temporada.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2033&page=1",
+      "file": "categories/L2033-platanos_y_uvas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2032&page=1",
+      "file": "categories/L2032-manzanas_y_peras.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2196&page=1",
+      "file": "categories/L2196-naranjas_mandarinas_y_limones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2267&page=1",
+      "file": "categories/L2267-melon_y_sandia.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2039&page=1",
+      "file": "categories/L2039-frutas_tropicales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2038&page=1",
+      "file": "categories/L2038-frutos_rojos_y_del_bosque.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L105/reduced?category_id=L2268&page=1",
+      "file": "categories/L2268-frutas_congeladas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2027&page=1",
+      "file": "categories/L2027-lechugas_y_hojas_verdes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2030&page=1",
+      "file": "categories/L2030-ensaladas_preparadas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2023&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2023&page=2",
+      "file": "categories/L2023-tomates_pimientos_y_pepinos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2022&page=1",
+      "file": "categories/L2022-ajos_cebollas_y_puerros.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2181&page=1",
+      "file": "categories/L2181-calabacin_calabaza_y_berenjena.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2028&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2028&page=2",
+      "file": "categories/L2028-patatas_y_zanahorias.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2024&page=1",
+      "file": "categories/L2024-brocoli_coliflor_y_judias_verdes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2029&page=1",
+      "file": "categories/L2029-setas_y_champinones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2031&page=1",
+      "file": "categories/L2031-hierbas_aromaticas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2025&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2025&page=2",
+      "file": "categories/L2025-verduras_congeladas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2026&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2026&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2026&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L104/reduced?category_id=L2026&page=4",
+      "file": "categories/L2026-conservas_de_verduras.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2202&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2202&page=2",
+      "file": "categories/L2202-pollo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2013&page=1",
+      "file": "categories/L2013-vacuno.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2014&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2014&page=2",
+      "file": "categories/L2014-cerdo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2015&page=1",
+      "file": "categories/L2015-pavo_y_conejo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2017&page=1",
+      "file": "categories/L2017-hamburguesas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2265&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2265&page=2",
+      "file": "categories/L2265-empanados_y_elaborados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L102/reduced?category_id=L2266&page=1",
+      "file": "categories/L2266-arreglos_y_despieces.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2019&page=1",
+      "file": "categories/L2019-fresco.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2249&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2249&page=2",
+      "file": "categories/L2249-congelado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2251&page=1",
+      "file": "categories/L2251-rebozado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2253&page=1",
+      "file": "categories/L2253-marisco_gamba_y_calamar.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2020&page=1",
+      "file": "categories/L2020-ahumado_y_salazon.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L103/reduced?category_id=L2021&page=1",
+      "file": "categories/L2021-surimi_y_elaborados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2001&page=1",
+      "file": "categories/L2001-jamon_cocido.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2342&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2342&page=2",
+      "file": "categories/L2342-pavo_y_pollo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2004&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2004&page=2",
+      "file": "categories/L2004-jamon_serrano.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2005&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2005&page=2",
+      "file": "categories/L2005-lomo_y_chorizo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2343&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2343&page=2",
+      "file": "categories/L2343-fuet_y_salchichon.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2259&page=1",
+      "file": "categories/L2259-chopped_y_mortadela.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2206&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2206&page=2",
+      "file": "categories/L2206-salchichas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2344&page=1",
+      "file": "categories/L2344-bacon.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2012&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L134/reduced?category_id=L2012&page=2",
+      "file": "categories/L2012-pate_y_sobrasada.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2007&page=1",
+      "file": "categories/L2007-curado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2345&page=1",
+      "file": "categories/L2345-semicurado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2346&page=1",
+      "file": "categories/L2346-tierno.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2008&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2008&page=2",
+      "file": "categories/L2008-fresco.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2011&page=1",
+      "file": "categories/L2011-especialidades.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2009&page=1",
+      "file": "categories/L2009-azul_y_de_cabra.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2205&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2205&page=2",
+      "file": "categories/L2205-en_lonchas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2347&page=1",
+      "file": "categories/L2347-rallado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L101/reduced?category_id=L2010&page=1",
+      "file": "categories/L2010-untable_y_en_porciones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2055&page=1",
+      "file": "categories/L2055-huevos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2051&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2051&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2051&page=3",
+      "file": "categories/L2051-leche.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2261&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2261&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2261&page=3",
+      "file": "categories/L2261-leche_sin_lactosa_y_enriquecidas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2052&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2052&page=2",
+      "file": "categories/L2052-bebidas_vegetales_y_horchatas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2053&page=1",
+      "file": "categories/L2053-batidos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2264&page=1",
+      "file": "categories/L2264-leche_condensada_y_evaporada.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2056&page=1",
+      "file": "categories/L2056-mantequilla_y_margarina.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L108/reduced?category_id=L2054&page=1",
+      "file": "categories/L2054-nata.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2070&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2070&page=2",
+      "file": "categories/L2070-pan_recien_horneado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2069&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2069&page=2",
+      "file": "categories/L2069-pan_de_molde_y_especiales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2073&page=1",
+      "file": "categories/L2073-pan_para_hamburguesas_y_perritos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2074&page=1",
+      "file": "categories/L2074-tortillas_de_trigo_y_pitas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2200&page=1",
+      "file": "categories/L2200-pan_sin_gluten.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2072&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2072&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2072&page=3",
+      "file": "categories/L2072-pan_rallado_tostado_y_picos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2304&page=1",
+      "file": "categories/L2304-horno.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2076&page=1",
+      "file": "categories/L2076-masas_y_hojaldres.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L112/reduced?category_id=L2366&page=1",
+      "file": "categories/L2366-harina_y_levadura.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2079&page=1",
+      "file": "categories/L2079-naturales_y_desnatados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2081&page=1",
+      "file": "categories/L2081-de_sabores_y_frutas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2082&page=1",
+      "file": "categories/L2082-griegos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2248&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2248&page=2",
+      "file": "categories/L2248-liquidos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2078&page=1",
+      "file": "categories/L2078-bifidus.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2085&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2085&page=2",
+      "file": "categories/L2085-kefir_y_postres_vegetales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2229&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2229&page=2",
+      "file": "categories/L2229-postres_y_batidos_de_proteinas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2083&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2083&page=2",
+      "file": "categories/L2083-postres_infantiles.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2087&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2087&page=2",
+      "file": "categories/L2087-postres_tradicionales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2088&page=1",
+      "file": "categories/L2088-natillas_flan_y_arroz_con_leche.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L113/reduced?category_id=L2089&page=1",
+      "file": "categories/L2089-gelatinas_y_cuajadas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2131&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2131&page=2",
+      "file": "categories/L2131-pizzas_y_masas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2135&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2135&page=2",
+      "file": "categories/L2135-croquetas_y_rebozados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2132&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2132&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2132&page=3",
+      "file": "categories/L2132-pescado_y_marisco.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2210&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2210&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2210&page=3",
+      "file": "categories/L2210-verduras_y_patatas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2137&page=1",
+      "file": "categories/L2137-arroces_y_pasta.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2130&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2130&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2130&page=3",
+      "file": "categories/L2130-helados_y_hielo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L119/reduced?category_id=L2136&page=1",
+      "file": "categories/L2136-roscones_tartas_y_churros.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2042&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2042&page=2",
+      "file": "categories/L2042-arroz.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2044&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2044&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2044&page=3",
+      "file": "categories/L2044-macarrones_espaguetis_y_pastas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2271&page=1",
+      "file": "categories/L2271-pastas_rellenas_y_en_salsa.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2272&page=1",
+      "file": "categories/L2272-lasana_y_canelones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2297&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2297&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2297&page=3",
+      "file": "categories/L2297-salsas_para_pasta.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2270&page=1",
+      "file": "categories/L2270-fideos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2273&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2273&page=2",
+      "file": "categories/L2273-noodles.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2274&page=1",
+      "file": "categories/L2274-pastas_sin_gluten.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2191&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2191&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2191&page=3",
+      "file": "categories/L2191-garbanzos_y_alubias.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2193&page=1",
+      "file": "categories/L2193-lentejas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L106/reduced?category_id=L2043&page=1",
+      "file": "categories/L2043-quinoa_couscous_y_soja.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2046&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2046&page=2",
+      "file": "categories/L2046-aceites.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2047&page=1",
+      "file": "categories/L2047-vinagres_y_alinos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2050&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2050&page=2",
+      "file": "categories/L2050-ketchup_mayonesa_y_mostaza.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2296&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2296&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2296&page=3",
+      "file": "categories/L2296-salsas_especiales_y_picantes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2208&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2208&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2208&page=3",
+      "file": "categories/L2208-salsas_de_tomate_y_pasta.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2048&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2048&page=2",
+      "file": "categories/L2048-ajo_sal_y_pimienta.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2294&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2294&page=2",
+      "file": "categories/L2294-especias_y_hierbas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L107/reduced?category_id=L2295&page=1",
+      "file": "categories/L2295-sazonadores.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2179&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2179&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2179&page=3",
+      "file": "categories/L2179-atun_y_bonito.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2207&page=1",
+      "file": "categories/L2207-caballa_y_sardinas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2195&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2195&page=2",
+      "file": "categories/L2195-mejillones_berberechos_y_pescado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2093&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2093&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2093&page=3",
+      "file": "categories/L2093-caldos_y_sopas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2094&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2094&page=2",
+      "file": "categories/L2094-cremas_y_pures.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2341&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2341&page=2",
+      "file": "categories/L2341-pates.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2092&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2092&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2092&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2092&page=4",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2092&page=5",
+      "file": "categories/L2092-conservas_de_verdura.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L114/reduced?category_id=L2298&page=1",
+      "file": "categories/L2298-conservas_de_fruta.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2057&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2057&page=2",
+      "file": "categories/L2057-capsulas_compatibles_nespresso.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2275&page=1",
+      "file": "categories/L2275-capsulas_compatibles_dolce_gusto.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2276&page=1",
+      "file": "categories/L2276-capsulas_compatibles_tassimo.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2277&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2277&page=2",
+      "file": "categories/L2277-cafe_molido.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2278&page=1",
+      "file": "categories/L2278-cafe_soluble.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2279&page=1",
+      "file": "categories/L2279-cafe_en_grano.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2280&page=1",
+      "file": "categories/L2280-cafes_frios.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2058&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2058&page=2",
+      "file": "categories/L2058-cacao_y_chocolate_a_la_taza.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2281&page=1",
+      "file": "categories/L2281-te.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2059&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L109/reduced?category_id=L2059&page=2",
+      "file": "categories/L2059-infusiones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2317&page=1",
+      "file": "categories/L2317-bolleria_de_horno_dulce.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2067&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2067&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2067&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2067&page=4",
+      "file": "categories/L2067-magdalenas_y_bolleria_clasica.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2318&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2318&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2318&page=3",
+      "file": "categories/L2318-rosquillas_y_pastelitos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2319&page=1",
+      "file": "categories/L2319-tartas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2075&page=1",
+      "file": "categories/L2075-harinas_y_levaduras.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2077&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2077&page=2",
+      "file": "categories/L2077-preparados_para_postres_y_decoracion.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2060&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L132/reduced?category_id=L2060&page=2",
+      "file": "categories/L2060-azucar_miel_y_edulcorantes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2320&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2320&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2320&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2320&page=4",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2320&page=5",
+      "file": "categories/L2320-galletas_de_chocolate_y_rellenas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2065&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2065&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2065&page=3",
+      "file": "categories/L2065-galletas_clasicas_y_digestive.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2066&page=1",
+      "file": "categories/L2066-galletas_saladas_y_crackers.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2068&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2068&page=2",
+      "file": "categories/L2068-cereales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2321&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2321&page=2",
+      "file": "categories/L2321-cereales_integrales_y_muesli.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2322&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2322&page=2",
+      "file": "categories/L2322-barritas_de_cereales_y_proteinas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2216&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2216&page=2",
+      "file": "categories/L2216-tortitas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2323&page=1",
+      "file": "categories/L2323-galletas_cereales_y_tortitas_sin_gluten.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2062&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2062&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L111/reduced?category_id=L2062&page=3",
+      "file": "categories/L2062-mermeladas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2324&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2324&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2324&page=3",
+      "file": "categories/L2324-chocolate_con_leche.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2325&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2325&page=2",
+      "file": "categories/L2325-chocolate_negro.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2326&page=1",
+      "file": "categories/L2326-chocolate_blanco.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2063&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2063&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2063&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2063&page=4",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2063&page=5",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2063&page=6",
+      "file": "categories/L2063-chocolatinas_y_bombones.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2228&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2228&page=2",
+      "file": "categories/L2228-cremas_de_cacao_y_de_untar.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2353&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2353&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2353&page=3",
+      "file": "categories/L2353-turrones_y_dulces_de_navidad.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2064&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2064&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2064&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2064&page=4",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2064&page=5",
+      "file": "categories/L2064-golosinas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2327&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2327&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L110/reduced?category_id=L2327&page=3",
+      "file": "categories/L2327-chicles_y_caramelos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2102&page=1",
+      "file": "categories/L2102-listos_para_comer.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2105&page=1",
+      "file": "categories/L2105-tortillas_y_empanadas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2101&page=1",
+      "file": "categories/L2101-pizzas_refrigeradas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2246&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2246&page=2",
+      "file": "categories/L2246-pizzas_congeladas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2365&page=1",
+      "file": "categories/L2365-masas_de_pizzas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2104&page=1",
+      "file": "categories/L2104-sandwiches_y_hamburguesas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2247&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2247&page=2",
+      "file": "categories/L2247-comida_tradicional.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2103&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2103&page=2",
+      "file": "categories/L2103-comida_mexicana.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2299&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2299&page=2",
+      "file": "categories/L2299-comida_asiatica.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2300&page=1",
+      "file": "categories/L2300-ensaladas_y_bowls.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2106&page=1",
+      "file": "categories/L2106-gazpachos_y_salmorejos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L116/reduced?category_id=L2269&page=1",
+      "file": "categories/L2269-hummus_y_guacamoles.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2098&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2098&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2098&page=3",
+      "file": "categories/L2098-patatas_fritas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2282&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2282&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2282&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2282&page=4",
+      "file": "categories/L2282-snacks_salados.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2285&page=1",
+      "file": "categories/L2285-snacks_vegetales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2097&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2097&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2097&page=3",
+      "file": "categories/L2097-frutos_secos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2283&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2283&page=2",
+      "file": "categories/L2283-mix_de_frutos_secos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2041&page=1",
+      "file": "categories/L2041-frutas_deshidratadas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2096&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2096&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2096&page=3",
+      "file": "categories/L2096-aceitunas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2284&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L115/reduced?category_id=L2284&page=2",
+      "file": "categories/L2284-encurtidos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2107&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2107&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2107&page=3",
+      "file": "categories/L2107-agua.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2108&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2108&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2108&page=3",
+      "file": "categories/L2108-cola.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2212&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2212&page=2",
+      "file": "categories/L2212-naranja_limon_y_lima_limon.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2112&page=1",
+      "file": "categories/L2112-tonica_gaseosa_y_bitter.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2111&page=1",
+      "file": "categories/L2111-te_frio.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2192&page=1",
+      "file": "categories/L2192-refrescos_sin_gas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2114&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2114&page=2",
+      "file": "categories/L2114-bebidas_isotonicas_y_deportivas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2217&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2217&page=2",
+      "file": "categories/L2217-bebidas_energeticas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2110&page=1",
+      "file": "categories/L2110-kombucha_y_aguas_vitaminadas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2286&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2286&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L117/reduced?category_id=L2286&page=3",
+      "file": "categories/L2286-packs_de_agua_y_refrescos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2113&page=1",
+      "file": "categories/L2113-recien_exprimido_y_fresco.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2287&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2287&page=2",
+      "file": "categories/L2287-naranja.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2312&page=1",
+      "file": "categories/L2312-limonadas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2288&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2288&page=2",
+      "file": "categories/L2288-melocoton_y_pina.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2289&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2289&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2289&page=3",
+      "file": "categories/L2289-multifrutas_y_otros_sabores.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2290&page=1",
+      "file": "categories/L2290-fruta_y_leche.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2292&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L127/reduced?category_id=L2292&page=2",
+      "file": "categories/L2292-packs_de_zumos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2115&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2115&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2115&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2115&page=4",
+      "file": "categories/L2115-cervezas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2117&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2117&page=2",
+      "file": "categories/L2117-cervezas_premium_y_especiales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2182&page=1",
+      "file": "categories/L2182-cervezas_con_limon.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2118&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2118&page=2",
+      "file": "categories/L2118-cervezas_sin_alcohol.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2293&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2293&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2293&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2293&page=4",
+      "file": "categories/L2293-packs_de_cervezas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2119&page=1",
+      "file": "categories/L2119-tinto_de_verano_y_sangria.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2120&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2120&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2120&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2120&page=4",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2120&page=5",
+      "file": "categories/L2120-vino_tinto.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2121&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2121&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2121&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2121&page=4",
+      "file": "categories/L2121-vino_blanco.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2124&page=1",
+      "file": "categories/L2124-vino_rosado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2122&page=1",
+      "file": "categories/L2122-cavas_y_sidra.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2125&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2125&page=2",
+      "file": "categories/L2125-ginebra_vodka_y_tequila.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2128&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2128&page=2",
+      "file": "categories/L2128-ron_y_whisky.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2127&page=1",
+      "file": "categories/L2127-vermouth_y_aperitivos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2129&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L118/reduced?category_id=L2129&page=2",
+      "file": "categories/L2129-cremas_licores_y_brandy.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2170&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2170&page=2",
+      "file": "categories/L2170-detergentes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2306&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2306&page=2",
+      "file": "categories/L2306-suavizantes_y_cuidado_de_la_ropa.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2167&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2167&page=2",
+      "file": "categories/L2167-lavavajillas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2168&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2168&page=2",
+      "file": "categories/L2168-papel_higienico_cocina_y_servilletas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2160&page=1",
+      "file": "categories/L2160-bolsas_de_basura_escobas_y_fregonas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2166&page=1",
+      "file": "categories/L2166-limpieza_cocina.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2164&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2164&page=2",
+      "file": "categories/L2164-limpieza_bano.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2163&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2163&page=2",
+      "file": "categories/L2163-limpieza_suelos_cristales_y_muebles.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2161&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2161&page=2",
+      "file": "categories/L2161-lejia_y_desinfectantes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2159&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2159&page=2",
+      "file": "categories/L2159-estropajos_bayetas_y_guantes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2169&page=1",
+      "file": "categories/L2169-film_aluminio_y_conservacion.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2226&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2226&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2226&page=3",
+      "file": "categories/L2226-ambientadores_recambios_y_velas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2173&page=1",
+      "file": "categories/L2173-insecticidas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2209&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2209&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L122/reduced?category_id=L2209&page=3",
+      "file": "categories/L2209-pilas_menaje_y_bolsas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2211&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2211&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2211&page=3",
+      "file": "categories/L2211-gel_de_ducha_y_esponjas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2156&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2156&page=2",
+      "file": "categories/L2156-jabon_de_manos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2153&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2153&page=2",
+      "file": "categories/L2153-hidratacion_de_cuerpo_y_manos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2151&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2151&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2151&page=3",
+      "file": "categories/L2151-higiene_bucal.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2154&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2154&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2154&page=3",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2154&page=4",
+      "file": "categories/L2154-desodorantes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2150&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2150&page=2",
+      "file": "categories/L2150-afeitado_y_cuidado_para_hombre.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2188&page=1",
+      "file": "categories/L2188-depilacion.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2158&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2158&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L129/reduced?category_id=L2158&page=3",
+      "file": "categories/L2158-compresas_e_higiene_intima.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2144&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2144&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2144&page=3",
+      "file": "categories/L2144-champu.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2145&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2145&page=2",
+      "file": "categories/L2145-acondicionadores_y_mascarillas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2146&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2146&page=2",
+      "file": "categories/L2146-espumas_y_fijadores.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2147&page=1",
+      "file": "categories/L2147-tintes.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2358&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2358&page=2",
+      "file": "categories/L2358-limpieza_facial.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2359&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2359&page=2",
+      "file": "categories/L2359-cremas_y_cuidado_facial.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2360&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2360&page=2",
+      "file": "categories/L2360-perfumes_y_colonias_mujer.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2361&page=1",
+      "file": "categories/L2361-perfumes_y_colonias_hombre.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L130/reduced?category_id=L2362&page=1",
+      "file": "categories/L2362-colonias_infantiles_y_familiares.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L131/reduced?category_id=L2183&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L131/reduced?category_id=L2183&page=2",
+      "file": "categories/L2183-complementos_nutricionales.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L131/reduced?category_id=L2184&page=1",
+      "file": "categories/L2184-parafarmacia.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L131/reduced?category_id=L2307&page=1",
+      "file": "categories/L2307-botiquin.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L131/reduced?category_id=L2340&page=1",
+      "file": "categories/L2340-protector_solar.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2142&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2142&page=2",
+      "file": "categories/L2142-panales_y_toallitas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2143&page=1",
+      "file": "categories/L2143-higiene_y_cuidado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2138&page=1",
+      "file": "categories/L2138-leches_infantiles.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2141&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2141&page=2",
+      "file": "categories/L2141-pures_y_papillas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2139&page=1",
+      "file": "categories/L2139-yogures_y_postres.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2140&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2140&page=2",
+      "file": "categories/L2140-pouches_y_snacks.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2314&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2314&page=2",
+      "file": "categories/L2314-zumos_y_batidos.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2315&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2315&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2315&page=3",
+      "file": "categories/L2315-galletas_y_bolleria.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2316&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2316&page=2",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L120/reduced?category_id=L2316&page=3",
+      "file": "categories/L2316-golosinas_y_chocolatinas.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2308&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2308&page=2",
+      "file": "categories/L2308-gato_comida_humeda.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2175&page=1",
+      "file": null,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2175&page=2",
+      "file": "categories/L2175-gato_comida_seca.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2309&page=1",
+      "file": "categories/L2309-gato_snacks_y_cuidado.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2310&page=1",
+      "file": "categories/L2310-perro_comida_humeda.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2174&page=1",
+      "file": "categories/L2174-perro_comida_seca.json",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "url": "https://www.dia.es/api/v1/plp-back/l1/all/L123/reduced?category_id=L2311&page=1",
+      "file": "categories/L2311-perro_snacks_y_cuidado.json",
+      "http_status": 200,
+      "error": null
+    }
+  ],
+  "errors": [],
+  "finished_at": "2026-12-01T19:00:38.684633+00:00"
+}

@@ -1,0 +1,306 @@
+{
+  "id": "L2010",
+  "name": "Untable y en porciones",
+  "products": [
+    {
+      "id": "263518",
+      "sku_id": "263518",
+      "brand": "Dia Láctea",
+      "display_name": "Queso de untar natural Dia Láctea 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/263518",
+      "thumbnail": "https://www.dia.es/product_images/263518/263518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 4.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264064",
+      "sku_id": "264064",
+      "brand": "Dia Láctea",
+      "display_name": "Quesitos Dia Láctea 375 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/264064",
+      "thumbnail": "https://www.dia.es/product_images/264064/264064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263519",
+      "sku_id": "263519",
+      "brand": "Dia Láctea",
+      "display_name": "Queso de untar natural light Dia Láctea 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/263519",
+      "thumbnail": "https://www.dia.es/product_images/263519/263519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 4.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311505",
+      "sku_id": "311505",
+      "brand": "Dia Láctea",
+      "display_name": "Crema de queso con trufa Dia Láctea 125 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/311505",
+      "thumbnail": "https://www.dia.es/product_images/311505/311505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 12.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60325",
+      "sku_id": "60325",
+      "brand": "Babybel",
+      "display_name": "Queso mini Babybel 120 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/60325",
+      "thumbnail": "https://www.dia.es/product_images/60325/60325_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 24.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45247",
+      "sku_id": "45247",
+      "brand": "Philadelphia",
+      "display_name": "Philadelphia original 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/45247",
+      "thumbnail": "https://www.dia.es/product_images/45247/45247_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 11.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127523",
+      "sku_id": "127523",
+      "brand": "La Vaca que ríe",
+      "display_name": "Queso en porciones La Vaca que ríe 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/127523",
+      "thumbnail": "https://www.dia.es/product_images/127523/127523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "46047",
+      "sku_id": "46047",
+      "brand": "Philadelphia",
+      "display_name": "Philadelphia light 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/46047",
+      "thumbnail": "https://www.dia.es/product_images/46047/46047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 11.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "88287",
+      "sku_id": "88287",
+      "brand": "La Vaca que ríe",
+      "display_name": "Queso fundido con palitos de pan La Vaca que ríe 140 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/88287",
+      "thumbnail": "https://www.dia.es/product_images/88287/88287_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 18.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189086",
+      "sku_id": "189086",
+      "brand": "Philadelphia",
+      "display_name": "Philadelphia original 350 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/189086",
+      "thumbnail": "https://www.dia.es/product_images/189086/189086_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 10.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5350",
+      "sku_id": "5350",
+      "brand": "Philadelphia",
+      "display_name": "Philadelphia con finas hierbas 150 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/5350",
+      "thumbnail": "https://www.dia.es/product_images/5350/5350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 17.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307147",
+      "sku_id": "307147",
+      "brand": "Arla",
+      "display_name": "Queso de untar natural sin lactosa Arla 200 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/307147",
+      "thumbnail": "https://www.dia.es/product_images/307147/307147_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 10.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308881",
+      "sku_id": "308881",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso azul cremoso Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/308881",
+      "thumbnail": "https://www.dia.es/product_images/308881/308881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1776",
+      "sku_id": "1776",
+      "brand": "La Vaca que ríe",
+      "display_name": "Queso en porciones light La Vaca que ríe 250 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/1776",
+      "thumbnail": "https://www.dia.es/product_images/1776/1776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309818",
+      "sku_id": "309818",
+      "brand": "Philadelphia",
+      "display_name": "Philadelphia con queso de cabra 150 g",
+      "share_url": "https://www.dia.es/quesos/untable-y-en-porciones/p/309818",
+      "thumbnail": "https://www.dia.es/product_images/309818/309818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

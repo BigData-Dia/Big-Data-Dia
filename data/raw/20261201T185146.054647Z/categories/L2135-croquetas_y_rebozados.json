@@ -1,0 +1,666 @@
+{
+  "id": "L2135",
+  "name": "Croquetas y rebozados",
+  "products": [
+    {
+      "id": "304788",
+      "sku_id": "304788",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de jamón Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304788",
+      "thumbnail": "https://www.dia.es/product_images/304788/304788_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 4.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1413",
+      "sku_id": "1413",
+      "brand": "Dia Al Punto",
+      "display_name": "Mini empanadillas de atún Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/1413",
+      "thumbnail": "https://www.dia.es/product_images/1413/1413_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.52,
+      "price_per_unit": 3.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313104",
+      "sku_id": "313104",
+      "brand": "Dia Al Punto",
+      "display_name": "Fingers de pollo Gremlins Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313104",
+      "thumbnail": "https://www.dia.es/product_images/313104/313104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 7.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "43657",
+      "sku_id": "43657",
+      "brand": "Dia Al Punto",
+      "display_name": "San jacobo Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/43657",
+      "thumbnail": "https://www.dia.es/product_images/43657/43657_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 4.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296392",
+      "sku_id": "296392",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de jamón ibérico Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/296392",
+      "thumbnail": "https://www.dia.es/product_images/296392/296392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310248",
+      "sku_id": "310248",
+      "brand": "Dia Al Punto",
+      "display_name": "Gyozas de pollo con verdura Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/310248",
+      "thumbnail": "https://www.dia.es/product_images/310248/310248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313103",
+      "sku_id": "313103",
+      "brand": "Dia Al Punto",
+      "display_name": "Nuggets de pollo Gremlins Dia al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313103",
+      "thumbnail": "https://www.dia.es/product_images/313103/313103_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.16,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304790",
+      "sku_id": "304790",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de merluza y langostino Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304790",
+      "thumbnail": "https://www.dia.es/product_images/304790/304790_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 6.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313107",
+      "sku_id": "313107",
+      "brand": "Dia Al Punto",
+      "display_name": "Palitos de mozzarella Gremlins Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313107",
+      "thumbnail": "https://www.dia.es/product_images/313107/313107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 8.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304789",
+      "sku_id": "304789",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de pollo Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304789",
+      "thumbnail": "https://www.dia.es/product_images/304789/304789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 4.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304376",
+      "sku_id": "304376",
+      "brand": "Dia Al Punto",
+      "display_name": "Tequeños de queso Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304376",
+      "thumbnail": "https://www.dia.es/product_images/304376/304376_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312641",
+      "sku_id": "312641",
+      "brand": "Bonchef",
+      "display_name": "Carne de kebab de pollo Bonchef 250 g",
+      "share_url": "https://www.dia.es/carnes/empanados-y-elaborados/p/312641",
+      "thumbnail": "https://www.dia.es/product_images/312641/312641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 12.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294202",
+      "sku_id": "294202",
+      "brand": "Dia Al Punto",
+      "display_name": "Palitos de mozzarella  Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/294202",
+      "thumbnail": "https://www.dia.es/product_images/294202/294202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 8.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41098",
+      "sku_id": "41098",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Rabas empanadas Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/41098",
+      "thumbnail": "https://www.dia.es/product_images/41098/41098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.24,
+      "price_per_unit": 8.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304800",
+      "sku_id": "304800",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de cocido Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304800",
+      "thumbnail": "https://www.dia.es/product_images/304800/304800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19199",
+      "sku_id": "19199",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Muslitos de mar MSC Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/19199",
+      "thumbnail": "https://www.dia.es/product_images/19199/19199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.53,
+      "price_per_unit": 6.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41097",
+      "sku_id": "41097",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Caprichos del mar Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/41097",
+      "thumbnail": "https://www.dia.es/product_images/41097/41097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 5.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307451",
+      "sku_id": "307451",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza rebozados Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/307451",
+      "thumbnail": "https://www.dia.es/product_images/307451/307451_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303813",
+      "sku_id": "303813",
+      "brand": "Dia Al Punto",
+      "display_name": "Rollitos de primavera Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/303813",
+      "thumbnail": "https://www.dia.es/product_images/303813/303813_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303138",
+      "sku_id": "303138",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de gambón Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/303138",
+      "thumbnail": "https://www.dia.es/product_images/303138/303138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289431",
+      "sku_id": "289431",
+      "brand": "Pescanova",
+      "display_name": "Nuggets de merluza Pescanova 360 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/289431",
+      "thumbnail": "https://www.dia.es/product_images/289431/289431_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.36,
+      "price_per_unit": 6.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307960",
+      "sku_id": "307960",
+      "brand": "Mordi godi",
+      "display_name": "Pan de queso sin gluten Mordi & Godi 253 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/307960",
+      "thumbnail": "https://www.dia.es/product_images/307960/307960_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 12.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.253,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311886",
+      "sku_id": "311886",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de boletus con trufa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/311886",
+      "thumbnail": "https://www.dia.es/product_images/311886/311886_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293946",
+      "sku_id": "293946",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza empanados Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/293946",
+      "thumbnail": "https://www.dia.es/product_images/293946/293946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 7.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303139",
+      "sku_id": "303139",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de queso azul y cebolla caramelizada Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/303139",
+      "thumbnail": "https://www.dia.es/product_images/303139/303139_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271923",
+      "sku_id": "271923",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Chipirón enharinado Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/271923",
+      "thumbnail": "https://www.dia.es/product_images/271923/271923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 14.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298633",
+      "sku_id": "298633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Varitas de merluza MSC Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/298633",
+      "thumbnail": "https://www.dia.es/product_images/298633/298633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 10.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313330",
+      "sku_id": "313330",
+      "brand": "Dia Al Punto",
+      "display_name": "Gratin de patata Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313330",
+      "thumbnail": "https://www.dia.es/product_images/313330/313330_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "214902",
+      "sku_id": "214902",
+      "brand": "Delfin",
+      "display_name": "Tortillitas de camarón Delfin 300 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/214902",
+      "thumbnail": "https://www.dia.es/product_images/214902/214902_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291396",
+      "sku_id": "291396",
+      "brand": "Findus",
+      "display_name": "Varitas de pescado MSC Findus 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/291396",
+      "thumbnail": "https://www.dia.es/product_images/291396/291396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5206",
+      "sku_id": "5206",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anillas a la romana Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/5206",
+      "thumbnail": "https://www.dia.es/product_images/5206/5206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 10.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "912",
+      "sku_id": "912",
+      "brand": "La Cocinera",
+      "display_name": "Empanadillas de atún MSC La Cocinera 312 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/912",
+      "thumbnail": "https://www.dia.es/product_images/912/912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 16.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.312,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130345",
+      "sku_id": "130345",
+      "brand": "La Cocinera",
+      "display_name": "Croquetas artesanas de jamón ibérico La Cocinera 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/130345",
+      "thumbnail": "https://www.dia.es/product_images/130345/130345_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 12.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

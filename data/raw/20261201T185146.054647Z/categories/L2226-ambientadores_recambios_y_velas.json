@@ -1,0 +1,1046 @@
+{
+  "id": "L2226",
+  "name": "Ambientadores, recambios y velas",
+  "products": [
+    {
+      "id": "288612",
+      "sku_id": "288612",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador automático ropa limpia Dia Super Paco 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/288612",
+      "thumbnail": "https://www.dia.es/product_images/288612/288612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295284",
+      "sku_id": "295284",
+      "brand": "Imaqe",
+      "display_name": "Sobre perfumado white cotton Imaqe 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/295284",
+      "thumbnail": "https://www.dia.es/product_images/295284/295284_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296705",
+      "sku_id": "296705",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador ropa limpia Dia Super Paco 300 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296705",
+      "thumbnail": "https://www.dia.es/product_images/296705/296705_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 4.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313890",
+      "sku_id": "313890",
+      "brand": "Imaqe",
+      "display_name": "Ambientador white cotton Imaqe 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/313890",
+      "thumbnail": "https://www.dia.es/product_images/313890/313890_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307572",
+      "sku_id": "307572",
+      "brand": "Imaqe",
+      "display_name": "Vela 3 mechas perfumada Caramel Toffee Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/307572",
+      "thumbnail": "https://www.dia.es/product_images/307572/307572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 4.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288610",
+      "sku_id": "288610",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador automático flores blancas Dia Super Paco 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/288610",
+      "thumbnail": "https://www.dia.es/product_images/288610/288610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 7.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295809",
+      "sku_id": "295809",
+      "brand": "Imaqe",
+      "display_name": "Ambientador mikado white cotton Imaqe 40 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/295809",
+      "thumbnail": "https://www.dia.es/product_images/295809/295809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295808",
+      "sku_id": "295808",
+      "brand": "Imaqe",
+      "display_name": "Ambientador mikado magnolia Imaqe 40 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/295808",
+      "thumbnail": "https://www.dia.es/product_images/295808/295808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "299138",
+      "sku_id": "299138",
+      "brand": "Dia Super Paco",
+      "display_name": "Recambio ambientador eléctrico jardín de invierno Dia Super Paco 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/299138",
+      "thumbnail": "https://www.dia.es/product_images/299138/299138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "299137",
+      "sku_id": "299137",
+      "brand": "Dia Super Paco",
+      "display_name": "Recambio ambientador eléctrico flores blancas Dia Super Paco 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/299137",
+      "thumbnail": "https://www.dia.es/product_images/299137/299137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288613",
+      "sku_id": "288613",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador automático naranjos en flor Dia Super Paco 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/288613",
+      "thumbnail": "https://www.dia.es/product_images/288613/288613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 8.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297543",
+      "sku_id": "297543",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador perlas tropical Dia Super Paco 110 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/297543",
+      "thumbnail": "https://www.dia.es/product_images/297543/297543_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 13.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288945",
+      "sku_id": "288945",
+      "brand": "Imaqe",
+      "display_name": "Vela perfumada white cotton Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/288945",
+      "thumbnail": "https://www.dia.es/product_images/288945/288945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "291083",
+      "sku_id": "291083",
+      "brand": "Imaqe",
+      "display_name": "Vela perfumada nata y fresa Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/291083",
+      "thumbnail": "https://www.dia.es/product_images/291083/291083_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305323",
+      "sku_id": "305323",
+      "brand": "Air Wick",
+      "display_name": "Neutralizador de olores algodón fresco Air Wick 237 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/305323",
+      "thumbnail": "https://www.dia.es/product_images/305323/305323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 12.62,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "299131",
+      "sku_id": "299131",
+      "brand": "Dia Super Paco",
+      "display_name": "Difusor ambientador eléctrico Dia Super Paco 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/299131",
+      "thumbnail": "https://www.dia.es/product_images/299131/299131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 1.6,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296395",
+      "sku_id": "296395",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador automático encantos de oriente Dia Super Paco 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296395",
+      "thumbnail": "https://www.dia.es/product_images/296395/296395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 8.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313889",
+      "sku_id": "313889",
+      "brand": "Imaqe",
+      "display_name": "Ambientador cedar & sandalwood Imaqe 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/313889",
+      "thumbnail": "https://www.dia.es/product_images/313889/313889_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308229",
+      "sku_id": "308229",
+      "brand": "Imaqe",
+      "display_name": "Vela perfumada palo santo Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/308229",
+      "thumbnail": "https://www.dia.es/product_images/308229/308229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296706",
+      "sku_id": "296706",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador campos de lavanda Dia Super Paco 300 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296706",
+      "thumbnail": "https://www.dia.es/product_images/296706/296706_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 4.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297542",
+      "sku_id": "297542",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador perlas lima Dia Super Paco 110 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/297542",
+      "thumbnail": "https://www.dia.es/product_images/297542/297542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 13.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301652",
+      "sku_id": "301652",
+      "brand": "Imaqe",
+      "display_name": "Vela perfumada roja Navidad Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/301652",
+      "thumbnail": "https://www.dia.es/product_images/301652/301652_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 2.49,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296701",
+      "sku_id": "296701",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador gel flores blancas Dia Super Paco 150 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296701",
+      "thumbnail": "https://www.dia.es/product_images/296701/296701_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 7.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303875",
+      "sku_id": "303875",
+      "brand": "Ambipur",
+      "display_name": "Ambientador baño limpio Ambipur 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/303875",
+      "thumbnail": "https://www.dia.es/product_images/303875/303875_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298593",
+      "sku_id": "298593",
+      "brand": "Dia Super Paco",
+      "display_name": "Recambio ambientador manual océano Dia Super Paco 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/298593",
+      "thumbnail": "https://www.dia.es/product_images/298593/298593_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296707",
+      "sku_id": "296707",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador jardín zen Dia Super Paco 300 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296707",
+      "thumbnail": "https://www.dia.es/product_images/296707/296707_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 4.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313042",
+      "sku_id": "313042",
+      "brand": "Imaqe",
+      "display_name": "Ambientador mikado caramelo salado Imaqe 50 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/313042",
+      "thumbnail": "https://www.dia.es/product_images/313042/313042_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 59.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313034",
+      "sku_id": "313034",
+      "brand": "Imaqe",
+      "display_name": "Sobre perfumado manzana y canela Imaqe 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/313034",
+      "thumbnail": "https://www.dia.es/product_images/313034/313034_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "277936",
+      "sku_id": "277936",
+      "brand": "Ambipur",
+      "display_name": "Ambientador baño flores elegantes Ambipur 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/277936",
+      "thumbnail": "https://www.dia.es/product_images/277936/277936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298340",
+      "sku_id": "298340",
+      "brand": "Imaqe",
+      "display_name": "Bolsitas perfumadas flor de naranjo y ámbar Imaqe 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/298340",
+      "thumbnail": "https://www.dia.es/product_images/298340/298340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.56,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295283",
+      "sku_id": "295283",
+      "brand": "La casa de los aromas",
+      "display_name": "Incienso palo santo La casa de los aromas 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/295283",
+      "thumbnail": "https://www.dia.es/product_images/295283/295283_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308230",
+      "sku_id": "308230",
+      "brand": "Imaqe",
+      "display_name": "Vela perfumada mimosa Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/308230",
+      "thumbnail": "https://www.dia.es/product_images/308230/308230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298592",
+      "sku_id": "298592",
+      "brand": "Dia Super Paco",
+      "display_name": "Recambio ambientador manual flores blancas Dia Super Paco 2 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/298592",
+      "thumbnail": "https://www.dia.es/product_images/298592/298592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "221024",
+      "sku_id": "221024",
+      "brand": "Asevi",
+      "display_name": "Ambientador brisa Asevi 400 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/221024",
+      "thumbnail": "https://www.dia.es/product_images/221024/221024_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 6.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285311",
+      "sku_id": "285311",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante hogar y tejidos Sanytol 300 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/285311",
+      "thumbnail": "https://www.dia.es/product_images/285311/285311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 13.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295810",
+      "sku_id": "295810",
+      "brand": "Imaqe",
+      "display_name": "Ambientador mikado relax Imaqe 40 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/295810",
+      "thumbnail": "https://www.dia.es/product_images/295810/295810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 60,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296733",
+      "sku_id": "296733",
+      "brand": "Imaqe",
+      "display_name": "Ambientador jardín floral Imaqe 85 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296733",
+      "thumbnail": "https://www.dia.es/product_images/296733/296733_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 44.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296739",
+      "sku_id": "296739",
+      "brand": "Imaqe",
+      "display_name": "Ambientador para coche y hogar fresa ácida Imaqe 6 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296739",
+      "thumbnail": "https://www.dia.es/product_images/296739/296739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 308.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298339",
+      "sku_id": "298339",
+      "brand": "Imaqe",
+      "display_name": "Bolsitas perfumadas lavanda y eucalipto Imaqe 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/298339",
+      "thumbnail": "https://www.dia.es/product_images/298339/298339_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 0.56,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296734",
+      "sku_id": "296734",
+      "brand": "Imaqe",
+      "display_name": "Ambientador rosas y jazmín Imaqe 85 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296734",
+      "thumbnail": "https://www.dia.es/product_images/296734/296734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 44.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296740",
+      "sku_id": "296740",
+      "brand": "Imaqe",
+      "display_name": "Ambientador para coche y hogar lima Imaqe 6 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/296740",
+      "thumbnail": "https://www.dia.es/product_images/296740/296740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 308.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "301715",
+      "sku_id": "301715",
+      "brand": "Lumar",
+      "display_name": "Vela Lumar 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/301715",
+      "thumbnail": "https://www.dia.es/product_images/301715/301715_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 1.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295811",
+      "sku_id": "295811",
+      "brand": "Imaqe",
+      "display_name": "Ambientador mikado energy Imaqe 40 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/295811",
+      "thumbnail": "https://www.dia.es/product_images/295811/295811_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 60,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "230756",
+      "sku_id": "230756",
+      "brand": "Ambipur",
+      "display_name": "Recambio ambientador eléctrico flores elegantes Ambipur 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/230756",
+      "thumbnail": "https://www.dia.es/product_images/230756/230756_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 5.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313886",
+      "sku_id": "313886",
+      "brand": "Ambipur",
+      "display_name": "Ambientador eléctrico tatami japonés aparato y recambio Ambipur 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/313886",
+      "thumbnail": "https://www.dia.es/product_images/313886/313886_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 6.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290673",
+      "sku_id": "290673",
+      "brand": "Ambipur",
+      "display_name": "Recambio ambientador eléctrico aroma limpio Ambipur 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/290673",
+      "thumbnail": "https://www.dia.es/product_images/290673/290673_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 5.69,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "231754",
+      "sku_id": "231754",
+      "brand": "Air Wick",
+      "display_name": "Ambientador automático Nenuco aparato y recambio Air Wick 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/231754",
+      "thumbnail": "https://www.dia.es/product_images/231754/231754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310825",
+      "sku_id": "310825",
+      "brand": "Air Wick",
+      "display_name": "Recambio ambientador Nenuco Air Wick 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/310825",
+      "thumbnail": "https://www.dia.es/product_images/310825/310825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 6.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "279916",
+      "sku_id": "279916",
+      "brand": "Ambipur",
+      "display_name": "Ambientador baño tatami japonés Ambipur 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/279916",
+      "thumbnail": "https://www.dia.es/product_images/279916/279916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "238826",
+      "sku_id": "238826",
+      "brand": "Glade",
+      "display_name": "Ambientador gel lavanda Glade 150 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/238826",
+      "thumbnail": "https://www.dia.es/product_images/238826/238826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313043",
+      "sku_id": "313043",
+      "brand": "Imaqe",
+      "display_name": "Ambientador mikado pistacho latte Imaqe 50 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/ambientadores-recambios-y-velas/p/313043",
+      "thumbnail": "https://www.dia.es/product_images/313043/313043_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 59.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311277",
+      "sku_id": "311277",
+      "brand": "Dr. Oetker",
+      "display_name": "Velas de cumpleaños y bases Dr. Oetker 20 unidades",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/preparados-para-postres-y-decoracion/p/311277",
+      "thumbnail": "https://www.dia.es/product_images/311277/311277_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

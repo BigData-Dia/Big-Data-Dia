@@ -1,0 +1,1166 @@
+{
+  "id": "L2327",
+  "name": "Chicles y caramelos",
+  "products": [
+    {
+      "id": "271743",
+      "sku_id": "271743",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles de hierbabuena sin azúcar Iceberg de Dia 70 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/271743",
+      "thumbnail": "https://www.dia.es/product_images/271743/271743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295316",
+      "sku_id": "295316",
+      "brand": "Dia Marcelo Caramelo",
+      "display_name": "Caramelos masticables sabor a frutas Dia Marcelo Caramelo 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/295316",
+      "thumbnail": "https://www.dia.es/product_images/295316/295316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271237",
+      "sku_id": "271237",
+      "brand": "Mentolin",
+      "display_name": "Caramelos de limón y miel Mentolin 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/271237",
+      "thumbnail": "https://www.dia.es/product_images/271237/271237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 12.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310732",
+      "sku_id": "310732",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles sabor cítrico con vitaminas Dia Iceberg 60 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/310732",
+      "thumbnail": "https://www.dia.es/product_images/310732/310732_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 24.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161786",
+      "sku_id": "161786",
+      "brand": "Iceberg de Dia",
+      "display_name": "Caramelos de eucalipto y menta Iceberg de Dia 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/161786",
+      "thumbnail": "https://www.dia.es/product_images/161786/161786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 7.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267965",
+      "sku_id": "267965",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles sabor hierbabuena sin azúcar Iceberg de Dia 44.8 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/267965",
+      "thumbnail": "https://www.dia.es/product_images/267965/267965_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 22.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0448,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271744",
+      "sku_id": "271744",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles de fresa sin azúcar Iceberg de Dia 70 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/271744",
+      "thumbnail": "https://www.dia.es/product_images/271744/271744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "42678",
+      "sku_id": "42678",
+      "brand": "Werther's",
+      "display_name": "Caramelos de nata Werther's 135 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/42678",
+      "thumbnail": "https://www.dia.es/product_images/42678/42678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 15.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267968",
+      "sku_id": "267968",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles sabor sandí­a sin azúcar Iceberg de Dia 44.8 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/267968",
+      "thumbnail": "https://www.dia.es/product_images/267968/267968_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 22.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0448,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292861",
+      "sku_id": "292861",
+      "brand": "Drops villa",
+      "display_name": "Caramelos de menta sin azúcar Drops villa 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/292861",
+      "thumbnail": "https://www.dia.es/product_images/292861/292861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311562",
+      "sku_id": "311562",
+      "brand": "Orbit",
+      "display_name": "Orbit refresh tropical 7 uds",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/311562",
+      "thumbnail": "https://www.dia.es/product_images/311562/311562_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.18,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "257843",
+      "sku_id": "257843",
+      "brand": "Mentos",
+      "display_name": "Caramelos masticables sabor frutas Mentos 2 x 38 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/257843",
+      "thumbnail": "https://www.dia.es/product_images/257843/257843_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 23.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302570",
+      "sku_id": "302570",
+      "brand": "Orbit",
+      "display_name": "Chicles sabor hierbabuena sin azúcar Orbit 46 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/302570",
+      "thumbnail": "https://www.dia.es/product_images/302570/302570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "267967",
+      "sku_id": "267967",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles sabor menta fuerte sin azúcar Iceberg de Dia 44.8 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/267967",
+      "thumbnail": "https://www.dia.es/product_images/267967/267967_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 22.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0448,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291770",
+      "sku_id": "291770",
+      "brand": "Villa",
+      "display_name": "Caramelos rellenos de miel Villa 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/291770",
+      "thumbnail": "https://www.dia.es/product_images/291770/291770_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "139219",
+      "sku_id": "139219",
+      "brand": "Halls",
+      "display_name": "Caramelos sabor miel y limón Halls 2 x 32 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/139219",
+      "thumbnail": "https://www.dia.es/product_images/139219/139219_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 29.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "152517",
+      "sku_id": "152517",
+      "brand": "Respiral",
+      "display_name": "Caramelos de eucalipto y mentol Respiral 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/152517",
+      "thumbnail": "https://www.dia.es/product_images/152517/152517_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188068",
+      "sku_id": "188068",
+      "brand": "Respiral",
+      "display_name": "Caramelos de limón y mentol Respiral 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/188068",
+      "thumbnail": "https://www.dia.es/product_images/188068/188068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290844",
+      "sku_id": "290844",
+      "brand": "Mamba",
+      "display_name": "Caramelos masticables Mamba 106 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/290844",
+      "thumbnail": "https://www.dia.es/product_images/290844/290844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 12.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.106,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "246949",
+      "sku_id": "246949",
+      "brand": "Fiesta",
+      "display_name": "Piruletas rellenas con chicle Kojak Fiesta 105 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/246949",
+      "thumbnail": "https://www.dia.es/product_images/246949/246949_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292862",
+      "sku_id": "292862",
+      "brand": "Drops villa",
+      "display_name": "Caramelos de jengibre sin azúcar Drops villa 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/292862",
+      "thumbnail": "https://www.dia.es/product_images/292862/292862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 12.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "149699",
+      "sku_id": "149699",
+      "brand": "Pictolin",
+      "display_name": "Caramelos de eucalipto Pictolin 300 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/149699",
+      "thumbnail": "https://www.dia.es/product_images/149699/149699_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 8.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307542",
+      "sku_id": "307542",
+      "brand": "Migueláñez",
+      "display_name": "Chicles de melón Migueláñez 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/307542",
+      "thumbnail": "https://www.dia.es/product_images/307542/307542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 16.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "149700",
+      "sku_id": "149700",
+      "brand": "Pictolin",
+      "display_name": "Caramelos de eucalipto sin azúcar Pictolin 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/149700",
+      "thumbnail": "https://www.dia.es/product_images/149700/149700_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 11.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300677",
+      "sku_id": "300677",
+      "brand": "Vicks",
+      "display_name": "Caramelos doble acción Vicks 72 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/300677",
+      "thumbnail": "https://www.dia.es/product_images/300677/300677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 41.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "65608",
+      "sku_id": "65608",
+      "brand": "Orbit",
+      "display_name": "Chicles sabor hierbabuena sin azúcar Orbit 5 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/65608",
+      "thumbnail": "https://www.dia.es/product_images/65608/65608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.63,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "240682",
+      "sku_id": "240682",
+      "brand": "Trident",
+      "display_name": "Chicles sabor sandía sin azúcar Trident 23 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/240682",
+      "thumbnail": "https://www.dia.es/product_images/240682/240682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 43.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.023,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302573",
+      "sku_id": "302573",
+      "brand": "Orbit",
+      "display_name": "Chicles sabor menta sin azúcar Orbit 46 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/302573",
+      "thumbnail": "https://www.dia.es/product_images/302573/302573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296777",
+      "sku_id": "296777",
+      "brand": "Vidal",
+      "display_name": "Caramelos masticables dipper ball Vidal 70 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/296777",
+      "thumbnail": "https://www.dia.es/product_images/296777/296777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 14.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307318",
+      "sku_id": "307318",
+      "brand": "Trident",
+      "display_name": "Chicles sabor bubblemint sin azúcar Trident 24 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/307318",
+      "thumbnail": "https://www.dia.es/product_images/307318/307318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "66713",
+      "sku_id": "66713",
+      "brand": "Werther's",
+      "display_name": "Caramelos clásicos de nata sin azúcar Werther's 90 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/66713",
+      "thumbnail": "https://www.dia.es/product_images/66713/66713_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 27.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "65654",
+      "sku_id": "65654",
+      "brand": "Orbit",
+      "display_name": "Chicles sabor menta sin azúcar Orbit 5 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/65654",
+      "thumbnail": "https://www.dia.es/product_images/65654/65654_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 0.63,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "240680",
+      "sku_id": "240680",
+      "brand": "Trident",
+      "display_name": "Chicles sabor hierbabuena sin azúcar Trident 23 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/240680",
+      "thumbnail": "https://www.dia.es/product_images/240680/240680_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 43.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.023,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306642",
+      "sku_id": "306642",
+      "brand": "Pop ups",
+      "display_name": "Caramelos de fresa lollipops Pop ups 10 g (modelos diferentes)",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/306642",
+      "thumbnail": "https://www.dia.es/product_images/306642/306642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 199,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.01,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "118248",
+      "sku_id": "118248",
+      "brand": "Smint",
+      "display_name": "Caramelos de peppermint sin azúcar Smint 35 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/118248",
+      "thumbnail": "https://www.dia.es/product_images/118248/118248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 71.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309920",
+      "sku_id": "309920",
+      "brand": "Vidal",
+      "display_name": "Toffees sin azúcar Vidal 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/309920",
+      "thumbnail": "https://www.dia.es/product_images/309920/309920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 19.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312601",
+      "sku_id": "312601",
+      "brand": "Mentos",
+      "display_name": "Caramelos masticables sour tones Mentos 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/312601",
+      "thumbnail": "https://www.dia.es/product_images/312601/312601_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 14.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307739",
+      "sku_id": "307739",
+      "brand": "Dia El diablo",
+      "display_name": "Chicles energy Dia El diablo 16,8 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/307739",
+      "thumbnail": "https://www.dia.es/product_images/307739/307739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 61.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0168,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267966",
+      "sku_id": "267966",
+      "brand": "Iceberg de Dia",
+      "display_name": "Chicles sabor fresa sin azúcar Iceberg de Dia 44.8 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/267966",
+      "thumbnail": "https://www.dia.es/product_images/267966/267966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 22.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0448,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "174430",
+      "sku_id": "174430",
+      "brand": "Halls",
+      "display_name": "Caramelos sabor menta extra fuerte Halls 2 x 32 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/174430",
+      "thumbnail": "https://www.dia.es/product_images/174430/174430_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 31.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270411",
+      "sku_id": "270411",
+      "brand": "Pictolin",
+      "display_name": "Caramelos surtidos sabor frutas Pictolin 480 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/270411",
+      "thumbnail": "https://www.dia.es/product_images/270411/270411_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 6.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "243268",
+      "sku_id": "243268",
+      "brand": "Mentos",
+      "display_name": "Caramelos masticables fruit mix Mentos 160 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/243268",
+      "thumbnail": "https://www.dia.es/product_images/243268/243268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 13.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306958",
+      "sku_id": "306958",
+      "brand": "Pictolin",
+      "display_name": "Caramelos blanditos sabor toffee Pictolin 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/306958",
+      "thumbnail": "https://www.dia.es/product_images/306958/306958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 10.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "22672",
+      "sku_id": "22672",
+      "brand": "Halls",
+      "display_name": "Halls cítricos mix sin azúcar 32 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/22672",
+      "thumbnail": "https://www.dia.es/product_images/22672/22672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.13,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "129694",
+      "sku_id": "129694",
+      "brand": "Smint",
+      "display_name": "Caramelos de fresa sin azúcar Smint 35 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/129694",
+      "thumbnail": "https://www.dia.es/product_images/129694/129694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 65.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314422",
+      "sku_id": "314422",
+      "brand": "Sweet skulls",
+      "display_name": "Caramelos anillo calavera sabor fresa Sweet skulls 96 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/314422",
+      "thumbnail": "https://www.dia.es/product_images/314422/314422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 12.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.096,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307317",
+      "sku_id": "307317",
+      "brand": "Smint",
+      "display_name": "Caramelos de peppermint sin azúcar Smint 21 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/307317",
+      "thumbnail": "https://www.dia.es/product_images/307317/307317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 57.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.021,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212331",
+      "sku_id": "212331",
+      "brand": "Werther's",
+      "display_name": "Caramelos clásicos de toffee con chocolate Werther's 120 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/212331",
+      "thumbnail": "https://www.dia.es/product_images/212331/212331_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 17.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "255835",
+      "sku_id": "255835",
+      "brand": "Bubbaloo",
+      "display_name": "Chicles sabor fresa Bubbaloo 38 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/255835",
+      "thumbnail": "https://www.dia.es/product_images/255835/255835_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 31.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.038,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303184",
+      "sku_id": "303184",
+      "brand": "Skittles",
+      "display_name": "Caramelos masticables sabor fruta ácida fruits Skittles 152 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/303184",
+      "thumbnail": "https://www.dia.es/product_images/303184/303184_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 20.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.152,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312599",
+      "sku_id": "312599",
+      "brand": "Orbit",
+      "display_name": "Chicles hierbabuena sin azúcar Orbit 21 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/312599",
+      "thumbnail": "https://www.dia.es/product_images/312599/312599_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "28443",
+      "sku_id": "28443",
+      "brand": "Pez",
+      "display_name": "Caramelo comprimido Pez 26 g (diferentes modelos)",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/28443",
+      "thumbnail": "https://www.dia.es/product_images/28443/28443_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 76.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.026,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "124500",
+      "sku_id": "124500",
+      "brand": "Mentolin",
+      "display_name": "Caramelos de menta fresca Mentolin 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/124500",
+      "thumbnail": "https://www.dia.es/product_images/124500/124500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 10.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308116",
+      "sku_id": "308116",
+      "brand": "Trident",
+      "display_name": "Chicles sabor menta 60 minutos sin azúcar Trident 22 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/308116",
+      "thumbnail": "https://www.dia.es/product_images/308116/308116_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 56.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.022,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "100305",
+      "sku_id": "100305",
+      "brand": "Orbit",
+      "display_name": "Chicles sabor hierbabuena sin azúcar Orbit 14 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/100305",
+      "thumbnail": "https://www.dia.es/product_images/100305/100305_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 92.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.014,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17951",
+      "sku_id": "17951",
+      "brand": "Smint",
+      "display_name": "Pastillas de menta sin azúcar Smint 8 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/17951",
+      "thumbnail": "https://www.dia.es/product_images/17951/17951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 243.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.008,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304662",
+      "sku_id": "304662",
+      "brand": "Pectol",
+      "display_name": "Caramelos de eucalipto y mentol sin azúcar Pectol 93 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/304662",
+      "thumbnail": "https://www.dia.es/product_images/304662/304662_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 19.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302626",
+      "sku_id": "302626",
+      "brand": "Orbit",
+      "display_name": "Chicles sabor bubblemint sin azúcar Orbit 46 unidades",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chicles-y-caramelos/p/302626",
+      "thumbnail": "https://www.dia.es/product_images/302626/302626_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

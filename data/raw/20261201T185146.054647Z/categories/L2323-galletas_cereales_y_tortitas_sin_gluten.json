@@ -1,0 +1,286 @@
+{
+  "id": "L2323",
+  "name": "Galletas, cereales y tortitas sin gluten",
+  "products": [
+    {
+      "id": "303807",
+      "sku_id": "303807",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas sabor mantequilla sin gluten Dia Galleteca 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/303807",
+      "thumbnail": "https://www.dia.es/product_images/303807/303807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 13.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307898",
+      "sku_id": "307898",
+      "brand": "Bicentury",
+      "display_name": "Mini tortitas de maíz Bicentury 65 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/307898",
+      "thumbnail": "https://www.dia.es/product_images/307898/307898_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 19.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303559",
+      "sku_id": "303559",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas con pepitas de chocolate sin gluten Dia Galleteca 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/303559",
+      "thumbnail": "https://www.dia.es/product_images/303559/303559_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 13.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305934",
+      "sku_id": "305934",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas María con chocolate sin gluten Dia Galleteca 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/305934",
+      "thumbnail": "https://www.dia.es/product_images/305934/305934_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309170",
+      "sku_id": "309170",
+      "brand": "Esgir",
+      "display_name": "Muesli crujiente con cacao sin gluten Esgir 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309170",
+      "thumbnail": "https://www.dia.es/product_images/309170/309170_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309169",
+      "sku_id": "309169",
+      "brand": "Esgir",
+      "display_name": "Salvado de avena sin gluten Esgir 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-cereales-y-tortitas-sin-gluten/p/309169",
+      "thumbnail": "https://www.dia.es/product_images/309169/309169_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303998",
+      "sku_id": "303998",
+      "brand": "Gran Dia",
+      "display_name": "Cereales rellenos con cacao y avellana sin gluten Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/303998",
+      "thumbnail": "https://www.dia.es/product_images/303998/303998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269876",
+      "sku_id": "269876",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de arroz integral con chocolate negro 0% azúcares Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/269876",
+      "thumbnail": "https://www.dia.es/product_images/269876/269876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 24.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "239441",
+      "sku_id": "239441",
+      "brand": "Ecocesta",
+      "display_name": "Tortitas de arroz y quinoa Ecocesta 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/239441",
+      "thumbnail": "https://www.dia.es/product_images/239441/239441_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 16.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "84027",
+      "sku_id": "84027",
+      "brand": "Bicentury",
+      "display_name": "Tortitas de maíz Bicentury 130 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/tortitas/p/84027",
+      "thumbnail": "https://www.dia.es/product_images/84027/84027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 14.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "164754",
+      "sku_id": "164754",
+      "brand": "Gullón",
+      "display_name": "Galletas maría sin gluten Gullón 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/164754",
+      "thumbnail": "https://www.dia.es/product_images/164754/164754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309168",
+      "sku_id": "309168",
+      "brand": "Esgir",
+      "display_name": "Muesli crujiente alto en proteínas sin gluten Esgir 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309168",
+      "thumbnail": "https://www.dia.es/product_images/309168/309168_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 11.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191844",
+      "sku_id": "191844",
+      "brand": "Nestlé",
+      "display_name": "Cereales copos de maíz corn flakes sin gluten Nestlé 375 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales/p/191844",
+      "thumbnail": "https://www.dia.es/product_images/191844/191844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 11.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303758",
+      "sku_id": "303758",
+      "brand": "Gran Dia",
+      "display_name": "Copos de avena 100% integral sin gluten Gran Dia 500 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/303758",
+      "thumbnail": "https://www.dia.es/product_images/303758/303758_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 4.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

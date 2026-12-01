@@ -1,0 +1,626 @@
+{
+  "id": "L2167",
+  "name": "Lavavajillas",
+  "products": [
+    {
+      "id": "273987",
+      "sku_id": "273987",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas ultra Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/273987",
+      "thumbnail": "https://www.dia.es/product_images/273987/273987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 0.92,
+      "price_per_unit": 1.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "151954",
+      "sku_id": "151954",
+      "brand": "Flota",
+      "display_name": "Lavavajillas Flota 1,1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/151954",
+      "thumbnail": "https://www.dia.es/product_images/151954/151954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "227325",
+      "sku_id": "227325",
+      "brand": "Fairy",
+      "display_name": "Fairy 520 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/227325",
+      "thumbnail": "https://www.dia.es/product_images/227325/227325_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298246",
+      "sku_id": "298246",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas diluido Dia Super Paco 1,3 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298246",
+      "thumbnail": "https://www.dia.es/product_images/298246/298246_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.88,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298251",
+      "sku_id": "298251",
+      "brand": "Dia Super Paco",
+      "display_name": "Pastillas lavavajillas excellece Dia Super Paco 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298251",
+      "thumbnail": "https://www.dia.es/product_images/298251/298251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298249",
+      "sku_id": "298249",
+      "brand": "Dia Super Paco",
+      "display_name": "Pastillas lavavajillas todo en uno Dia Super Paco 36 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298249",
+      "thumbnail": "https://www.dia.es/product_images/298249/298249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 3.54,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "160996",
+      "sku_id": "160996",
+      "brand": "Fairy",
+      "display_name": "Fairy 1,25 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/160996",
+      "thumbnail": "https://www.dia.es/product_images/160996/160996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 3.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273995",
+      "sku_id": "273995",
+      "brand": "Dia Super Paco",
+      "display_name": "Gel para lavavajillas Dia Super Paco 36 lavados 648 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/273995",
+      "thumbnail": "https://www.dia.es/product_images/273995/273995_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 4.09,
+      "price_per_unit": 6.31,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298253",
+      "sku_id": "298253",
+      "brand": "Dia Super Paco",
+      "display_name": "Ambientador para lavavajillas limón Dia Super Paco 6 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298253",
+      "thumbnail": "https://www.dia.es/product_images/298253/298253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 125,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298252",
+      "sku_id": "298252",
+      "brand": "Dia Super Paco",
+      "display_name": "Sal para lavavajillas Dia Super Paco 2 Kg",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298252",
+      "thumbnail": "https://www.dia.es/product_images/298252/298252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26327",
+      "sku_id": "26327",
+      "brand": "Dia Super Paco",
+      "display_name": "Abrillantador para lavavajillas Dia Super Paco 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/26327",
+      "thumbnail": "https://www.dia.es/product_images/26327/26327_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304069",
+      "sku_id": "304069",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas aloe y pepino Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/304069",
+      "thumbnail": "https://www.dia.es/product_images/304069/304069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 2.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304071",
+      "sku_id": "304071",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas ultra poder Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/304071",
+      "thumbnail": "https://www.dia.es/product_images/304071/304071_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 0.92,
+      "price_per_unit": 1.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73780",
+      "sku_id": "73780",
+      "brand": "Finish",
+      "display_name": "Limpiador para lavavajillas Finish 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/73780",
+      "thumbnail": "https://www.dia.es/product_images/73780/73780_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "271795",
+      "sku_id": "271795",
+      "brand": "Fairy",
+      "display_name": "Pastillas lavavajillas ultra Fairy 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/271795",
+      "thumbnail": "https://www.dia.es/product_images/271795/271795_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "274026",
+      "sku_id": "274026",
+      "brand": "Dia Super Paco",
+      "display_name": "Pastillas lavavajillas Dia Super Paco 40 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/274026",
+      "thumbnail": "https://www.dia.es/product_images/274026/274026_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 0.09,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "299113",
+      "sku_id": "299113",
+      "brand": "Finish",
+      "display_name": "Pastillas lavavajillas quantum Finish 40 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/299113",
+      "thumbnail": "https://www.dia.es/product_images/299113/299113_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 0.2,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "304535",
+      "sku_id": "304535",
+      "brand": "Fairy",
+      "display_name": "Pastillas lavavajillas Fairy 56 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/304535",
+      "thumbnail": "https://www.dia.es/product_images/304535/304535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289195",
+      "sku_id": "289195",
+      "brand": "Somat",
+      "display_name": "Gel para lavavajillas Somat 40 lavados 640 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/289195",
+      "thumbnail": "https://www.dia.es/product_images/289195/289195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 6.89,
+      "price_per_unit": 10.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290672",
+      "sku_id": "290672",
+      "brand": "Fairy",
+      "display_name": "Fairy 3 en 1 limón 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/290672",
+      "thumbnail": "https://www.dia.es/product_images/290672/290672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 8.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298236",
+      "sku_id": "298236",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas a mano concentrado lavanda y romero Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298236",
+      "thumbnail": "https://www.dia.es/product_images/298236/298236_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 2.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310166",
+      "sku_id": "310166",
+      "brand": "Fairy",
+      "display_name": "Pastillas lavavajillas platinium plus Fairy 25 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/310166",
+      "thumbnail": "https://www.dia.es/product_images/310166/310166_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 8.29,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298237",
+      "sku_id": "298237",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas a mano concentrado rosa mosqueta Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298237",
+      "thumbnail": "https://www.dia.es/product_images/298237/298237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 0.29,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290033",
+      "sku_id": "290033",
+      "brand": "Fairy",
+      "display_name": "Fairy maxi poder 450 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/290033",
+      "thumbnail": "https://www.dia.es/product_images/290033/290033_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 6.64,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305858",
+      "sku_id": "305858",
+      "brand": "Finish",
+      "display_name": "Pastillas lavavajillas ultimate Finish 13 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/305858",
+      "thumbnail": "https://www.dia.es/product_images/305858/305858_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.38,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298247",
+      "sku_id": "298247",
+      "brand": "Dia Super Paco",
+      "display_name": "Lavavajillas probioticos Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/298247",
+      "thumbnail": "https://www.dia.es/product_images/298247/298247_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296097",
+      "sku_id": "296097",
+      "brand": "Somat",
+      "display_name": "Gel para lavavajillas Somat 960 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/296097",
+      "thumbnail": "https://www.dia.es/product_images/296097/296097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 10.93,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273150",
+      "sku_id": "273150",
+      "brand": "Fairy",
+      "display_name": "Fairy 654 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/273150",
+      "thumbnail": "https://www.dia.es/product_images/273150/273150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 4.35,
+      "price_per_unit": 0.67,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309887",
+      "sku_id": "309887",
+      "brand": "Finish",
+      "display_name": "Pastillas lavavajillas ultimate plus Finish 22 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/309887",
+      "thumbnail": "https://www.dia.es/product_images/309887/309887_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 0.23,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310050",
+      "sku_id": "310050",
+      "brand": "Finish",
+      "display_name": "Pastillas lavavajillas ultimate Finish 32 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/310050",
+      "thumbnail": "https://www.dia.es/product_images/310050/310050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 0.22,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225301",
+      "sku_id": "225301",
+      "brand": "Finish",
+      "display_name": "Lavavajillas máquina todo en 1 limón Finish 35 lavados 700 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/225301",
+      "thumbnail": "https://www.dia.es/product_images/225301/225301_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        }
+      ],
+      "price": 7.49,
+      "price_per_unit": 10.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

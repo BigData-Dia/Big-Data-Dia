@@ -1,0 +1,786 @@
+{
+  "id": "L2012",
+  "name": "Paté y sobrasada",
+  "products": [
+    {
+      "id": "308158",
+      "sku_id": "308158",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Sobrasada de Mallorca Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/308158",
+      "thumbnail": "https://www.dia.es/product_images/308158/308158_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306350",
+      "sku_id": "306350",
+      "brand": "La piara",
+      "display_name": "Paté clásico La piara 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/306350",
+      "thumbnail": "https://www.dia.es/product_images/306350/306350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39998",
+      "sku_id": "39998",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté a las finas hierbas Dia Nuestra Alacena 125 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/39998",
+      "thumbnail": "https://www.dia.es/product_images/39998/39998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 0.86,
+      "price_per_unit": 6.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293539",
+      "sku_id": "293539",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de atún Dia Nuestra Alacena 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/293539",
+      "thumbnail": "https://www.dia.es/product_images/293539/293539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39997",
+      "sku_id": "39997",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté a la pimienta Dia Nuestra Alacena 125 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/39997",
+      "thumbnail": "https://www.dia.es/product_images/39997/39997_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 0.86,
+      "price_per_unit": 6.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307264",
+      "sku_id": "307264",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de cerdo suave Dia Nuestra Alacena 3 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307264",
+      "thumbnail": "https://www.dia.es/product_images/307264/307264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280341",
+      "sku_id": "280341",
+      "brand": "Aoste",
+      "display_name": "Mousse de pato Aoste 100 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/280341",
+      "thumbnail": "https://www.dia.es/product_images/280341/280341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 20.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302297",
+      "sku_id": "302297",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de mejillones en escabeche Dia Nuestra Alacena 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302297",
+      "thumbnail": "https://www.dia.es/product_images/302297/302297_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 13.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295196",
+      "sku_id": "295196",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de queso azul con cebolla caramelizada Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/295196",
+      "thumbnail": "https://www.dia.es/product_images/295196/295196_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "123844",
+      "sku_id": "123844",
+      "brand": "La piara",
+      "display_name": "Paté ibérico La piara 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/123844",
+      "thumbnail": "https://www.dia.es/product_images/123844/123844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295195",
+      "sku_id": "295195",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de queso de cabra con anacardos Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/295195",
+      "thumbnail": "https://www.dia.es/product_images/295195/295195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284",
+      "sku_id": "284",
+      "brand": "La piara",
+      "display_name": "Paté La piara Tapa Negra 3 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/284",
+      "thumbnail": "https://www.dia.es/product_images/284/284_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 17.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57938",
+      "sku_id": "57938",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de campaña Dia Nuestra Alacena 125 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/57938",
+      "thumbnail": "https://www.dia.es/product_images/57938/57938_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 8.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187340",
+      "sku_id": "187340",
+      "brand": "Argal",
+      "display_name": "Paté de cerdo original Argal 3 x 83 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/187340",
+      "thumbnail": "https://www.dia.es/product_images/187340/187340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 9.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286536",
+      "sku_id": "286536",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de anchoa Dia Nuestra Alacena 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/286536",
+      "thumbnail": "https://www.dia.es/product_images/286536/286536_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.13,
+      "price_per_unit": 10.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286535",
+      "sku_id": "286535",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de salmón Dia Nuestra Alacena 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/286535",
+      "thumbnail": "https://www.dia.es/product_images/286535/286535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 13.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293538",
+      "sku_id": "293538",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de cerdo intenso Dia Nuestra Alacena 3 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/293538",
+      "thumbnail": "https://www.dia.es/product_images/293538/293538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57937",
+      "sku_id": "57937",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de cerdo ibérico Dia Nuestra Alacena 125 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/57937",
+      "thumbnail": "https://www.dia.es/product_images/57937/57937_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 9.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311560",
+      "sku_id": "311560",
+      "brand": "La piara",
+      "display_name": "Paté a la trufa La piara 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/311560",
+      "thumbnail": "https://www.dia.es/product_images/311560/311560_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302924",
+      "sku_id": "302924",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de cerdo ibérico con higos Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302924",
+      "thumbnail": "https://www.dia.es/product_images/302924/302924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "61982",
+      "sku_id": "61982",
+      "brand": "Mina",
+      "display_name": "Paté clásico Mina 3 x 80 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/61982",
+      "thumbnail": "https://www.dia.es/product_images/61982/61982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 9.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "213550",
+      "sku_id": "213550",
+      "brand": "Martiko",
+      "display_name": "Paté de pato superior Martiko 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/213550",
+      "thumbnail": "https://www.dia.es/product_images/213550/213550_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 22.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307382",
+      "sku_id": "307382",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté olivada Dia Nuestra Alacena 135 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307382",
+      "thumbnail": "https://www.dia.es/product_images/307382/307382_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 12.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.135,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312576",
+      "sku_id": "312576",
+      "brand": "La cuina",
+      "display_name": "Paté dúo pimienta y finas hierbas La Cuina 2 x 50 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/312576",
+      "thumbnail": "https://www.dia.es/product_images/312576/312576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286534",
+      "sku_id": "286534",
+      "brand": "Dia Vegedia",
+      "display_name": "Paté de verduras braseadas Dia Vegedia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/286534",
+      "thumbnail": "https://www.dia.es/product_images/286534/286534_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 13.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262",
+      "sku_id": "262",
+      "brand": "La piara",
+      "display_name": "Paté La piara Tapa Negra 225 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/262",
+      "thumbnail": "https://www.dia.es/product_images/262/262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 16.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311559",
+      "sku_id": "311559",
+      "brand": "La piara",
+      "display_name": "Paté La piara Tapa Negra 115 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/311559",
+      "thumbnail": "https://www.dia.es/product_images/311559/311559_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 16.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307248",
+      "sku_id": "307248",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de boletus Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307248",
+      "thumbnail": "https://www.dia.es/product_images/307248/307248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312577",
+      "sku_id": "312577",
+      "brand": "La cuina",
+      "display_name": "Paté dúo trufa y cebolla La Cuina 2 x 50 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/312577",
+      "thumbnail": "https://www.dia.es/product_images/312577/312577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 14.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302923",
+      "sku_id": "302923",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de cerdo ibérico con trufa Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302923",
+      "thumbnail": "https://www.dia.es/product_images/302923/302923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307381",
+      "sku_id": "307381",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paté de sardinas Dia Nuestra Alacena 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307381",
+      "thumbnail": "https://www.dia.es/product_images/307381/307381_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.13,
+      "price_per_unit": 10.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "175216",
+      "sku_id": "175216",
+      "brand": "Apis",
+      "display_name": "Paté suave Apis 3 x 80 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/175216",
+      "thumbnail": "https://www.dia.es/product_images/175216/175216_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 9.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306190",
+      "sku_id": "306190",
+      "brand": "Argal",
+      "display_name": "Paté de cerdo ibérico Argal 3 x 83 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/306190",
+      "thumbnail": "https://www.dia.es/product_images/306190/306190_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302925",
+      "sku_id": "302925",
+      "brand": "Selección de Dia",
+      "display_name": "Crema de cerdo ibérico con moscatel Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/302925",
+      "thumbnail": "https://www.dia.es/product_images/302925/302925_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307246",
+      "sku_id": "307246",
+      "brand": "Selección de Dia",
+      "display_name": "Crema tartufata Selección de Dia 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/307246",
+      "thumbnail": "https://www.dia.es/product_images/307246/307246_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311558",
+      "sku_id": "311558",
+      "brand": "La piara",
+      "display_name": "Crema de jamón york La piara 3 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/311558",
+      "thumbnail": "https://www.dia.es/product_images/311558/311558_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 10.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303493",
+      "sku_id": "303493",
+      "brand": "Carlota Organic",
+      "display_name": "Paté vegetal de tomate y albahaca Carlota Organic 110 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/303493",
+      "thumbnail": "https://www.dia.es/product_images/303493/303493_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129843",
+      "sku_id": "129843",
+      "brand": "La piara",
+      "display_name": "Crema de atún La piara 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/129843",
+      "thumbnail": "https://www.dia.es/product_images/129843/129843_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 27.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311561",
+      "sku_id": "311561",
+      "brand": "La piara",
+      "display_name": "Crema de atún suave La piara 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/pate-y-sobrasada/p/311561",
+      "thumbnail": "https://www.dia.es/product_images/311561/311561_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 12.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "L2343",
+  "name": "Fuet y salchichón",
+  "products": [
+    {
+      "id": "274137",
+      "sku_id": "274137",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Espetec extra Dia Nuestra Alacena 170 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/274137",
+      "thumbnail": "https://www.dia.es/product_images/274137/274137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 9.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274140",
+      "sku_id": "274140",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón extra Dia Nuestra Alacena 2 x 100 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/274140",
+      "thumbnail": "https://www.dia.es/product_images/274140/274140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 7.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303639",
+      "sku_id": "303639",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Longaniza payés extra Dia Nuestra Alacena 2 x 50 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/303639",
+      "thumbnail": "https://www.dia.es/product_images/303639/303639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.53,
+      "price_per_unit": 15.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311315",
+      "sku_id": "311315",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón a la pimienta Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/311315",
+      "thumbnail": "https://www.dia.es/product_images/311315/311315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 16.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37114",
+      "sku_id": "37114",
+      "brand": "Casa Tarradellas",
+      "display_name": "Espetec Casa Tarradellas 180 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/37114",
+      "thumbnail": "https://www.dia.es/product_images/37114/37114_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 14.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274138",
+      "sku_id": "274138",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Fuet extra Dia Nuestra Alacena 2 x 170 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/274138",
+      "thumbnail": "https://www.dia.es/product_images/274138/274138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 3.54,
+      "price_per_unit": 10.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274141",
+      "sku_id": "274141",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salami extra Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/274141",
+      "thumbnail": "https://www.dia.es/product_images/274141/274141_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 7.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297911",
+      "sku_id": "297911",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mini fuet Dia Nuestra Alacena 50 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/297911",
+      "thumbnail": "https://www.dia.es/product_images/297911/297911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311308",
+      "sku_id": "311308",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Fuet ya cortado Dia Nuestra Alacena 80 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/311308",
+      "thumbnail": "https://www.dia.es/product_images/311308/311308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 21.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274186",
+      "sku_id": "274186",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón ibérico extra Dia Nuestra Alacena 2 x 60 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/274186",
+      "thumbnail": "https://www.dia.es/product_images/274186/274186_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 19.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27468",
+      "sku_id": "27468",
+      "brand": "Elpozo",
+      "display_name": "Longaniza imperial clásica Elpozo 250 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/27468",
+      "thumbnail": "https://www.dia.es/product_images/27468/27468_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297914",
+      "sku_id": "297914",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mini fuet de pavo Dia Nuestra Alacena 50 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/297914",
+      "thumbnail": "https://www.dia.es/product_images/297914/297914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 23.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273991",
+      "sku_id": "273991",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chorizo y salchichón extra Dia Nuestra Alacena 2 x 100 g",
+      "share_url": "https://www.dia.es/charcuteria/lomo-y-chorizo/p/273991",
+      "thumbnail": "https://www.dia.es/product_images/273991/273991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 11.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "176887",
+      "sku_id": "176887",
+      "brand": "Elpozo",
+      "display_name": "Salchichón nobleza Elpozo 65 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/176887",
+      "thumbnail": "https://www.dia.es/product_images/176887/176887_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 15.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301722",
+      "sku_id": "301722",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de salchichón extra 50% duroc Dia Nuestra Alacena 80 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/301722",
+      "thumbnail": "https://www.dia.es/product_images/301722/301722_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 22.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307745",
+      "sku_id": "307745",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón ya cortado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/307745",
+      "thumbnail": "https://www.dia.es/product_images/307745/307745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148578",
+      "sku_id": "148578",
+      "brand": "Revilla",
+      "display_name": "Salami extra Revilla 65 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/148578",
+      "thumbnail": "https://www.dia.es/product_images/148578/148578_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 15.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303395",
+      "sku_id": "303395",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Salchichón de pavo extra Dia Nuestra Alacena 2 x 60 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/303395",
+      "thumbnail": "https://www.dia.es/product_images/303395/303395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.24,
+      "price_per_unit": 18.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306081",
+      "sku_id": "306081",
+      "brand": "Villar",
+      "display_name": "Salchichón de cebo ibérico extra Villar 90 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/306081",
+      "thumbnail": "https://www.dia.es/product_images/306081/306081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 27.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "42200",
+      "sku_id": "42200",
+      "brand": "Elpozo",
+      "display_name": "Longaniza de pavo imperial Elpozo 230 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/42200",
+      "thumbnail": "https://www.dia.es/product_images/42200/42200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "229187",
+      "sku_id": "229187",
+      "brand": "Navidul",
+      "display_name": "Salchichón ibérico gran selección Navidul 100 g",
+      "share_url": "https://www.dia.es/charcuteria/fuet-y-salchichon/p/229187",
+      "thumbnail": "https://www.dia.es/product_images/229187/229187_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 28.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "L2276",
+  "name": "Cápsulas compatibles Tassimo",
+  "products": [
+    {
+      "id": "228020",
+      "sku_id": "228020",
+      "brand": "Marcilla",
+      "display_name": "Cápsulas de café espresso Marcilla Tassimo 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-tassimo/p/228020",
+      "thumbnail": "https://www.dia.es/product_images/228020/228020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2276",
+          "name": "Cápsulas compatibles Tassimo"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 0.37,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "228021",
+      "sku_id": "228021",
+      "brand": "Marcilla",
+      "display_name": "Cápsulas de café con leche Marcilla 16 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-tassimo/p/228021",
+      "thumbnail": "https://www.dia.es/product_images/228021/228021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2276",
+          "name": "Cápsulas compatibles Tassimo"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 0.37,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

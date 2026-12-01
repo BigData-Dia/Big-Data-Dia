@@ -1,0 +1,1606 @@
+{
+  "id": "L2026",
+  "name": "Conservas de verduras",
+  "products": [
+    {
+      "id": "303537",
+      "sku_id": "303537",
+      "brand": "Dia Vegecampo",
+      "display_name": "Maíz dulce Dia Vegecampo 3 x 70 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/303537",
+      "thumbnail": "https://www.dia.es/product_images/303537/303537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283024",
+      "sku_id": "283024",
+      "brand": "Dia Vegecampo",
+      "display_name": "Patatas cocidas enteras Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/283024",
+      "thumbnail": "https://www.dia.es/product_images/283024/283024_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 4.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "46598",
+      "sku_id": "46598",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimientos del piquillo en tiras con ajo Dia Vegecampo 225 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/46598",
+      "thumbnail": "https://www.dia.es/product_images/46598/46598_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.01,
+      "price_per_unit": 4.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309076",
+      "sku_id": "309076",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimientos asados en tiras Dia Vegecampo 3 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/309076",
+      "thumbnail": "https://www.dia.es/product_images/309076/309076_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "47592",
+      "sku_id": "47592",
+      "brand": "Dia Vegecampo",
+      "display_name": "Maíz dulce Dia Vegecampo 3 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/47592",
+      "thumbnail": "https://www.dia.es/product_images/47592/47592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1666",
+      "sku_id": "1666",
+      "brand": "Dia Vegecampo",
+      "display_name": "Champiñones laminados Dia Vegecampo 185 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/1666",
+      "thumbnail": "https://www.dia.es/product_images/1666/1666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "245783",
+      "sku_id": "245783",
+      "brand": "Dia Vegecampo",
+      "display_name": "Espárragos blancos delgados Dia Vegecampo 110 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/245783",
+      "thumbnail": "https://www.dia.es/product_images/245783/245783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 12.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "171371",
+      "sku_id": "171371",
+      "brand": "Dia Vegecampo",
+      "display_name": "Judías verdes redondas Dia Vegecampo 360 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/171371",
+      "thumbnail": "https://www.dia.es/product_images/171371/171371_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 3.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13049",
+      "sku_id": "13049",
+      "brand": "Dia Vegecampo",
+      "display_name": "Judías verdes planas Dia Vegecampo 360 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/13049",
+      "thumbnail": "https://www.dia.es/product_images/13049/13049_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 3.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16543",
+      "sku_id": "16543",
+      "brand": "Dia Vegecampo",
+      "display_name": "Zanahoria en tiras Dia Vegecampo 180 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/16543",
+      "thumbnail": "https://www.dia.es/product_images/16543/16543_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12577",
+      "sku_id": "12577",
+      "brand": "Dia Vegecampo",
+      "display_name": "Remolacha en rodajas Dia Vegecampo 180 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/12577",
+      "thumbnail": "https://www.dia.es/product_images/12577/12577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17770",
+      "sku_id": "17770",
+      "brand": "Dia Vegecampo",
+      "display_name": "Macedonia de verduras Dia Vegecampo 325 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/17770",
+      "thumbnail": "https://www.dia.es/product_images/17770/17770_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135483",
+      "sku_id": "135483",
+      "brand": "Dia Vegecampo",
+      "display_name": "Yemas de espárragos gruesas Dia Vegecampo 110 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/135483",
+      "thumbnail": "https://www.dia.es/product_images/135483/135483_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 13.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286118",
+      "sku_id": "286118",
+      "brand": "Dia Vegecampo",
+      "display_name": "Tomate seco en aceite Dia Vegecampo 110 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/286118",
+      "thumbnail": "https://www.dia.es/product_images/286118/286118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 19.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303158",
+      "sku_id": "303158",
+      "brand": "Dia Vegecampo",
+      "display_name": "Yemas de espárragos delgadas Dia Vegecampo 110 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/303158",
+      "thumbnail": "https://www.dia.es/product_images/303158/303158_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308694",
+      "sku_id": "308694",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cebolla caramelizada Dia Vegecampo 210 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/308694",
+      "thumbnail": "https://www.dia.es/product_images/308694/308694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 8.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "46586",
+      "sku_id": "46586",
+      "brand": "Dia Vegecampo",
+      "display_name": "Guisantes muy finos Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/46586",
+      "thumbnail": "https://www.dia.es/product_images/46586/46586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 3.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19403",
+      "sku_id": "19403",
+      "brand": null,
+      "display_name": "Mazorcas de maíz dulce cocidas 400 g",
+      "share_url": "https://www.dia.es/verduras/conservas-de-verduras/p/19403",
+      "thumbnail": "https://www.dia.es/product_images/19403/19403_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287789",
+      "sku_id": "287789",
+      "brand": "Dia Vegecampo",
+      "display_name": "Guisantes medianos Dia Vegecampo 3 x 130 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/287789",
+      "thumbnail": "https://www.dia.es/product_images/287789/287789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17962",
+      "sku_id": "17962",
+      "brand": null,
+      "display_name": "Remolacha cocida al vacío 500 g",
+      "share_url": "https://www.dia.es/verduras/conservas-de-verduras/p/17962",
+      "thumbnail": "https://www.dia.es/product_images/17962/17962_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 2.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57465",
+      "sku_id": "57465",
+      "brand": "Dia Vegecampo",
+      "display_name": "Acelgas Dia Vegecampo 425 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/57465",
+      "thumbnail": "https://www.dia.es/product_images/57465/57465_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 4.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301584",
+      "sku_id": "301584",
+      "brand": "Dia Vegecampo",
+      "display_name": "Espinacas Dia Vegecampo 425 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/301584",
+      "thumbnail": "https://www.dia.es/product_images/301584/301584_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299093",
+      "sku_id": "299093",
+      "brand": "Rioverde",
+      "display_name": "Remolacha en tiras Rioverde 180 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/299093",
+      "thumbnail": "https://www.dia.es/product_images/299093/299093_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 9.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276527",
+      "sku_id": "276527",
+      "brand": "Dia Vegecampo",
+      "display_name": "Corazones de alcachofa Dia Vegecampo 240 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/276527",
+      "thumbnail": "https://www.dia.es/product_images/276527/276527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264288",
+      "sku_id": "264288",
+      "brand": "Dia Vegecampo",
+      "display_name": "Corazones de alcachofas Dia Vegecampo 165 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/264288",
+      "thumbnail": "https://www.dia.es/product_images/264288/264288_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 10.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "4118",
+      "sku_id": "4118",
+      "brand": "Dia Vegecampo",
+      "display_name": "Espárragos blancos medianos Dia Vegecampo 205 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/4118",
+      "thumbnail": "https://www.dia.es/product_images/4118/4118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.205,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304400",
+      "sku_id": "304400",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada de garbanzos y verduras Dia Vegecampo 370 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/304400",
+      "thumbnail": "https://www.dia.es/product_images/304400/304400_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215665",
+      "sku_id": "215665",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimientos del piquillo enteros Dia Vegecampo 260 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/215665",
+      "thumbnail": "https://www.dia.es/product_images/215665/215665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.37,
+      "price_per_unit": 5.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1302",
+      "sku_id": "1302",
+      "brand": "Dia Vegecampo",
+      "display_name": "Champiñones enteros Dia Vegecampo 185 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/1302",
+      "thumbnail": "https://www.dia.es/product_images/1302/1302_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 7.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299877",
+      "sku_id": "299877",
+      "brand": "Dia Vegecampo",
+      "display_name": "Surtido de setas Dia Vegecampo 160 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/299877",
+      "thumbnail": "https://www.dia.es/product_images/299877/299877_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 9.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "52958",
+      "sku_id": "52958",
+      "brand": "Dia Vegecampo",
+      "display_name": "Espárragos blancos muy gruesos 6/12 piezas Dia Vegecampo 325 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/52958",
+      "thumbnail": "https://www.dia.es/product_images/52958/52958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 10.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288798",
+      "sku_id": "288798",
+      "brand": "Dia Vegecampo",
+      "display_name": "Palmitos enteros Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/288798",
+      "thumbnail": "https://www.dia.es/product_images/288798/288798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 10.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275942",
+      "sku_id": "275942",
+      "brand": "Alsur",
+      "display_name": "Ensalada de pimientos Alsur 355 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/275942",
+      "thumbnail": "https://www.dia.es/product_images/275942/275942_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.355,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57466",
+      "sku_id": "57466",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cardo Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/57466",
+      "thumbnail": "https://www.dia.es/product_images/57466/57466_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 4.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53199",
+      "sku_id": "53199",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada china Dia Vegecampo 180 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/53199",
+      "thumbnail": "https://www.dia.es/product_images/53199/53199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.23,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "2596",
+      "sku_id": "2596",
+      "brand": "Bonduelle",
+      "display_name": "Maíz dulce Bonduelle 3 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/2596",
+      "thumbnail": "https://www.dia.es/product_images/2596/2596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.84,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299990",
+      "sku_id": "299990",
+      "brand": "Diamir",
+      "display_name": "Brotes de soja verde Diamir 180 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/299990",
+      "thumbnail": "https://www.dia.es/product_images/299990/299990_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 8.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304401",
+      "sku_id": "304401",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada de alubias y verduras Dia Vegecampo 370 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/304401",
+      "thumbnail": "https://www.dia.es/product_images/304401/304401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276528",
+      "sku_id": "276528",
+      "brand": "Dia Vegecampo",
+      "display_name": "Corazones de alcachofas Dia Vegecampo 330 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/276528",
+      "thumbnail": "https://www.dia.es/product_images/276528/276528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 8.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303595",
+      "sku_id": "303595",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pimientos del piquillo rojo y verde en tiras Dia Vegecampo 275 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/303595",
+      "thumbnail": "https://www.dia.es/product_images/303595/303595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "230798",
+      "sku_id": "230798",
+      "brand": "Bonduelle",
+      "display_name": "Maíz dulce Bonduelle 3 x 70 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/230798",
+      "thumbnail": "https://www.dia.es/product_images/230798/230798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "100879",
+      "sku_id": "100879",
+      "brand": "Dia Vegecampo",
+      "display_name": "Corazones de alcachofas Dia Vegecampo 115 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/100879",
+      "thumbnail": "https://www.dia.es/product_images/100879/100879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 15.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57005",
+      "sku_id": "57005",
+      "brand": "Dia Vegecampo",
+      "display_name": "Guisantes y zanahorias Dia Vegecampo 3 x 130 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/57005",
+      "thumbnail": "https://www.dia.es/product_images/57005/57005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250116",
+      "sku_id": "250116",
+      "brand": "Bonduelle",
+      "display_name": "Edamame Bonduelle 2 x 80 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/250116",
+      "thumbnail": "https://www.dia.es/product_images/250116/250116_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 16.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1250",
+      "sku_id": "1250",
+      "brand": "Dia Vegecampo",
+      "display_name": "Maíz dulce Dia Vegecampo 285 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/1250",
+      "thumbnail": "https://www.dia.es/product_images/1250/1250_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.285,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269294",
+      "sku_id": "269294",
+      "brand": "Cidacos",
+      "display_name": "Guisantes Cidacos 3 x 120 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/269294",
+      "thumbnail": "https://www.dia.es/product_images/269294/269294_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 9.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37901",
+      "sku_id": "37901",
+      "brand": "Bonduelle",
+      "display_name": "Brotes de soja Bonduelle 3 x 90 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/37901",
+      "thumbnail": "https://www.dia.es/product_images/37901/37901_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.56,
+      "price_per_unit": 13.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178219",
+      "sku_id": "178219",
+      "brand": "Bonduelle",
+      "display_name": "Judías verdes finas Bonduelle 360 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/178219",
+      "thumbnail": "https://www.dia.es/product_images/178219/178219_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.52,
+      "price_per_unit": 9.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297958",
+      "sku_id": "297958",
+      "brand": "Joyas del valle",
+      "display_name": "Pimientos rojos asados en tiras Joyas del valle 3 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/297958",
+      "thumbnail": "https://www.dia.es/product_images/297958/297958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "172849",
+      "sku_id": "172849",
+      "brand": "Bonduelle",
+      "display_name": "Guisantes extra finos Bonduelle 465 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/172849",
+      "thumbnail": "https://www.dia.es/product_images/172849/172849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 9.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.465,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178218",
+      "sku_id": "178218",
+      "brand": "Bonduelle",
+      "display_name": "Remolacha en rodajas Bonduelle 305 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/178218",
+      "thumbnail": "https://www.dia.es/product_images/178218/178218_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.305,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "2513",
+      "sku_id": "2513",
+      "brand": "Carretilla",
+      "display_name": "Espárragos blancos cortos Carretilla 110 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/2513",
+      "thumbnail": "https://www.dia.es/product_images/2513/2513_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 25.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187257",
+      "sku_id": "187257",
+      "brand": "Gvtarra",
+      "display_name": "Cardo troceado Gvtarra 400 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/187257",
+      "thumbnail": "https://www.dia.es/product_images/187257/187257_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.87,
+      "price_per_unit": 9.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188348",
+      "sku_id": "188348",
+      "brand": "Gvtarra",
+      "display_name": "Judías verdes cortadas en tiras Gvtarra 350 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/188348",
+      "thumbnail": "https://www.dia.es/product_images/188348/188348_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 9.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "82533",
+      "sku_id": "82533",
+      "brand": "Carretilla",
+      "display_name": "Espárragos blancos 8/12 piezas Carretilla 205 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/82533",
+      "thumbnail": "https://www.dia.es/product_images/82533/82533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.87,
+      "price_per_unit": 18.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.205,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "202646",
+      "sku_id": "202646",
+      "brand": "Diamir",
+      "display_name": "Pimientos rojos Diamir 3 x 60 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/202646",
+      "thumbnail": "https://www.dia.es/product_images/202646/202646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 11.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225414",
+      "sku_id": "225414",
+      "brand": "Bonduelle",
+      "display_name": "Guisantes Bonduelle 250 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/225414",
+      "thumbnail": "https://www.dia.es/product_images/225414/225414_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 9.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "86987",
+      "sku_id": "86987",
+      "brand": "Bonduelle",
+      "display_name": "Guisantes Bonduelle 3 x 130 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/86987",
+      "thumbnail": "https://www.dia.es/product_images/86987/86987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 9.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301860",
+      "sku_id": "301860",
+      "brand": "Bonduelle",
+      "display_name": "Maíz dulce sin azúcar añadido Bonduelle 150 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/301860",
+      "thumbnail": "https://www.dia.es/product_images/301860/301860_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 10.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283025",
+      "sku_id": "283025",
+      "brand": "Destapa la Huerta",
+      "display_name": "Pimientos del piquillo asado a la parrilla Destapa la Huerta 295 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/283025",
+      "thumbnail": "https://www.dia.es/product_images/283025/283025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.295,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289853",
+      "sku_id": "289853",
+      "brand": "Exito",
+      "display_name": "Corazones de alcachofas aliñadas Exito 170 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/289853",
+      "thumbnail": "https://www.dia.es/product_images/289853/289853_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290682",
+      "sku_id": "290682",
+      "brand": "Destapa la Huerta",
+      "display_name": "Espárragos blancos 6/9 piezas Destapa la Huerta 205 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/290682",
+      "thumbnail": "https://www.dia.es/product_images/290682/290682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 12.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.205,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290796",
+      "sku_id": "290796",
+      "brand": "Destapa la Huerta",
+      "display_name": "Espárragos blancos 6/9 piezas Destapa la Huerta 325 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/290796",
+      "thumbnail": "https://www.dia.es/product_images/290796/290796_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189027",
+      "sku_id": "189027",
+      "brand": "Hida",
+      "display_name": "Cebolla frita Hida 2 x 155 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/189027",
+      "thumbnail": "https://www.dia.es/product_images/189027/189027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "206720",
+      "sku_id": "206720",
+      "brand": "Carretilla",
+      "display_name": "Pimientos del piquillo enteros Carretilla 260 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/206720",
+      "thumbnail": "https://www.dia.es/product_images/206720/206720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 9.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289345",
+      "sku_id": "289345",
+      "brand": "Destapa la Huerta",
+      "display_name": "Yemas de espárrago medianas Destapa la Huerta 110 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/289345",
+      "thumbnail": "https://www.dia.es/product_images/289345/289345_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 21.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304003",
+      "sku_id": "304003",
+      "brand": "Bonduelle",
+      "display_name": "Guisantes Bonduelle 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/304003",
+      "thumbnail": "https://www.dia.es/product_images/304003/304003_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 11.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273305",
+      "sku_id": "273305",
+      "brand": "Bonduelle",
+      "display_name": "Maíz 0% sal Bonduelle 2 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/273305",
+      "thumbnail": "https://www.dia.es/product_images/273305/273305_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 9.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263927",
+      "sku_id": "263927",
+      "brand": "Ybarra",
+      "display_name": "Acelgas Ybarra 425 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/263927",
+      "thumbnail": "https://www.dia.es/product_images/263927/263927_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 4.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "124888",
+      "sku_id": "124888",
+      "brand": "Bonduelle",
+      "display_name": "Guisantes y zanahorias Bonduelle 3 x 130 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/124888",
+      "thumbnail": "https://www.dia.es/product_images/124888/124888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 10.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "168694",
+      "sku_id": "168694",
+      "brand": "Bonduelle",
+      "display_name": "Champiñón mini Bonduelle 170 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/168694",
+      "thumbnail": "https://www.dia.es/product_images/168694/168694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 15.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308604",
+      "sku_id": "308604",
+      "brand": "Ybarra",
+      "display_name": "Brócoli Ybarra 370 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/308604",
+      "thumbnail": "https://www.dia.es/product_images/308604/308604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297137",
+      "sku_id": "297137",
+      "brand": "Gvtarra",
+      "display_name": "Edamame Gvtarra 185 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/297137",
+      "thumbnail": "https://www.dia.es/product_images/297137/297137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "114206",
+      "sku_id": "114206",
+      "brand": "Carretilla",
+      "display_name": "Espárragos blancos muy gruesos 8/12 piezas Carretilla 325 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/114206",
+      "thumbnail": "https://www.dia.es/product_images/114206/114206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 4.59,
+      "price_per_unit": 14.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127824",
+      "sku_id": "127824",
+      "brand": "Gigante Verde",
+      "display_name": "Maíz clásico Gigante Verde 2 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/127824",
+      "thumbnail": "https://www.dia.es/product_images/127824/127824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 9.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "168258",
+      "sku_id": "168258",
+      "brand": "Bonduelle",
+      "display_name": "Maíz bio Bonduelle 2 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/168258",
+      "thumbnail": "https://www.dia.es/product_images/168258/168258_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 12.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "197612",
+      "sku_id": "197612",
+      "brand": "Bonduelle",
+      "display_name": "Zanahorias ralladas Bonduelle 580 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/197612",
+      "thumbnail": "https://www.dia.es/product_images/197612/197612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 5.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.58,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294662",
+      "sku_id": "294662",
+      "brand": "Bonduelle",
+      "display_name": "Ratatouille Bonduelle 375 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/294662",
+      "thumbnail": "https://www.dia.es/product_images/294662/294662_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 11.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294663",
+      "sku_id": "294663",
+      "brand": "Bonduelle",
+      "display_name": "Berenjenas a la mediterránea Bonduelle 375 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/294663",
+      "thumbnail": "https://www.dia.es/product_images/294663/294663_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 11.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178735",
+      "sku_id": "178735",
+      "brand": "Gigante Verde",
+      "display_name": "Maíz ligero 0% sal Gigante Verde 2 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/178735",
+      "thumbnail": "https://www.dia.es/product_images/178735/178735_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 10.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

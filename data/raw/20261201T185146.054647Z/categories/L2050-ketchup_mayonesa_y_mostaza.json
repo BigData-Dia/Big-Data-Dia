@@ -1,0 +1,686 @@
+{
+  "id": "L2050",
+  "name": "Ketchup, mayonesa y mostaza",
+  "products": [
+    {
+      "id": "4853",
+      "sku_id": "4853",
+      "brand": "Dia Salseo",
+      "display_name": "Ketchup Dia Salseo 560 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/4853",
+      "thumbnail": "https://www.dia.es/product_images/4853/4853_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 0.98,
+      "price_per_unit": 1.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.56,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209164",
+      "sku_id": "209164",
+      "brand": "Dia Salseo",
+      "display_name": "Mayonesa Dia Salseo 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/209164",
+      "thumbnail": "https://www.dia.es/product_images/209164/209164_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.48,
+      "price_per_unit": 2.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53720",
+      "sku_id": "53720",
+      "brand": "Dia Salseo",
+      "display_name": "Mayonesa Dia Salseo 450 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/53720",
+      "thumbnail": "https://www.dia.es/product_images/53720/53720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 3.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "56586",
+      "sku_id": "56586",
+      "brand": "Dia Salseo",
+      "display_name": "Mostaza Dia Salseo 330 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/56586",
+      "thumbnail": "https://www.dia.es/product_images/56586/56586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.06,
+      "price_per_unit": 3.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300739",
+      "sku_id": "300739",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa mayo sriracha Dia Salseo 300 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/300739",
+      "thumbnail": "https://www.dia.es/product_images/300739/300739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "31118",
+      "sku_id": "31118",
+      "brand": "Heinz",
+      "display_name": "Ketchup Heinz 460 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/31118",
+      "thumbnail": "https://www.dia.es/product_images/31118/31118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 6.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.46,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101007",
+      "sku_id": "101007",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa Hellmann's 450 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/101007",
+      "thumbnail": "https://www.dia.es/product_images/101007/101007_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 6.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222650",
+      "sku_id": "222650",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa miel y mostaza Dia Salseo 310 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/222650",
+      "thumbnail": "https://www.dia.es/product_images/222650/222650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.32,
+      "price_per_unit": 4.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148579",
+      "sku_id": "148579",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa ligera Dia Salseo 450 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/148579",
+      "thumbnail": "https://www.dia.es/product_images/148579/148579_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.24,
+      "price_per_unit": 2.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "132177",
+      "sku_id": "132177",
+      "brand": "Ligeresa",
+      "display_name": "Salsa fina Ligeresa 210 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/132177",
+      "thumbnail": "https://www.dia.es/product_images/132177/132177_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 4.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "49608",
+      "sku_id": "49608",
+      "brand": "Dia Salseo",
+      "display_name": "Ketchup Dia Salseo 340 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/49608",
+      "thumbnail": "https://www.dia.es/product_images/49608/49608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 2.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220347",
+      "sku_id": "220347",
+      "brand": "Calvé",
+      "display_name": "Mayonesa Calvé 430 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/220347",
+      "thumbnail": "https://www.dia.es/product_images/220347/220347_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.36,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "178786",
+      "sku_id": "178786",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa Hellmann's 430 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/178786",
+      "thumbnail": "https://www.dia.es/product_images/178786/178786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 8.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "144136",
+      "sku_id": "144136",
+      "brand": "Ligeresa",
+      "display_name": "Salsa fina Ligeresa 430 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/144136",
+      "thumbnail": "https://www.dia.es/product_images/144136/144136_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 6.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "74771",
+      "sku_id": "74771",
+      "brand": "Dia Salseo",
+      "display_name": "Ketchup light Dia Salseo 540 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/74771",
+      "thumbnail": "https://www.dia.es/product_images/74771/74771_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.44,
+      "price_per_unit": 2.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188956",
+      "sku_id": "188956",
+      "brand": "Maille",
+      "display_name": "Mostaza a la antigua Maille 210 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/188956",
+      "thumbnail": "https://www.dia.es/product_images/188956/188956_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 17.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278955",
+      "sku_id": "278955",
+      "brand": "Ligeresa",
+      "display_name": "Salsa fina Ligeresa 425 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/278955",
+      "thumbnail": "https://www.dia.es/product_images/278955/278955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 5.88,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "139856",
+      "sku_id": "139856",
+      "brand": "Maille",
+      "display_name": "Mostaza Dijon original Maille 215 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/139856",
+      "thumbnail": "https://www.dia.es/product_images/139856/139856_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 3.77,
+      "price_per_unit": 17.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.215,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "195515",
+      "sku_id": "195515",
+      "brand": "Ybarra",
+      "display_name": "Mayonesa Ybarra 450 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/195515",
+      "thumbnail": "https://www.dia.es/product_images/195515/195515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 5.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277454",
+      "sku_id": "277454",
+      "brand": "Heinz",
+      "display_name": "Ketchup Heinz 700 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/277454",
+      "thumbnail": "https://www.dia.es/product_images/277454/277454_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 4.09,
+      "price_per_unit": 5.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215046",
+      "sku_id": "215046",
+      "brand": "Orlando",
+      "display_name": "Ketchup Orlando 300 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/215046",
+      "thumbnail": "https://www.dia.es/product_images/215046/215046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 5.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19441",
+      "sku_id": "19441",
+      "brand": "Dia Salseo",
+      "display_name": "Mayonesa Dia Salseo 300 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/19441",
+      "thumbnail": "https://www.dia.es/product_images/19441/19441_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 4.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "221336",
+      "sku_id": "221336",
+      "brand": "Heinz",
+      "display_name": "Mostaza suave Heinz 240 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/221336",
+      "thumbnail": "https://www.dia.es/product_images/221336/221336_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 10.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "104003",
+      "sku_id": "104003",
+      "brand": "Prima",
+      "display_name": "Mayonesa Prima 400 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/104003",
+      "thumbnail": "https://www.dia.es/product_images/104003/104003_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.84,
+      "price_per_unit": 7.1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "239320",
+      "sku_id": "239320",
+      "brand": "Prima",
+      "display_name": "Ketchup cero Prima 510 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/239320",
+      "thumbnail": "https://www.dia.es/product_images/239320/239320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.51,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "219916",
+      "sku_id": "219916",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa Hellmann's 225 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/219916",
+      "thumbnail": "https://www.dia.es/product_images/219916/219916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 9.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306536",
+      "sku_id": "306536",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa de ajo asado Hellmann's 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/306536",
+      "thumbnail": "https://www.dia.es/product_images/306536/306536_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 11.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312843",
+      "sku_id": "312843",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa a la francesa Hellmann's 340 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/312843",
+      "thumbnail": "https://www.dia.es/product_images/312843/312843_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 9.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309934",
+      "sku_id": "309934",
+      "brand": "Chovi",
+      "display_name": "Mayonesa de ajo Chovi 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/309934",
+      "thumbnail": "https://www.dia.es/product_images/309934/309934_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 9.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309127",
+      "sku_id": "309127",
+      "brand": "Heinz",
+      "display_name": "Ketchup sabor pepinillos Heinz 250 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/309127",
+      "thumbnail": "https://www.dia.es/product_images/309127/309127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284482",
+      "sku_id": "284482",
+      "brand": "Dia Salseo",
+      "display_name": "Salsa de mostaza y eneldo Dia Salseo 200 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/284482",
+      "thumbnail": "https://www.dia.es/product_images/284482/284482_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302723",
+      "sku_id": "302723",
+      "brand": "Heinz",
+      "display_name": "Mayonesa de trufa Heinz 220 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/302723",
+      "thumbnail": "https://www.dia.es/product_images/302723/302723_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 16.64,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188949",
+      "sku_id": "188949",
+      "brand": "Hellmann's",
+      "display_name": "Ketchup Hellmann's 468 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/188949",
+      "thumbnail": "https://www.dia.es/product_images/188949/188949_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.468,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302927",
+      "sku_id": "302927",
+      "brand": "Hellmann's",
+      "display_name": "Mayonesa picante Hellmann's 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/302927",
+      "thumbnail": "https://www.dia.es/product_images/302927/302927_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 11.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "L2127",
+  "name": "Vermouth y aperitivos",
+  "products": [
+    {
+      "id": "13807",
+      "sku_id": "13807",
+      "brand": "Alvini",
+      "display_name": "Vermouth rojo Alvini 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/13807",
+      "thumbnail": "https://www.dia.es/product_images/13807/13807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 2.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "58504",
+      "sku_id": "58504",
+      "brand": "Martini",
+      "display_name": "Vermouth rosso Martini 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/58504",
+      "thumbnail": "https://www.dia.es/product_images/58504/58504_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 11.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "291340",
+      "sku_id": "291340",
+      "brand": "Topaz",
+      "display_name": "Vermouth reserva Topaz 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/291340",
+      "thumbnail": "https://www.dia.es/product_images/291340/291340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 4.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "254276",
+      "sku_id": "254276",
+      "brand": "Zarro",
+      "display_name": "Vermouth rojo Zarro 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/254276",
+      "thumbnail": "https://www.dia.es/product_images/254276/254276_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 6.45,
+      "price_per_unit": 6.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "181755",
+      "sku_id": "181755",
+      "brand": "Yzaguirre",
+      "display_name": "Vermouth rojo Yzaguirre 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/181755",
+      "thumbnail": "https://www.dia.es/product_images/181755/181755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307175",
+      "sku_id": "307175",
+      "brand": "Alvini",
+      "display_name": "Aperitivo Italiano Alvini 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/307175",
+      "thumbnail": "https://www.dia.es/product_images/307175/307175_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 7.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "13806",
+      "sku_id": "13806",
+      "brand": "Alvini",
+      "display_name": "Vermouth blanco Alvini 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/13806",
+      "thumbnail": "https://www.dia.es/product_images/13806/13806_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 2.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "11566",
+      "sku_id": "11566",
+      "brand": "Martini",
+      "display_name": "Vermouth bianco Martini 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/11566",
+      "thumbnail": "https://www.dia.es/product_images/11566/11566_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 11.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280263",
+      "sku_id": "280263",
+      "brand": "61",
+      "display_name": "Vermouth rojo tempranillo 61 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/280263",
+      "thumbnail": "https://www.dia.es/product_images/280263/280263_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307667",
+      "sku_id": "307667",
+      "brand": "Italian spritz",
+      "display_name": "Aperitivo Italian spritz 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/307667",
+      "thumbnail": "https://www.dia.es/product_images/307667/307667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 5.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303651",
+      "sku_id": "303651",
+      "brand": "Ardanche",
+      "display_name": "Vermouth rojo Ardanche 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/303651",
+      "thumbnail": "https://www.dia.es/product_images/303651/303651_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280261",
+      "sku_id": "280261",
+      "brand": "61",
+      "display_name": "Vermouth blanco verdejo 61 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/280261",
+      "thumbnail": "https://www.dia.es/product_images/280261/280261_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 11.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304154",
+      "sku_id": "304154",
+      "brand": "Nordes",
+      "display_name": "Vermouth rojo Nordes 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vermouth-y-aperitivos/p/304154",
+      "thumbnail": "https://www.dia.es/product_images/304154/304154_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        }
+      ],
+      "price": 14.06,
+      "price_per_unit": 14.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

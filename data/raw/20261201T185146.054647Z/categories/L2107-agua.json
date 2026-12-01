@@ -1,0 +1,1146 @@
+{
+  "id": "L2107",
+  "name": "Agua",
+  "products": [
+    {
+      "id": "26995",
+      "sku_id": "26995",
+      "brand": "Dia",
+      "display_name": "Agua mineral Dia 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/26995",
+      "thumbnail": "https://www.dia.es/product_images/26995/26995_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.27,
+      "price_per_unit": 0.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "26996",
+      "sku_id": "26996",
+      "brand": "Dia",
+      "display_name": "Agua mineral Dia 5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/26996",
+      "thumbnail": "https://www.dia.es/product_images/26996/26996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.68,
+      "price_per_unit": 0.14,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311507P6",
+      "sku_id": "311507P6",
+      "brand": "Dia",
+      "display_name": "Agua mineral muy débil Dia pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/311507P6",
+      "thumbnail": "https://www.dia.es/product_images/311507P6/311507P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 0.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312591",
+      "sku_id": "312591",
+      "brand": "Dia",
+      "display_name": "Agua con gas sabor limón Dia 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/312591",
+      "thumbnail": "https://www.dia.es/product_images/312591/312591_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312936",
+      "sku_id": "312936",
+      "brand": "Dia",
+      "display_name": "Agua mineral Gremlins Dia 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/312936",
+      "thumbnail": "https://www.dia.es/product_images/312936/312936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.28,
+      "price_per_unit": 0.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "99265",
+      "sku_id": "99265",
+      "brand": "Dia",
+      "display_name": "Agua mineral con gas Dia 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/99265",
+      "thumbnail": "https://www.dia.es/product_images/99265/99265_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.42,
+      "price_per_unit": 0.28,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "24874P6",
+      "sku_id": "24874P6",
+      "brand": "Dia",
+      "display_name": "Agua mineral con gas Dia pack 6 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/24874P6",
+      "thumbnail": "https://www.dia.es/product_images/24874P6/24874P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 0.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "37776",
+      "sku_id": "37776",
+      "brand": "Dia",
+      "display_name": "Agua mineral Dia 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/37776",
+      "thumbnail": "https://www.dia.es/product_images/37776/37776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.26,
+      "price_per_unit": 0.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "44302P6",
+      "sku_id": "44302P6",
+      "brand": "Bezoya",
+      "display_name": "Agua mineral Bezoya pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/44302P6",
+      "thumbnail": "https://www.dia.es/product_images/44302P6/44302P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 0.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38301P6",
+      "sku_id": "38301P6",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/38301P6",
+      "thumbnail": "https://www.dia.es/product_images/38301P6/38301P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 3.72,
+      "price_per_unit": 0.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "56684P6",
+      "sku_id": "56684P6",
+      "brand": "Solán de Cabras",
+      "display_name": "Agua mineral Solán de Cabras pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/56684P6",
+      "thumbnail": "https://www.dia.es/product_images/56684P6/56684P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 5.1,
+      "price_per_unit": 0.57,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47768P6",
+      "sku_id": "47768P6",
+      "brand": "Lanjarón",
+      "display_name": "Agua mineral Lanjarón pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47768P6",
+      "thumbnail": "https://www.dia.es/product_images/47768P6/47768P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.32,
+      "price_per_unit": 0.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53267P6",
+      "sku_id": "53267P6",
+      "brand": "Aquabona",
+      "display_name": "Agua mineral Aquabona pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/53267P6",
+      "thumbnail": "https://www.dia.es/product_images/53267P6/53267P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.14,
+      "price_per_unit": 0.46,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297837P6",
+      "sku_id": "297837P6",
+      "brand": "Fuente primavera",
+      "display_name": "Agua mineral Fuente Primavera pack 6 x 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/297837P6",
+      "thumbnail": "https://www.dia.es/product_images/297837P6/297837P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "85P6",
+      "sku_id": "85P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/85P6",
+      "thumbnail": "https://www.dia.es/product_images/85P6/85P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.38,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302664P6",
+      "sku_id": "302664P6",
+      "brand": "Monte Pinos",
+      "display_name": "Agua mineral Monte Pinos pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/302664P6",
+      "thumbnail": "https://www.dia.es/product_images/302664P6/302664P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 0.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "56684",
+      "sku_id": "56684",
+      "brand": "Solán de Cabras",
+      "display_name": "Agua mineral Solán de Cabras 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/56684",
+      "thumbnail": "https://www.dia.es/product_images/56684/56684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 0.57,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "24874",
+      "sku_id": "24874",
+      "brand": "Dia",
+      "display_name": "Agua mineral con gas Dia 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/24874",
+      "thumbnail": "https://www.dia.es/product_images/24874/24874_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.26,
+      "price_per_unit": 0.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47770P6",
+      "sku_id": "47770P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral tapón sport Font Vella pack 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47770P6",
+      "thumbnail": "https://www.dia.es/product_images/47770P6/47770P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 3.72,
+      "price_per_unit": 1.88,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "41117P6",
+      "sku_id": "41117P6",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel pack 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/41117P6",
+      "thumbnail": "https://www.dia.es/product_images/41117P6/41117P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 3.36,
+      "price_per_unit": 1.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "258807",
+      "sku_id": "258807",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral tapón sport Aquarel 750 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/258807",
+      "thumbnail": "https://www.dia.es/product_images/258807/258807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.77,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "63295",
+      "sku_id": "63295",
+      "brand": "Solán de Cabras",
+      "display_name": "Agua mineral Solán de Cabras 5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/63295",
+      "thumbnail": "https://www.dia.es/product_images/63295/63295_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 2.82,
+      "price_per_unit": 0.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311507",
+      "sku_id": "311507",
+      "brand": "Dia",
+      "display_name": "Agua mineral muy débil Dia 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/311507",
+      "thumbnail": "https://www.dia.es/product_images/311507/311507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.4,
+      "price_per_unit": 0.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "683",
+      "sku_id": "683",
+      "brand": "Vichy Catalán",
+      "display_name": "Agua mineral con gas Vichy Catalán 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/683",
+      "thumbnail": "https://www.dia.es/product_images/683/683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "120230",
+      "sku_id": "120230",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella 6,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/120230",
+      "thumbnail": "https://www.dia.es/product_images/120230/120230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "144819",
+      "sku_id": "144819",
+      "brand": "Solán de Cabras",
+      "display_name": "Agua mineral Solán de Cabras 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/144819",
+      "thumbnail": "https://www.dia.es/product_images/144819/144819_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 1.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40570",
+      "sku_id": "40570",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel 5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/40570",
+      "thumbnail": "https://www.dia.es/product_images/40570/40570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "114231",
+      "sku_id": "114231",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/114231",
+      "thumbnail": "https://www.dia.es/product_images/114231/114231_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 0.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146199",
+      "sku_id": "146199",
+      "brand": "San Pellegrino",
+      "display_name": "Agua mineral con gas San Pellegrino 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/146199",
+      "thumbnail": "https://www.dia.es/product_images/146199/146199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263473P6",
+      "sku_id": "263473P6",
+      "brand": "Ursu9",
+      "display_name": "Agua mineral alcalina Ursu9 pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/263473P6",
+      "thumbnail": "https://www.dia.es/product_images/263473P6/263473P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.44,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53267",
+      "sku_id": "53267",
+      "brand": "Aquabona",
+      "display_name": "Agua mineral Aquabona 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/53267",
+      "thumbnail": "https://www.dia.es/product_images/53267/53267_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 0.46,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302664",
+      "sku_id": "302664",
+      "brand": "Monte Pinos",
+      "display_name": "Agua mineral Monte Pinos 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/302664",
+      "thumbnail": "https://www.dia.es/product_images/302664/302664_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 0.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "292973",
+      "sku_id": "292973",
+      "brand": "San Pellegrino",
+      "display_name": "Agua mineral con gas San Pellegrino 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/292973",
+      "thumbnail": "https://www.dia.es/product_images/292973/292973_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.17,
+      "price_per_unit": 2.34,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263473",
+      "sku_id": "263473",
+      "brand": "Ursu9",
+      "display_name": "Agua mineral alcalina Ursu9 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/263473",
+      "thumbnail": "https://www.dia.es/product_images/263473/263473_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.74,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40570P2",
+      "sku_id": "40570P2",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel pack 2 x 5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/40570P2",
+      "thumbnail": "https://www.dia.es/product_images/40570P2/40570P2_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 3.98,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "66364P6",
+      "sku_id": "66364P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella pack 6 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/66364P6",
+      "thumbnail": "https://www.dia.es/product_images/66364P6/66364P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 5.94,
+      "price_per_unit": 0.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47768",
+      "sku_id": "47768",
+      "brand": "Lanjarón",
+      "display_name": "Agua mineral Lanjarón 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47768",
+      "thumbnail": "https://www.dia.es/product_images/47768/47768_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.72,
+      "price_per_unit": 0.48,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302520",
+      "sku_id": "302520",
+      "brand": "Dia",
+      "display_name": "Agua mineral tapón sport Dia 750 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/302520",
+      "thumbnail": "https://www.dia.es/product_images/302520/302520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 0.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47769",
+      "sku_id": "47769",
+      "brand": "Fonter",
+      "display_name": "Agua mineral con gas Fonter 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47769",
+      "thumbnail": "https://www.dia.es/product_images/47769/47769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 1.04,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297837",
+      "sku_id": "297837",
+      "brand": "Fuente primavera",
+      "display_name": "Agua mineral Fuente Primavera 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/297837",
+      "thumbnail": "https://www.dia.es/product_images/297837/297837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38301",
+      "sku_id": "38301",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/38301",
+      "thumbnail": "https://www.dia.es/product_images/38301/38301_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.62,
+      "price_per_unit": 0.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47771P6",
+      "sku_id": "47771P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella pack 6 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47771P6",
+      "thumbnail": "https://www.dia.es/product_images/47771P6/47771P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 4.32,
+      "price_per_unit": 1.44,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "44302",
+      "sku_id": "44302",
+      "brand": "Bezoya",
+      "display_name": "Agua mineral Bezoya 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/44302",
+      "thumbnail": "https://www.dia.es/product_images/44302/44302_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "77746",
+      "sku_id": "77746",
+      "brand": "Cabreiroá",
+      "display_name": "Agua mineral Cabreiroá 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/77746",
+      "thumbnail": "https://www.dia.es/product_images/77746/77746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.84,
+      "price_per_unit": 0.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47771",
+      "sku_id": "47771",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47771",
+      "thumbnail": "https://www.dia.es/product_images/47771/47771_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.72,
+      "price_per_unit": 1.44,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "158425",
+      "sku_id": "158425",
+      "brand": "Aquabona",
+      "display_name": "Agua mineral Aquabona 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/158425",
+      "thumbnail": "https://www.dia.es/product_images/158425/158425_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 1.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310406",
+      "sku_id": "310406",
+      "brand": "Nestlé",
+      "display_name": "Agua mineral Aquarel 6 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/310406",
+      "thumbnail": "https://www.dia.es/product_images/310406/310406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 0.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "77746P6",
+      "sku_id": "77746P6",
+      "brand": "Cabreiroá",
+      "display_name": "Agua mineral Cabreiroá pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/77746P6",
+      "thumbnail": "https://www.dia.es/product_images/77746P6/77746P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 5.04,
+      "price_per_unit": 0.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "85",
+      "sku_id": "85",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/85",
+      "thumbnail": "https://www.dia.es/product_images/85/85_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.73,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47770",
+      "sku_id": "47770",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral tapón infantil Font Vella 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47770",
+      "thumbnail": "https://www.dia.es/product_images/47770/47770_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.62,
+      "price_per_unit": 1.88,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "41117",
+      "sku_id": "41117",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral tapón infantil Aquarel 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/41117",
+      "thumbnail": "https://www.dia.es/product_images/41117/41117_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.56,
+      "price_per_unit": 1.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "66364",
+      "sku_id": "66364",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/66364",
+      "thumbnail": "https://www.dia.es/product_images/66364/66364_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311951",
+      "sku_id": "311951",
+      "brand": "Thai coco",
+      "display_name": "Agua de coco Thai coco 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/311951",
+      "thumbnail": "https://www.dia.es/product_images/311951/311951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 2.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "244152",
+      "sku_id": "244152",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral tapón sport Font Vella 750 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/244152",
+      "thumbnail": "https://www.dia.es/product_images/244152/244152_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "247772",
+      "sku_id": "247772",
+      "brand": "Perrier",
+      "display_name": "Agua mineral con gas Perrier 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/247772",
+      "thumbnail": "https://www.dia.es/product_images/247772/247772_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47769P6",
+      "sku_id": "47769P6",
+      "brand": "Fonter",
+      "display_name": "Agua mineral con gas Fonter pack 6 x 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47769P6",
+      "thumbnail": "https://www.dia.es/product_images/47769P6/47769P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 6.24,
+      "price_per_unit": 1.04,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146199P6",
+      "sku_id": "146199P6",
+      "brand": "San Pellegrino",
+      "display_name": "Agua mineral con gas San Pellegrino pack 6 x 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/146199P6",
+      "thumbnail": "https://www.dia.es/product_images/146199P6/146199P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        }
+      ],
+      "price": 8.34,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

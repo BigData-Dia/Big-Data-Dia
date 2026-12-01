@@ -1,0 +1,466 @@
+{
+  "id": "L2175",
+  "name": "Gato comida seca",
+  "products": [
+    {
+      "id": "220419",
+      "sku_id": "220419",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos esterilizados anti bolas con pavo Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/220419",
+      "thumbnail": "https://www.dia.es/product_images/220419/220419_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 11,
+      "price_per_unit": 7.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301053",
+      "sku_id": "301053",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos adultos con salmón y atún Dia Deligato 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/301053",
+      "thumbnail": "https://www.dia.es/product_images/301053/301053_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 2.33,
+      "price_per_unit": 1.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301052",
+      "sku_id": "301052",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos adultos con pollo y buey Dia Deligato 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/301052",
+      "thumbnail": "https://www.dia.es/product_images/301052/301052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 1.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303528",
+      "sku_id": "303528",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos de salmón control urinario Dia Deligato 800 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/303528",
+      "thumbnail": "https://www.dia.es/product_images/303528/303528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285866",
+      "sku_id": "285866",
+      "brand": "Brekkies",
+      "display_name": "Alimento para gatos con buey Brekkies 3.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/285866",
+      "thumbnail": "https://www.dia.es/product_images/285866/285866_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 11.99,
+      "price_per_unit": 3.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301054",
+      "sku_id": "301054",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos junior con pollo Dia Deligato 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/301054",
+      "thumbnail": "https://www.dia.es/product_images/301054/301054_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 2.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "152244",
+      "sku_id": "152244",
+      "brand": "Purina one",
+      "display_name": "Alimento para gatos junior Purina ONE 450 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/152244",
+      "thumbnail": "https://www.dia.es/product_images/152244/152244_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 7.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269099",
+      "sku_id": "269099",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos esterilizados y tracto urinario con pollo Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/269099",
+      "thumbnail": "https://www.dia.es/product_images/269099/269099_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 11.59,
+      "price_per_unit": 7.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189964",
+      "sku_id": "189964",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos junior con pollo Ultima 440 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/189964",
+      "thumbnail": "https://www.dia.es/product_images/189964/189964_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 7.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.44,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "114374",
+      "sku_id": "114374",
+      "brand": "Purina one",
+      "display_name": "Alimento para gatos esterilizados con buey Purina ONE 800 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/114374",
+      "thumbnail": "https://www.dia.es/product_images/114374/114374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 7.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303526",
+      "sku_id": "303526",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos esterilizados con pollo Dia Deligato 800 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/303526",
+      "thumbnail": "https://www.dia.es/product_images/303526/303526_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "194764",
+      "sku_id": "194764",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos esterilizados con salmón Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/194764",
+      "thumbnail": "https://www.dia.es/product_images/194764/194764_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 11.09,
+      "price_per_unit": 7.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "151720",
+      "sku_id": "151720",
+      "brand": "Brekkies",
+      "display_name": "Alimento para gatos con salmón y atún Brekkies 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/151720",
+      "thumbnail": "https://www.dia.es/product_images/151720/151720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 3.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277529",
+      "sku_id": "277529",
+      "brand": "Brekkies",
+      "display_name": "Alimento para gatos con pollo y pavo rellenas de jamón Brekkies Delicious 900 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/277529",
+      "thumbnail": "https://www.dia.es/product_images/277529/277529_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 4.85,
+      "price_per_unit": 5.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303527",
+      "sku_id": "303527",
+      "brand": "Dia Deligato",
+      "display_name": "Alimento para gatos anti bolas con pollo Dia Deligato 800 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/303527",
+      "thumbnail": "https://www.dia.es/product_images/303527/303527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "84820",
+      "sku_id": "84820",
+      "brand": "Friskies",
+      "display_name": "Alimento para gatos adultos con pescado y verduras Friskies 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/84820",
+      "thumbnail": "https://www.dia.es/product_images/84820/84820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 3.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275227",
+      "sku_id": "275227",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos esterilizados con pollo Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/275227",
+      "thumbnail": "https://www.dia.es/product_images/275227/275227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 11.09,
+      "price_per_unit": 7.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271303",
+      "sku_id": "271303",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos adultos con salmón Ultima 750 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/271303",
+      "thumbnail": "https://www.dia.es/product_images/271303/271303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 6.39,
+      "price_per_unit": 8.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183315",
+      "sku_id": "183315",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos senior esterilizados Ultima 800 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/183315",
+      "thumbnail": "https://www.dia.es/product_images/183315/183315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 6.65,
+      "price_per_unit": 8.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301055",
+      "sku_id": "301055",
+      "brand": null,
+      "display_name": "Alimento para gatos completo 7 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/301055",
+      "thumbnail": "https://www.dia.es/product_images/301055/301055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 1.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 7.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285867",
+      "sku_id": "285867",
+      "brand": "Brekkies",
+      "display_name": "Alimento para gatos esterilizados con pollo Brekkies 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/285867",
+      "thumbnail": "https://www.dia.es/product_images/285867/285867_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 12.06,
+      "price_per_unit": 4.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277528",
+      "sku_id": "277528",
+      "brand": "Brekkies",
+      "display_name": "Alimento para gatos con salmón y atún rellenas de gamba Brekkies Delicious 900 g",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/277528",
+      "thumbnail": "https://www.dia.es/product_images/277528/277528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 4.85,
+      "price_per_unit": 5.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269741",
+      "sku_id": "269741",
+      "brand": "Ultima",
+      "display_name": "Alimento para gatos esterilizados anti bolas con trucha Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-comida-seca/p/269741",
+      "thumbnail": "https://www.dia.es/product_images/269741/269741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        }
+      ],
+      "price": 11.59,
+      "price_per_unit": 7.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

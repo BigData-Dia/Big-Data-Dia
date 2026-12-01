@@ -1,0 +1,366 @@
+{
+  "id": "L2317",
+  "name": "Bollería de horno dulce",
+  "products": [
+    {
+      "id": "178589",
+      "sku_id": "178589",
+      "brand": "El Molino de Dia",
+      "display_name": "Croissant con margarina El Molino de Dia 80 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/178589",
+      "thumbnail": "https://www.dia.es/product_images/178589/178589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 6.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294640",
+      "sku_id": "294640",
+      "brand": "El Molino de Dia",
+      "display_name": "Galleta con chips de chocolate con leche El Molino de Dia 76 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/294640",
+      "thumbnail": "https://www.dia.es/product_images/294640/294640_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 11.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283356",
+      "sku_id": "283356",
+      "brand": "El Molino de Dia",
+      "display_name": "Berlina de chocolate rellena de crema El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/283356",
+      "thumbnail": "https://www.dia.es/product_images/283356/283356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 6.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314903",
+      "sku_id": "314903",
+      "brand": "El Molino de Dia",
+      "display_name": "Muffin de chocolate El Molino de Dia 105 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/314903",
+      "thumbnail": "https://www.dia.es/product_images/314903/314903_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 9.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312885",
+      "sku_id": "312885",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini berlina rellena de cacao El Molino de Dia 25 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/312885",
+      "thumbnail": "https://www.dia.es/product_images/312885/312885_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.29,
+      "price_per_unit": 11.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.025,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274317",
+      "sku_id": "274317",
+      "brand": "El Molino de Dia",
+      "display_name": "Croissant de mantequilla El Molino de Dia 54 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/274317",
+      "thumbnail": "https://www.dia.es/product_images/274317/274317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 9.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.054,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307937",
+      "sku_id": "307937",
+      "brand": "Biscoff",
+      "display_name": "Rosquilla rellena de crema Biscoff cubierta de chocolate blanco y galleta 76 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/307937",
+      "thumbnail": "https://www.dia.es/product_images/307937/307937_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 10.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274310",
+      "sku_id": "274310",
+      "brand": "El Molino de Dia",
+      "display_name": "Napolitana de chocolate El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/274310",
+      "thumbnail": "https://www.dia.es/product_images/274310/274310_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.55,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274313",
+      "sku_id": "274313",
+      "brand": "El Molino de Dia",
+      "display_name": "Flauta de chocolate El Molino de Dia 66 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/274313",
+      "thumbnail": "https://www.dia.es/product_images/274313/274313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.39,
+      "price_per_unit": 5.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.066,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307936",
+      "sku_id": "307936",
+      "brand": "El Molino de Dia",
+      "display_name": "Rosquilla rellena de crema de pistacho El Molino de Dia 73 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/307936",
+      "thumbnail": "https://www.dia.es/product_images/307936/307936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 10.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.073,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294639",
+      "sku_id": "294639",
+      "brand": "El Molino de Dia",
+      "display_name": "Galleta con tres chocolates El Molino de Dia 76 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/294639",
+      "thumbnail": "https://www.dia.es/product_images/294639/294639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 11.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262540",
+      "sku_id": "262540",
+      "brand": "El Molino de Dia",
+      "display_name": "Rosquilla con nubes El Molino de Dia 54 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/262540",
+      "thumbnail": "https://www.dia.es/product_images/262540/262540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 9.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.054,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264044",
+      "sku_id": "264044",
+      "brand": "El Molino de Dia",
+      "display_name": "Croissant relleno de cacao y avellanas El Molino de Dia 81 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/264044",
+      "thumbnail": "https://www.dia.es/product_images/264044/264044_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 7.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.081,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275073",
+      "sku_id": "275073",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini croissant relleno de cacao El Molino de Dia 55 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/275073",
+      "thumbnail": "https://www.dia.es/product_images/275073/275073_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.25,
+      "price_per_unit": 4.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.055,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "226956",
+      "sku_id": "226956",
+      "brand": "El Molino de Dia",
+      "display_name": "Trenza con nueces de pecán El Molino de Dia 85 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/226956",
+      "thumbnail": "https://www.dia.es/product_images/226956/226956_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 8.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294407",
+      "sku_id": "294407",
+      "brand": "El Molino de Dia",
+      "display_name": "Triángulo de manzana El Molino de Dia 105 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/294407",
+      "thumbnail": "https://www.dia.es/product_images/294407/294407_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 5.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274308",
+      "sku_id": "274308",
+      "brand": "El Molino de Dia",
+      "display_name": "Napolitana de crema El Molino de Dia 86 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/274308",
+      "thumbnail": "https://www.dia.es/product_images/274308/274308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.55,
+      "price_per_unit": 6.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.086,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303644",
+      "sku_id": "303644",
+      "brand": "El Molino de Dia",
+      "display_name": "Rosquilla de colores El Molino de Dia 65 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/bolleria-de-horno-dulce/p/303644",
+      "thumbnail": "https://www.dia.es/product_images/303644/303644_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 11.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

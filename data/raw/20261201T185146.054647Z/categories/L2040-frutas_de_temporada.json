@@ -1,0 +1,86 @@
+{
+  "id": "L2040",
+  "name": "Frutas de temporada",
+  "products": [
+    {
+      "id": "94",
+      "sku_id": "94",
+      "brand": null,
+      "display_name": "Caqui granel 500 g aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-de-temporada/p/94",
+      "thumbnail": "https://www.dia.es/product_images/94/94_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2040",
+          "name": "Frutas de temporada"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191342",
+      "sku_id": "191342",
+      "brand": null,
+      "display_name": "Ciruela roja bandeja 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-de-temporada/p/191342",
+      "thumbnail": "https://www.dia.es/product_images/191342/191342_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2040",
+          "name": "Frutas de temporada"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83",
+      "sku_id": "83",
+      "brand": null,
+      "display_name": "Granada unidad 500 g aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-de-temporada/p/83",
+      "thumbnail": "https://www.dia.es/product_images/83/83_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2040",
+          "name": "Frutas de temporada"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87",
+      "sku_id": "87",
+      "brand": null,
+      "display_name": "Chirimoya unidad 500 g aprox.",
+      "share_url": "https://www.dia.es/frutas/frutas-de-temporada/p/87",
+      "thumbnail": "https://www.dia.es/product_images/87/87_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2040",
+          "name": "Frutas de temporada"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 3.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

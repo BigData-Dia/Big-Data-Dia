@@ -1,0 +1,1106 @@
+{
+  "id": "L2072",
+  "name": "Pan rallado, tostado y picos",
+  "products": [
+    {
+      "id": "5528",
+      "sku_id": "5528",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos de pan El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/5528",
+      "thumbnail": "https://www.dia.es/product_images/5528/5528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 3.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "158176",
+      "sku_id": "158176",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan rallado con ajo y perejil El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/158176",
+      "thumbnail": "https://www.dia.es/product_images/158176/158176_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271976",
+      "sku_id": "271976",
+      "brand": "El Molino de Dia",
+      "display_name": "Cóctel de picos El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/271976",
+      "thumbnail": "https://www.dia.es/product_images/271976/271976_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 4.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308159",
+      "sku_id": "308159",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas sin gluten El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/308159",
+      "thumbnail": "https://www.dia.es/product_images/308159/308159_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 16.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183288",
+      "sku_id": "183288",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos integrales con aceite de oliva El Molino de Dia 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/183288",
+      "thumbnail": "https://www.dia.es/product_images/183288/183288_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 4.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273116",
+      "sku_id": "273116",
+      "brand": "El Molino de Dia",
+      "display_name": "Regañás El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/273116",
+      "thumbnail": "https://www.dia.es/product_images/273116/273116_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56050",
+      "sku_id": "56050",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan rallado El Molino de Dia 750 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/56050",
+      "thumbnail": "https://www.dia.es/product_images/56050/56050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299091",
+      "sku_id": "299091",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos de pan sin gluten El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/299091",
+      "thumbnail": "https://www.dia.es/product_images/299091/299091_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 13.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279208",
+      "sku_id": "279208",
+      "brand": "El Molino de Dia",
+      "display_name": "Biscotes El Molino de Dia 540 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/279208",
+      "thumbnail": "https://www.dia.es/product_images/279208/279208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 3.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50754",
+      "sku_id": "50754",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/50754",
+      "thumbnail": "https://www.dia.es/product_images/50754/50754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 12.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60049",
+      "sku_id": "60049",
+      "brand": "El Molino de Dia",
+      "display_name": "Picatostes fritos El Molino de Dia 75 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/60049",
+      "thumbnail": "https://www.dia.es/product_images/60049/60049_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 9.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135902",
+      "sku_id": "135902",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillos tostados con tomate y orégano El Molino de Dia 160 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/135902",
+      "thumbnail": "https://www.dia.es/product_images/135902/135902_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.22,
+      "price_per_unit": 7.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "221636",
+      "sku_id": "221636",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos camperos El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/221636",
+      "thumbnail": "https://www.dia.es/product_images/221636/221636_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277709",
+      "sku_id": "277709",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pan de pipas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/277709",
+      "thumbnail": "https://www.dia.es/product_images/277709/277709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 9.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135901",
+      "sku_id": "135901",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillos tostados con ajo y perejil El Molino de Dia 160 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/135901",
+      "thumbnail": "https://www.dia.es/product_images/135901/135901_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.22,
+      "price_per_unit": 7.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279209",
+      "sku_id": "279209",
+      "brand": "El Molino de Dia",
+      "display_name": "Biscotes integrales El Molino de Dia 540 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/279209",
+      "thumbnail": "https://www.dia.es/product_images/279209/279209_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.54,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "59304",
+      "sku_id": "59304",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos integrales El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/59304",
+      "thumbnail": "https://www.dia.es/product_images/59304/59304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 3.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271977",
+      "sku_id": "271977",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos rústicos con aceite de oliva El Molino de Dia 130 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/271977",
+      "thumbnail": "https://www.dia.es/product_images/271977/271977_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 9.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276249",
+      "sku_id": "276249",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas con arándanos El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/276249",
+      "thumbnail": "https://www.dia.es/product_images/276249/276249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "143014",
+      "sku_id": "143014",
+      "brand": "El Molino de Dia",
+      "display_name": "Rosquillas de pan El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/143014",
+      "thumbnail": "https://www.dia.es/product_images/143014/143014_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207097",
+      "sku_id": "207097",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Grissinis finos Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/207097",
+      "thumbnail": "https://www.dia.es/product_images/207097/207097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.81,
+      "price_per_unit": 7.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "171229",
+      "sku_id": "171229",
+      "brand": "El Molino de Dia",
+      "display_name": "Picatostes tostados El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/171229",
+      "thumbnail": "https://www.dia.es/product_images/171229/171229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.63,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277675",
+      "sku_id": "277675",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillos tostados El Molino de Dia 225 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/277675",
+      "thumbnail": "https://www.dia.es/product_images/277675/277675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.86,
+      "price_per_unit": 3.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1141",
+      "sku_id": "1141",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillos tostados integral El Molino de Dia 225 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/1141",
+      "thumbnail": "https://www.dia.es/product_images/1141/1141_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.86,
+      "price_per_unit": 3.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277710",
+      "sku_id": "277710",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pan de queso Dia Naturmundo 75 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/277710",
+      "thumbnail": "https://www.dia.es/product_images/277710/277710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279210",
+      "sku_id": "279210",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini biscotes El Molino de Dia 240 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/279210",
+      "thumbnail": "https://www.dia.es/product_images/279210/279210_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183247",
+      "sku_id": "183247",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tostas con pasas El Molino de Dia 110 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/183247",
+      "thumbnail": "https://www.dia.es/product_images/183247/183247_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 9.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144918",
+      "sku_id": "144918",
+      "brand": "Wasa",
+      "display_name": "Pan de avena vitalité Wasa 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/144918",
+      "thumbnail": "https://www.dia.es/product_images/144918/144918_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.56,
+      "price_per_unit": 9.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "221628",
+      "sku_id": "221628",
+      "brand": "El Molino de Dia",
+      "display_name": "Reventaos El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/221628",
+      "thumbnail": "https://www.dia.es/product_images/221628/221628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5387",
+      "sku_id": "5387",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan tostado integral El Molino de Dia 270 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/5387",
+      "thumbnail": "https://www.dia.es/product_images/5387/5387_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 5.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287566",
+      "sku_id": "287566",
+      "brand": "Recondo",
+      "display_name": "Pan chapata rústica Recondo 180 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/287566",
+      "thumbnail": "https://www.dia.es/product_images/287566/287566_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.47,
+      "price_per_unit": 13.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303475",
+      "sku_id": "303475",
+      "brand": "Velarte",
+      "display_name": "Palitos de pan Saladitos Velarte 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/303475",
+      "thumbnail": "https://www.dia.es/product_images/303475/303475_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "104447",
+      "sku_id": "104447",
+      "brand": "Ortiz",
+      "display_name": "Mini tostas rectangulares Ortiz 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/104447",
+      "thumbnail": "https://www.dia.es/product_images/104447/104447_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 19.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294866",
+      "sku_id": "294866",
+      "brand": "Snatt's",
+      "display_name": "Bocaditos de tomate y orégano Snatt's 110 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/294866",
+      "thumbnail": "https://www.dia.es/product_images/294866/294866_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 13.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278038",
+      "sku_id": "278038",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini tartaletas El Molino de Dia 112 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/278038",
+      "thumbnail": "https://www.dia.es/product_images/278038/278038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 17.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.112,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5386",
+      "sku_id": "5386",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan tostado El Molino de Dia 270 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/5386",
+      "thumbnail": "https://www.dia.es/product_images/5386/5386_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 4.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10164",
+      "sku_id": "10164",
+      "brand": "Velarte",
+      "display_name": "Palitos de pan con pipas Velarte 80 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/10164",
+      "thumbnail": "https://www.dia.es/product_images/10164/10164_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "231256",
+      "sku_id": "231256",
+      "brand": "Ortiz",
+      "display_name": "Pan tostado integral Ortiz 320 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/231256",
+      "thumbnail": "https://www.dia.es/product_images/231256/231256_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162439",
+      "sku_id": "162439",
+      "brand": "Esgir",
+      "display_name": "Preparado para rebozar crujiente sin gluten Esgir 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/162439",
+      "thumbnail": "https://www.dia.es/product_images/162439/162439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314104",
+      "sku_id": "314104",
+      "brand": "Ortiz",
+      "display_name": "Mini tostas sabor trufa Ortiz 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/314104",
+      "thumbnail": "https://www.dia.es/product_images/314104/314104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308839",
+      "sku_id": "308839",
+      "brand": "Zenissimo",
+      "display_name": "Salmas clásicas Zenissimo 144 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/308839",
+      "thumbnail": "https://www.dia.es/product_images/308839/308839_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 18.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.144,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310326",
+      "sku_id": "310326",
+      "brand": "Farinetes",
+      "display_name": "Pan con frutos secos Farinetes 65 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/310326",
+      "thumbnail": "https://www.dia.es/product_images/310326/310326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 10.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310703",
+      "sku_id": "310703",
+      "brand": "Daveiga",
+      "display_name": "Tostas de pan mariñeiras con aceite de oliva Daveiga 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/310703",
+      "thumbnail": "https://www.dia.es/product_images/310703/310703_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 11.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "103078",
+      "sku_id": "103078",
+      "brand": "Snatt's",
+      "display_name": "Palitos de pan con pipas Snatt's 62 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/103078",
+      "thumbnail": "https://www.dia.es/product_images/103078/103078_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 19.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.062,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294358",
+      "sku_id": "294358",
+      "brand": "Wasa",
+      "display_name": "Pan tostado de centeno original Wasa 205 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/294358",
+      "thumbnail": "https://www.dia.es/product_images/294358/294358_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 11.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.205,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37570",
+      "sku_id": "37570",
+      "brand": "Snatt's",
+      "display_name": "Palitos de pan con queso Snatt's 56 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/37570",
+      "thumbnail": "https://www.dia.es/product_images/37570/37570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 21.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.056,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296453",
+      "sku_id": "296453",
+      "brand": "Horno el antequerano",
+      "display_name": "Surtido de picos y regañás Horno el antequerano 150 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/296453",
+      "thumbnail": "https://www.dia.es/product_images/296453/296453_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313515",
+      "sku_id": "313515",
+      "brand": "Santiveri",
+      "display_name": "Tostadas de sarraceno Santiveri 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/313515",
+      "thumbnail": "https://www.dia.es/product_images/313515/313515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 27.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271978",
+      "sku_id": "271978",
+      "brand": "El Molino de Dia",
+      "display_name": "Piquitos bajo contenido en sal El Molino de Dia 180 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/271978",
+      "thumbnail": "https://www.dia.es/product_images/271978/271978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 4.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273808",
+      "sku_id": "273808",
+      "brand": "Wasa",
+      "display_name": "Pan tostado con sésamo Wasa 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/273808",
+      "thumbnail": "https://www.dia.es/product_images/273808/273808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 12.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222645",
+      "sku_id": "222645",
+      "brand": "Daveiga",
+      "display_name": "Tostas de pan mariñeiras Daveiga 200 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/222645",
+      "thumbnail": "https://www.dia.es/product_images/222645/222645_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 11.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272720",
+      "sku_id": "272720",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos de Antequera El Molino de Dia 150 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/272720",
+      "thumbnail": "https://www.dia.es/product_images/272720/272720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 10.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "231182",
+      "sku_id": "231182",
+      "brand": "Horno la gañania",
+      "display_name": "Picos artesanos de Jerez Horno la gañania 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/231182",
+      "thumbnail": "https://www.dia.es/product_images/231182/231182_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302131",
+      "sku_id": "302131",
+      "brand": "Panceliac",
+      "display_name": "Pan rallado sin gluten Panceliac 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/302131",
+      "thumbnail": "https://www.dia.es/product_images/302131/302131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 2.54,
+      "price_per_unit": 6.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "231242",
+      "sku_id": "231242",
+      "brand": "Ortiz",
+      "display_name": "Pan tostado con cereales y semillas Ortiz 320 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/231242",
+      "thumbnail": "https://www.dia.es/product_images/231242/231242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

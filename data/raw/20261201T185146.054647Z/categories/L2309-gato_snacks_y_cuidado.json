@@ -1,0 +1,246 @@
+{
+  "id": "L2309",
+  "name": "Gato snacks y cuidado",
+  "products": [
+    {
+      "id": "270111",
+      "sku_id": "270111",
+      "brand": "Dia Deligato",
+      "display_name": "Arena para gatos absorbente Dia Deligato 5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/270111",
+      "thumbnail": "https://www.dia.es/product_images/270111/270111_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 5.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270112",
+      "sku_id": "270112",
+      "brand": "Dia Deligato",
+      "display_name": "Arena para gatos absorbente perfumada Dia Deligato 5 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/270112",
+      "thumbnail": "https://www.dia.es/product_images/270112/270112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 0.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 5.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296062",
+      "sku_id": "296062",
+      "brand": "Dia Deligato",
+      "display_name": "Snack para gatos sticks de salmón Dia Deligato 10 x 5 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/296062",
+      "thumbnail": "https://www.dia.es/product_images/296062/296062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 25.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296060",
+      "sku_id": "296060",
+      "brand": "Dia Deligato",
+      "display_name": "Snack para gatos líquido de pollo y salmón Dia Deligato 105 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/296060",
+      "thumbnail": "https://www.dia.es/product_images/296060/296060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 16.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.105,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296058",
+      "sku_id": "296058",
+      "brand": "Dia Deligato",
+      "display_name": "Snacks para gatos rellenos con salmón Dia Deligato 60 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/296058",
+      "thumbnail": "https://www.dia.es/product_images/296058/296058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 19.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270113",
+      "sku_id": "270113",
+      "brand": "Dia Deligato",
+      "display_name": "Arena para gatos compacta Dia Deligato 4 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/270113",
+      "thumbnail": "https://www.dia.es/product_images/270113/270113_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 0.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 4.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296061",
+      "sku_id": "296061",
+      "brand": "Dia Deligato",
+      "display_name": "Snack para gatos sticks de pollo e hígado Dia Deligato 10 x 5 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/296061",
+      "thumbnail": "https://www.dia.es/product_images/296061/296061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 25.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296059",
+      "sku_id": "296059",
+      "brand": "Dia Deligato",
+      "display_name": "Snack para gatos rellenos con pollo y malta Dia Deligato 60 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/296059",
+      "thumbnail": "https://www.dia.es/product_images/296059/296059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 19.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273656",
+      "sku_id": "273656",
+      "brand": "Vitakraft",
+      "display_name": "Snack líquido para gatos con salmón Vitakraft 90 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/273656",
+      "thumbnail": "https://www.dia.es/product_images/273656/273656_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 30.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "231312",
+      "sku_id": "231312",
+      "brand": "Vitakraft",
+      "display_name": "Arena para gatos con perlas absorbentes Vitakraft 1.85 Kg",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/231312",
+      "thumbnail": "https://www.dia.es/product_images/231312/231312_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 5.6,
+      "price_per_unit": 3.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155564",
+      "sku_id": "155564",
+      "brand": "Felix",
+      "display_name": "Snack para gatos party mix original Felix 60 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/155564",
+      "thumbnail": "https://www.dia.es/product_images/155564/155564_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 34.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155539",
+      "sku_id": "155539",
+      "brand": "Catisfaction",
+      "display_name": "Snack para gatos con pollo Catisfactions 60 g",
+      "share_url": "https://www.dia.es/mascotas/gato-snacks-y-cuidado/p/155539",
+      "thumbnail": "https://www.dia.es/product_images/155539/155539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

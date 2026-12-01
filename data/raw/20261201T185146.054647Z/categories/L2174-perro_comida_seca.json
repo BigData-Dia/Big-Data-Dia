@@ -1,0 +1,386 @@
+{
+  "id": "L2174",
+  "name": "Perro comida seca",
+  "products": [
+    {
+      "id": "301870",
+      "sku_id": "301870",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros adultos con pollo y buey Dia Deliperro 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301870",
+      "thumbnail": "https://www.dia.es/product_images/301870/301870_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 1.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301871",
+      "sku_id": "301871",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros adultos con salmón y atún Dia Deliperro 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301871",
+      "thumbnail": "https://www.dia.es/product_images/301871/301871_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 1.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301872",
+      "sku_id": "301872",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros mini Dia Deliperro 800 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301872",
+      "thumbnail": "https://www.dia.es/product_images/301872/301872_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 2.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302168",
+      "sku_id": "302168",
+      "brand": null,
+      "display_name": "Alimento para perros completo 15 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/302168",
+      "thumbnail": "https://www.dia.es/product_images/302168/302168_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 13.99,
+      "price_per_unit": 0.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 15.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16111",
+      "sku_id": "16111",
+      "brand": "Bon menu",
+      "display_name": "Alimento para perros receta tradicional Bon Menu 4 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/16111",
+      "thumbnail": "https://www.dia.es/product_images/16111/16111_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 9.49,
+      "price_per_unit": 2.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 4.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301873",
+      "sku_id": "301873",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros senior light con pollo Dia Deliperro 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301873",
+      "thumbnail": "https://www.dia.es/product_images/301873/301873_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 5.29,
+      "price_per_unit": 1.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5134",
+      "sku_id": "5134",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros mini Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/5134",
+      "thumbnail": "https://www.dia.es/product_images/5134/5134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 8.65,
+      "price_per_unit": 5.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301809",
+      "sku_id": "301809",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perros adultos con pollo y buey Dia Deliperro 10 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301809",
+      "thumbnail": "https://www.dia.es/product_images/301809/301809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 10.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129315",
+      "sku_id": "129315",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros mini senior Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/129315",
+      "thumbnail": "https://www.dia.es/product_images/129315/129315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 5.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303525",
+      "sku_id": "303525",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perro adulto de pollo Dia Deliperro 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/303525",
+      "thumbnail": "https://www.dia.es/product_images/303525/303525_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "160680",
+      "sku_id": "160680",
+      "brand": "Purina one",
+      "display_name": "Alimento para perros mini con buey Purina ONE 800 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/160680",
+      "thumbnail": "https://www.dia.es/product_images/160680/160680_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188110",
+      "sku_id": "188110",
+      "brand": "Bon menu",
+      "display_name": "Alimento para perros receta tradicional Bon Menu 10 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/188110",
+      "thumbnail": "https://www.dia.es/product_images/188110/188110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 24.99,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 10.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252878",
+      "sku_id": "252878",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros mini adulto con buey Ultima 1.25 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/252878",
+      "thumbnail": "https://www.dia.es/product_images/252878/252878_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 8.65,
+      "price_per_unit": 6.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155514",
+      "sku_id": "155514",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros yorkshire terrier con pollo y arroz Ultima 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/155514",
+      "thumbnail": "https://www.dia.es/product_images/155514/155514_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 9.55,
+      "price_per_unit": 6.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "172751",
+      "sku_id": "172751",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros senior Ultima 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/172751",
+      "thumbnail": "https://www.dia.es/product_images/172751/172751_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 16.09,
+      "price_per_unit": 5.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303523",
+      "sku_id": "303523",
+      "brand": "Dia Deliperro",
+      "display_name": "Alimento para perro junior de pollo Dia Deliperro 1.5 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/303523",
+      "thumbnail": "https://www.dia.es/product_images/303523/303523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "152919",
+      "sku_id": "152919",
+      "brand": "Brekkies",
+      "display_name": "Alimento para perros adultos con buey Brekkies Delicious 3 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/152919",
+      "thumbnail": "https://www.dia.es/product_images/152919/152919_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 3.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301316",
+      "sku_id": "301316",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros mini junior con pollo Ultima 800 g",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301316",
+      "thumbnail": "https://www.dia.es/product_images/301316/301316_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301831",
+      "sku_id": "301831",
+      "brand": "Ultima",
+      "display_name": "Alimento para perros mini con pollo Ultima Pro+ 1.1 Kg",
+      "share_url": "https://www.dia.es/mascotas/perro-comida-seca/p/301831",
+      "thumbnail": "https://www.dia.es/product_images/301831/301831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 7.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.1,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,1086 @@
+{
+  "id": "L2044",
+  "name": "Macarrones, espaguetis y pastas",
+  "products": [
+    {
+      "id": "50973",
+      "sku_id": "50973",
+      "brand": "Dia Al Diante",
+      "display_name": "Macarrones Dia Al Diante 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas-secas/p/50973",
+      "thumbnail": "https://www.dia.es/product_images/50973/50973_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "52208",
+      "sku_id": "52208",
+      "brand": "Dia Al Diante",
+      "display_name": "Espagueti Dia Al Diante 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/52208",
+      "thumbnail": "https://www.dia.es/product_images/52208/52208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1127",
+      "sku_id": "1127",
+      "brand": "Dia Al Diante",
+      "display_name": "Pasta de tiburones Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/1127",
+      "thumbnail": "https://www.dia.es/product_images/1127/1127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310259",
+      "sku_id": "310259",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de garbanzo Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310259",
+      "thumbnail": "https://www.dia.es/product_images/310259/310259_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "518",
+      "sku_id": "518",
+      "brand": "Dia Al Diante",
+      "display_name": "Macarrones Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/518",
+      "thumbnail": "https://www.dia.es/product_images/518/518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304384",
+      "sku_id": "304384",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Gnocchi de patata Dia Selección Mundial 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/304384",
+      "thumbnail": "https://www.dia.es/product_images/304384/304384_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "74729",
+      "sku_id": "74729",
+      "brand": "Dia Al Diante",
+      "display_name": "Tallarines Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/74729",
+      "thumbnail": "https://www.dia.es/product_images/74729/74729_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310271",
+      "sku_id": "310271",
+      "brand": "Dia Al Diante",
+      "display_name": "Hélices vegetales Dia Al Diante 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310271",
+      "thumbnail": "https://www.dia.es/product_images/310271/310271_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 1.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305753",
+      "sku_id": "305753",
+      "brand": "Dia Al Diante",
+      "display_name": "Pajaritas vegetales Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/305753",
+      "thumbnail": "https://www.dia.es/product_images/305753/305753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312940",
+      "sku_id": "312940",
+      "brand": "La molisana",
+      "display_name": "Maccheroni La molisana 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/312940",
+      "thumbnail": "https://www.dia.es/product_images/312940/312940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "520",
+      "sku_id": "520",
+      "brand": "Dia Al Diante",
+      "display_name": "Espagueti Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/520",
+      "thumbnail": "https://www.dia.es/product_images/520/520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290664",
+      "sku_id": "290664",
+      "brand": "Dia Al Diante",
+      "display_name": "Macarrones rayados Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/290664",
+      "thumbnail": "https://www.dia.es/product_images/290664/290664_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277305",
+      "sku_id": "277305",
+      "brand": "Dia Al Diante",
+      "display_name": "Macarrones integrales Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/277305",
+      "thumbnail": "https://www.dia.es/product_images/277305/277305_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282672",
+      "sku_id": "282672",
+      "brand": "Gallo",
+      "display_name": "Plumas N.º 6 Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/282672",
+      "thumbnail": "https://www.dia.es/product_images/282672/282672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1155",
+      "sku_id": "1155",
+      "brand": "Dia Al Diante",
+      "display_name": "Espaguetis integrales Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/1155",
+      "thumbnail": "https://www.dia.es/product_images/1155/1155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313669",
+      "sku_id": "313669",
+      "brand": "La molisana",
+      "display_name": "Fusilli La Molisana 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/313669",
+      "thumbnail": "https://www.dia.es/product_images/313669/313669_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305754",
+      "sku_id": "305754",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de lenteja roja Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/305754",
+      "thumbnail": "https://www.dia.es/product_images/305754/305754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188626",
+      "sku_id": "188626",
+      "brand": "Garofalo",
+      "display_name": "Tagliatelle nido Garofalo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/188626",
+      "thumbnail": "https://www.dia.es/product_images/188626/188626_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280322",
+      "sku_id": "280322",
+      "brand": "La molisana",
+      "display_name": "Rigatoni La molisana 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/280322",
+      "thumbnail": "https://www.dia.es/product_images/280322/280322_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "208089",
+      "sku_id": "208089",
+      "brand": "Gallo",
+      "display_name": "Hélices cocción rápida 3 min Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/208089",
+      "thumbnail": "https://www.dia.es/product_images/208089/208089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.52,
+      "price_per_unit": 3.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310258",
+      "sku_id": "310258",
+      "brand": "Dia Al Diante",
+      "display_name": "Margaritas vegetales Dia Al Diante 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310258",
+      "thumbnail": "https://www.dia.es/product_images/310258/310258_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303315",
+      "sku_id": "303315",
+      "brand": "Dia Al Punto",
+      "display_name": "Gnocchis con pollo y verduras Dia Al Punto 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303315",
+      "thumbnail": "https://www.dia.es/product_images/303315/303315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188252",
+      "sku_id": "188252",
+      "brand": "Garofalo",
+      "display_name": "Pasta elicoidale Garofalo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/188252",
+      "thumbnail": "https://www.dia.es/product_images/188252/188252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162393",
+      "sku_id": "162393",
+      "brand": "Gallo",
+      "display_name": "Margaritas con tomate y espinacas Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/162393",
+      "thumbnail": "https://www.dia.es/product_images/162393/162393_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 3.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275006",
+      "sku_id": "275006",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Pasta penne Dia Selección Mundial 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/275006",
+      "thumbnail": "https://www.dia.es/product_images/275006/275006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 2.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188253",
+      "sku_id": "188253",
+      "brand": "Garofalo",
+      "display_name": "Pasta radiatori Garofalo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/188253",
+      "thumbnail": "https://www.dia.es/product_images/188253/188253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304150",
+      "sku_id": "304150",
+      "brand": "Gallo",
+      "display_name": "Espaguetis N.º 3 Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/304150",
+      "thumbnail": "https://www.dia.es/product_images/304150/304150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273807",
+      "sku_id": "273807",
+      "brand": "Barilla",
+      "display_name": "Pasta bavette N.º 13 Barilla 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/273807",
+      "thumbnail": "https://www.dia.es/product_images/273807/273807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39734",
+      "sku_id": "39734",
+      "brand": "Barilla",
+      "display_name": "Pasta penne rigate Barilla 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/39734",
+      "thumbnail": "https://www.dia.es/product_images/39734/39734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 3.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16567",
+      "sku_id": "16567",
+      "brand": "Barilla",
+      "display_name": "Espaguetis N.º 5 Barilla 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/16567",
+      "thumbnail": "https://www.dia.es/product_images/16567/16567_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 3.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167481",
+      "sku_id": "167481",
+      "brand": "Gallo",
+      "display_name": "Plumas sin gluten Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/167481",
+      "thumbnail": "https://www.dia.es/product_images/167481/167481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298677",
+      "sku_id": "298677",
+      "brand": "La molisana",
+      "display_name": "Linguine N.º 6 La molisana 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/298677",
+      "thumbnail": "https://www.dia.es/product_images/298677/298677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308781",
+      "sku_id": "308781",
+      "brand": "Gallo",
+      "display_name": "Plumas altas en proteínas Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/308781",
+      "thumbnail": "https://www.dia.es/product_images/308781/308781_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 4.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312506",
+      "sku_id": "312506",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Tagliatelle al huevo con trufa Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/312506",
+      "thumbnail": "https://www.dia.es/product_images/312506/312506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310709",
+      "sku_id": "310709",
+      "brand": "Dia Al Punto",
+      "display_name": "Pasta con pollo al pesto alta en proteínas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/310709",
+      "thumbnail": "https://www.dia.es/product_images/310709/310709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277987",
+      "sku_id": "277987",
+      "brand": "Gallo",
+      "display_name": "Hélices 100% de lenteja roja Gallo 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/277987",
+      "thumbnail": "https://www.dia.es/product_images/277987/277987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310678",
+      "sku_id": "310678",
+      "brand": "Gallo",
+      "display_name": "Hélices con tomate y espinacas Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310678",
+      "thumbnail": "https://www.dia.es/product_images/310678/310678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.47,
+      "price_per_unit": 3.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187580",
+      "sku_id": "187580",
+      "brand": "Gallo",
+      "display_name": "Macarrones al huevo Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/187580",
+      "thumbnail": "https://www.dia.es/product_images/187580/187580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 3.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "150155",
+      "sku_id": "150155",
+      "brand": "Gallo",
+      "display_name": "Ñoquis de patata Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/150155",
+      "thumbnail": "https://www.dia.es/product_images/150155/150155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310674",
+      "sku_id": "310674",
+      "brand": "Gallo",
+      "display_name": "Tallarines Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310674",
+      "thumbnail": "https://www.dia.es/product_images/310674/310674_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 2.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310676",
+      "sku_id": "310676",
+      "brand": "Gallo",
+      "display_name": "Plumas N.º 3 Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310676",
+      "thumbnail": "https://www.dia.es/product_images/310676/310676_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.18,
+      "price_per_unit": 2.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308573",
+      "sku_id": "308573",
+      "brand": null,
+      "display_name": "Espaguetis a la carbonara Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308573",
+      "thumbnail": "https://www.dia.es/product_images/308573/308573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310675",
+      "sku_id": "310675",
+      "brand": "Gallo",
+      "display_name": "Plumas rayadas Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310675",
+      "thumbnail": "https://www.dia.es/product_images/310675/310675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 2.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305341",
+      "sku_id": "305341",
+      "brand": "La molisana",
+      "display_name": "Fusilli corti bucati La molisana 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/305341",
+      "thumbnail": "https://www.dia.es/product_images/305341/305341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310736",
+      "sku_id": "310736",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada de pasta, atún y huevo Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/310736",
+      "thumbnail": "https://www.dia.es/product_images/310736/310736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189844",
+      "sku_id": "189844",
+      "brand": "Gallo",
+      "display_name": "Espaguetis cocción rápida 3 min Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/189844",
+      "thumbnail": "https://www.dia.es/product_images/189844/189844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 3.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297538",
+      "sku_id": "297538",
+      "brand": "Gallo",
+      "display_name": "Hélices 100% de garbanzo Gallo 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/297538",
+      "thumbnail": "https://www.dia.es/product_images/297538/297538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "150897",
+      "sku_id": "150897",
+      "brand": "Gallo",
+      "display_name": "Espaguetis integrales Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/150897",
+      "thumbnail": "https://www.dia.es/product_images/150897/150897_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 4.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "100308",
+      "sku_id": "100308",
+      "brand": "Gallo",
+      "display_name": "Espaguetis al huevo Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/100308",
+      "thumbnail": "https://www.dia.es/product_images/100308/100308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 4.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309984",
+      "sku_id": "309984",
+      "brand": "Gallo",
+      "display_name": "Hélices con tomate y espinacas sin gluten Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/309984",
+      "thumbnail": "https://www.dia.es/product_images/309984/309984_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "102239",
+      "sku_id": "102239",
+      "brand": "Gallo",
+      "display_name": "Plumas rayadas integrales Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/102239",
+      "thumbnail": "https://www.dia.es/product_images/102239/102239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 4.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308574",
+      "sku_id": "308574",
+      "brand": null,
+      "display_name": "Macarrones a la boloñesa Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308574",
+      "thumbnail": "https://www.dia.es/product_images/308574/308574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "198528",
+      "sku_id": "198528",
+      "brand": "Florette",
+      "display_name": "Ensalada de pasta y rúcula Florette 325 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/198528",
+      "thumbnail": "https://www.dia.es/product_images/198528/198528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 10.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304773",
+      "sku_id": "304773",
+      "brand": "Trevijano",
+      "display_name": "Pasta con setas Trevijano 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/304773",
+      "thumbnail": "https://www.dia.es/product_images/304773/304773_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

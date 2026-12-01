@@ -1,0 +1,426 @@
+{
+  "id": "L2358",
+  "name": "Limpieza facial",
+  "products": [
+    {
+      "id": "283887",
+      "sku_id": "283887",
+      "brand": "Imaqe",
+      "display_name": "Discos desmaquillantes redondos Imaqe 120 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/283887",
+      "thumbnail": "https://www.dia.es/product_images/283887/283887_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272024",
+      "sku_id": "272024",
+      "brand": "Imaqe",
+      "display_name": "Gel limpiador facial refrescante Imaqe 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272024",
+      "thumbnail": "https://www.dia.es/product_images/272024/272024_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272021",
+      "sku_id": "272021",
+      "brand": "Imaqe",
+      "display_name": "Agua micelar con extracto de pétalos de rosa Imaqe 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272021",
+      "thumbnail": "https://www.dia.es/product_images/272021/272021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272019",
+      "sku_id": "272019",
+      "brand": "Imaqe",
+      "display_name": "Toallitas desmaquillantes sensitive con extractos de rosas Imaqe 30 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272019",
+      "thumbnail": "https://www.dia.es/product_images/272019/272019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272023",
+      "sku_id": "272023",
+      "brand": "Imaqe",
+      "display_name": "Desmaquillante de ojos waterproof Imaqe 125 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272023",
+      "thumbnail": "https://www.dia.es/product_images/272023/272023_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 1.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272027",
+      "sku_id": "272027",
+      "brand": "Imaqe",
+      "display_name": "Exfoliante facial 3 en 1 Imaqe 100 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272027",
+      "thumbnail": "https://www.dia.es/product_images/272027/272027_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 3.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "271320",
+      "sku_id": "271320",
+      "brand": "Imaqe",
+      "display_name": "Limpiador facial sólido con hueso de albaricoque Imaqe 50 g",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/271320",
+      "thumbnail": "https://www.dia.es/product_images/271320/271320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "272017",
+      "sku_id": "272017",
+      "brand": "Imaqe",
+      "display_name": "Toallitas desmaquillantes micelar con aloe vera Imaqe 30 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272017",
+      "thumbnail": "https://www.dia.es/product_images/272017/272017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.04,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283888",
+      "sku_id": "283888",
+      "brand": "Imaqe",
+      "display_name": "Discos desmaquillantes ovalados Imaqe 70 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/283888",
+      "thumbnail": "https://www.dia.es/product_images/283888/283888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308292",
+      "sku_id": "308292",
+      "brand": "Imaqe",
+      "display_name": "Toallitas desmaquillantes waterproof Imaqe 25 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/308292",
+      "thumbnail": "https://www.dia.es/product_images/308292/308292_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 0.05,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272037",
+      "sku_id": "272037",
+      "brand": "Imaqe",
+      "display_name": "Aceite desmaquillante Imaqe 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272037",
+      "thumbnail": "https://www.dia.es/product_images/272037/272037_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 2.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "303682",
+      "sku_id": "303682",
+      "brand": "Imaqe",
+      "display_name": "Agua micelar natural vitamina C ecocert Imaqe 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/303682",
+      "thumbnail": "https://www.dia.es/product_images/303682/303682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272022",
+      "sku_id": "272022",
+      "brand": "Imaqe",
+      "display_name": "Leche limpiadora calmante Imaqe 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/272022",
+      "thumbnail": "https://www.dia.es/product_images/272022/272022_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 0.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "177118",
+      "sku_id": "177118",
+      "brand": "Garnier",
+      "display_name": "Agua micelar Garnier 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/177118",
+      "thumbnail": "https://www.dia.es/product_images/177118/177118_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 1.37,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "154694",
+      "sku_id": "154694",
+      "brand": "Nivea",
+      "display_name": "Desmaquillante de ojos Nivea 125 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/154694",
+      "thumbnail": "https://www.dia.es/product_images/154694/154694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 3.35,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293541",
+      "sku_id": "293541",
+      "brand": "Imaqe",
+      "display_name": "Esponjas vegetales limpiadoras y desmaquillantes Imaqe 2 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/293541",
+      "thumbnail": "https://www.dia.es/product_images/293541/293541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "223226",
+      "sku_id": "223226",
+      "brand": "Garnier",
+      "display_name": "Agua micelar en aceite Garnier 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/223226",
+      "thumbnail": "https://www.dia.es/product_images/223226/223226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 5.76,
+      "price_per_unit": 1.44,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "146004",
+      "sku_id": "146004",
+      "brand": "Garnier",
+      "display_name": "Desmaquillante ojos Garnier 125 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/146004",
+      "thumbnail": "https://www.dia.es/product_images/146004/146004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 3.59,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "271047",
+      "sku_id": "271047",
+      "brand": "Demak up",
+      "display_name": "Discos desmaquillantes Demak up 60 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/271047",
+      "thumbnail": "https://www.dia.es/product_images/271047/271047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "226197",
+      "sku_id": "226197",
+      "brand": "Nivea",
+      "display_name": "Agua micelar suave Nivea 400 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/226197",
+      "thumbnail": "https://www.dia.es/product_images/226197/226197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 5.03,
+      "price_per_unit": 1.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "211476",
+      "sku_id": "211476",
+      "brand": "Nivea",
+      "display_name": "Toallitas desmaquillantes suaves Nivea 25 unidades",
+      "share_url": "https://www.dia.es/cabello-y-belleza/limpieza-facial/p/211476",
+      "thumbnail": "https://www.dia.es/product_images/211476/211476_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

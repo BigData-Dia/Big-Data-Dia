@@ -1,0 +1,266 @@
+{
+  "id": "L2355",
+  "name": "Caldos y cremas",
+  "products": [
+    {
+      "id": "286077",
+      "sku_id": "286077",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/286077",
+      "thumbnail": "https://www.dia.es/product_images/286077/286077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295243",
+      "sku_id": "295243",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de puerros Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/295243",
+      "thumbnail": "https://www.dia.es/product_images/295243/295243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "286075",
+      "sku_id": "286075",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de hongos Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/286075",
+      "thumbnail": "https://www.dia.es/product_images/286075/286075_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295272",
+      "sku_id": "295272",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/295272",
+      "thumbnail": "https://www.dia.es/product_images/295272/295272_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307103",
+      "sku_id": "307103",
+      "brand": "Carlota Organic",
+      "display_name": "Crema de calabaza con chía Carlota Organic 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/307103",
+      "thumbnail": "https://www.dia.es/product_images/307103/307103_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 4.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309226",
+      "sku_id": "309226",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309226",
+      "thumbnail": "https://www.dia.es/product_images/309226/309226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309573",
+      "sku_id": "309573",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de espárragos Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309573",
+      "thumbnail": "https://www.dia.es/product_images/309573/309573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309225",
+      "sku_id": "309225",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309225",
+      "thumbnail": "https://www.dia.es/product_images/309225/309225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312623",
+      "sku_id": "312623",
+      "brand": "Dia Al Punto",
+      "display_name": "Consomé de Navidad Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/312623",
+      "thumbnail": "https://www.dia.es/product_images/312623/312623_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297553",
+      "sku_id": "297553",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de pollo con jamón Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/297553",
+      "thumbnail": "https://www.dia.es/product_images/297553/297553_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290890",
+      "sku_id": "290890",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de pollo Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/290890",
+      "thumbnail": "https://www.dia.es/product_images/290890/290890_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308783",
+      "sku_id": "308783",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de cocido Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/308783",
+      "thumbnail": "https://www.dia.es/product_images/308783/308783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "180486",
+      "sku_id": "180486",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de pescado Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/180486",
+      "thumbnail": "https://www.dia.es/product_images/180486/180486_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

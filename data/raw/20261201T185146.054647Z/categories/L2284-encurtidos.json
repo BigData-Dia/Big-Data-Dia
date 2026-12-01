@@ -1,0 +1,446 @@
+{
+  "id": "L2284",
+  "name": "Encurtidos",
+  "products": [
+    {
+      "id": "22472",
+      "sku_id": "22472",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepinillos en vinagre pequeños Dia Vegecampo 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/22472",
+      "thumbnail": "https://www.dia.es/product_images/22472/22472_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.14,
+      "price_per_unit": 6.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142050",
+      "sku_id": "142050",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepinillos y cebollitas Dia Vegecampo 380 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/142050",
+      "thumbnail": "https://www.dia.es/product_images/142050/142050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.38,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "172952",
+      "sku_id": "172952",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepinillos sabor anchoa Dia Vegecampo 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/172952",
+      "thumbnail": "https://www.dia.es/product_images/172952/172952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.14,
+      "price_per_unit": 6.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310015",
+      "sku_id": "310015",
+      "brand": "Dia Vegecampo",
+      "display_name": "Piparras Dia Vegecampo 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/310015",
+      "thumbnail": "https://www.dia.es/product_images/310015/310015_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 21.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5129",
+      "sku_id": "5129",
+      "brand": "Dia Vegecampo",
+      "display_name": "Guindillas picantes Dia Vegecampo 120 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/5129",
+      "thumbnail": "https://www.dia.es/product_images/5129/5129_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 12.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "72623",
+      "sku_id": "72623",
+      "brand": "Dia Vegecampo",
+      "display_name": "Banderillas dulces Dia Vegecampo 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/72623",
+      "thumbnail": "https://www.dia.es/product_images/72623/72623_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 10.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129845",
+      "sku_id": "129845",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepinillos agridulces Dia Vegecampo 360 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/129845",
+      "thumbnail": "https://www.dia.es/product_images/129845/129845_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 4.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "223830",
+      "sku_id": "223830",
+      "brand": "Dia Vegecampo",
+      "display_name": "Altramuces extra Dia Vegecampo 380 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/223830",
+      "thumbnail": "https://www.dia.es/product_images/223830/223830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 3.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.38,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308615",
+      "sku_id": "308615",
+      "brand": "Arteiñaki",
+      "display_name": "Gilda de anchoa doble Arteiñaki 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/308615",
+      "thumbnail": "https://www.dia.es/product_images/308615/308615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 3.32,
+      "price_per_unit": 33.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142059",
+      "sku_id": "142059",
+      "brand": "Dia Vegecampo",
+      "display_name": "Banderillas picantes Dia Vegecampo 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/142059",
+      "thumbnail": "https://www.dia.es/product_images/142059/142059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 10.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311291",
+      "sku_id": "311291",
+      "brand": "Hugo Reitzel",
+      "display_name": "Pepinillos agrigulces en rodajas Hugo Reitzel 270 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/311291",
+      "thumbnail": "https://www.dia.es/product_images/311291/311291_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 7.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12576",
+      "sku_id": "12576",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cebollitas en vinagre Dia Vegecampo 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/12576",
+      "thumbnail": "https://www.dia.es/product_images/12576/12576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 8.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273620",
+      "sku_id": "273620",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cóctel de encurtidos Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/273620",
+      "thumbnail": "https://www.dia.es/product_images/273620/273620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310338",
+      "sku_id": "310338",
+      "brand": "Antonio",
+      "display_name": "Berenjena de Almagro aliñada Antonio 350 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/310338",
+      "thumbnail": "https://www.dia.es/product_images/310338/310338_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 10.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310173",
+      "sku_id": "310173",
+      "brand": "Dia Vegecampo",
+      "display_name": "Pepinillos especiados Dia Vegecampo 190 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/310173",
+      "thumbnail": "https://www.dia.es/product_images/310173/310173_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 8.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309025",
+      "sku_id": "309025",
+      "brand": "Guerra",
+      "display_name": "Kimbitos Guerra 225 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/309025",
+      "thumbnail": "https://www.dia.es/product_images/309025/309025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 15.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263134",
+      "sku_id": "263134",
+      "brand": "Rioverde",
+      "display_name": "Cocktail de encurtidos Rioverde 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/263134",
+      "thumbnail": "https://www.dia.es/product_images/263134/263134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 11.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308264",
+      "sku_id": "308264",
+      "brand": "Sarasa",
+      "display_name": "Cóctel de encurtidos inferno Sarasa 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/308264",
+      "thumbnail": "https://www.dia.es/product_images/308264/308264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 11.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50437",
+      "sku_id": "50437",
+      "brand": "Dia Vegecampo",
+      "display_name": "Picadillo de variantes Dia Vegecampo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/50437",
+      "thumbnail": "https://www.dia.es/product_images/50437/50437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "206583",
+      "sku_id": "206583",
+      "brand": "Kimbo",
+      "display_name": "Toreras picantes aliñadas con aceite de oliva y anchoas Kimbo 120 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/206583",
+      "thumbnail": "https://www.dia.es/product_images/206583/206583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 23.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "172850",
+      "sku_id": "172850",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alcaparras en vinagre Dia Vegecampo 85 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/172850",
+      "thumbnail": "https://www.dia.es/product_images/172850/172850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 15.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303484",
+      "sku_id": "303484",
+      "brand": "La explanada",
+      "display_name": "Cocktail de aceitunas y encurtidos La explanada 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/303484",
+      "thumbnail": "https://www.dia.es/product_images/303484/303484_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 10.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

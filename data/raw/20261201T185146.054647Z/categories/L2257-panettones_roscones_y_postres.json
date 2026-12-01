@@ -1,0 +1,526 @@
+{
+  "id": "L2257",
+  "name": "Panettones, roscones y postres",
+  "products": [
+    {
+      "id": "312069",
+      "sku_id": "312069",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Panettone de chocolate con masa madre Dia Dulce Noel 750 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/312069",
+      "thumbnail": "https://www.dia.es/product_images/312069/312069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 11.49,
+      "price_per_unit": 15.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313492",
+      "sku_id": "313492",
+      "brand": "El horno real",
+      "display_name": "Roscón de Reyes con nata masa madre El Horno Real 800 g",
+      "share_url": "https://www.dia.es/navidad/panettones-roscones-y-postres/p/313492",
+      "thumbnail": "https://www.dia.es/product_images/313492/313492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 12.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308160",
+      "sku_id": "308160",
+      "brand": "El horno real",
+      "display_name": "Roscón de Reyes sin relleno sin gluten El Horno Real 350 g",
+      "share_url": "https://www.dia.es/navidad/panettones-roscones-y-postres/p/308160",
+      "thumbnail": "https://www.dia.es/product_images/308160/308160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 25.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260752",
+      "sku_id": "260752",
+      "brand": "El Molino de Dia",
+      "display_name": "Panettone de chocolate El Molino de Dia 900 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/260752",
+      "thumbnail": "https://www.dia.es/product_images/260752/260752_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 6.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260753",
+      "sku_id": "260753",
+      "brand": "El Molino de Dia",
+      "display_name": "Panettone clásico El Molino de Dia 900 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/260753",
+      "thumbnail": "https://www.dia.es/product_images/260753/260753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 6.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "124134",
+      "sku_id": "124134",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Panettone de chocolate Dia Dulce Noel 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/124134",
+      "thumbnail": "https://www.dia.es/product_images/124134/124134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "62153",
+      "sku_id": "62153",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Panettone clásico Dia Dulce Noel 500 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/62153",
+      "thumbnail": "https://www.dia.es/product_images/62153/62153_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303728",
+      "sku_id": "303728",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini panettone de chocolate con chocobotones El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/303728",
+      "thumbnail": "https://www.dia.es/product_images/303728/303728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 15.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260757",
+      "sku_id": "260757",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini panettone de chocolate El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/260757",
+      "thumbnail": "https://www.dia.es/product_images/260757/260757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "278086",
+      "sku_id": "278086",
+      "brand": "El Molino de Dia",
+      "display_name": "Mini panettone clásico El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/278086",
+      "thumbnail": "https://www.dia.es/product_images/278086/278086_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311809",
+      "sku_id": "311809",
+      "brand": "El Molino de Dia",
+      "display_name": "Pandoro relleno de pistacho El Molino de Dia 750 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/311809",
+      "thumbnail": "https://www.dia.es/product_images/311809/311809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 7.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "224028",
+      "sku_id": "224028",
+      "brand": "El Molino de Dia",
+      "display_name": "Pandoro relleno de chocolate El Molino de Dia 750 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/224028",
+      "thumbnail": "https://www.dia.es/product_images/224028/224028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.49,
+      "price_per_unit": 7.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313555",
+      "sku_id": "313555",
+      "brand": "Dia Caprichoso",
+      "display_name": "Coulant de chocolate negro Dia Caprichoso 200 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/313555",
+      "thumbnail": "https://www.dia.es/product_images/313555/313555_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313556",
+      "sku_id": "313556",
+      "brand": "Dia Caprichoso",
+      "display_name": "Coulant de chocolate y crema de avellanas Dia Caprichoso 200 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/313556",
+      "thumbnail": "https://www.dia.es/product_images/313556/313556_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311603",
+      "sku_id": "311603",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta de queso con pistacho Dia Caprichoso 250 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/311603",
+      "thumbnail": "https://www.dia.es/product_images/311603/311603_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307308",
+      "sku_id": "307308",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta de queso Dia Caprichoso 250 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/307308",
+      "thumbnail": "https://www.dia.es/product_images/307308/307308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 2.64,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310483",
+      "sku_id": "310483",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta bombón congelada Dia Caprichoso 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310483",
+      "thumbnail": "https://www.dia.es/product_images/310483/310483_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 10.95,
+      "price_per_unit": 10.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310744",
+      "sku_id": "310744",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta de queso con cookies congelada Dia Caprichoso 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310744",
+      "thumbnail": "https://www.dia.es/product_images/310744/310744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 17.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310753",
+      "sku_id": "310753",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta galleta speculoos congelada Dia Caprichoso 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310753",
+      "thumbnail": "https://www.dia.es/product_images/310753/310753_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 17.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310745",
+      "sku_id": "310745",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta red velvet congelada Dia Caprichoso 625 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310745",
+      "thumbnail": "https://www.dia.es/product_images/310745/310745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 14.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.625,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310743",
+      "sku_id": "310743",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tarta de queso con arándanos congelada Dia Caprichoso 390 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/310743",
+      "thumbnail": "https://www.dia.es/product_images/310743/310743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 15.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303691",
+      "sku_id": "303691",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de turrón Dia Caprichoso 2 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/303691",
+      "thumbnail": "https://www.dia.es/product_images/303691/303691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252354",
+      "sku_id": "252354",
+      "brand": "Dia Caprichoso",
+      "display_name": "Tiramisú Dia Caprichoso 2 x 90 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/252354",
+      "thumbnail": "https://www.dia.es/product_images/252354/252354_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "208220",
+      "sku_id": "208220",
+      "brand": "Dia Caprichoso",
+      "display_name": "Serradura Dia Caprichoso 2 x 85 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/208220",
+      "thumbnail": "https://www.dia.es/product_images/208220/208220_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 9.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "208224",
+      "sku_id": "208224",
+      "brand": "Dia Caprichoso",
+      "display_name": "Cheesecake Dia Caprichoso 2 x 90 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/208224",
+      "thumbnail": "https://www.dia.es/product_images/208224/208224_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 9.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308993",
+      "sku_id": "308993",
+      "brand": "Dia Caprichoso",
+      "display_name": "Mousse de chocolate con pistacho estilo Dubai Dia Caprichoso 2 x 70 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/308993",
+      "thumbnail": "https://www.dia.es/product_images/308993/308993_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 14.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

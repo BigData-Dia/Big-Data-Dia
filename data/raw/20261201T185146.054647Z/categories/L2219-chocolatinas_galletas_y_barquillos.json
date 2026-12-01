@@ -1,0 +1,646 @@
+{
+  "id": "L2219",
+  "name": "Chocolatinas, galletas y barquillos",
+  "products": [
+    {
+      "id": "307219",
+      "sku_id": "307219",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Lata cascanueces decorativa con rosquillas chocolate Dia Dulce Noel 200 g ",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/rosquillas-y-pastelitos/p/307219",
+      "thumbnail": "https://www.dia.es/product_images/307219/307219_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 24.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307220",
+      "sku_id": "307220",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Mini lata libro decorativa con galletas brownie Dia Dulce Noel 45 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/307220",
+      "thumbnail": "https://www.dia.es/product_images/307220/307220_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 66.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302669",
+      "sku_id": "302669",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Lata libro decorativa con hojaldradas naranja y clásicas Dia Dulce Noel 350 g",
+      "share_url": "https://www.dia.es/bolleria-reposteria-y-azucar/magdalenas-y-bolleria-clasica/p/302669",
+      "thumbnail": "https://www.dia.es/product_images/302669/302669_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 19.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295589",
+      "sku_id": "295589",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Galletas de mantequilla Dia Dulce Noel 125 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/295589",
+      "thumbnail": "https://www.dia.es/product_images/295589/295589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307195",
+      "sku_id": "307195",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Kit galletas de jengibre y glaseado decorativo Dia Dulce Noel 211 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/307195",
+      "thumbnail": "https://www.dia.es/product_images/307195/307195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 18.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.211,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311800",
+      "sku_id": "311800",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Mini galletas speculoos Dia Dulce Noel 90 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311800",
+      "thumbnail": "https://www.dia.es/product_images/311800/311800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 9.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273488",
+      "sku_id": "273488",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Galletas de jengibre Dia Dulce Noel 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/273488",
+      "thumbnail": "https://www.dia.es/product_images/273488/273488_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311799",
+      "sku_id": "311799",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Galletas navideñas con canela y jengibre sin gluten Dia Dulce Noel 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311799",
+      "thumbnail": "https://www.dia.es/product_images/311799/311799_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 11.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311332",
+      "sku_id": "311332",
+      "brand": "Dia Galleteca",
+      "display_name": "Surtido de pastas Dia Galleteca 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311332",
+      "thumbnail": "https://www.dia.es/product_images/311332/311332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 7.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308961",
+      "sku_id": "308961",
+      "brand": "Oreo",
+      "display_name": "Oreo Gingerbread 154 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-de-chocolate-y-rellenas/p/308961",
+      "thumbnail": "https://www.dia.es/product_images/308961/308961_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.154,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314131",
+      "sku_id": "314131",
+      "brand": null,
+      "display_name": "Monedas de chocolate 70 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/314131",
+      "thumbnail": "https://www.dia.es/product_images/314131/314131_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 24.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308904",
+      "sku_id": "308904",
+      "brand": "Kinder",
+      "display_name": "Kinder mini friends 122 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308904",
+      "thumbnail": "https://www.dia.es/product_images/308904/308904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 22.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.122,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277298",
+      "sku_id": "277298",
+      "brand": "Kinder",
+      "display_name": "Kinder casita Navidad 76 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/277298",
+      "thumbnail": "https://www.dia.es/product_images/277298/277298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 45.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308089",
+      "sku_id": "308089",
+      "brand": "Nestlé",
+      "display_name": "Chocolatinas + Elfo Nestlé Extrafino 79.2 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308089",
+      "thumbnail": "https://www.dia.es/product_images/308089/308089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 88.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.0792,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313833",
+      "sku_id": "313833",
+      "brand": "Nestlé",
+      "display_name": "Surtido de chocolatinas Nestlé 160 g + peluche (modelos diferentes)",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313833",
+      "thumbnail": "https://www.dia.es/product_images/313833/313833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 68.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "227028",
+      "sku_id": "227028",
+      "brand": "Kinder",
+      "display_name": "Kinder sorpresa Papá Noel 75 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/227028",
+      "thumbnail": "https://www.dia.es/product_images/227028/227028_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 46.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304149",
+      "sku_id": "304149",
+      "brand": "Celebrations",
+      "display_name": "Celebrations 196 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/304149",
+      "thumbnail": "https://www.dia.es/product_images/304149/304149_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 23.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.196,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308090",
+      "sku_id": "308090",
+      "brand": "Nestlé",
+      "display_name": "Chocolatinas + Peluche Nestlé Jungly 158 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/308090",
+      "thumbnail": "https://www.dia.es/product_images/308090/308090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 70.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.158,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37008",
+      "sku_id": "37008",
+      "brand": "Kinder",
+      "display_name": "Kinder sorpresa 20 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/37008",
+      "thumbnail": "https://www.dia.es/product_images/37008/37008_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 74.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313881",
+      "sku_id": "313881",
+      "brand": "Milka",
+      "display_name": "Milka favourites 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/313881",
+      "thumbnail": "https://www.dia.es/product_images/313881/313881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 28.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303540",
+      "sku_id": "303540",
+      "brand": "Nestlé",
+      "display_name": "Huevos de chocolate + peluche Nestlé 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/303540",
+      "thumbnail": "https://www.dia.es/product_images/303540/303540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 62.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41749",
+      "sku_id": "41749",
+      "brand": "Kinder",
+      "display_name": "Kinder Schoko-Bons 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/41749",
+      "thumbnail": "https://www.dia.es/product_images/41749/41749_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 22.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132928",
+      "sku_id": "132928",
+      "brand": "Kinder",
+      "display_name": "Kinder Schoko-Bons 125 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/132928",
+      "thumbnail": "https://www.dia.es/product_images/132928/132928_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 26.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26137",
+      "sku_id": "26137",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat pack 3 x 41.5 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/26137",
+      "thumbnail": "https://www.dia.es/product_images/26137/26137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 18.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184718",
+      "sku_id": "184718",
+      "brand": "Kinder",
+      "display_name": "Kinder Bueno mini 108 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/184718",
+      "thumbnail": "https://www.dia.es/product_images/184718/184718_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 27.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.108,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "107473",
+      "sku_id": "107473",
+      "brand": "Kinder",
+      "display_name": "Kinder bueno 3 x 43 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/107473",
+      "thumbnail": "https://www.dia.es/product_images/107473/107473_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 27.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253602",
+      "sku_id": "253602",
+      "brand": "Kinder",
+      "display_name": "Kinder chocolate 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/253602",
+      "thumbnail": "https://www.dia.es/product_images/253602/253602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 18.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "30432",
+      "sku_id": "30432",
+      "brand": "Kit Kat",
+      "display_name": "Kit Kat mini 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/30432",
+      "thumbnail": "https://www.dia.es/product_images/30432/30432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307346",
+      "sku_id": "307346",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Barquillos cubiertos de chocolate y turrón Dia Dulce Noel 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/307346",
+      "thumbnail": "https://www.dia.es/product_images/307346/307346_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 4.59,
+      "price_per_unit": 22.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307345",
+      "sku_id": "307345",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Barquillos cubiertos de chocolate blanco Dia Dulce Noel 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/307345",
+      "thumbnail": "https://www.dia.es/product_images/307345/307345_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 4.59,
+      "price_per_unit": 22.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307344",
+      "sku_id": "307344",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Barquillos cubiertos de chocolate negro Dia Dulce Noel 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/307344",
+      "thumbnail": "https://www.dia.es/product_images/307344/307344_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 4.59,
+      "price_per_unit": 22.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307673",
+      "sku_id": "307673",
+      "brand": "Florbu",
+      "display_name": "Barquillo relleno de turrón Florbu 110 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/307673",
+      "thumbnail": "https://www.dia.es/product_images/307673/307673_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 9.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

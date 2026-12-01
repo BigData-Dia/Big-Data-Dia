@@ -1,0 +1,386 @@
+{
+  "id": "L2011",
+  "name": "Especialidades",
+  "products": [
+    {
+      "id": "11877",
+      "sku_id": "11877",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso brie Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/11877",
+      "thumbnail": "https://www.dia.es/product_images/11877/11877_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282301",
+      "sku_id": "282301",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso emmental Dia Selección Mundial 220 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/282301",
+      "thumbnail": "https://www.dia.es/product_images/282301/282301_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 8.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1253",
+      "sku_id": "1253",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso camembert Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/1253",
+      "thumbnail": "https://www.dia.es/product_images/1253/1253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 8.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312981",
+      "sku_id": "312981",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso cheddar vintage Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/312981",
+      "thumbnail": "https://www.dia.es/product_images/312981/312981_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263575",
+      "sku_id": "263575",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso parmesano D.O.P. Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/263575",
+      "thumbnail": "https://www.dia.es/product_images/263575/263575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 33.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299585",
+      "sku_id": "299585",
+      "brand": null,
+      "display_name": "Queso Wensleydale con arándanos Quesería del Mundo 150 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299585",
+      "thumbnail": "https://www.dia.es/product_images/299585/299585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 21.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207458",
+      "sku_id": "207458",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso gorgonzola D.O.P. Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/azul-y-de-cabra/p/207458",
+      "thumbnail": "https://www.dia.es/product_images/207458/207458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 13.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182970",
+      "sku_id": "182970",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso provolone con orégano Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/182970",
+      "thumbnail": "https://www.dia.es/product_images/182970/182970_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 1.84,
+      "price_per_unit": 12.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263576",
+      "sku_id": "263576",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Burrata fresca Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/263576",
+      "thumbnail": "https://www.dia.es/product_images/263576/263576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 14.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305911",
+      "sku_id": "305911",
+      "brand": null,
+      "display_name": "Queso brie con trufa Quesería del Mundo 180 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/305911",
+      "thumbnail": "https://www.dia.es/product_images/305911/305911_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299583",
+      "sku_id": "299583",
+      "brand": null,
+      "display_name": "Queso gouda con comino Quesería del Mundo 200 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299583",
+      "thumbnail": "https://www.dia.es/product_images/299583/299583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 14.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299580",
+      "sku_id": "299580",
+      "brand": null,
+      "display_name": "Queso Munster Quesería del Mundo 125 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299580",
+      "thumbnail": "https://www.dia.es/product_images/299580/299580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263573",
+      "sku_id": "263573",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso Scamorza ahumada Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/263573",
+      "thumbnail": "https://www.dia.es/product_images/263573/263573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309064",
+      "sku_id": "309064",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso feta D.O.P. en dados Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/309064",
+      "thumbnail": "https://www.dia.es/product_images/309064/309064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 17.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299589",
+      "sku_id": "299589",
+      "brand": null,
+      "display_name": "Queso mascarpone gorgonzola Quesería del Mundo 180 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/299589",
+      "thumbnail": "https://www.dia.es/product_images/299589/299589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300005",
+      "sku_id": "300005",
+      "brand": null,
+      "display_name": "Queso Mahón semicurado Quesería del Mundo 220 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/300005",
+      "thumbnail": "https://www.dia.es/product_images/300005/300005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 15.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307162",
+      "sku_id": "307162",
+      "brand": null,
+      "display_name": "Queso de oveja tierno ahumado Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/307162",
+      "thumbnail": "https://www.dia.es/product_images/307162/307162_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299617",
+      "sku_id": "299617",
+      "brand": null,
+      "display_name": "Queso de oveja con trufa blanca Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/curado/p/299617",
+      "thumbnail": "https://www.dia.es/product_images/299617/299617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 28.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300006",
+      "sku_id": "300006",
+      "brand": null,
+      "display_name": "Queso semicurado ibérico Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/300006",
+      "thumbnail": "https://www.dia.es/product_images/300006/300006_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 17.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

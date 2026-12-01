@@ -1,0 +1,66 @@
+{
+  "id": "L2268",
+  "name": "Frutas congeladas",
+  "products": [
+    {
+      "id": "305811",
+      "sku_id": "305811",
+      "brand": "Dia Fruticampo",
+      "display_name": "Frutos rojos congelados Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/305811",
+      "thumbnail": "https://www.dia.es/product_images/305811/305811_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2268",
+          "name": "Frutas congeladas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305810",
+      "sku_id": "305810",
+      "brand": "Dia Fruticampo",
+      "display_name": "Fresas congeladas Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/305810",
+      "thumbnail": "https://www.dia.es/product_images/305810/305810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2268",
+          "name": "Frutas congeladas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312764",
+      "sku_id": "312764",
+      "brand": "Dia Fruticampo",
+      "display_name": "Mango congelado Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/312764",
+      "thumbnail": "https://www.dia.es/product_images/312764/312764_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2268",
+          "name": "Frutas congeladas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 5.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

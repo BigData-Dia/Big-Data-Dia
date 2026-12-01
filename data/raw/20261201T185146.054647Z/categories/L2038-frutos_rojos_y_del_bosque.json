@@ -1,0 +1,146 @@
+{
+  "id": "L2038",
+  "name": "Frutos rojos y del bosque",
+  "products": [
+    {
+      "id": "197478",
+      "sku_id": "197478",
+      "brand": null,
+      "display_name": "Arándanos 225 g",
+      "share_url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/197478",
+      "thumbnail": "https://www.dia.es/product_images/197478/197478_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 16.84,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32226",
+      "sku_id": "32226",
+      "brand": null,
+      "display_name": "Moras 125 g",
+      "share_url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/32226",
+      "thumbnail": "https://www.dia.es/product_images/32226/32226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312715",
+      "sku_id": "312715",
+      "brand": null,
+      "display_name": "Frambuesa 170 g",
+      "share_url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312715",
+      "thumbnail": "https://www.dia.es/product_images/312715/312715_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 16.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305811",
+      "sku_id": "305811",
+      "brand": "Dia Fruticampo",
+      "display_name": "Frutos rojos congelados Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/305811",
+      "thumbnail": "https://www.dia.es/product_images/305811/305811_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312711",
+      "sku_id": "312711",
+      "brand": null,
+      "display_name": "Arándanos 450 g",
+      "share_url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312711",
+      "thumbnail": "https://www.dia.es/product_images/312711/312711_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 14.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312718",
+      "sku_id": "312718",
+      "brand": null,
+      "display_name": "Arándanos sekoya 300 g",
+      "share_url": "https://www.dia.es/frutas/frutos-rojos-y-del-bosque/p/312718",
+      "thumbnail": "https://www.dia.es/product_images/312718/312718_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 15.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305810",
+      "sku_id": "305810",
+      "brand": "Dia Fruticampo",
+      "display_name": "Fresas congeladas Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/305810",
+      "thumbnail": "https://www.dia.es/product_images/305810/305810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

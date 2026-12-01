@@ -1,0 +1,766 @@
+{
+  "id": "L2046",
+  "name": "Aceites",
+  "products": [
+    {
+      "id": "101",
+      "sku_id": "101",
+      "brand": "Diasol",
+      "display_name": "Aceite refinado de girasol Diasol 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/101",
+      "thumbnail": "https://www.dia.es/product_images/101/101_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "112529",
+      "sku_id": "112529",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva virgen extra Dia La Almazara del Olivar 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/112529",
+      "thumbnail": "https://www.dia.es/product_images/112529/112529_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.1,
+      "price_per_unit": 4.1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "266129",
+      "sku_id": "266129",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva virgen extra Dia La Almazara del Olivar 3 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/266129",
+      "thumbnail": "https://www.dia.es/product_images/266129/266129_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 11.7,
+      "price_per_unit": 3.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "104",
+      "sku_id": "104",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva suave Dia La Almazara del Olivar 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/104",
+      "thumbnail": "https://www.dia.es/product_images/104/104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 3.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "12668",
+      "sku_id": "12668",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de orujo de oliva Dia La Almazara del Olivar 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/12668",
+      "thumbnail": "https://www.dia.es/product_images/12668/12668_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 3.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "216284",
+      "sku_id": "216284",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva virgen Dia La Almazara del Olivar 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/216284",
+      "thumbnail": "https://www.dia.es/product_images/216284/216284_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.9,
+      "price_per_unit": 3.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280400",
+      "sku_id": "280400",
+      "brand": "Coosur",
+      "display_name": "Aceite de oliva virgen Coosur 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/280400",
+      "thumbnail": "https://www.dia.es/product_images/280400/280400_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.33,
+      "price_per_unit": 4.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "227121",
+      "sku_id": "227121",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva virgen Dia La Almazara del Olivar 3 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/227121",
+      "thumbnail": "https://www.dia.es/product_images/227121/227121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 11.1,
+      "price_per_unit": 3.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27768",
+      "sku_id": "27768",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva suave Dia La Almazara del Olivar 3 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/27768",
+      "thumbnail": "https://www.dia.es/product_images/27768/27768_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 10.35,
+      "price_per_unit": 3.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "105",
+      "sku_id": "105",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva intenso Dia La Almazara del Olivar 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/105",
+      "thumbnail": "https://www.dia.es/product_images/105/105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 3.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1548",
+      "sku_id": "1548",
+      "brand": "La Española",
+      "display_name": "Aceite de oliva suave La Española 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/1548",
+      "thumbnail": "https://www.dia.es/product_images/1548/1548_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.84,
+      "price_per_unit": 3.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "65631",
+      "sku_id": "65631",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva intenso Dia La Almazara del Olivar 3 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/65631",
+      "thumbnail": "https://www.dia.es/product_images/65631/65631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 10.35,
+      "price_per_unit": 3.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "216988",
+      "sku_id": "216988",
+      "brand": "Carbonell",
+      "display_name": "Aceite de oliva virgen extra en spray Carbonell 200 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/216988",
+      "thumbnail": "https://www.dia.es/product_images/216988/216988_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 16.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "12360",
+      "sku_id": "12360",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva virgen extra Dia La Almazara del Olivar 750 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/12360",
+      "thumbnail": "https://www.dia.es/product_images/12360/12360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 6.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "270913",
+      "sku_id": "270913",
+      "brand": "Bio para todos",
+      "display_name": "Aceite de coco Bio para todos 225 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/270913",
+      "thumbnail": "https://www.dia.es/product_images/270913/270913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 19.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "282336",
+      "sku_id": "282336",
+      "brand": "La masía",
+      "display_name": "Aceite de girasol La masía 5 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/282336",
+      "thumbnail": "https://www.dia.es/product_images/282336/282336_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 2.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296699",
+      "sku_id": "296699",
+      "brand": "La Española",
+      "display_name": "Aceite en spray para freidora de aire La Española 200 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/296699",
+      "thumbnail": "https://www.dia.es/product_images/296699/296699_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 12.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "198607",
+      "sku_id": "198607",
+      "brand": "Koipe",
+      "display_name": "Aceite de girasol especial para freír Koipe 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/198607",
+      "thumbnail": "https://www.dia.es/product_images/198607/198607_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 3.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "193",
+      "sku_id": "193",
+      "brand": "Koipe",
+      "display_name": "Aceite de girasol Koipe 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/193",
+      "thumbnail": "https://www.dia.es/product_images/193/193_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 2.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "104653",
+      "sku_id": "104653",
+      "brand": "Coosur",
+      "display_name": "Aceite de oliva virgen extra hojiblanca Coosur 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/104653",
+      "thumbnail": "https://www.dia.es/product_images/104653/104653_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 7.79,
+      "price_per_unit": 7.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "100",
+      "sku_id": "100",
+      "brand": "Carbonell",
+      "display_name": "Aceite de oliva suave Carbonell 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/100",
+      "thumbnail": "https://www.dia.es/product_images/100/100_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 5.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "70791",
+      "sku_id": "70791",
+      "brand": "Carbonell",
+      "display_name": "Aceite de oliva virgen extra Carbonell 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/70791",
+      "thumbnail": "https://www.dia.es/product_images/70791/70791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 7.69,
+      "price_per_unit": 7.69,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "57865",
+      "sku_id": "57865",
+      "brand": "Hojiblanca",
+      "display_name": "Aceite de oliva virgen extra Hojiblanca 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/57865",
+      "thumbnail": "https://www.dia.es/product_images/57865/57865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 7.95,
+      "price_per_unit": 7.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280364",
+      "sku_id": "280364",
+      "brand": "Coosur",
+      "display_name": "Aceite de oliva virgen extra Coosur 5 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/280364",
+      "thumbnail": "https://www.dia.es/product_images/280364/280364_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 27.95,
+      "price_per_unit": 5.59,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "18013",
+      "sku_id": "18013",
+      "brand": "Carbonell",
+      "display_name": "Aceite de oliva virgen extra Carbonell 750 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/18013",
+      "thumbnail": "https://www.dia.es/product_images/18013/18013_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 6.59,
+      "price_per_unit": 8.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "227221",
+      "sku_id": "227221",
+      "brand": "Jaencoop",
+      "display_name": "Aceite de oliva virgen extra Jaencoop 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/227221",
+      "thumbnail": "https://www.dia.es/product_images/227221/227221_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.96,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302600",
+      "sku_id": "302600",
+      "brand": "Diasol",
+      "display_name": "Aceite de girasol en spray para air fryer Diasol 200 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/302600",
+      "thumbnail": "https://www.dia.es/product_images/302600/302600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 10.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280366",
+      "sku_id": "280366",
+      "brand": "La Española",
+      "display_name": "Aceite de oliva virgen extra de trufa La Española 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/280366",
+      "thumbnail": "https://www.dia.es/product_images/280366/280366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 14.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280367",
+      "sku_id": "280367",
+      "brand": "La Española",
+      "display_name": "Aceite de oliva virgen extra de ajo La Española 250 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/280367",
+      "thumbnail": "https://www.dia.es/product_images/280367/280367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 14.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280370",
+      "sku_id": "280370",
+      "brand": "Oro de Génave",
+      "display_name": "Aceite de oliva virgen extra ecológico Oro de Génave 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/280370",
+      "thumbnail": "https://www.dia.es/product_images/280370/280370_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309958",
+      "sku_id": "309958",
+      "brand": "Coosur",
+      "display_name": "Aceite de oliva virgen extra squizz Coosur 500 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/309958",
+      "thumbnail": "https://www.dia.es/product_images/309958/309958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188385",
+      "sku_id": "188385",
+      "brand": "Carbonell",
+      "display_name": "Aceite de oliva intenso Carbonell 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/188385",
+      "thumbnail": "https://www.dia.es/product_images/188385/188385_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 5.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "167309",
+      "sku_id": "167309",
+      "brand": "Capricho andaluz",
+      "display_name": "Set aliño aceite de oliva, vinagre y sal Capricho Andaluz 1 unidad",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/167309",
+      "thumbnail": "https://www.dia.es/product_images/167309/167309_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 2.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "49018",
+      "sku_id": "49018",
+      "brand": "La masía",
+      "display_name": "Aceite de oliva suave La masía 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/49018",
+      "thumbnail": "https://www.dia.es/product_images/49018/49018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 4.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "16144",
+      "sku_id": "16144",
+      "brand": "La masía",
+      "display_name": "Aceite de oliva intenso La masía 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/16144",
+      "thumbnail": "https://www.dia.es/product_images/16144/16144_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 4.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302801",
+      "sku_id": "302801",
+      "brand": "La Española",
+      "display_name": "Aceite de oliva trufa en spray La Española 200 ml",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/302801",
+      "thumbnail": "https://www.dia.es/product_images/302801/302801_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280363",
+      "sku_id": "280363",
+      "brand": "Coosol",
+      "display_name": "Aceite de girasol Coosol 5 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/280363",
+      "thumbnail": "https://www.dia.es/product_images/280363/280363_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 2.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "227099",
+      "sku_id": "227099",
+      "brand": "Jaencoop",
+      "display_name": "Aceite de oliva virgen extra Jaencoop 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/227099",
+      "thumbnail": "https://www.dia.es/product_images/227099/227099_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        }
+      ],
+      "price": 6.85,
+      "price_per_unit": 6.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

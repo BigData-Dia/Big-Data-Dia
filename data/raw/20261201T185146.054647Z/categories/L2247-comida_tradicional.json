@@ -1,0 +1,746 @@
+{
+  "id": "L2247",
+  "name": "Comida tradicional",
+  "products": [
+    {
+      "id": "47840",
+      "sku_id": "47840",
+      "brand": "Dia Al Punto",
+      "display_name": "Fabada asturiana Dia Al Punto 435 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/47840",
+      "thumbnail": "https://www.dia.es/product_images/47840/47840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 3.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.435,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "33811",
+      "sku_id": "33811",
+      "brand": "Dia Al Punto",
+      "display_name": "Callos con chorizo Dia Al Punto 380 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/33811",
+      "thumbnail": "https://www.dia.es/product_images/33811/33811_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.38,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6630",
+      "sku_id": "6630",
+      "brand": "Dia Al Punto",
+      "display_name": "Albóndigas Dia Al Punto 415 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/6630",
+      "thumbnail": "https://www.dia.es/product_images/6630/6630_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.78,
+      "price_per_unit": 4.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.415,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309960",
+      "sku_id": "309960",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña de pollo Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/309960",
+      "thumbnail": "https://www.dia.es/product_images/309960/309960_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 7.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313074",
+      "sku_id": "313074",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Gremlins Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/313074",
+      "thumbnail": "https://www.dia.es/product_images/313074/313074_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 7.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294769",
+      "sku_id": "294769",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Dia Al Punto 900 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/294769",
+      "thumbnail": "https://www.dia.es/product_images/294769/294769_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 4.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27933",
+      "sku_id": "27933",
+      "brand": "Dia Al Punto",
+      "display_name": "Lentejas con chorizo Dia Al Punto 430 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/27933",
+      "thumbnail": "https://www.dia.es/product_images/27933/27933_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 3.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300690",
+      "sku_id": "300690",
+      "brand": "Dia Al Punto",
+      "display_name": "Albóndigas de pollo Dia Al Punto 415 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/300690",
+      "thumbnail": "https://www.dia.es/product_images/300690/300690_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.78,
+      "price_per_unit": 4.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.415,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "49694",
+      "sku_id": "49694",
+      "brand": "Dia Al Punto",
+      "display_name": "Cocido madrileño Dia Al Punto 440 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/49694",
+      "thumbnail": "https://www.dia.es/product_images/49694/49694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.44,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309225",
+      "sku_id": "309225",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309225",
+      "thumbnail": "https://www.dia.es/product_images/309225/309225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155804",
+      "sku_id": "155804",
+      "brand": "Dia Al Punto",
+      "display_name": "Lentejas con verduras Dia Al Punto 430 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/155804",
+      "thumbnail": "https://www.dia.es/product_images/155804/155804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314897",
+      "sku_id": "314897",
+      "brand": null,
+      "display_name": "Patatas bravas Selección de Dia 470 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/314897",
+      "thumbnail": "https://www.dia.es/product_images/314897/314897_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.47,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "223269",
+      "sku_id": "223269",
+      "brand": "Dia Al Punto",
+      "display_name": "Migas con chorizo Dia Al Punto 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/223269",
+      "thumbnail": "https://www.dia.es/product_images/223269/223269_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119818",
+      "sku_id": "119818",
+      "brand": "Dia Al Punto",
+      "display_name": "Fabada asturiana Dia Al Punto 865 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/119818",
+      "thumbnail": "https://www.dia.es/product_images/119818/119818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 3.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.865,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "603",
+      "sku_id": "603",
+      "brand": "Litoral",
+      "display_name": "Fabada asturiana Litoral 420 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/603",
+      "thumbnail": "https://www.dia.es/product_images/603/603_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 6.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189917",
+      "sku_id": "189917",
+      "brand": "Ensalandia",
+      "display_name": "Patatas alioli Ensalandia 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189917",
+      "thumbnail": "https://www.dia.es/product_images/189917/189917_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 6.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309226",
+      "sku_id": "309226",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309226",
+      "thumbnail": "https://www.dia.es/product_images/309226/309226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313667",
+      "sku_id": "313667",
+      "brand": null,
+      "display_name": "Croquetones de pollo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313667",
+      "thumbnail": "https://www.dia.es/product_images/313667/313667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189861",
+      "sku_id": "189861",
+      "brand": "Litoral",
+      "display_name": "Garbanzos con espinacas Litoral 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189861",
+      "thumbnail": "https://www.dia.es/product_images/189861/189861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.36,
+      "price_per_unit": 5.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309573",
+      "sku_id": "309573",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de espárragos Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/309573",
+      "thumbnail": "https://www.dia.es/product_images/309573/309573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.46,
+      "price_per_unit": 4.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314649",
+      "sku_id": "314649",
+      "brand": "La Carloteña",
+      "display_name": "Redondo de pollo asado La Carloteña 320 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/314649",
+      "thumbnail": "https://www.dia.es/product_images/314649/314649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 12.34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "35226",
+      "sku_id": "35226",
+      "brand": "Litoral",
+      "display_name": "Cocido madrileño Litoral 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/35226",
+      "thumbnail": "https://www.dia.es/product_images/35226/35226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 8.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189920",
+      "sku_id": "189920",
+      "brand": "Ensalandia",
+      "display_name": "Ensaladilla de cangrejo Ensalandia 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189920",
+      "thumbnail": "https://www.dia.es/product_images/189920/189920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309625",
+      "sku_id": "309625",
+      "brand": "Bonchef",
+      "display_name": "Alitas asadas de pollo Bonchef 600 g aprox.",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/309625",
+      "thumbnail": "https://www.dia.es/product_images/309625/309625_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 5.28,
+      "price_per_unit": 8.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276606",
+      "sku_id": "276606",
+      "brand": "Bonchef",
+      "display_name": "Pollo asado troceado Bonchef 1.5 Kg aprox.",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/276606",
+      "thumbnail": "https://www.dia.es/product_images/276606/276606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 6.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295243",
+      "sku_id": "295243",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de puerros Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/295243",
+      "thumbnail": "https://www.dia.es/product_images/295243/295243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295272",
+      "sku_id": "295272",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de calabaza Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/295272",
+      "thumbnail": "https://www.dia.es/product_images/295272/295272_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313666",
+      "sku_id": "313666",
+      "brand": null,
+      "display_name": "Croquetones de ibérico Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313666",
+      "thumbnail": "https://www.dia.es/product_images/313666/313666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286077",
+      "sku_id": "286077",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de verduras Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/286077",
+      "thumbnail": "https://www.dia.es/product_images/286077/286077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "44471",
+      "sku_id": "44471",
+      "brand": "Litoral",
+      "display_name": "Lentejas a la riojana Litoral 430 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/44471",
+      "thumbnail": "https://www.dia.es/product_images/44471/44471_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 5.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286075",
+      "sku_id": "286075",
+      "brand": "Dia Al Punto",
+      "display_name": "Crema de hongos Dia Al Punto 490 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/286075",
+      "thumbnail": "https://www.dia.es/product_images/286075/286075_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46587",
+      "sku_id": "46587",
+      "brand": "Litoral",
+      "display_name": "Callos a la madrileña Litoral 370 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/46587",
+      "thumbnail": "https://www.dia.es/product_images/46587/46587_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 5.19,
+      "price_per_unit": 14.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244183",
+      "sku_id": "244183",
+      "brand": "Litoral",
+      "display_name": "Fabada asturiana reducido en sal Litoral 435 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/244183",
+      "thumbnail": "https://www.dia.es/product_images/244183/244183_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 7.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.435,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304773",
+      "sku_id": "304773",
+      "brand": "Trevijano",
+      "display_name": "Pasta con setas Trevijano 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/304773",
+      "thumbnail": "https://www.dia.es/product_images/304773/304773_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56160",
+      "sku_id": "56160",
+      "brand": "Litoral",
+      "display_name": "Fabada asturiana Litoral 850 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/56160",
+      "thumbnail": "https://www.dia.es/product_images/56160/56160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311509",
+      "sku_id": "311509",
+      "brand": "Alvalle",
+      "display_name": "Crema de calabaza Alvalle 600 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/311509",
+      "thumbnail": "https://www.dia.es/product_images/311509/311509_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311508",
+      "sku_id": "311508",
+      "brand": "Alvalle",
+      "display_name": "Crema de verduras Alvalle 600 ml",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/cremas-y-pures/p/311508",
+      "thumbnail": "https://www.dia.es/product_images/311508/311508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

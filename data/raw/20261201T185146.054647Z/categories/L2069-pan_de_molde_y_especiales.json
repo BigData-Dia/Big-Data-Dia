@@ -1,0 +1,446 @@
+{
+  "id": "L2069",
+  "name": "Pan de molde y especiales",
+  "products": [
+    {
+      "id": "77955",
+      "sku_id": "77955",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde blanco El Molino de Dia 820 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/77955",
+      "thumbnail": "https://www.dia.es/product_images/77955/77955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.82,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309605",
+      "sku_id": "309605",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillos 8 unidades El Molino de Dia 360 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/309605",
+      "thumbnail": "https://www.dia.es/product_images/309605/309605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "48666",
+      "sku_id": "48666",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde blanco sin corteza El Molino de Dia 450 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/48666",
+      "thumbnail": "https://www.dia.es/product_images/48666/48666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 2.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309631",
+      "sku_id": "309631",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde espelta integral El Molino de Dia 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/309631",
+      "thumbnail": "https://www.dia.es/product_images/309631/309631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 3.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266075",
+      "sku_id": "266075",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde trigo integral El Molino de Dia 820 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/266075",
+      "thumbnail": "https://www.dia.es/product_images/266075/266075_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.82,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "74397",
+      "sku_id": "74397",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde trigo integral sin corteza El Molino de Dia 450 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/74397",
+      "thumbnail": "https://www.dia.es/product_images/74397/74397_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "210477",
+      "sku_id": "210477",
+      "brand": "El Molino de Dia",
+      "display_name": "Hogaza con pipas de calabaza El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/210477",
+      "thumbnail": "https://www.dia.es/product_images/210477/210477_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.34,
+      "price_per_unit": 2.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297058",
+      "sku_id": "297058",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Brioche en rebanadas Dia Selección Mundial 500 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/297058",
+      "thumbnail": "https://www.dia.es/product_images/297058/297058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 4.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297061",
+      "sku_id": "297061",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde alto en proteínas El Molino de Dia 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/297061",
+      "thumbnail": "https://www.dia.es/product_images/297061/297061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "210479",
+      "sku_id": "210479",
+      "brand": "El Molino de Dia",
+      "display_name": "Hogaza de centeno y avena El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/210479",
+      "thumbnail": "https://www.dia.es/product_images/210479/210479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 3.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277674",
+      "sku_id": "277674",
+      "brand": "Cristallino",
+      "display_name": "Chapata de cristal 2 unidades Cristallino 190 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/277674",
+      "thumbnail": "https://www.dia.es/product_images/277674/277674_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 8.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.19,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220180",
+      "sku_id": "220180",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de sandwich con cereales y semillas El Molino de Dia 310 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/220180",
+      "thumbnail": "https://www.dia.es/product_images/220180/220180_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 4.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "230230",
+      "sku_id": "230230",
+      "brand": "The rustik bakery",
+      "display_name": "Pan de molde con masa madre The rustik bakery 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/230230",
+      "thumbnail": "https://www.dia.es/product_images/230230/230230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 8.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309237",
+      "sku_id": "309237",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde para tostadas El Molino de Dia 460 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/309237",
+      "thumbnail": "https://www.dia.es/product_images/309237/309237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 2.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.46,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299000",
+      "sku_id": "299000",
+      "brand": "El Molino de Dia",
+      "display_name": "Mollete de Antequera El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299000",
+      "thumbnail": "https://www.dia.es/product_images/299000/299000_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 4.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "29778",
+      "sku_id": "29778",
+      "brand": "Bimbo",
+      "display_name": "Pan de molde blanco Bimbo 700 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/29778",
+      "thumbnail": "https://www.dia.es/product_images/29778/29778_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 3.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "230240",
+      "sku_id": "230240",
+      "brand": "Bimbo",
+      "display_name": "Pan de molde artesano Bimbo 500 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/230240",
+      "thumbnail": "https://www.dia.es/product_images/230240/230240_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 6.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "174067",
+      "sku_id": "174067",
+      "brand": "Oroweat",
+      "display_name": "Pan de molde 12 cereales y semillas Oroweat 550 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/174067",
+      "thumbnail": "https://www.dia.es/product_images/174067/174067_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 6.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299085",
+      "sku_id": "299085",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde con semillas sin gluten El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299085",
+      "thumbnail": "https://www.dia.es/product_images/299085/299085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299090",
+      "sku_id": "299090",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde sin gluten El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/299090",
+      "thumbnail": "https://www.dia.es/product_images/299090/299090_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 6.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216297",
+      "sku_id": "216297",
+      "brand": "Schär",
+      "display_name": "Pan de molde con cereales sin gluten Schär 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/216297",
+      "thumbnail": "https://www.dia.es/product_images/216297/216297_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178617",
+      "sku_id": "178617",
+      "brand": "Schär",
+      "display_name": "Pan de molde sin gluten Schär 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/178617",
+      "thumbnail": "https://www.dia.es/product_images/178617/178617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 7.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "L2312",
+  "name": "Limonadas",
+  "products": [
+    {
+      "id": "190208",
+      "sku_id": "190208",
+      "brand": "Don Simón",
+      "display_name": "Limonada Don Simón 1,5 L",
+      "share_url": "https://www.dia.es/zumos/limonadas/p/190208",
+      "thumbnail": "https://www.dia.es/product_images/190208/190208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 0.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310320",
+      "sku_id": "310320",
+      "brand": "Dia Saborfera",
+      "display_name": "Limonada con jengibre y menta Dia Saborfera 750 ml",
+      "share_url": "https://www.dia.es/zumos/limonadas/p/310320",
+      "thumbnail": "https://www.dia.es/product_images/310320/310320_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 2.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283608",
+      "sku_id": "283608",
+      "brand": "Dia Saborfera",
+      "display_name": "Limonada Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/limonadas/p/283608",
+      "thumbnail": "https://www.dia.es/product_images/283608/283608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310460",
+      "sku_id": "310460",
+      "brand": "Dia Saborfera",
+      "display_name": "Limonada con mango Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/limonadas/p/310460",
+      "thumbnail": "https://www.dia.es/product_images/310460/310460_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310459",
+      "sku_id": "310459",
+      "brand": "Dia Saborfera",
+      "display_name": "Limonada con frambuesa Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/limonadas/p/310459",
+      "thumbnail": "https://www.dia.es/product_images/310459/310459_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307506",
+      "sku_id": "307506",
+      "brand": "Dia Upss",
+      "display_name": "Limonada light con gas Dia Upss 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/307506",
+      "thumbnail": "https://www.dia.es/product_images/307506/307506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 1.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310461",
+      "sku_id": "310461",
+      "brand": "Dia Saborfera",
+      "display_name": "Limonada con plátano Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/limonadas/p/310461",
+      "thumbnail": "https://www.dia.es/product_images/310461/310461_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 1.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "230940",
+      "sku_id": "230940",
+      "brand": "San Pellegrino",
+      "display_name": "Limonada con gas San Pellegrino 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/230940",
+      "thumbnail": "https://www.dia.es/product_images/230940/230940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

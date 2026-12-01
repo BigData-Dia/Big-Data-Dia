@@ -1,0 +1,546 @@
+{
+  "id": "L2342",
+  "name": "Pavo y pollo",
+  "products": [
+    {
+      "id": "273810",
+      "sku_id": "273810",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pavo Dia Nuestra Alacena 2 x 200 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/273810",
+      "thumbnail": "https://www.dia.es/product_images/273810/273810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182582",
+      "sku_id": "182582",
+      "brand": "La Carloteña",
+      "display_name": "Pechuguitas de pollo asado 99% La Carloteña 100 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/182582",
+      "thumbnail": "https://www.dia.es/product_images/182582/182582_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 21.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306540",
+      "sku_id": "306540",
+      "brand": "Elpozo",
+      "display_name": "Pechuga de pavo 93% Elpozo 1954 120 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/306540",
+      "thumbnail": "https://www.dia.es/product_images/306540/306540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 16.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310221",
+      "sku_id": "310221",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pavo baja en grasa Dia Nuestra Alacena 400 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/310221",
+      "thumbnail": "https://www.dia.es/product_images/310221/310221_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302213",
+      "sku_id": "302213",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Tiras de pollo braseado Dia Nuestra Alacena 130 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/302213",
+      "thumbnail": "https://www.dia.es/product_images/302213/302213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303613",
+      "sku_id": "303613",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón de pavo finas lonchas Dia Nuestra Alacena 180 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/303613",
+      "thumbnail": "https://www.dia.es/product_images/303613/303613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.52,
+      "price_per_unit": 8.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273965",
+      "sku_id": "273965",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pavo 92% Dia Nuestra Alacena 120 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/273965",
+      "thumbnail": "https://www.dia.es/product_images/273965/273965_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 18.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302212",
+      "sku_id": "302212",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Tiras de pollo Dia Nuestra Alacena 130 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/302212",
+      "thumbnail": "https://www.dia.es/product_images/302212/302212_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274101",
+      "sku_id": "274101",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pollo braseado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/274101",
+      "thumbnail": "https://www.dia.es/product_images/274101/274101_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 11.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300740",
+      "sku_id": "300740",
+      "brand": "Campofrío",
+      "display_name": "Pechuga de pavo braseada Campofrío 70 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/300740",
+      "thumbnail": "https://www.dia.es/product_images/300740/300740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 14.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189994",
+      "sku_id": "189994",
+      "brand": "Campofrío",
+      "display_name": "Pechuga de pavo Campofrío 70 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/189994",
+      "thumbnail": "https://www.dia.es/product_images/189994/189994_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 14.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "178002",
+      "sku_id": "178002",
+      "brand": "Elpozo",
+      "display_name": "Fiambre de pavo sándwich Elpozo 270 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/178002",
+      "thumbnail": "https://www.dia.es/product_images/178002/178002_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273731",
+      "sku_id": "273731",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pavo bajo en sal Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/273731",
+      "thumbnail": "https://www.dia.es/product_images/273731/273731_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.22,
+      "price_per_unit": 11.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309908",
+      "sku_id": "309908",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pavo en dados Dia Nuestra Alacena 125 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/309908",
+      "thumbnail": "https://www.dia.es/product_images/309908/309908_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13.52,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310222",
+      "sku_id": "310222",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pollo 95% Dia Nuestra Alacena 120 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/310222",
+      "thumbnail": "https://www.dia.es/product_images/310222/310222_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 16.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273954",
+      "sku_id": "273954",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Maxi pavo Dia Nuestra Alacena 900 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/273954",
+      "thumbnail": "https://www.dia.es/product_images/273954/273954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 3.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "161324",
+      "sku_id": "161324",
+      "brand": "Elpozo",
+      "display_name": "Pechuga de pavo reducida en sal Elpozo Bienstar 65 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/161324",
+      "thumbnail": "https://www.dia.es/product_images/161324/161324_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 15.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304850",
+      "sku_id": "304850",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de pechuga de pavo 93% Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/304850",
+      "thumbnail": "https://www.dia.es/product_images/304850/304850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "255685",
+      "sku_id": "255685",
+      "brand": "Elpozo",
+      "display_name": "Jamón de pavo con trufa y boletus Elpozo 120 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/255685",
+      "thumbnail": "https://www.dia.es/product_images/255685/255685_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 16.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313680",
+      "sku_id": "313680",
+      "brand": "Elpozo",
+      "display_name": "Pechuga de pavo 95% Elpozo 1954 120 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/313680",
+      "thumbnail": "https://www.dia.es/product_images/313680/313680_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 25.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303748",
+      "sku_id": "303748",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pavo 92% reducido de sal Dia Nuestra Alacena 120 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/303748",
+      "thumbnail": "https://www.dia.es/product_images/303748/303748_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 18.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308437",
+      "sku_id": "308437",
+      "brand": "Campofrío",
+      "display_name": "Pechuguitas de pollo 99% Campofrío 90 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/308437",
+      "thumbnail": "https://www.dia.es/product_images/308437/308437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 22.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105462",
+      "sku_id": "105462",
+      "brand": "La pila",
+      "display_name": "Tiras de pechuga de pollo asado La pila 125 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/105462",
+      "thumbnail": "https://www.dia.es/product_images/105462/105462_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 17.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304826",
+      "sku_id": "304826",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pollo al natural alto en proteínas Dia Nuestra Alacena 2 x 52 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/304826",
+      "thumbnail": "https://www.dia.es/product_images/304826/304826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 21.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274104",
+      "sku_id": "274104",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pechuga de pollo Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/274104",
+      "thumbnail": "https://www.dia.es/product_images/274104/274104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 11.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309906",
+      "sku_id": "309906",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de pechuga de pollo Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/309906",
+      "thumbnail": "https://www.dia.es/product_images/309906/309906_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301985",
+      "sku_id": "301985",
+      "brand": "Elpozo",
+      "display_name": "Pechuga de pavo + proteínas Elpozo Bienstar 130 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/301985",
+      "thumbnail": "https://www.dia.es/product_images/301985/301985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

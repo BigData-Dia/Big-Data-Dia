@@ -1,0 +1,166 @@
+{
+  "id": "L2346",
+  "name": "Tierno",
+  "products": [
+    {
+      "id": "304698",
+      "sku_id": "304698",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno mezcla Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/304698",
+      "thumbnail": "https://www.dia.es/product_images/304698/304698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 2.24,
+      "price_per_unit": 8.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299089",
+      "sku_id": "299089",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso Arzúa Ulloa D.O.P. Dia El Cencerro 550 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/299089",
+      "thumbnail": "https://www.dia.es/product_images/299089/299089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 4.92,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263673",
+      "sku_id": "263673",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno cortado Dia El Cencerro 250 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/263673",
+      "thumbnail": "https://www.dia.es/product_images/263673/263673_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 11.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53195",
+      "sku_id": "53195",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso gouda Dia Selección Mundial 400 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/53195",
+      "thumbnail": "https://www.dia.es/product_images/53195/53195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 3.02,
+      "price_per_unit": 7.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304699",
+      "sku_id": "304699",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso tierno mezcla Dia El Cencerro 1.1 Kg",
+      "share_url": "https://www.dia.es/quesos/tierno/p/304699",
+      "thumbnail": "https://www.dia.es/product_images/304699/304699_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 9.57,
+      "price_per_unit": 8.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304701",
+      "sku_id": "304701",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso mini tierno de cabra Dia El Cencerro 600 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/304701",
+      "thumbnail": "https://www.dia.es/product_images/304701/304701_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 14.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307162",
+      "sku_id": "307162",
+      "brand": null,
+      "display_name": "Queso de oveja tierno ahumado Quesería del Mundo 175 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/307162",
+      "thumbnail": "https://www.dia.es/product_images/307162/307162_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299087",
+      "sku_id": "299087",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso Tetilla D.O.P. Dia El Cencerro 550 g",
+      "share_url": "https://www.dia.es/quesos/tierno/p/299087",
+      "thumbnail": "https://www.dia.es/product_images/299087/299087_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 9.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

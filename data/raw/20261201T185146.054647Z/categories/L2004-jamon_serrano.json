@@ -1,0 +1,466 @@
+{
+  "id": "L2004",
+  "name": "Jamón serrano",
+  "products": [
+    {
+      "id": "274051",
+      "sku_id": "274051",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón Serrano Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274051",
+      "thumbnail": "https://www.dia.es/product_images/274051/274051_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 17.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274059",
+      "sku_id": "274059",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mini taquitos de jamón curado Dia Nuestra Alacena 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274059",
+      "thumbnail": "https://www.dia.es/product_images/274059/274059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2.21,
+      "price_per_unit": 14.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "118111",
+      "sku_id": "118111",
+      "brand": "Navidul",
+      "display_name": "Jamón curado Navidul 45 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/118111",
+      "thumbnail": "https://www.dia.es/product_images/118111/118111_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 22.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313541",
+      "sku_id": "313541",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Cecina de León Dia Nuestra Alacena 55 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/313541",
+      "thumbnail": "https://www.dia.es/product_images/313541/313541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 54.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.055,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274060",
+      "sku_id": "274060",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pizcas de jamón de cebo 50 % raza ibérica Dia Nuestra Alacena 60 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274060",
+      "thumbnail": "https://www.dia.es/product_images/274060/274060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 33.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274055",
+      "sku_id": "274055",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paleta Curada 50% Duroc Dia Nuestra Alacena 110 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274055",
+      "thumbnail": "https://www.dia.es/product_images/274055/274055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 19.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274053",
+      "sku_id": "274053",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón serrano lonchas extrafinas Dia Nuestra Alacena 120 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274053",
+      "thumbnail": "https://www.dia.es/product_images/274053/274053_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 20.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300023",
+      "sku_id": "300023",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Taquitos de jamón curado Dia Nuestra Alacena 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/300023",
+      "thumbnail": "https://www.dia.es/product_images/300023/300023_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307223",
+      "sku_id": "307223",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón serrano 50% Duroc Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/307223",
+      "thumbnail": "https://www.dia.es/product_images/307223/307223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 25.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301105",
+      "sku_id": "301105",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de jamón de cebo 50% raza ibérica Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/301105",
+      "thumbnail": "https://www.dia.es/product_images/301105/301105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 4.41,
+      "price_per_unit": 49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220189",
+      "sku_id": "220189",
+      "brand": "Navidul",
+      "display_name": "Jamón curado reducido en sal Navidul 45 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/220189",
+      "thumbnail": "https://www.dia.es/product_images/220189/220189_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.045,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262594",
+      "sku_id": "262594",
+      "brand": "Elpozo",
+      "display_name": "Jamón curado Elpozo 1954 100 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/262594",
+      "thumbnail": "https://www.dia.es/product_images/262594/262594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274052",
+      "sku_id": "274052",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón serrano medias lonchas Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274052",
+      "thumbnail": "https://www.dia.es/product_images/274052/274052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 1.71,
+      "price_per_unit": 17.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274058",
+      "sku_id": "274058",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Paleta de cebo ibérica 50% Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274058",
+      "thumbnail": "https://www.dia.es/product_images/274058/274058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 5.4,
+      "price_per_unit": 54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306085",
+      "sku_id": "306085",
+      "brand": "Villar",
+      "display_name": "Paleta de cebo de campo 50% raza ibérica Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/306085",
+      "thumbnail": "https://www.dia.es/product_images/306085/306085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 81.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301107",
+      "sku_id": "301107",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Taco de jamón curado Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/301107",
+      "thumbnail": "https://www.dia.es/product_images/301107/301107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 18.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274057",
+      "sku_id": "274057",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón de cebo ibérico 50% Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/274057",
+      "thumbnail": "https://www.dia.es/product_images/274057/274057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 4.86,
+      "price_per_unit": 54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212326",
+      "sku_id": "212326",
+      "brand": "Villar",
+      "display_name": "Jamón reserva duroc Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/212326",
+      "thumbnail": "https://www.dia.es/product_images/212326/212326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 62.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312948",
+      "sku_id": "312948",
+      "brand": "Sánchez Alcaraz",
+      "display_name": "Jamón serrano reserva Sánchez Alcaraz 7 Kg aprox.",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/312948",
+      "thumbnail": "https://www.dia.es/product_images/312948/312948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 69,
+      "price_per_unit": 9.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 7.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301106",
+      "sku_id": "301106",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos paleta de cebo 50% raza ibérica Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/301106",
+      "thumbnail": "https://www.dia.es/product_images/301106/301106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 55.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307222",
+      "sku_id": "307222",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Jamón curado reducido de sal Dia Nuestra Alacena 80 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/307222",
+      "thumbnail": "https://www.dia.es/product_images/307222/307222_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 19.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303985",
+      "sku_id": "303985",
+      "brand": "Navidul",
+      "display_name": "Paleta de cebo ibérica 50% Navidul 4 x 40 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/303985",
+      "thumbnail": "https://www.dia.es/product_images/303985/303985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 68.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314110",
+      "sku_id": "314110",
+      "brand": "Villar",
+      "display_name": "Jamón de bellota 50% raza ibérica Villar 80 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/314110",
+      "thumbnail": "https://www.dia.es/product_images/314110/314110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 112.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

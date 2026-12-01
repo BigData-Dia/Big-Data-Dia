@@ -1,0 +1,1226 @@
+{
+  "id": "L2351",
+  "name": "Nutrición deportiva",
+  "products": [
+    {
+      "id": "308772",
+      "sku_id": "308772",
+      "brand": "Dia Láctea",
+      "display_name": "Leche desnatada sin lactosa alta en proteínas Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche-sin-lactosa-y-enriquecidas/p/308772",
+      "thumbnail": "https://www.dia.es/product_images/308772/308772_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310646",
+      "sku_id": "310646",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte alto en proteínas Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/310646",
+      "thumbnail": "https://www.dia.es/product_images/310646/310646_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 3.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310413",
+      "sku_id": "310413",
+      "brand": "Nesquik",
+      "display_name": "Nesquik alto en proteínas 330 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/310413",
+      "thumbnail": "https://www.dia.es/product_images/310413/310413_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 15.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297061",
+      "sku_id": "297061",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de molde alto en proteínas El Molino de Dia 400 g",
+      "share_url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/297061",
+      "thumbnail": "https://www.dia.es/product_images/297061/297061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309321",
+      "sku_id": "309321",
+      "brand": "Gran Dia",
+      "display_name": "Granola alta en proteínas Gran Dia 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309321",
+      "thumbnail": "https://www.dia.es/product_images/309321/309321_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303179",
+      "sku_id": "303179",
+      "brand": "Nestlé",
+      "display_name": "Cereales de trigo, avena y quinoa integral con cacao proteína Nestlé Fitness 310 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/303179",
+      "thumbnail": "https://www.dia.es/product_images/303179/303179_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.31,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309168",
+      "sku_id": "309168",
+      "brand": "Esgir",
+      "display_name": "Muesli crujiente alto en proteínas sin gluten Esgir 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/309168",
+      "thumbnail": "https://www.dia.es/product_images/309168/309168_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 11.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313132",
+      "sku_id": "313132",
+      "brand": "Selección de Dia",
+      "display_name": "Burger de pollo alta en proteínas Selección de Dia 250 g",
+      "share_url": "https://www.dia.es/carnes/hamburguesas/p/313132",
+      "thumbnail": "https://www.dia.es/product_images/313132/313132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304349",
+      "sku_id": "304349",
+      "brand": "Dia Al Punto",
+      "display_name": "Kebab de pollo con verduras alto en proteínas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/304349",
+      "thumbnail": "https://www.dia.es/product_images/304349/304349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310716",
+      "sku_id": "310716",
+      "brand": "Dia Al Punto",
+      "display_name": "Carne de cerdo pulled pork con verduras alto en proteínas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/310716",
+      "thumbnail": "https://www.dia.es/product_images/310716/310716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310709",
+      "sku_id": "310709",
+      "brand": "Dia Al Punto",
+      "display_name": "Pasta con pollo al pesto alta en proteínas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/310709",
+      "thumbnail": "https://www.dia.es/product_images/310709/310709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310708",
+      "sku_id": "310708",
+      "brand": "Dia Al Punto",
+      "display_name": "Salteado asiático alto en proteínas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados/arroces-y-pasta/p/310708",
+      "thumbnail": "https://www.dia.es/product_images/310708/310708_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304826",
+      "sku_id": "304826",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pollo al natural alto en proteínas Dia Nuestra Alacena 2 x 52 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/304826",
+      "thumbnail": "https://www.dia.es/product_images/304826/304826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 21.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304827",
+      "sku_id": "304827",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Atún claro al natural alto en proteínas Dia Mari Marinera 2 x 56 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/304827",
+      "thumbnail": "https://www.dia.es/product_images/304827/304827_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 17.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304828",
+      "sku_id": "304828",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Salmón al natural alto en proteínas Dia mari marinera 2 x 50 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/mejillones-berberechos-y-pescado/p/304828",
+      "thumbnail": "https://www.dia.es/product_images/304828/304828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 29.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310259",
+      "sku_id": "310259",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de garbanzo Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310259",
+      "thumbnail": "https://www.dia.es/product_images/310259/310259_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308781",
+      "sku_id": "308781",
+      "brand": "Gallo",
+      "display_name": "Plumas altas en proteínas Gallo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/308781",
+      "thumbnail": "https://www.dia.es/product_images/308781/308781_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.77,
+      "price_per_unit": 4.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310736",
+      "sku_id": "310736",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada de pasta, atún y huevo Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/310736",
+      "thumbnail": "https://www.dia.es/product_images/310736/310736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252150",
+      "sku_id": "252150",
+      "brand": "Arla",
+      "display_name": "Queso rico en proteínas Arla 150 g",
+      "share_url": "https://www.dia.es/quesos/en-lonchas/p/252150",
+      "thumbnail": "https://www.dia.es/product_images/252150/252150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309066",
+      "sku_id": "309066",
+      "brand": "Dia Láctea",
+      "display_name": "Queso fresco cottage Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/309066",
+      "thumbnail": "https://www.dia.es/product_images/309066/309066_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274204",
+      "sku_id": "274204",
+      "brand": "Granja Rinya",
+      "display_name": "Queso fresco batido rico en proteínas Granja Rinya 400 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/274204",
+      "thumbnail": "https://www.dia.es/product_images/274204/274204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310507",
+      "sku_id": "310507",
+      "brand": "Dia Láctea",
+      "display_name": "Copa de chocolate y nata alta en proteínas Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/310507",
+      "thumbnail": "https://www.dia.es/product_images/310507/310507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 7.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292374",
+      "sku_id": "292374",
+      "brand": "Dia Láctea",
+      "display_name": "Mousse de cacao alta en proteínas Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/292374",
+      "thumbnail": "https://www.dia.es/product_images/292374/292374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309539",
+      "sku_id": "309539",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas de chocolate alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/309539",
+      "thumbnail": "https://www.dia.es/product_images/309539/309539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305872",
+      "sku_id": "305872",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas sabor vainilla alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/305872",
+      "thumbnail": "https://www.dia.es/product_images/305872/305872_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309540",
+      "sku_id": "309540",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas con caramelo alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/309540",
+      "thumbnail": "https://www.dia.es/product_images/309540/309540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303224",
+      "sku_id": "303224",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur de stracciatella alto en proteínas Dia Láctea 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303224",
+      "thumbnail": "https://www.dia.es/product_images/303224/303224_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303223",
+      "sku_id": "303223",
+      "brand": "Dia Láctea",
+      "display_name": "Postre lácteo natural alto en proteína Dia Láctea 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303223",
+      "thumbnail": "https://www.dia.es/product_images/303223/303223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 2.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252356",
+      "sku_id": "252356",
+      "brand": "Dia Láctea",
+      "display_name": "Postre gelificado sabor frutas alto en proteínas Dia Láctea 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/252356",
+      "thumbnail": "https://www.dia.es/product_images/252356/252356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304834",
+      "sku_id": "304834",
+      "brand": "Yopro",
+      "display_name": "Postre sabor arándanos alto en proteínas Yopro 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/304834",
+      "thumbnail": "https://www.dia.es/product_images/304834/304834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307396",
+      "sku_id": "307396",
+      "brand": "Danone",
+      "display_name": "Skyr natural alto en proteínas Danone 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307396",
+      "thumbnail": "https://www.dia.es/product_images/307396/307396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 6.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283606",
+      "sku_id": "283606",
+      "brand": "Alpro",
+      "display_name": "Postre de soja fresa tipo skyr alto en proteína Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/283606",
+      "thumbnail": "https://www.dia.es/product_images/283606/283606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305251",
+      "sku_id": "305251",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pouch pre entreno de frutas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305251",
+      "thumbnail": "https://www.dia.es/product_images/305251/305251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305252",
+      "sku_id": "305252",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pouch post entreno de frutas Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/zumos/multifrutas-y-otros-sabores/p/305252",
+      "thumbnail": "https://www.dia.es/product_images/305252/305252_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304179",
+      "sku_id": "304179",
+      "brand": "Dia Láctea",
+      "display_name": "Batido alto en proteínas sabor chocolate Dia Láctea 330 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/304179",
+      "thumbnail": "https://www.dia.es/product_images/304179/304179_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 3.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304180",
+      "sku_id": "304180",
+      "brand": "Dia Láctea",
+      "display_name": "Batido alto en proteínas sabor vainilla Dia Láctea 330 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/304180",
+      "thumbnail": "https://www.dia.es/product_images/304180/304180_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 3.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303676",
+      "sku_id": "303676",
+      "brand": "Dia Láctea",
+      "display_name": "Bebida de yogur sabor fresa y plátano alta en proteínas Dia Láctea 250 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303676",
+      "thumbnail": "https://www.dia.es/product_images/303676/303676_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303677",
+      "sku_id": "303677",
+      "brand": "Dia Láctea",
+      "display_name": "Bebida de yogur tropical alta en proteínas Dia Láctea 250 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/liquidos/p/303677",
+      "thumbnail": "https://www.dia.es/product_images/303677/303677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314908",
+      "sku_id": "314908",
+      "brand": "Don Simón",
+      "display_name": "Bebida de fruta y leche alta en proteínas Don Simón 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/314908",
+      "thumbnail": "https://www.dia.es/product_images/314908/314908_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "287158",
+      "sku_id": "287158",
+      "brand": "Yopro",
+      "display_name": "Bebida con proteínas sabor stracciatella Yopro 300 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/287158",
+      "thumbnail": "https://www.dia.es/product_images/287158/287158_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.51,
+      "price_per_unit": 8.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "258515",
+      "sku_id": "258515",
+      "brand": "Yopro",
+      "display_name": "Bebida con proteínas sabor vainilla Yopro 300 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/258515",
+      "thumbnail": "https://www.dia.es/product_images/258515/258515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311526",
+      "sku_id": "311526",
+      "brand": "Ehrmann",
+      "display_name": "Batido alto en proteínas con creatina sabor pistacho Ehrmann 330 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/311526",
+      "thumbnail": "https://www.dia.es/product_images/311526/311526_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 5.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303966",
+      "sku_id": "303966",
+      "brand": "Just loading",
+      "display_name": "Batido alto en proteínas sabor cookie cream Just loading 225 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303966",
+      "thumbnail": "https://www.dia.es/product_images/303966/303966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 7.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "268862",
+      "sku_id": "268862",
+      "brand": "Yopro",
+      "display_name": "Bebida con proteínas sabor fresa Yopro 300 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/268862",
+      "thumbnail": "https://www.dia.es/product_images/268862/268862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287450",
+      "sku_id": "287450",
+      "brand": "Just loading",
+      "display_name": "Batido alto en proteínas sabor chocolate Just loading 225 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/287450",
+      "thumbnail": "https://www.dia.es/product_images/287450/287450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 7.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308665",
+      "sku_id": "308665",
+      "brand": "Dia Láctea",
+      "display_name": "Queso quark con fresa alto en proteínas Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/308665",
+      "thumbnail": "https://www.dia.es/product_images/308665/308665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262294",
+      "sku_id": "262294",
+      "brand": "Nature Valley",
+      "display_name": "Barritas proteicas de cacahuete y chocolate Nature Valley 160 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/262294",
+      "thumbnail": "https://www.dia.es/product_images/262294/262294_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 4.08,
+      "price_per_unit": 25.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296122",
+      "sku_id": "296122",
+      "brand": "Just loading",
+      "display_name": "Barrita de proteínas de coco y chocolate Just loading 27 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/296122",
+      "thumbnail": "https://www.dia.es/product_images/296122/296122_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 37.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.027,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256556",
+      "sku_id": "256556",
+      "brand": "Just loading",
+      "display_name": "Barrita proteína sabor chocolate blanco con stracciatella Just loading 35 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/256556",
+      "thumbnail": "https://www.dia.es/product_images/256556/256556_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 42.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309208",
+      "sku_id": "309208",
+      "brand": "Just loading",
+      "display_name": "Barrita energética sabor cacahuete con creatina Just loading 40 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/309208",
+      "thumbnail": "https://www.dia.es/product_images/309208/309208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 32.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287449",
+      "sku_id": "287449",
+      "brand": "Just loading",
+      "display_name": "Barritas energéticas con dátil, coco y nueces Just loading 40 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/287449",
+      "thumbnail": "https://www.dia.es/product_images/287449/287449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 27.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301595",
+      "sku_id": "301595",
+      "brand": "Corny",
+      "display_name": "Barrita de chocolate con 30% de proteínas Corny 50 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/301595",
+      "thumbnail": "https://www.dia.es/product_images/301595/301595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279597",
+      "sku_id": "279597",
+      "brand": "Corny",
+      "display_name": "Barritas de cereales con cacahuetes y cacao Corny 35 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/barritas-de-cereales-y-proteinas/p/279597",
+      "thumbnail": "https://www.dia.es/product_images/279597/279597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 56.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.035,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207367",
+      "sku_id": "207367",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica Dia Get Move 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/207367",
+      "thumbnail": "https://www.dia.es/product_images/207367/207367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 1.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130738",
+      "sku_id": "130738",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica sabor limón Dia Get Move 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/130738",
+      "thumbnail": "https://www.dia.es/product_images/130738/130738_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "131436",
+      "sku_id": "131436",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica sabor naranja Dia Get Move 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/131436",
+      "thumbnail": "https://www.dia.es/product_images/131436/131436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "145845",
+      "sku_id": "145845",
+      "brand": "Dia Get Move",
+      "display_name": "Bebida isotónica sabor limón zero Dia Get Move 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/145845",
+      "thumbnail": "https://www.dia.es/product_images/145845/145845_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313077",
+      "sku_id": "313077",
+      "brand": "Just loading",
+      "display_name": "Creatina monohidrato Just loading 100 g",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/complementos-nutricionales/p/313077",
+      "thumbnail": "https://www.dia.es/product_images/313077/313077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 49.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309567",
+      "sku_id": "309567",
+      "brand": "Vitaldin",
+      "display_name": "Gel con cafeína sabor frutos del bosque Vitaldin 3 x 40 g",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/309567",
+      "thumbnail": "https://www.dia.es/product_images/309567/309567_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 22.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309566",
+      "sku_id": "309566",
+      "brand": "Vitaldin",
+      "display_name": "Gel con electrolitos sabor lima Vitaldin 3 x 55 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/309566",
+      "thumbnail": "https://www.dia.es/product_images/309566/309566_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 18.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312702",
+      "sku_id": "312702",
+      "brand": "Dia Láctea",
+      "display_name": "Postre lácteo natural alto en proteínas Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/312702",
+      "thumbnail": "https://www.dia.es/product_images/312702/312702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 4.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

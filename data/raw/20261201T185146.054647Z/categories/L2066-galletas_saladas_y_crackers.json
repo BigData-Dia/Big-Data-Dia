@@ -1,0 +1,366 @@
+{
+  "id": "L2066",
+  "name": "Galletas saladas y crackers",
+  "products": [
+    {
+      "id": "303657",
+      "sku_id": "303657",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mix de galletas saladas Dia Snack Maniac 350 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/303657",
+      "thumbnail": "https://www.dia.es/product_images/303657/303657_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 3.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309484",
+      "sku_id": "309484",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Crackers Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/309484",
+      "thumbnail": "https://www.dia.es/product_images/309484/309484_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 4.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301995",
+      "sku_id": "301995",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Galletas saladas Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/301995",
+      "thumbnail": "https://www.dia.es/product_images/301995/301995_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 4.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310702",
+      "sku_id": "310702",
+      "brand": "Xox",
+      "display_name": "Palitos pretzel con sal Xox 250 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/310702",
+      "thumbnail": "https://www.dia.es/product_images/310702/310702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64411",
+      "sku_id": "64411",
+      "brand": "Tuc",
+      "display_name": "Crackers Tuc 100 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/64411",
+      "thumbnail": "https://www.dia.es/product_images/64411/64411_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.42,
+      "price_per_unit": 14.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309212",
+      "sku_id": "309212",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas pretzel cacao Dia Galleteca 100 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/309212",
+      "thumbnail": "https://www.dia.es/product_images/309212/309212_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 15.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307601",
+      "sku_id": "307601",
+      "brand": "Elephant",
+      "display_name": "Pretzels con sal marina Elephant 80 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/307601",
+      "thumbnail": "https://www.dia.es/product_images/307601/307601_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 16.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310375",
+      "sku_id": "310375",
+      "brand": "Gullón",
+      "display_name": "Galletas saladas con quinoa y chía Gullón 250 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/310375",
+      "thumbnail": "https://www.dia.es/product_images/310375/310375_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 8.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294865",
+      "sku_id": "294865",
+      "brand": "Snatt's",
+      "display_name": "bocaditos sabor jamón y tomate Snatt's 110 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/294865",
+      "thumbnail": "https://www.dia.es/product_images/294865/294865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 13.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "114191",
+      "sku_id": "114191",
+      "brand": "Quely",
+      "display_name": "Quelitas crujientes Quely 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/114191",
+      "thumbnail": "https://www.dia.es/product_images/114191/114191_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 7.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307600",
+      "sku_id": "307600",
+      "brand": "Elephant",
+      "display_name": "Galletas saladas tomate y hierbas Elephant 70 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/307600",
+      "thumbnail": "https://www.dia.es/product_images/307600/307600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 18.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291364",
+      "sku_id": "291364",
+      "brand": "Biscuits Galicia",
+      "display_name": "Galletas saladas con aceite de oliva virgen extra Biscuits Galicia 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/291364",
+      "thumbnail": "https://www.dia.es/product_images/291364/291364_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 9.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309213",
+      "sku_id": "309213",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas pretzel rosa Dia Galleteca 100 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/309213",
+      "thumbnail": "https://www.dia.es/product_images/309213/309213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 15.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310220",
+      "sku_id": "310220",
+      "brand": "Ritz",
+      "display_name": "Galletas crackers saladas Ritz 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/310220",
+      "thumbnail": "https://www.dia.es/product_images/310220/310220_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 12.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291365",
+      "sku_id": "291365",
+      "brand": "Biscuits Galicia",
+      "display_name": "Galletas saladas con semillas de chía Biscuits Galicia 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/291365",
+      "thumbnail": "https://www.dia.es/product_images/291365/291365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 9.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "172755",
+      "sku_id": "172755",
+      "brand": "Tuc",
+      "display_name": "Crackers sabor queso Tuc 100 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/172755",
+      "thumbnail": "https://www.dia.es/product_images/172755/172755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314762",
+      "sku_id": "314762",
+      "brand": "Nestlé",
+      "display_name": "Crackers con romero Nestlé Fitness 140 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/314762",
+      "thumbnail": "https://www.dia.es/product_images/314762/314762_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 20.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314763",
+      "sku_id": "314763",
+      "brand": "Nestlé",
+      "display_name": "Crackers con semillas Nestlé Fitness 140 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-saladas-y-crackers/p/314763",
+      "thumbnail": "https://www.dia.es/product_images/314763/314763_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 20.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "id": "L2128",
+  "name": "Ron y whisky",
+  "products": [
+    {
+      "id": "7772",
+      "sku_id": "7772",
+      "brand": "Johnnie Walker",
+      "display_name": "Whisky red label Johnnie Walker 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/7772",
+      "thumbnail": "https://www.dia.es/product_images/7772/7772_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 15.67,
+      "price_per_unit": 22.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "28695",
+      "sku_id": "28695",
+      "brand": "Velero",
+      "display_name": "Ron añejo Velero 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/28695",
+      "thumbnail": "https://www.dia.es/product_images/28695/28695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 8.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "103004",
+      "sku_id": "103004",
+      "brand": "Barceló",
+      "display_name": "Ron añejo Barceló 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/103004",
+      "thumbnail": "https://www.dia.es/product_images/103004/103004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 15.75,
+      "price_per_unit": 22.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "20574",
+      "sku_id": "20574",
+      "brand": "Velero",
+      "display_name": "Ron blanco Velero 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/20574",
+      "thumbnail": "https://www.dia.es/product_images/20574/20574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 5.5,
+      "price_per_unit": 7.86,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "147458",
+      "sku_id": "147458",
+      "brand": "Jack Daniel's",
+      "display_name": "Whisky Tenessee Jack Daniel's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/147458",
+      "thumbnail": "https://www.dia.es/product_images/147458/147458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 24.3,
+      "price_per_unit": 34.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "186939",
+      "sku_id": "186939",
+      "brand": "Johnnie Walker",
+      "display_name": "Whisky black label Johnnie Walker 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/186939",
+      "thumbnail": "https://www.dia.es/product_images/186939/186939_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 28.9,
+      "price_per_unit": 41.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "147595",
+      "sku_id": "147595",
+      "brand": "Santa Teresa",
+      "display_name": "Ron añejo Santa Teresa 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/147595",
+      "thumbnail": "https://www.dia.es/product_images/147595/147595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 16.79,
+      "price_per_unit": 23.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "947",
+      "sku_id": "947",
+      "brand": "J&b",
+      "display_name": "Whisky J&B 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/947",
+      "thumbnail": "https://www.dia.es/product_images/947/947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 11.95,
+      "price_per_unit": 17.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272365",
+      "sku_id": "272365",
+      "brand": "Douregal",
+      "display_name": "Whisky escocés 3 años Douregal 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/272365",
+      "thumbnail": "https://www.dia.es/product_images/272365/272365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296009",
+      "sku_id": "296009",
+      "brand": "Negrita",
+      "display_name": "Ron añejo Negrita 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/296009",
+      "thumbnail": "https://www.dia.es/product_images/296009/296009_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 13.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "164521",
+      "sku_id": "164521",
+      "brand": "Burned Barrel",
+      "display_name": "Whisky Burned Barrel 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/164521",
+      "thumbnail": "https://www.dia.es/product_images/164521/164521_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 9.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "6069",
+      "sku_id": "6069",
+      "brand": "Cacique",
+      "display_name": "Ron añejo Cacique 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/6069",
+      "thumbnail": "https://www.dia.es/product_images/6069/6069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 12.49,
+      "price_per_unit": 17.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275862",
+      "sku_id": "275862",
+      "brand": "Velero",
+      "display_name": "Ron dominicano viejo Velero 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/275862",
+      "thumbnail": "https://www.dia.es/product_images/275862/275862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 8.5,
+      "price_per_unit": 12.14,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "48997",
+      "sku_id": "48997",
+      "brand": "Ballantine's",
+      "display_name": "Whisky Ballantine's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/48997",
+      "thumbnail": "https://www.dia.es/product_images/48997/48997_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 18.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "28640",
+      "sku_id": "28640",
+      "brand": "Dyc",
+      "display_name": "Whisky Dyc 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/28640",
+      "thumbnail": "https://www.dia.es/product_images/28640/28640_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 13.8,
+      "price_per_unit": 13.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "55937",
+      "sku_id": "55937",
+      "brand": "Havana",
+      "display_name": "Ron añejo Havana 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/55937",
+      "thumbnail": "https://www.dia.es/product_images/55937/55937_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 18.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "28694",
+      "sku_id": "28694",
+      "brand": "Douregal",
+      "display_name": "Whisky 5 años Douregal 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/28694",
+      "thumbnail": "https://www.dia.es/product_images/28694/28694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 12.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "84349",
+      "sku_id": "84349",
+      "brand": "Jim Beam",
+      "display_name": "Whisky bourbon Jim Beam 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/84349",
+      "thumbnail": "https://www.dia.es/product_images/84349/84349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 11.5,
+      "price_per_unit": 16.43,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283879",
+      "sku_id": "283879",
+      "brand": "Caribica",
+      "display_name": "Mojito Caribica 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/283879",
+      "thumbnail": "https://www.dia.es/product_images/283879/283879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 7.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189506",
+      "sku_id": "189506",
+      "brand": "Jack Daniel's",
+      "display_name": "Whisky Tennessee honey Jack Daniel's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/189506",
+      "thumbnail": "https://www.dia.es/product_images/189506/189506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 22.2,
+      "price_per_unit": 31.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "110885",
+      "sku_id": "110885",
+      "brand": "Bacardi",
+      "display_name": "Ron blanco Bacardi 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/110885",
+      "thumbnail": "https://www.dia.es/product_images/110885/110885_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 14.69,
+      "price_per_unit": 20.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305628",
+      "sku_id": "305628",
+      "brand": "Cutty sark",
+      "display_name": "Whisky Cutty sark 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/305628",
+      "thumbnail": "https://www.dia.es/product_images/305628/305628_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 8.49,
+      "price_per_unit": 16.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "147596",
+      "sku_id": "147596",
+      "brand": "Capitán Morgan",
+      "display_name": "Ron Capitán Morgan 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/147596",
+      "thumbnail": "https://www.dia.es/product_images/147596/147596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 14.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "279818",
+      "sku_id": "279818",
+      "brand": "Jack Daniel's",
+      "display_name": "Whisky Tennessee apple Jack Daniel's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/279818",
+      "thumbnail": "https://www.dia.es/product_images/279818/279818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 24.3,
+      "price_per_unit": 34.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "104215",
+      "sku_id": "104215",
+      "brand": "Chivas",
+      "display_name": "Whisky 12 años Chivas 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/104215",
+      "thumbnail": "https://www.dia.es/product_images/104215/104215_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 30.99,
+      "price_per_unit": 44.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "105834",
+      "sku_id": "105834",
+      "brand": "Dewars",
+      "display_name": "Whisky white label Dewars 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/105834",
+      "thumbnail": "https://www.dia.es/product_images/105834/105834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 13.49,
+      "price_per_unit": 19.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "3732",
+      "sku_id": "3732",
+      "brand": "William Lawson's",
+      "display_name": "Whisky William Lawson's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/3732",
+      "thumbnail": "https://www.dia.es/product_images/3732/3732_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 10.89,
+      "price_per_unit": 15.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "186941",
+      "sku_id": "186941",
+      "brand": "Chivas",
+      "display_name": "Whisky 12 años Chivas Regal 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/186941",
+      "thumbnail": "https://www.dia.es/product_images/186941/186941_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 17.95,
+      "price_per_unit": 35.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "103423",
+      "sku_id": "103423",
+      "brand": "Brugal",
+      "display_name": "Ron añejo Brugal 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/103423",
+      "thumbnail": "https://www.dia.es/product_images/103423/103423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 13.75,
+      "price_per_unit": 19.64,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "76080",
+      "sku_id": "76080",
+      "brand": "Dyc",
+      "display_name": "Whisky 8 años Dyc 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/76080",
+      "thumbnail": "https://www.dia.es/product_images/76080/76080_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 12.25,
+      "price_per_unit": 17.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275606",
+      "sku_id": "275606",
+      "brand": "Bacardi",
+      "display_name": "Mojito Bacardi 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/275606",
+      "thumbnail": "https://www.dia.es/product_images/275606/275606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 7.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302651",
+      "sku_id": "302651",
+      "brand": "Zacapa",
+      "display_name": "Ron solera gran reserva Zacapa 35 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/302651",
+      "thumbnail": "https://www.dia.es/product_images/302651/302651_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 24.99,
+      "price_per_unit": 71.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "70658",
+      "sku_id": "70658",
+      "brand": "Malibú",
+      "display_name": "Ron de coco Malibú 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/70658",
+      "thumbnail": "https://www.dia.es/product_images/70658/70658_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 11.99,
+      "price_per_unit": 17.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "114427",
+      "sku_id": "114427",
+      "brand": "Passport",
+      "display_name": "Whisky Passport 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/114427",
+      "thumbnail": "https://www.dia.es/product_images/114427/114427_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 13.22,
+      "price_per_unit": 18.89,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311946",
+      "sku_id": "311946",
+      "brand": "Johnnie Walker",
+      "display_name": "Whisky red soul Johnnie Walker 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ron-y-whisky/p/311946",
+      "thumbnail": "https://www.dia.es/product_images/311946/311946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        }
+      ],
+      "price": 19.49,
+      "price_per_unit": 27.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

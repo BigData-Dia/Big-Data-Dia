@@ -1,0 +1,246 @@
+{
+  "id": "L2041",
+  "name": "Frutas deshidratadas",
+  "products": [
+    {
+      "id": "293253",
+      "sku_id": "293253",
+      "brand": "Dia Naturmundo",
+      "display_name": "Dátiles sin hueso Dia Naturmundo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/293253",
+      "thumbnail": "https://www.dia.es/product_images/293253/293253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14923",
+      "sku_id": "14923",
+      "brand": "Dia Naturmundo",
+      "display_name": "Ciruelas deshidratadas sin hueso Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/14923",
+      "thumbnail": "https://www.dia.es/product_images/14923/14923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.71,
+      "price_per_unit": 8.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292501",
+      "sku_id": "292501",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutas deshidratadas Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/292501",
+      "thumbnail": "https://www.dia.es/product_images/292501/292501_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 9.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308324",
+      "sku_id": "308324",
+      "brand": "Dia Naturmundo",
+      "display_name": "Piña deshidratada Dia Naturmundo 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/308324",
+      "thumbnail": "https://www.dia.es/product_images/308324/308324_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 24.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274779",
+      "sku_id": "274779",
+      "brand": "Dia Naturmundo",
+      "display_name": "Arándanos rojos deshidratados Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/274779",
+      "thumbnail": "https://www.dia.es/product_images/274779/274779_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.58,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14914",
+      "sku_id": "14914",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pasas sultanas Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/14914",
+      "thumbnail": "https://www.dia.es/product_images/14914/14914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303110",
+      "sku_id": "303110",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mango deshidratado Dia Naturmundo 90 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/303110",
+      "thumbnail": "https://www.dia.es/product_images/303110/303110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 23.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294817",
+      "sku_id": "294817",
+      "brand": "Dia Naturmundo",
+      "display_name": "Arándanos recubiertos de chocolate negro Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/294817",
+      "thumbnail": "https://www.dia.es/product_images/294817/294817_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 20.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312579",
+      "sku_id": "312579",
+      "brand": "Dia Naturmundo",
+      "display_name": "Banana recubierta de chocolate con leche Dia Naturmundo 125 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/312579",
+      "thumbnail": "https://www.dia.es/product_images/312579/312579_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 20.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303031",
+      "sku_id": "303031",
+      "brand": "Dia Naturmundo",
+      "display_name": "Naranja recubierta con chocolate negro Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/303031",
+      "thumbnail": "https://www.dia.es/product_images/303031/303031_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 15.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312572",
+      "sku_id": "312572",
+      "brand": "Dia Naturmundo",
+      "display_name": "Pan de higo con manzana y arándanos Dia Naturmundo 100 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/312572",
+      "thumbnail": "https://www.dia.es/product_images/312572/312572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294940",
+      "sku_id": "294940",
+      "brand": "Dia Naturmundo",
+      "display_name": "Fresas recubiertas con chocolate blanco Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/294940",
+      "thumbnail": "https://www.dia.es/product_images/294940/294940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 22.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

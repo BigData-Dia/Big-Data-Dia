@@ -1,0 +1,506 @@
+{
+  "id": "L2103",
+  "name": "Comida mexicana",
+  "products": [
+    {
+      "id": "13356",
+      "sku_id": "13356",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/13356",
+      "thumbnail": "https://www.dia.es/product_images/13356/13356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.02,
+      "price_per_unit": 3.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310716",
+      "sku_id": "310716",
+      "brand": "Dia Al Punto",
+      "display_name": "Carne de cerdo pulled pork con verduras alto en proteínas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/310716",
+      "thumbnail": "https://www.dia.es/product_images/310716/310716_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222880",
+      "sku_id": "222880",
+      "brand": "Dia Al Punto",
+      "display_name": "Relleno para fajitas con pollo, pimientos y cebolla Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/222880",
+      "thumbnail": "https://www.dia.es/product_images/222880/222880_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 6.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285410",
+      "sku_id": "285410",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo integral Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/285410",
+      "thumbnail": "https://www.dia.es/product_images/285410/285410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.38,
+      "price_per_unit": 4.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "28188",
+      "sku_id": "28188",
+      "brand": "Old El Paso",
+      "display_name": "Chili con carne Old El Paso 418 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/28188",
+      "thumbnail": "https://www.dia.es/product_images/28188/28188_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 8.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.418,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312939",
+      "sku_id": "312939",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo maxi Gremlins Dia Al Punto 360 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/312939",
+      "thumbnail": "https://www.dia.es/product_images/312939/312939_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 4.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141624",
+      "sku_id": "141624",
+      "brand": "Dia Al Punto",
+      "display_name": "Sazonador para fajitas Dia Al Punto 30 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/141624",
+      "thumbnail": "https://www.dia.es/product_images/141624/141624_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 29.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "139419",
+      "sku_id": "139419",
+      "brand": "Old El Paso",
+      "display_name": "Sazonador para fajitas Old El Paso 30 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/139419",
+      "thumbnail": "https://www.dia.es/product_images/139419/139419_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 41.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296202",
+      "sku_id": "296202",
+      "brand": "Dia Al Punto",
+      "display_name": "Fajitas de pollo con verduras Dia Al Punto 275 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/296202",
+      "thumbnail": "https://www.dia.es/product_images/296202/296202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "54020",
+      "sku_id": "54020",
+      "brand": "Old El Paso",
+      "display_name": "Salsa suave Old El Paso 312 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/54020",
+      "thumbnail": "https://www.dia.es/product_images/54020/54020_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 10.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.312,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "87036",
+      "sku_id": "87036",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas de trigo Old El Paso 244 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/87036",
+      "thumbnail": "https://www.dia.es/product_images/87036/87036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 8.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.244,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20647",
+      "sku_id": "20647",
+      "brand": "Mexifoods",
+      "display_name": "Tortillas de maíz Mexifoods 250 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/20647",
+      "thumbnail": "https://www.dia.es/product_images/20647/20647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "14107",
+      "sku_id": "14107",
+      "brand": "Old El Paso",
+      "display_name": "Salsa de queso Old El Paso 320 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/14107",
+      "thumbnail": "https://www.dia.es/product_images/14107/14107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 9.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310260",
+      "sku_id": "310260",
+      "brand": "Dulcesol",
+      "display_name": "Mini tortillas de trigo Dulcesol 300 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/310260",
+      "thumbnail": "https://www.dia.es/product_images/310260/310260_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188235",
+      "sku_id": "188235",
+      "brand": "La Costeña",
+      "display_name": "Frijoles negros enteros La Costeña 560 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/188235",
+      "thumbnail": "https://www.dia.es/product_images/188235/188235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 6.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.56,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314391",
+      "sku_id": "314391",
+      "brand": "Goya",
+      "display_name": "Frijoles negros guisados Goya 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/314391",
+      "thumbnail": "https://www.dia.es/product_images/314391/314391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 5.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "111394",
+      "sku_id": "111394",
+      "brand": "Old El Paso",
+      "display_name": "Nachips Old El Paso 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/111394",
+      "thumbnail": "https://www.dia.es/product_images/111394/111394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 11.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309489",
+      "sku_id": "309489",
+      "brand": "Bonduelle",
+      "display_name": "Lunch bowl estilo mexicano Bonduelle 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/ensaladas-y-bowls/p/309489",
+      "thumbnail": "https://www.dia.es/product_images/309489/309489_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291366",
+      "sku_id": "291366",
+      "brand": "Tajín",
+      "display_name": "Salsa en polvo Tajín 142 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/291366",
+      "thumbnail": "https://www.dia.es/product_images/291366/291366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 29.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.142,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181609",
+      "sku_id": "181609",
+      "brand": "La Costeña",
+      "display_name": "Chiles jalapeños en escabeche La Costeña 121 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/181609",
+      "thumbnail": "https://www.dia.es/product_images/181609/181609_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 21.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.121,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284529",
+      "sku_id": "284529",
+      "brand": "Old El Paso",
+      "display_name": "Sazonador para burritos suave Old El Paso 40 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/284529",
+      "thumbnail": "https://www.dia.es/product_images/284529/284529_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 31.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "22565",
+      "sku_id": "22565",
+      "brand": "Old El Paso",
+      "display_name": "Kit fajitas Old El Paso 505 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/22565",
+      "thumbnail": "https://www.dia.es/product_images/22565/22565_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 10.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.505,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288723",
+      "sku_id": "288723",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas de trigo integral Old El Paso 350 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/288723",
+      "thumbnail": "https://www.dia.es/product_images/288723/288723_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250632",
+      "sku_id": "250632",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas sin gluten Old El Paso 216 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/250632",
+      "thumbnail": "https://www.dia.es/product_images/250632/250632_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.216,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225923",
+      "sku_id": "225923",
+      "brand": "Old El Paso",
+      "display_name": "Tortillas wraps Old El Paso 350 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/225923",
+      "thumbnail": "https://www.dia.es/product_images/225923/225923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

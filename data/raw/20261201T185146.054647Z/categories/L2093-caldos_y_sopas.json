@@ -1,0 +1,926 @@
+{
+  "id": "L2093",
+  "name": "Caldos y sopas",
+  "products": [
+    {
+      "id": "78583",
+      "sku_id": "78583",
+      "brand": "Dia Al Punto",
+      "display_name": "Caldo de cocido Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/78583",
+      "thumbnail": "https://www.dia.es/product_images/78583/78583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 0.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "530",
+      "sku_id": "530",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de pollo con fideos Gallina Blanca 71 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/530",
+      "thumbnail": "https://www.dia.es/product_images/530/530_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 11.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.071,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "150913",
+      "sku_id": "150913",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de pollo Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150913",
+      "thumbnail": "https://www.dia.es/product_images/150913/150913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 2.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "299854",
+      "sku_id": "299854",
+      "brand": "Dia Al Punto",
+      "display_name": "Caldo natural de pollo y hortalizas Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/299854",
+      "thumbnail": "https://www.dia.es/product_images/299854/299854_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "159230",
+      "sku_id": "159230",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de pollo Gallina Blanca 2 x 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/159230",
+      "thumbnail": "https://www.dia.es/product_images/159230/159230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 2.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "27865",
+      "sku_id": "27865",
+      "brand": "Dia Al Punto",
+      "display_name": "Caldo de pescado Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/27865",
+      "thumbnail": "https://www.dia.es/product_images/27865/27865_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295317",
+      "sku_id": "295317",
+      "brand": "Dia Al Punto",
+      "display_name": "Pastillas de caldo de pollo Dia Al Punto 24 unidades",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295317",
+      "thumbnail": "https://www.dia.es/product_images/295317/295317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "5297",
+      "sku_id": "5297",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de ternera con estrellitas Gallina Blanca 74 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/5297",
+      "thumbnail": "https://www.dia.es/product_images/5297/5297_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 12.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.074,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295312",
+      "sku_id": "295312",
+      "brand": "Dia Al Punto",
+      "display_name": "Sopa de pollo con fideos Dia Al Punto 71 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295312",
+      "thumbnail": "https://www.dia.es/product_images/295312/295312_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.55,
+      "price_per_unit": 7.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.071,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293333",
+      "sku_id": "293333",
+      "brand": "Dia Al Punto",
+      "display_name": "Caldo para paella Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/293333",
+      "thumbnail": "https://www.dia.es/product_images/293333/293333_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295310",
+      "sku_id": "295310",
+      "brand": "Dia Al Punto",
+      "display_name": "Sopa de pollo con maravilla Dia Al Punto 90 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295310",
+      "thumbnail": "https://www.dia.es/product_images/295310/295310_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 7.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1459",
+      "sku_id": "1459",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de verduras Gallina Blanca 51 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1459",
+      "thumbnail": "https://www.dia.es/product_images/1459/1459_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 17.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.051,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "186682",
+      "sku_id": "186682",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de cocido con fideos Gallina Blanca 72 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/186682",
+      "thumbnail": "https://www.dia.es/product_images/186682/186682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 12.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.072,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295273",
+      "sku_id": "295273",
+      "brand": "Dia Al Punto",
+      "display_name": "Pastillas de caldo de verduras Dia Al Punto 12 unidades",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295273",
+      "thumbnail": "https://www.dia.es/product_images/295273/295273_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "1767",
+      "sku_id": "1767",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de pollo con maravilla Gallina Blanca 85 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1767",
+      "thumbnail": "https://www.dia.es/product_images/1767/1767_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 10.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308783",
+      "sku_id": "308783",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de cocido Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/308783",
+      "thumbnail": "https://www.dia.es/product_images/308783/308783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "261938",
+      "sku_id": "261938",
+      "brand": "Knorr",
+      "display_name": "Pastillas doble caldo de carne Knorr 18 unidades",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/261938",
+      "thumbnail": "https://www.dia.es/product_images/261938/261938_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 0.12,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "312623",
+      "sku_id": "312623",
+      "brand": "Dia Al Punto",
+      "display_name": "Consomé de Navidad Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/312623",
+      "thumbnail": "https://www.dia.es/product_images/312623/312623_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295308",
+      "sku_id": "295308",
+      "brand": "Dia Al Punto",
+      "display_name": "Pastillas de caldo de carne Dia Al Punto 24 unidades",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/295308",
+      "thumbnail": "https://www.dia.es/product_images/295308/295308_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "187476",
+      "sku_id": "187476",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa jardinera con conchitas Gallina Blanca 77 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/187476",
+      "thumbnail": "https://www.dia.es/product_images/187476/187476_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 11.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.077,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292052",
+      "sku_id": "292052",
+      "brand": "Gallina Blanca",
+      "display_name": "Fumet de pescado Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/292052",
+      "thumbnail": "https://www.dia.es/product_images/292052/292052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 3.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306541",
+      "sku_id": "306541",
+      "brand": "Dia Al Punto",
+      "display_name": "Fumet natural de marisco Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/306541",
+      "thumbnail": "https://www.dia.es/product_images/306541/306541_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "180486",
+      "sku_id": "180486",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de pescado Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/180486",
+      "thumbnail": "https://www.dia.es/product_images/180486/180486_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189160",
+      "sku_id": "189160",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de verduras Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/189160",
+      "thumbnail": "https://www.dia.es/product_images/189160/189160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "297553",
+      "sku_id": "297553",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de pollo con jamón Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/297553",
+      "thumbnail": "https://www.dia.es/product_images/297553/297553_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "150917",
+      "sku_id": "150917",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de cocido Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150917",
+      "thumbnail": "https://www.dia.es/product_images/150917/150917_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130487",
+      "sku_id": "130487",
+      "brand": "Knorr",
+      "display_name": "Sopa de cebolla Knorr 46 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/130487",
+      "thumbnail": "https://www.dia.es/product_images/130487/130487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 22.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.046,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "217167",
+      "sku_id": "217167",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de cocido Gallina Blanca 2 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/217167",
+      "thumbnail": "https://www.dia.es/product_images/217167/217167_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 2.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "118021",
+      "sku_id": "118021",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de pollo con fideos baja en sal Gallina Blanca 68 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/118021",
+      "thumbnail": "https://www.dia.es/product_images/118021/118021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 13.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.068,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1465",
+      "sku_id": "1465",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopinstant de verduras con picatostes y fideos Gallina Blanca 51 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/1465",
+      "thumbnail": "https://www.dia.es/product_images/1465/1465_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 30.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.051,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "525",
+      "sku_id": "525",
+      "brand": "Gallina Blanca",
+      "display_name": "Sopa de ave con fideos Gallina Blanca 76 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/525",
+      "thumbnail": "https://www.dia.es/product_images/525/525_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 11.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.076,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297551",
+      "sku_id": "297551",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de pollo y ocho verduras Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/297551",
+      "thumbnail": "https://www.dia.es/product_images/297551/297551_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314927",
+      "sku_id": "314927",
+      "brand": "Dia Al Punto",
+      "display_name": "Caldo de pollo Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/314927",
+      "thumbnail": "https://www.dia.es/product_images/314927/314927_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290596",
+      "sku_id": "290596",
+      "brand": "Gallo",
+      "display_name": "Caldo de pollo Gallo 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/290596",
+      "thumbnail": "https://www.dia.es/product_images/290596/290596_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "254973",
+      "sku_id": "254973",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo casero de puchero Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/254973",
+      "thumbnail": "https://www.dia.es/product_images/254973/254973_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50310",
+      "sku_id": "50310",
+      "brand": "Trevijano",
+      "display_name": "Sopa juliana Trevijano 100 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/50310",
+      "thumbnail": "https://www.dia.es/product_images/50310/50310_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.63,
+      "price_per_unit": 26.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "150916",
+      "sku_id": "150916",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de carne Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150916",
+      "thumbnail": "https://www.dia.es/product_images/150916/150916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "500",
+      "sku_id": "500",
+      "brand": "Gallina Blanca",
+      "display_name": "Avecrem Gallina Blanca 24 unidades",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/500",
+      "thumbnail": "https://www.dia.es/product_images/500/500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 0.12,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "150915",
+      "sku_id": "150915",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de pollo bajo en sal Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150915",
+      "thumbnail": "https://www.dia.es/product_images/150915/150915_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "164595",
+      "sku_id": "164595",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo para paella Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/164595",
+      "thumbnail": "https://www.dia.es/product_images/164595/164595_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 3.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308784",
+      "sku_id": "308784",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de pollo con jamón Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/308784",
+      "thumbnail": "https://www.dia.es/product_images/308784/308784_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273360",
+      "sku_id": "273360",
+      "brand": "Gallina Blanca",
+      "display_name": "Avecrem bajo en sal Gallina Blanca 10 unidades",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/273360",
+      "thumbnail": "https://www.dia.es/product_images/273360/273360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.73,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "290597",
+      "sku_id": "290597",
+      "brand": "Gallo",
+      "display_name": "Caldo de cocido Gallo 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/290597",
+      "thumbnail": "https://www.dia.es/product_images/290597/290597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.4,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290890",
+      "sku_id": "290890",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo gourmet de pollo Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/290890",
+      "thumbnail": "https://www.dia.es/product_images/290890/290890_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "150914",
+      "sku_id": "150914",
+      "brand": "Gallina Blanca",
+      "display_name": "Caldo de pescado Gallina Blanca 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/150914",
+      "thumbnail": "https://www.dia.es/product_images/150914/150914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314922",
+      "sku_id": "314922",
+      "brand": "Dia Al Punto",
+      "display_name": "Caldo de pollo bajo en sal Dia Al Punto 1 L",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/caldos-y-sopas/p/314922",
+      "thumbnail": "https://www.dia.es/product_images/314922/314922_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

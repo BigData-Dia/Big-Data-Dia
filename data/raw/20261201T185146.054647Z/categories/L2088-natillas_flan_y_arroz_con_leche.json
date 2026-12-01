@@ -1,0 +1,406 @@
+{
+  "id": "L2088",
+  "name": "Natillas, flan y arroz con leche",
+  "products": [
+    {
+      "id": "105814",
+      "sku_id": "105814",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de vainilla Dia Caprichoso 6 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/105814",
+      "thumbnail": "https://www.dia.es/product_images/105814/105814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.1,
+      "price_per_unit": 1.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294946",
+      "sku_id": "294946",
+      "brand": "Dia Caprichoso",
+      "display_name": "Natillas sabor vainilla Dia Caprichoso 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/294946",
+      "thumbnail": "https://www.dia.es/product_images/294946/294946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "85630",
+      "sku_id": "85630",
+      "brand": "Dia Caprichoso",
+      "display_name": "Arroz con leche Dia Caprichoso 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/85630",
+      "thumbnail": "https://www.dia.es/product_images/85630/85630_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309539",
+      "sku_id": "309539",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas de chocolate alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/309539",
+      "thumbnail": "https://www.dia.es/product_images/309539/309539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301951",
+      "sku_id": "301951",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de queso Dia Caprichoso 2 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/301951",
+      "thumbnail": "https://www.dia.es/product_images/301951/301951_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.08,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294947",
+      "sku_id": "294947",
+      "brand": "Dia Caprichoso",
+      "display_name": "Natillas de chocolate Dia Caprichoso 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/294947",
+      "thumbnail": "https://www.dia.es/product_images/294947/294947_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "3387",
+      "sku_id": "3387",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de huevo Dia Caprichoso 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/3387",
+      "thumbnail": "https://www.dia.es/product_images/3387/3387_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "114672",
+      "sku_id": "114672",
+      "brand": "Reina",
+      "display_name": "Natillas con galleta Reina 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/114672",
+      "thumbnail": "https://www.dia.es/product_images/114672/114672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "113550",
+      "sku_id": "113550",
+      "brand": "Dia Caprichoso",
+      "display_name": "Natillas con galleta Dia Caprichoso 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/113550",
+      "thumbnail": "https://www.dia.es/product_images/113550/113550_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 2.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301952",
+      "sku_id": "301952",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de café Dia Caprichoso 2 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/301952",
+      "thumbnail": "https://www.dia.es/product_images/301952/301952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303691",
+      "sku_id": "303691",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de turrón Dia Caprichoso 2 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/303691",
+      "thumbnail": "https://www.dia.es/product_images/303691/303691_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 5.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "76114",
+      "sku_id": "76114",
+      "brand": "Danet",
+      "display_name": "Natillas de vainilla Danet 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/76114",
+      "thumbnail": "https://www.dia.es/product_images/76114/76114_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215779",
+      "sku_id": "215779",
+      "brand": "Reina",
+      "display_name": "Flan de huevo al baño maría Reina 6 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/215779",
+      "thumbnail": "https://www.dia.es/product_images/215779/215779_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 5.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301953",
+      "sku_id": "301953",
+      "brand": "Dia Caprichoso",
+      "display_name": "Flan de huevo doble 0% Dia Caprichoso 2 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/301953",
+      "thumbnail": "https://www.dia.es/product_images/301953/301953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 4.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315012",
+      "sku_id": "315012",
+      "brand": "Reina",
+      "display_name": "Flan de calabaza Reina 2 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/315012",
+      "thumbnail": "https://www.dia.es/product_images/315012/315012_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 7.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220828",
+      "sku_id": "220828",
+      "brand": "Dairy for fun",
+      "display_name": "Natilla con sorpresa de chocolate y vainilla Dairy for fun 70 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/220828",
+      "thumbnail": "https://www.dia.es/product_images/220828/220828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 15.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303661",
+      "sku_id": "303661",
+      "brand": "Dia Caprichoso",
+      "display_name": "Natillas al huevo con manzana caramelizada Dia Caprichoso 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/303661",
+      "thumbnail": "https://www.dia.es/product_images/303661/303661_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "76121",
+      "sku_id": "76121",
+      "brand": "Danet",
+      "display_name": "Natillas de chocolate Danet 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/76121",
+      "thumbnail": "https://www.dia.es/product_images/76121/76121_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305872",
+      "sku_id": "305872",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas sabor vainilla alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/305872",
+      "thumbnail": "https://www.dia.es/product_images/305872/305872_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309540",
+      "sku_id": "309540",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas con caramelo alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/309540",
+      "thumbnail": "https://www.dia.es/product_images/309540/309540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

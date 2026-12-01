@@ -1,0 +1,366 @@
+{
+  "id": "L2290",
+  "name": "Fruta y leche",
+  "products": [
+    {
+      "id": "173780",
+      "sku_id": "173780",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche tropical Dia Saborfera pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/173780",
+      "thumbnail": "https://www.dia.es/product_images/173780/173780_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146653",
+      "sku_id": "146653",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche mediterráneo Dia Saborfera pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/146653",
+      "thumbnail": "https://www.dia.es/product_images/146653/146653_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50689",
+      "sku_id": "50689",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche tropical Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/50689",
+      "thumbnail": "https://www.dia.es/product_images/50689/50689_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "309287",
+      "sku_id": "309287",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche tropical sin azúcares añadidos Dia Saborfera pack 3 x 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/309287",
+      "thumbnail": "https://www.dia.es/product_images/309287/309287_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1.01,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307227",
+      "sku_id": "307227",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche de melón y sandía sin azúcares añadidos Dia Saborfera pack 3 x 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/307227",
+      "thumbnail": "https://www.dia.es/product_images/307227/307227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "289860",
+      "sku_id": "289860",
+      "brand": "Don Simón",
+      "display_name": "Bebida de fruta y leche tropical Don Simón pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/289860",
+      "thumbnail": "https://www.dia.es/product_images/289860/289860_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "120878",
+      "sku_id": "120878",
+      "brand": "Don Simón",
+      "display_name": "Bebida de fruta y leche caribe Don Simón pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/120878",
+      "thumbnail": "https://www.dia.es/product_images/120878/120878_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "163217",
+      "sku_id": "163217",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche mediterráneo Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/163217",
+      "thumbnail": "https://www.dia.es/product_images/163217/163217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125790",
+      "sku_id": "125790",
+      "brand": "Pascual",
+      "display_name": "Bifrutas tropical Pascual pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/125790",
+      "thumbnail": "https://www.dia.es/product_images/125790/125790_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 2.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "120879",
+      "sku_id": "120879",
+      "brand": "Don Simón",
+      "display_name": "Bebida de fruta y leche mediterráneo Don Simón pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/120879",
+      "thumbnail": "https://www.dia.es/product_images/120879/120879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "160046",
+      "sku_id": "160046",
+      "brand": "Don Simón",
+      "display_name": "Bebida de fruta y leche tropical Don Simón pack 3 x 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/160046",
+      "thumbnail": "https://www.dia.es/product_images/160046/160046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 1.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "115780",
+      "sku_id": "115780",
+      "brand": "Pascual",
+      "display_name": "Bifrutas tropical Pascual 1 L",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/115780",
+      "thumbnail": "https://www.dia.es/product_images/115780/115780_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 2.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "163216",
+      "sku_id": "163216",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche mediterráneo Dia Saborfera pack 3 x 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/163216",
+      "thumbnail": "https://www.dia.es/product_images/163216/163216_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "42812",
+      "sku_id": "42812",
+      "brand": "Pascual",
+      "display_name": "Bifrutas tropical Pascual pack 3 x 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/42812",
+      "thumbnail": "https://www.dia.es/product_images/42812/42812_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 2.52,
+      "price_per_unit": 2.55,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "67783",
+      "sku_id": "67783",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de fruta y leche tropical Dia Saborfera pack 3 x 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/67783",
+      "thumbnail": "https://www.dia.es/product_images/67783/67783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "314908",
+      "sku_id": "314908",
+      "brand": "Don Simón",
+      "display_name": "Bebida de fruta y leche alta en proteínas Don Simón 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/314908",
+      "thumbnail": "https://www.dia.es/product_images/314908/314908_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "224182",
+      "sku_id": "224182",
+      "brand": "Pascual",
+      "display_name": "Bifrutas mediterráneo Pascual pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/224182",
+      "thumbnail": "https://www.dia.es/product_images/224182/224182_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 2.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307729",
+      "sku_id": "307729",
+      "brand": "Pascual",
+      "display_name": "Bifrutas dark Pascual 330 ml",
+      "share_url": "https://www.dia.es/zumos/fruta-y-leche/p/307729",
+      "thumbnail": "https://www.dia.es/product_images/307729/307729_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

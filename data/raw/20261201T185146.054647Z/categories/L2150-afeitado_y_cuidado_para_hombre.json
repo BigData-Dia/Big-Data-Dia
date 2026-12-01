@@ -1,0 +1,606 @@
+{
+  "id": "L2150",
+  "name": "Afeitado y cuidado para hombre",
+  "products": [
+    {
+      "id": "289937",
+      "sku_id": "289937",
+      "brand": "Imaqe",
+      "display_name": "Maquinilla de afeitar 2 hojas Imaqe 20 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289937",
+      "thumbnail": "https://www.dia.es/product_images/289937/289937_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289856",
+      "sku_id": "289856",
+      "brand": "Imaqe",
+      "display_name": "Maquinilla de afeitar 3 hojas Imaqe 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289856",
+      "thumbnail": "https://www.dia.es/product_images/289856/289856_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "297414",
+      "sku_id": "297414",
+      "brand": "Imaqe",
+      "display_name": "Gel de afeitar Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/297414",
+      "thumbnail": "https://www.dia.es/product_images/297414/297414_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.83,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "16248",
+      "sku_id": "16248",
+      "brand": "Gillette",
+      "display_name": "Gel de afeitar Gillette 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/16248",
+      "thumbnail": "https://www.dia.es/product_images/16248/16248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 1.57,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "297415",
+      "sku_id": "297415",
+      "brand": "Imaqe",
+      "display_name": "Espuma de afeitar Imaqe 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/297415",
+      "thumbnail": "https://www.dia.es/product_images/297415/297415_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.66,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "289694",
+      "sku_id": "289694",
+      "brand": "Imaqe",
+      "display_name": "Maquinilla de afeitar 2 hojas Imaqe 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289694",
+      "thumbnail": "https://www.dia.es/product_images/289694/289694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 0.16,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "284680",
+      "sku_id": "284680",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar 2 hojas Gillette Blue II 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/284680",
+      "thumbnail": "https://www.dia.es/product_images/284680/284680_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "308026",
+      "sku_id": "308026",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar 3 hojas Gillette 6 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/308026",
+      "thumbnail": "https://www.dia.es/product_images/308026/308026_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "271808",
+      "sku_id": "271808",
+      "brand": "Gillette",
+      "display_name": "Recambio maquinilla de afeitar Fusion5 Gillette 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/271808",
+      "thumbnail": "https://www.dia.es/product_images/271808/271808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 3.75,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "124014",
+      "sku_id": "124014",
+      "brand": "Nivea",
+      "display_name": "Bálsamo after shave Nivea Men 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/124014",
+      "thumbnail": "https://www.dia.es/product_images/124014/124014_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 5.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "218098",
+      "sku_id": "218098",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar Gillette Mach3 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/218098",
+      "thumbnail": "https://www.dia.es/product_images/218098/218098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 6.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "84355",
+      "sku_id": "84355",
+      "brand": "Nivea",
+      "display_name": "Espuma de afeitar Nivea Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/84355",
+      "thumbnail": "https://www.dia.es/product_images/84355/84355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "245786",
+      "sku_id": "245786",
+      "brand": "Gillette",
+      "display_name": "Recambio maquinilla de afeitar Gillete Mach3 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/245786",
+      "thumbnail": "https://www.dia.es/product_images/245786/245786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 11.99,
+      "price_per_unit": 3,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289857",
+      "sku_id": "289857",
+      "brand": "Imaqe",
+      "display_name": "Recambios maquinilla de afeitar 5 hojas Imaqe 4 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289857",
+      "thumbnail": "https://www.dia.es/product_images/289857/289857_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 5.55,
+      "price_per_unit": 1.39,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296243",
+      "sku_id": "296243",
+      "brand": "Imaqe",
+      "display_name": "Bálsamo after shave Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/296243",
+      "thumbnail": "https://www.dia.es/product_images/296243/296243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 1.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "289859",
+      "sku_id": "289859",
+      "brand": "Imaqe",
+      "display_name": "Maquinilla de afeitar 5 hojas recargable Imaqe 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289859",
+      "thumbnail": "https://www.dia.es/product_images/289859/289859_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 5.7,
+      "price_per_unit": 5.7,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296244",
+      "sku_id": "296244",
+      "brand": "Imaqe",
+      "display_name": "Loción after shave Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/296244",
+      "thumbnail": "https://www.dia.es/product_images/296244/296244_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 1.7,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "307735",
+      "sku_id": "307735",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar fusion5 Gillette Fusion5 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/307735",
+      "thumbnail": "https://www.dia.es/product_images/307735/307735_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 8.99,
+      "price_per_unit": 8.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "271800",
+      "sku_id": "271800",
+      "brand": "Gillette",
+      "display_name": "Recambio maquinilla de afeitar Gillette Proglide Fusion 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/271800",
+      "thumbnail": "https://www.dia.es/product_images/271800/271800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 18.99,
+      "price_per_unit": 6.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289858",
+      "sku_id": "289858",
+      "brand": "Imaqe",
+      "display_name": "Recambios hojas de afeitar 2 filos Imaqe blister 10 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289858",
+      "thumbnail": "https://www.dia.es/product_images/289858/289858_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 0.18,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "82323",
+      "sku_id": "82323",
+      "brand": "La Toja",
+      "display_name": "Espuma de afeitar La Toja 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/82323",
+      "thumbnail": "https://www.dia.es/product_images/82323/82323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "103665",
+      "sku_id": "103665",
+      "brand": "Wilkinson",
+      "display_name": "Maquinilla de afeitar Xtreme 3 sensitive Wilkinson 6 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/103665",
+      "thumbnail": "https://www.dia.es/product_images/103665/103665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 5.95,
+      "price_per_unit": 0.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272038",
+      "sku_id": "272038",
+      "brand": "Imaqe",
+      "display_name": "Crema para cara y cuerpo Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/272038",
+      "thumbnail": "https://www.dia.es/product_images/272038/272038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 2.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "284423",
+      "sku_id": "284423",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar Gillette Proglide 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/284423",
+      "thumbnail": "https://www.dia.es/product_images/284423/284423_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 16.39,
+      "price_per_unit": 16.39,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "290065",
+      "sku_id": "290065",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar recambio Gillette 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/290065",
+      "thumbnail": "https://www.dia.es/product_images/290065/290065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 18.99,
+      "price_per_unit": 6.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "289655",
+      "sku_id": "289655",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar Gillette 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/289655",
+      "thumbnail": "https://www.dia.es/product_images/289655/289655_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 19.99,
+      "price_per_unit": 19.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288475",
+      "sku_id": "288475",
+      "brand": "Gillette",
+      "display_name": "Maquinilla de afeitar body intimate Gillette Labs 1 unidad",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/288475",
+      "thumbnail": "https://www.dia.es/product_images/288475/288475_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 16.89,
+      "price_per_unit": 16.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "314077",
+      "sku_id": "314077",
+      "brand": "Gillette",
+      "display_name": "Recambio maquinilla de afeitar body intimate Gillette Labs 3 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/314077",
+      "thumbnail": "https://www.dia.es/product_images/314077/314077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 16.9,
+      "price_per_unit": 16.9,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283650",
+      "sku_id": "283650",
+      "brand": "Gillette",
+      "display_name": "Espuma de afeitar clásica Gillette 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/283650",
+      "thumbnail": "https://www.dia.es/product_images/283650/283650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304841",
+      "sku_id": "304841",
+      "brand": "Wilkinson",
+      "display_name": "Maquinilla desechable Essentials Wilkinson 6 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/afeitado-y-cuidado-para-hombre/p/304841",
+      "thumbnail": "https://www.dia.es/product_images/304841/304841_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 0.67,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

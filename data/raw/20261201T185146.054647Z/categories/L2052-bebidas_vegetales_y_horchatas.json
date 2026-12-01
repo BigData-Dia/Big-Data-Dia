@@ -1,0 +1,686 @@
+{
+  "id": "L2052",
+  "name": "Bebidas vegetales y horchatas",
+  "products": [
+    {
+      "id": "293332",
+      "sku_id": "293332",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena 0% azúcares Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/293332",
+      "thumbnail": "https://www.dia.es/product_images/293332/293332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302799",
+      "sku_id": "302799",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena barista Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/302799",
+      "thumbnail": "https://www.dia.es/product_images/302799/302799_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "294324",
+      "sku_id": "294324",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de soja con calcio Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/294324",
+      "thumbnail": "https://www.dia.es/product_images/294324/294324_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 0.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293332P6",
+      "sku_id": "293332P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena 0% azúcares Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/293332P6",
+      "thumbnail": "https://www.dia.es/product_images/293332P6/293332P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 0.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267682",
+      "sku_id": "267682",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267682",
+      "thumbnail": "https://www.dia.es/product_images/267682/267682_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267684",
+      "sku_id": "267684",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de almendras 0% azúcares Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267684",
+      "thumbnail": "https://www.dia.es/product_images/267684/267684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267684P6",
+      "sku_id": "267684P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de almendras 0% azúcares Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267684P6",
+      "thumbnail": "https://www.dia.es/product_images/267684P6/267684P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 8.94,
+      "price_per_unit": 1.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "294324P6",
+      "sku_id": "294324P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de soja con calcio Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/294324P6",
+      "thumbnail": "https://www.dia.es/product_images/294324P6/294324P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 3.9,
+      "price_per_unit": 0.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "294323P6",
+      "sku_id": "294323P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de soja 0% azúcares Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/294323P6",
+      "thumbnail": "https://www.dia.es/product_images/294323P6/294323P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 0.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285658",
+      "sku_id": "285658",
+      "brand": "Alpro",
+      "display_name": "Bebida de almendras sin azúcar Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/285658",
+      "thumbnail": "https://www.dia.es/product_images/285658/285658_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267682P6",
+      "sku_id": "267682P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267682P6",
+      "thumbnail": "https://www.dia.es/product_images/267682P6/267682P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 5.7,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307407",
+      "sku_id": "307407",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena con cacao Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/307407",
+      "thumbnail": "https://www.dia.es/product_images/307407/307407_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307408",
+      "sku_id": "307408",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena con café Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/307408",
+      "thumbnail": "https://www.dia.es/product_images/307408/307408_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267683",
+      "sku_id": "267683",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de arroz Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267683",
+      "thumbnail": "https://www.dia.es/product_images/267683/267683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189082",
+      "sku_id": "189082",
+      "brand": "Tiger Khan",
+      "display_name": "Jugo de coco light Tiger Khan 400 g",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/189082",
+      "thumbnail": "https://www.dia.es/product_images/189082/189082_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289229",
+      "sku_id": "289229",
+      "brand": "Alpro",
+      "display_name": "Bebida de avena barista Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/289229",
+      "thumbnail": "https://www.dia.es/product_images/289229/289229_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207399P6",
+      "sku_id": "207399P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena con calcio Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/207399P6",
+      "thumbnail": "https://www.dia.es/product_images/207399P6/207399P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 5.94,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302799P6",
+      "sku_id": "302799P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena barista Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/302799P6",
+      "thumbnail": "https://www.dia.es/product_images/302799P6/302799P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 5.94,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "294323",
+      "sku_id": "294323",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de soja 0% azúcares Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/294323",
+      "thumbnail": "https://www.dia.es/product_images/294323/294323_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "285659",
+      "sku_id": "285659",
+      "brand": "Alpro",
+      "display_name": "Bebida de avena sin azúcar Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/285659",
+      "thumbnail": "https://www.dia.es/product_images/285659/285659_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "174052",
+      "sku_id": "174052",
+      "brand": "Pascual",
+      "display_name": "Bebida de avena Pascual Vivesoy 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/174052",
+      "thumbnail": "https://www.dia.es/product_images/174052/174052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "270828P6",
+      "sku_id": "270828P6",
+      "brand": "Yosoy",
+      "display_name": "Bebida de avena Yosoy pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/270828P6",
+      "thumbnail": "https://www.dia.es/product_images/270828P6/270828P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 10.26,
+      "price_per_unit": 1.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "126349",
+      "sku_id": "126349",
+      "brand": "Alpro",
+      "display_name": "Bebida de soja Ligera Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/126349",
+      "thumbnail": "https://www.dia.es/product_images/126349/126349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "167442",
+      "sku_id": "167442",
+      "brand": "Alpro",
+      "display_name": "Bebida de almendras Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/167442",
+      "thumbnail": "https://www.dia.es/product_images/167442/167442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 2.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "207399",
+      "sku_id": "207399",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena con calcio Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/207399",
+      "thumbnail": "https://www.dia.es/product_images/207399/207399_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "2274",
+      "sku_id": "2274",
+      "brand": "Alpro",
+      "display_name": "Bebida de soja Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/2274",
+      "thumbnail": "https://www.dia.es/product_images/2274/2274_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "163737",
+      "sku_id": "163737",
+      "brand": "Alpro",
+      "display_name": "Bebida de avena Alpro 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/163737",
+      "thumbnail": "https://www.dia.es/product_images/163737/163737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 2.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312683",
+      "sku_id": "312683",
+      "brand": "Yosoy",
+      "display_name": "Bebida de avena barista matcha Yosoy 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/312683",
+      "thumbnail": "https://www.dia.es/product_images/312683/312683_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 2.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "270828",
+      "sku_id": "270828",
+      "brand": "Yosoy",
+      "display_name": "Bebida de avena Yosoy 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/270828",
+      "thumbnail": "https://www.dia.es/product_images/270828/270828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.71,
+      "price_per_unit": 1.71,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308443",
+      "sku_id": "308443",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de avena y mango Dia Vegedia 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/308443",
+      "thumbnail": "https://www.dia.es/product_images/308443/308443_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73692",
+      "sku_id": "73692",
+      "brand": "Pascual",
+      "display_name": "Bebida de soja Pascual Vivesoy 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/73692",
+      "thumbnail": "https://www.dia.es/product_images/73692/73692_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "174052P6",
+      "sku_id": "174052P6",
+      "brand": "Pascual",
+      "display_name": "Bebida de avena Pascual Vivesoy pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/174052P6",
+      "thumbnail": "https://www.dia.es/product_images/174052P6/174052P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 12.54,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "267683P6",
+      "sku_id": "267683P6",
+      "brand": "Dia Vegedia",
+      "display_name": "Bebida de arroz Dia Vegedia pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/267683P6",
+      "thumbnail": "https://www.dia.es/product_images/267683P6/267683P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 5.94,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "73692P6",
+      "sku_id": "73692P6",
+      "brand": "Pascual",
+      "display_name": "Bebida de soja Pascual Vivesoy pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/bebidas-vegetales-y-horchatas/p/73692P6",
+      "thumbnail": "https://www.dia.es/product_images/73692P6/73692P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        }
+      ],
+      "price": 12.54,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

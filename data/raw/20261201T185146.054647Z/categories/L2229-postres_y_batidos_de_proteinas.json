@@ -1,0 +1,466 @@
+{
+  "id": "L2229",
+  "name": "Postres y batidos de proteínas",
+  "products": [
+    {
+      "id": "309539",
+      "sku_id": "309539",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas de chocolate alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/309539",
+      "thumbnail": "https://www.dia.es/product_images/309539/309539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303224",
+      "sku_id": "303224",
+      "brand": "Dia Láctea",
+      "display_name": "Yogur de stracciatella alto en proteínas Dia Láctea 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303224",
+      "thumbnail": "https://www.dia.es/product_images/303224/303224_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305872",
+      "sku_id": "305872",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas sabor vainilla alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/305872",
+      "thumbnail": "https://www.dia.es/product_images/305872/305872_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312702",
+      "sku_id": "312702",
+      "brand": "Dia Láctea",
+      "display_name": "Postre lácteo natural alto en proteínas Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/312702",
+      "thumbnail": "https://www.dia.es/product_images/312702/312702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 4.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304179",
+      "sku_id": "304179",
+      "brand": "Dia Láctea",
+      "display_name": "Batido alto en proteínas sabor chocolate Dia Láctea 330 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/304179",
+      "thumbnail": "https://www.dia.es/product_images/304179/304179_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 3.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310507",
+      "sku_id": "310507",
+      "brand": "Dia Láctea",
+      "display_name": "Copa de chocolate y nata alta en proteínas Dia Láctea 150 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-tradicionales/p/310507",
+      "thumbnail": "https://www.dia.es/product_images/310507/310507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 7.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "252356",
+      "sku_id": "252356",
+      "brand": "Dia Láctea",
+      "display_name": "Postre gelificado sabor frutas alto en proteínas Dia Láctea 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/gelatinas-y-cuajadas/p/252356",
+      "thumbnail": "https://www.dia.es/product_images/252356/252356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304180",
+      "sku_id": "304180",
+      "brand": "Dia Láctea",
+      "display_name": "Batido alto en proteínas sabor vainilla Dia Láctea 330 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/304180",
+      "thumbnail": "https://www.dia.es/product_images/304180/304180_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 3.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "292374",
+      "sku_id": "292374",
+      "brand": "Dia Láctea",
+      "display_name": "Mousse de cacao alta en proteínas Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/292374",
+      "thumbnail": "https://www.dia.es/product_images/292374/292374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309540",
+      "sku_id": "309540",
+      "brand": "Dia Láctea",
+      "display_name": "Natillas con caramelo alta en proteínas Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/309540",
+      "thumbnail": "https://www.dia.es/product_images/309540/309540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303223",
+      "sku_id": "303223",
+      "brand": "Dia Láctea",
+      "display_name": "Postre lácteo natural alto en proteína Dia Láctea 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303223",
+      "thumbnail": "https://www.dia.es/product_images/303223/303223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 2.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308665",
+      "sku_id": "308665",
+      "brand": "Dia Láctea",
+      "display_name": "Queso quark con fresa alto en proteínas Dia Láctea 200 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/308665",
+      "thumbnail": "https://www.dia.es/product_images/308665/308665_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 6.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303676",
+      "sku_id": "303676",
+      "brand": "Dia Láctea",
+      "display_name": "Bebida de yogur sabor fresa y plátano alta en proteínas Dia Láctea 250 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303676",
+      "thumbnail": "https://www.dia.es/product_images/303676/303676_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303966",
+      "sku_id": "303966",
+      "brand": "Just loading",
+      "display_name": "Batido alto en proteínas sabor cookie cream Just loading 225 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/303966",
+      "thumbnail": "https://www.dia.es/product_images/303966/303966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 7.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311526",
+      "sku_id": "311526",
+      "brand": "Ehrmann",
+      "display_name": "Batido alto en proteínas con creatina sabor pistacho Ehrmann 330 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/311526",
+      "thumbnail": "https://www.dia.es/product_images/311526/311526_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.67,
+      "price_per_unit": 5.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283606",
+      "sku_id": "283606",
+      "brand": "Alpro",
+      "display_name": "Postre de soja fresa tipo skyr alto en proteína Alpro 400 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/283606",
+      "thumbnail": "https://www.dia.es/product_images/283606/283606_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307396",
+      "sku_id": "307396",
+      "brand": "Danone",
+      "display_name": "Skyr natural alto en proteínas Danone 4 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307396",
+      "thumbnail": "https://www.dia.es/product_images/307396/307396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 6.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303677",
+      "sku_id": "303677",
+      "brand": "Dia Láctea",
+      "display_name": "Bebida de yogur tropical alta en proteínas Dia Láctea 250 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/liquidos/p/303677",
+      "thumbnail": "https://www.dia.es/product_images/303677/303677_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "258515",
+      "sku_id": "258515",
+      "brand": "Yopro",
+      "display_name": "Bebida con proteínas sabor vainilla Yopro 300 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/258515",
+      "thumbnail": "https://www.dia.es/product_images/258515/258515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268862",
+      "sku_id": "268862",
+      "brand": "Yopro",
+      "display_name": "Bebida con proteínas sabor fresa Yopro 300 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/268862",
+      "thumbnail": "https://www.dia.es/product_images/268862/268862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304834",
+      "sku_id": "304834",
+      "brand": "Yopro",
+      "display_name": "Postre sabor arándanos alto en proteínas Yopro 4 x 120 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/304834",
+      "thumbnail": "https://www.dia.es/product_images/304834/304834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 6.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287158",
+      "sku_id": "287158",
+      "brand": "Yopro",
+      "display_name": "Bebida con proteínas sabor stracciatella Yopro 300 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/287158",
+      "thumbnail": "https://www.dia.es/product_images/287158/287158_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 2.51,
+      "price_per_unit": 8.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287450",
+      "sku_id": "287450",
+      "brand": "Just loading",
+      "display_name": "Batido alto en proteínas sabor chocolate Just loading 225 ml",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-y-batidos-de-proteinas/p/287450",
+      "thumbnail": "https://www.dia.es/product_images/287450/287450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 7.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

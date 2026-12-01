@@ -1,0 +1,406 @@
+{
+  "id": "L2027",
+  "name": "Lechugas y hojas verdes",
+  "products": [
+    {
+      "id": "11461",
+      "sku_id": "11461",
+      "brand": null,
+      "display_name": "Cogollos 3 unidades",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/11461",
+      "thumbnail": "https://www.dia.es/product_images/11461/11461_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 0.4,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "11462",
+      "sku_id": "11462",
+      "brand": null,
+      "display_name": "Lechuga iceberg unidad",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/11462",
+      "thumbnail": "https://www.dia.es/product_images/11462/11462_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "105301",
+      "sku_id": "105301",
+      "brand": "Dia Vegecampo",
+      "display_name": "Espinacas Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/105301",
+      "thumbnail": "https://www.dia.es/product_images/105301/105301_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 5.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105782",
+      "sku_id": "105782",
+      "brand": "Dia Vegecampo",
+      "display_name": "Canónigos Dia Vegecampo 70 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/105782",
+      "thumbnail": "https://www.dia.es/product_images/105782/105782_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 14.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105299",
+      "sku_id": "105299",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada 4 estaciones Dia Vegecampo 200 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/105299",
+      "thumbnail": "https://www.dia.es/product_images/105299/105299_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 4.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50077",
+      "sku_id": "50077",
+      "brand": null,
+      "display_name": "Corazón de lechuga romana unidad",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/50077",
+      "thumbnail": "https://www.dia.es/product_images/50077/50077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 0.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272828",
+      "sku_id": "272828",
+      "brand": "Dia Vegecampo",
+      "display_name": "Lechuga iceberg lavada Dia Vegecampo 200 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/272828",
+      "thumbnail": "https://www.dia.es/product_images/272828/272828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 4.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105300",
+      "sku_id": "105300",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada gourmet Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/105300",
+      "thumbnail": "https://www.dia.es/product_images/105300/105300_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 7.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "21242",
+      "sku_id": "21242",
+      "brand": null,
+      "display_name": "Apio 500 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/21242",
+      "thumbnail": "https://www.dia.es/product_images/21242/21242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 2.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212745",
+      "sku_id": "212745",
+      "brand": "Dia Vegecampo",
+      "display_name": "Rúcula Dia Vegecampo 50 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/212745",
+      "thumbnail": "https://www.dia.es/product_images/212745/212745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 19.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "25904",
+      "sku_id": "25904",
+      "brand": null,
+      "display_name": "Corazones de cogollos 6 unidades",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/25904",
+      "thumbnail": "https://www.dia.es/product_images/25904/25904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "181571",
+      "sku_id": "181571",
+      "brand": null,
+      "display_name": "Espárrago verde fino manojo aprox. 250 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/181571",
+      "thumbnail": "https://www.dia.es/product_images/181571/181571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 15.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "174055",
+      "sku_id": "174055",
+      "brand": "Dia Vegecampo",
+      "display_name": "Brotes tiernos Dia Vegecampo 70 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/174055",
+      "thumbnail": "https://www.dia.es/product_images/174055/174055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 14.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272830",
+      "sku_id": "272830",
+      "brand": "Dia Vegecampo",
+      "display_name": "Brotes de espinaca baby Dia Vegecampo 70 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/272830",
+      "thumbnail": "https://www.dia.es/product_images/272830/272830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 14.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "182881",
+      "sku_id": "182881",
+      "brand": null,
+      "display_name": "Endivias 350 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/182881",
+      "thumbnail": "https://www.dia.es/product_images/182881/182881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 4.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307135",
+      "sku_id": "307135",
+      "brand": "Dia Vegecampo",
+      "display_name": "Trío de brotes Dia Vegecampo 70 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/307135",
+      "thumbnail": "https://www.dia.es/product_images/307135/307135_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 14.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "212744",
+      "sku_id": "212744",
+      "brand": "Dia Vegecampo",
+      "display_name": "Acelga Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/212744",
+      "thumbnail": "https://www.dia.es/product_images/212744/212744_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 5.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "224474",
+      "sku_id": "224474",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada mezclum Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/224474",
+      "thumbnail": "https://www.dia.es/product_images/224474/224474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 7.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309268",
+      "sku_id": "309268",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada tierna Dia Vegecampo 125 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/309268",
+      "thumbnail": "https://www.dia.es/product_images/309268/309268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 9.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263820",
+      "sku_id": "263820",
+      "brand": "Dia Vegecampo",
+      "display_name": "Espinacas cortadas Dia Vegecampo 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/263820",
+      "thumbnail": "https://www.dia.es/product_images/263820/263820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 2.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

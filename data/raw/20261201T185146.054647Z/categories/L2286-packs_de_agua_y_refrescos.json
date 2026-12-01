@@ -1,0 +1,846 @@
+{
+  "id": "L2286",
+  "name": "Packs de agua y refrescos",
+  "products": [
+    {
+      "id": "297837P6",
+      "sku_id": "297837P6",
+      "brand": "Fuente primavera",
+      "display_name": "Agua mineral Fuente Primavera pack 6 x 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/297837P6",
+      "thumbnail": "https://www.dia.es/product_images/297837P6/297837P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "82492",
+      "sku_id": "82492",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/82492",
+      "thumbnail": "https://www.dia.es/product_images/82492/82492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.36,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "107157P12",
+      "sku_id": "107157P12",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/107157P12",
+      "thumbnail": "https://www.dia.es/product_images/107157P12/107157P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "79802",
+      "sku_id": "79802",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/79802",
+      "thumbnail": "https://www.dia.es/product_images/79802/79802_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 11.64,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "203768P6",
+      "sku_id": "203768P6",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 6 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/203768P6",
+      "thumbnail": "https://www.dia.es/product_images/203768P6/203768P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.48,
+      "price_per_unit": 1.16,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38406",
+      "sku_id": "38406",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/38406",
+      "thumbnail": "https://www.dia.es/product_images/38406/38406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.36,
+      "price_per_unit": 1.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "45198",
+      "sku_id": "45198",
+      "brand": "Fanta",
+      "display_name": "Fanta de naranja 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/45198",
+      "thumbnail": "https://www.dia.es/product_images/45198/45198_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 2.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "268555",
+      "sku_id": "268555",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola mini zero azúcar 6 x 200 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/268555",
+      "thumbnail": "https://www.dia.es/product_images/268555/268555_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 3.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "44302P6",
+      "sku_id": "44302P6",
+      "brand": "Bezoya",
+      "display_name": "Agua mineral Bezoya pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/44302P6",
+      "thumbnail": "https://www.dia.es/product_images/44302P6/44302P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 0.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1172P8",
+      "sku_id": "1172P8",
+      "brand": "7 Up",
+      "display_name": "7 Up zero pack 8 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/1172P8",
+      "thumbnail": "https://www.dia.es/product_images/1172P8/1172P8_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 5.52,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222479P6",
+      "sku_id": "222479P6",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero sin cafeína Dia Hola Cola 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/222479P6",
+      "thumbnail": "https://www.dia.es/product_images/222479P6/222479P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250112",
+      "sku_id": "250112",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/250112",
+      "thumbnail": "https://www.dia.es/product_images/250112/250112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 11.64,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "56684P6",
+      "sku_id": "56684P6",
+      "brand": "Solán de Cabras",
+      "display_name": "Agua mineral Solán de Cabras pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/56684P6",
+      "thumbnail": "https://www.dia.es/product_images/56684P6/56684P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 5.1,
+      "price_per_unit": 0.57,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250047",
+      "sku_id": "250047",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola mini 6 x 200 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/250047",
+      "thumbnail": "https://www.dia.es/product_images/250047/250047_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 3.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "30319",
+      "sku_id": "30319",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/30319",
+      "thumbnail": "https://www.dia.es/product_images/30319/30319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 11.64,
+      "price_per_unit": 2.94,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5392P12",
+      "sku_id": "5392P12",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola Dia Hola Cola 12 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/5392P12",
+      "thumbnail": "https://www.dia.es/product_images/5392P12/5392P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "66536",
+      "sku_id": "66536",
+      "brand": "Fanta",
+      "display_name": "Fanta de naranja 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/naranja-limon-y-lima-limon/p/66536",
+      "thumbnail": "https://www.dia.es/product_images/66536/66536_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.9,
+      "price_per_unit": 0.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38301P6",
+      "sku_id": "38301P6",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/38301P6",
+      "thumbnail": "https://www.dia.es/product_images/38301P6/38301P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.72,
+      "price_per_unit": 0.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53079",
+      "sku_id": "53079",
+      "brand": "Red Bull",
+      "display_name": "Red Bull pack 4 x 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/53079",
+      "thumbnail": "https://www.dia.es/product_images/53079/53079_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130617P4",
+      "sku_id": "130617P4",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola pack 4 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/130617P4",
+      "thumbnail": "https://www.dia.es/product_images/130617P4/130617P4_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296290",
+      "sku_id": "296290",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 2 x 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/296290",
+      "thumbnail": "https://www.dia.es/product_images/296290/296290_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40570P2",
+      "sku_id": "40570P2",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel pack 2 x 5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/40570P2",
+      "thumbnail": "https://www.dia.es/product_images/40570P2/40570P2_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.98,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "250113",
+      "sku_id": "250113",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar zero cafeína 2 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/250113",
+      "thumbnail": "https://www.dia.es/product_images/250113/250113_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 1.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "145062",
+      "sku_id": "145062",
+      "brand": "Aquarius",
+      "display_name": "Aquarius de limón 2 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-isotonicas-y-deportivas/p/145062",
+      "thumbnail": "https://www.dia.es/product_images/145062/145062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.3,
+      "price_per_unit": 1.43,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "10065P4",
+      "sku_id": "10065P4",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola Dia Hola Cola pack 4 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/10065P4",
+      "thumbnail": "https://www.dia.es/product_images/10065P4/10065P4_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47769P6",
+      "sku_id": "47769P6",
+      "brand": "Fonter",
+      "display_name": "Agua mineral con gas Fonter pack 6 x 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47769P6",
+      "thumbnail": "https://www.dia.es/product_images/47769P6/47769P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 6.24,
+      "price_per_unit": 1.04,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "85P6",
+      "sku_id": "85P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/85P6",
+      "thumbnail": "https://www.dia.es/product_images/85P6/85P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.38,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "53267P6",
+      "sku_id": "53267P6",
+      "brand": "Aquabona",
+      "display_name": "Agua mineral Aquabona pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/53267P6",
+      "thumbnail": "https://www.dia.es/product_images/53267P6/53267P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.14,
+      "price_per_unit": 0.46,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "214844",
+      "sku_id": "214844",
+      "brand": "Pepsi",
+      "display_name": "Pepsi zero azúcar 2 x 1,75 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/214844",
+      "thumbnail": "https://www.dia.es/product_images/214844/214844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "41117P6",
+      "sku_id": "41117P6",
+      "brand": "Aquarel",
+      "display_name": "Agua mineral Aquarel pack 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/41117P6",
+      "thumbnail": "https://www.dia.es/product_images/41117P6/41117P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.36,
+      "price_per_unit": 1.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "302664P6",
+      "sku_id": "302664P6",
+      "brand": "Monte Pinos",
+      "display_name": "Agua mineral Monte Pinos pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/302664P6",
+      "thumbnail": "https://www.dia.es/product_images/302664P6/302664P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 0.47,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47770P6",
+      "sku_id": "47770P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral tapón sport Font Vella pack 6 x 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47770P6",
+      "thumbnail": "https://www.dia.es/product_images/47770P6/47770P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.72,
+      "price_per_unit": 1.88,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "61876",
+      "sku_id": "61876",
+      "brand": "Pepsi",
+      "display_name": "Pepsi 2 x 1,75 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/61876",
+      "thumbnail": "https://www.dia.es/product_images/61876/61876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 1.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "47771P6",
+      "sku_id": "47771P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella pack 6 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/47771P6",
+      "thumbnail": "https://www.dia.es/product_images/47771P6/47771P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.32,
+      "price_per_unit": 1.44,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280018",
+      "sku_id": "280018",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola zero azúcar 2 x 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/280018",
+      "thumbnail": "https://www.dia.es/product_images/280018/280018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146199P6",
+      "sku_id": "146199P6",
+      "brand": "San Pellegrino",
+      "display_name": "Agua mineral con gas San Pellegrino pack 6 x 1 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/146199P6",
+      "thumbnail": "https://www.dia.es/product_images/146199P6/146199P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 8.34,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280017",
+      "sku_id": "280017",
+      "brand": "Coca-Cola",
+      "display_name": "Coca-Cola 2 x 1,25 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/280017",
+      "thumbnail": "https://www.dia.es/product_images/280017/280017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 1.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "174148",
+      "sku_id": "174148",
+      "brand": "Monster Energy",
+      "display_name": "Monster pack 4 x 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/174148",
+      "thumbnail": "https://www.dia.es/product_images/174148/174148_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 7.08,
+      "price_per_unit": 3.54,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "259560",
+      "sku_id": "259560",
+      "brand": "Red Bull",
+      "display_name": "Red Bull sin azúcar pack 4 x 250 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/bebidas-energeticas/p/259560",
+      "thumbnail": "https://www.dia.es/product_images/259560/259560_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4,
+      "price_per_unit": 4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "77746P6",
+      "sku_id": "77746P6",
+      "brand": "Cabreiroá",
+      "display_name": "Agua mineral Cabreiroá pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/77746P6",
+      "thumbnail": "https://www.dia.es/product_images/77746P6/77746P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 5.04,
+      "price_per_unit": 0.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "66364P6",
+      "sku_id": "66364P6",
+      "brand": "Font Vella",
+      "display_name": "Agua mineral Font Vella pack 6 x 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/66364P6",
+      "thumbnail": "https://www.dia.es/product_images/66364P6/66364P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 5.94,
+      "price_per_unit": 0.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263473P6",
+      "sku_id": "263473P6",
+      "brand": "Ursu9",
+      "display_name": "Agua mineral alcalina Ursu9 pack 6 x 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/agua/p/263473P6",
+      "thumbnail": "https://www.dia.es/product_images/263473P6/263473P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ],
+      "price": 4.44,
+      "price_per_unit": 0.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

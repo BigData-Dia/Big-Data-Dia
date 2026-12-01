@@ -1,0 +1,266 @@
+{
+  "id": "L2111",
+  "name": "Té frío",
+  "products": [
+    {
+      "id": "50572",
+      "sku_id": "50572",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de té al limón zero Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/50572",
+      "thumbnail": "https://www.dia.es/product_images/50572/50572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50570",
+      "sku_id": "50570",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de té al melocotón zero Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/50570",
+      "thumbnail": "https://www.dia.es/product_images/50570/50570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50571",
+      "sku_id": "50571",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de té al limón Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/50571",
+      "thumbnail": "https://www.dia.es/product_images/50571/50571_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310398",
+      "sku_id": "310398",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de té de mango zero Dia Upss 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/310398",
+      "thumbnail": "https://www.dia.es/product_images/310398/310398_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313518",
+      "sku_id": "313518",
+      "brand": "Fuze tea",
+      "display_name": "Fuze tea de maracuyá 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/313518",
+      "thumbnail": "https://www.dia.es/product_images/313518/313518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305361",
+      "sku_id": "305361",
+      "brand": "Fuze tea",
+      "display_name": "Fuze tea de limón 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/305361",
+      "thumbnail": "https://www.dia.es/product_images/305361/305361_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 3.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306036",
+      "sku_id": "306036",
+      "brand": "Nestea",
+      "display_name": "Nestea de frutos rojos 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/306036",
+      "thumbnail": "https://www.dia.es/product_images/306036/306036_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 1.37,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305359",
+      "sku_id": "305359",
+      "brand": "Fuze tea",
+      "display_name": "Fuze tea de limón 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/305359",
+      "thumbnail": "https://www.dia.es/product_images/305359/305359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 1.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307146",
+      "sku_id": "307146",
+      "brand": "Fuze tea",
+      "display_name": "Fuze tea de maracuyá 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/307146",
+      "thumbnail": "https://www.dia.es/product_images/307146/307146_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 3.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5067",
+      "sku_id": "5067",
+      "brand": "Nestea",
+      "display_name": "Nestea de limón 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/5067",
+      "thumbnail": "https://www.dia.es/product_images/5067/5067_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 3.03,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "68685",
+      "sku_id": "68685",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de té al limón Dia Upss 330 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/68685",
+      "thumbnail": "https://www.dia.es/product_images/68685/68685_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 1.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "301641",
+      "sku_id": "301641",
+      "brand": "Dia Upss",
+      "display_name": "Refresco de té al limón zero Dia Upss 500 ml",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/301641",
+      "thumbnail": "https://www.dia.es/product_images/301641/301641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 1.18,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "226048",
+      "sku_id": "226048",
+      "brand": "San Benedetto",
+      "display_name": "Refresco de té verde con aloe vera San Benedetto 1,5 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/te-frio/p/226048",
+      "thumbnail": "https://www.dia.es/product_images/226048/226048_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 0.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

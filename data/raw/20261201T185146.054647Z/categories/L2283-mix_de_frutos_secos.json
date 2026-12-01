@@ -1,0 +1,426 @@
+{
+  "id": "L2283",
+  "name": "Mix de frutos secos",
+  "products": [
+    {
+      "id": "285872",
+      "sku_id": "285872",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mix de frutos secos clásicos Dia Snack Maniac 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/285872",
+      "thumbnail": "https://www.dia.es/product_images/285872/285872_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 6.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305210",
+      "sku_id": "305210",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos naturales Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/305210",
+      "thumbnail": "https://www.dia.es/product_images/305210/305210_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119605",
+      "sku_id": "119605",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos clásico Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/119605",
+      "thumbnail": "https://www.dia.es/product_images/119605/119605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310476",
+      "sku_id": "310476",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos naturales Dia Naturmundo 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/310476",
+      "thumbnail": "https://www.dia.es/product_images/310476/310476_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 19.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273018",
+      "sku_id": "273018",
+      "brand": "Frit Ravich",
+      "display_name": "Mix frutos secos sabor miel y mostaza Frit Ravich 300 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/273018",
+      "thumbnail": "https://www.dia.es/product_images/273018/273018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 9.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305791",
+      "sku_id": "305791",
+      "brand": "Frit Ravich",
+      "display_name": "Mix frutos secos Frit Ravich 110 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/305791",
+      "thumbnail": "https://www.dia.es/product_images/305791/305791_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 10.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129666",
+      "sku_id": "129666",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mix de frutos secos con cáscara Dia Snack Maniac 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/129666",
+      "thumbnail": "https://www.dia.es/product_images/129666/129666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 5.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292498",
+      "sku_id": "292498",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos harmony Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/292498",
+      "thumbnail": "https://www.dia.es/product_images/292498/292498_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310477",
+      "sku_id": "310477",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos clásico Dia Naturmundo 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/310477",
+      "thumbnail": "https://www.dia.es/product_images/310477/310477_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 19.86,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285894",
+      "sku_id": "285894",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mix frutos secos y pasas Dia Snack Maniac 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/285894",
+      "thumbnail": "https://www.dia.es/product_images/285894/285894_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309204",
+      "sku_id": "309204",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos tostados sin sal añadida Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/309204",
+      "thumbnail": "https://www.dia.es/product_images/309204/309204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 18.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306138",
+      "sku_id": "306138",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Mix de frutos secos sabor chili Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/306138",
+      "thumbnail": "https://www.dia.es/product_images/306138/306138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 6.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307787",
+      "sku_id": "307787",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Maíz frito gigante Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/307787",
+      "thumbnail": "https://www.dia.es/product_images/307787/307787_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306140",
+      "sku_id": "306140",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos sabor trufa Dia Naturmundo 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/306140",
+      "thumbnail": "https://www.dia.es/product_images/306140/306140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 15.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148426",
+      "sku_id": "148426",
+      "brand": "Frit Ravich",
+      "display_name": "Mix frutos secos Frit Ravich 300 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/148426",
+      "thumbnail": "https://www.dia.es/product_images/148426/148426_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 9.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "292499",
+      "sku_id": "292499",
+      "brand": "Dia Naturmundo",
+      "display_name": "Mix de frutos secos enjoy Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/292499",
+      "thumbnail": "https://www.dia.es/product_images/292499/292499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277767",
+      "sku_id": "277767",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Cacahuetes fritos con miel Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/277767",
+      "thumbnail": "https://www.dia.es/product_images/277767/277767_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 8.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279707",
+      "sku_id": "279707",
+      "brand": "MisterCorn",
+      "display_name": "Maíz frito MisterCorn 160 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/279707",
+      "thumbnail": "https://www.dia.es/product_images/279707/279707_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 13.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307993",
+      "sku_id": "307993",
+      "brand": "Grefusa",
+      "display_name": "Mix tijuana Grefusa 145 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/307993",
+      "thumbnail": "https://www.dia.es/product_images/307993/307993_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.145,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286894",
+      "sku_id": "286894",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Maíz frito sabor barbacoa Dia Snack Maniac 170 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/286894",
+      "thumbnail": "https://www.dia.es/product_images/286894/286894_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "279660",
+      "sku_id": "279660",
+      "brand": "MisterCorn",
+      "display_name": "Mix frutos secos MisterCorn 160 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/279660",
+      "thumbnail": "https://www.dia.es/product_images/279660/279660_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 12.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

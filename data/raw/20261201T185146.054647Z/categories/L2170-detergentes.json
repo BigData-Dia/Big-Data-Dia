@@ -1,0 +1,546 @@
+{
+  "id": "L2170",
+  "name": "Detergentes",
+  "products": [
+    {
+      "id": "273998",
+      "sku_id": "273998",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido marsella Dia Super Paco 61 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/273998",
+      "thumbnail": "https://www.dia.es/product_images/273998/273998_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 5.45,
+      "price_per_unit": 0.09,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "274002",
+      "sku_id": "274002",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido azul Dia Super Paco 46 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/274002",
+      "thumbnail": "https://www.dia.es/product_images/274002/274002_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 0.09,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "300980",
+      "sku_id": "300980",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente en cápsulas bouquet floral Dia Super Paco 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/300980",
+      "thumbnail": "https://www.dia.es/product_images/300980/300980_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 0.19,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "313279",
+      "sku_id": "313279",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido dulce hogar Dia Super Paco 75 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/313279",
+      "thumbnail": "https://www.dia.es/product_images/313279/313279_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 6.5,
+      "price_per_unit": 0.09,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "308903",
+      "sku_id": "308903",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente en polvo marsella Dia Super Paco 25 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/308903",
+      "thumbnail": "https://www.dia.es/product_images/308903/308903_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 0.12,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "274003",
+      "sku_id": "274003",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido colonia Dia Super Paco 46 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/274003",
+      "thumbnail": "https://www.dia.es/product_images/274003/274003_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.35,
+      "price_per_unit": 0.09,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "273997",
+      "sku_id": "273997",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido marsella Dia Super Paco 46 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/273997",
+      "thumbnail": "https://www.dia.es/product_images/273997/273997_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.45,
+      "price_per_unit": 0.1,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "274001",
+      "sku_id": "274001",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido ropa blanca y color Dia Super Paco 61 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/274001",
+      "thumbnail": "https://www.dia.es/product_images/274001/274001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 7.14,
+      "price_per_unit": 0.12,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "298812",
+      "sku_id": "298812",
+      "brand": "Puntomatic",
+      "display_name": "Detergente en cápsulas fusión floral Puntomatic 12 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/298812",
+      "thumbnail": "https://www.dia.es/product_images/298812/298812_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 0.24,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "274004",
+      "sku_id": "274004",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente líquido floral Dia Super Paco 46 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/274004",
+      "thumbnail": "https://www.dia.es/product_images/274004/274004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.35,
+      "price_per_unit": 0.09,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "299826",
+      "sku_id": "299826",
+      "brand": "Skip",
+      "display_name": "Detergente líquido limpieza profunda Skip 53 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/299826",
+      "thumbnail": "https://www.dia.es/product_images/299826/299826_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 0.29,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "49397",
+      "sku_id": "49397",
+      "brand": "Ariel",
+      "display_name": "Detergente líquido Ariel botella 25 + 5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/49397",
+      "thumbnail": "https://www.dia.es/product_images/49397/49397_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 0.32,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "308902",
+      "sku_id": "308902",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente en polvo ropa blanca y color Dia Super Paco 25 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/308902",
+      "thumbnail": "https://www.dia.es/product_images/308902/308902_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 0.14,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "300982",
+      "sku_id": "300982",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente en cápsulas ultra poder Dia Super Paco 18 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/300982",
+      "thumbnail": "https://www.dia.es/product_images/300982/300982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 0.23,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "152978",
+      "sku_id": "152978",
+      "brand": "Puntomatic",
+      "display_name": "Detergente en pastillas blanco puro Puntomatic 4 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/152978",
+      "thumbnail": "https://www.dia.es/product_images/152978/152978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 1.04,
+      "price_per_unit": 0.26,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "244877",
+      "sku_id": "244877",
+      "brand": "Norit",
+      "display_name": "Detergente líquido bebé Norit 32 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/244877",
+      "thumbnail": "https://www.dia.es/product_images/244877/244877_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 0.13,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "307941",
+      "sku_id": "307941",
+      "brand": "Ariel",
+      "display_name": "Detergente en cápsulas todo en uno Ariel 19 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/307941",
+      "thumbnail": "https://www.dia.es/product_images/307941/307941_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 0.37,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "283939",
+      "sku_id": "283939",
+      "brand": "Ariel",
+      "display_name": "Detergente en cápsulas todo en uno Ariel 35 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/283939",
+      "thumbnail": "https://www.dia.es/product_images/283939/283939_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 0.37,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "307948",
+      "sku_id": "307948",
+      "brand": "Ariel",
+      "display_name": "Detergente líquido quitamanchas Ariel 30 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/307948",
+      "thumbnail": "https://www.dia.es/product_images/307948/307948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 9.39,
+      "price_per_unit": 0.31,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "313896",
+      "sku_id": "313896",
+      "brand": "Ariel",
+      "display_name": "Detergente en cápsulas poderoso Ariel 23 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/313896",
+      "thumbnail": "https://www.dia.es/product_images/313896/313896_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "140809",
+      "sku_id": "140809",
+      "brand": "Dixan",
+      "display_name": "Detergente líquido todo en uno Dixan 30 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/140809",
+      "thumbnail": "https://www.dia.es/product_images/140809/140809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 0.23,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "161003",
+      "sku_id": "161003",
+      "brand": "Colon",
+      "display_name": "Detergente líquido gel activo Colon 51 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/161003",
+      "thumbnail": "https://www.dia.es/product_images/161003/161003_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 9.29,
+      "price_per_unit": 0.18,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "262457",
+      "sku_id": "262457",
+      "brand": "Ariel",
+      "display_name": "Detergente en polvo Ariel 30 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/262457",
+      "thumbnail": "https://www.dia.es/product_images/262457/262457_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 0.43,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "244178",
+      "sku_id": "244178",
+      "brand": "Norit",
+      "display_name": "Detergente líquido para prendas delicadas Norit 37 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/244178",
+      "thumbnail": "https://www.dia.es/product_images/244178/244178_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 4.35,
+      "price_per_unit": 0.12,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "307940",
+      "sku_id": "307940",
+      "brand": "Ariel",
+      "display_name": "Detergente en cápsulas quitamanchas Ariel 26 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/307940",
+      "thumbnail": "https://www.dia.es/product_images/307940/307940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 12.49,
+      "price_per_unit": 0.48,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    },
+    {
+      "id": "273734",
+      "sku_id": "273734",
+      "brand": "Dia Super Paco",
+      "display_name": "Detergente en polvo a mano Dia Super Paco 600 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/273734",
+      "thumbnail": "https://www.dia.es/product_images/273734/273734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 2.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "254271",
+      "sku_id": "254271",
+      "brand": "Wipp Express",
+      "display_name": "Detergente líquido liso y limpio Wipp Express 40 lavados",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/254271",
+      "thumbnail": "https://www.dia.es/product_images/254271/254271_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 0.26,
+      "measure_unit": "LAVADO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LAVADO"
+    }
+  ]
+}

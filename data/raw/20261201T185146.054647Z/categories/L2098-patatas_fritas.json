@@ -1,0 +1,946 @@
+{
+  "id": "L2098",
+  "name": "Patatas fritas",
+  "products": [
+    {
+      "id": "277827",
+      "sku_id": "277827",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas artesanas Dia Snack Maniac 2 x 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/277827",
+      "thumbnail": "https://www.dia.es/product_images/277827/277827_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294394",
+      "sku_id": "294394",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas gourmet extra crujientes Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/294394",
+      "thumbnail": "https://www.dia.es/product_images/294394/294394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "106431",
+      "sku_id": "106431",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas onduladas sabor jamón Dia Snack Maniac 170 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/106431",
+      "thumbnail": "https://www.dia.es/product_images/106431/106431_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.42,
+      "price_per_unit": 8.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313572",
+      "sku_id": "313572",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas al punto de sal Dia Snack Maniac 350 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/313572",
+      "thumbnail": "https://www.dia.es/product_images/313572/313572_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222858",
+      "sku_id": "222858",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Snack de patata sour cream & onion Dia Snack Maniac 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/222858",
+      "thumbnail": "https://www.dia.es/product_images/222858/222858_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "106430",
+      "sku_id": "106430",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas campesinas Dia Snack Maniac 170 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/106430",
+      "thumbnail": "https://www.dia.es/product_images/106430/106430_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 8.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312966",
+      "sku_id": "312966",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas al punto de sal Gremlins Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/312966",
+      "thumbnail": "https://www.dia.es/product_images/312966/312966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308072",
+      "sku_id": "308072",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas onduladas sabor york queso Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/308072",
+      "thumbnail": "https://www.dia.es/product_images/308072/308072_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11612",
+      "sku_id": "11612",
+      "brand": "Ruffles",
+      "display_name": "Ruffles jamón 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/11612",
+      "thumbnail": "https://www.dia.es/product_images/11612/11612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 13.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286996",
+      "sku_id": "286996",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor jamón ibérico Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/286996",
+      "thumbnail": "https://www.dia.es/product_images/286996/286996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 11.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250243",
+      "sku_id": "250243",
+      "brand": "Pringles",
+      "display_name": "Pringles sour cream & onion mini 40 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/250243",
+      "thumbnail": "https://www.dia.es/product_images/250243/250243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277832",
+      "sku_id": "277832",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas light Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/277832",
+      "thumbnail": "https://www.dia.es/product_images/277832/277832_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307204",
+      "sku_id": "307204",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Snack de patata sabor original Dia Snack Maniac 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/307204",
+      "thumbnail": "https://www.dia.es/product_images/307204/307204_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 10.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56879",
+      "sku_id": "56879",
+      "brand": "Santa Ana",
+      "display_name": "Patatas fritas Santa Ana 140 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/56879",
+      "thumbnail": "https://www.dia.es/product_images/56879/56879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 12.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311608",
+      "sku_id": "311608",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas gourmet extraonduladas Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/311608",
+      "thumbnail": "https://www.dia.es/product_images/311608/311608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17312",
+      "sku_id": "17312",
+      "brand": "Lay's",
+      "display_name": "Lay's sabor campesina 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/17312",
+      "thumbnail": "https://www.dia.es/product_images/17312/17312_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303695",
+      "sku_id": "303695",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor queso curado y trufa Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/303695",
+      "thumbnail": "https://www.dia.es/product_images/303695/303695_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "122725",
+      "sku_id": "122725",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas onduladas Dia Snack Maniac 180 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/122725",
+      "thumbnail": "https://www.dia.es/product_images/122725/122725_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.18,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311757",
+      "sku_id": "311757",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas artesanas sabor mejillón Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/311757",
+      "thumbnail": "https://www.dia.es/product_images/311757/311757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312574",
+      "sku_id": "312574",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor mantequilla y finas hierbas Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/312574",
+      "thumbnail": "https://www.dia.es/product_images/312574/312574_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 11.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50463",
+      "sku_id": "50463",
+      "brand": "Ruffles",
+      "display_name": "Ruffles york queso 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/50463",
+      "thumbnail": "https://www.dia.es/product_images/50463/50463_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 13.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17311",
+      "sku_id": "17311",
+      "brand": "Lay's",
+      "display_name": "Lay's sabor vinagreta 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/17311",
+      "thumbnail": "https://www.dia.es/product_images/17311/17311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312573",
+      "sku_id": "312573",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas sabor confit de pato Dia Snack Maniac 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/312573",
+      "thumbnail": "https://www.dia.es/product_images/312573/312573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141538",
+      "sku_id": "141538",
+      "brand": "Lay's",
+      "display_name": "Lay's al punto de sal 248 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/141538",
+      "thumbnail": "https://www.dia.es/product_images/141538/141538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 12.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.248,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311755",
+      "sku_id": "311755",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas artesanas sabor gilda Dia Snack Maniac 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/311755",
+      "thumbnail": "https://www.dia.es/product_images/311755/311755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 9.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277831",
+      "sku_id": "277831",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas paja Dia Snack Maniac 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/277831",
+      "thumbnail": "https://www.dia.es/product_images/277831/277831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303258",
+      "sku_id": "303258",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas gourmet extra crujientes Dia Snack Maniac 40 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/303258",
+      "thumbnail": "https://www.dia.es/product_images/303258/303258_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 0.36,
+      "price_per_unit": 9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "18357",
+      "sku_id": "18357",
+      "brand": "Pringles",
+      "display_name": "Pringles original 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/18357",
+      "thumbnail": "https://www.dia.es/product_images/18357/18357_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 16.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "84892",
+      "sku_id": "84892",
+      "brand": "Lay's",
+      "display_name": "Lay's Gourmet original 170 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/84892",
+      "thumbnail": "https://www.dia.es/product_images/84892/84892_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.84,
+      "price_per_unit": 16.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "18356",
+      "sku_id": "18356",
+      "brand": "Pringles",
+      "display_name": "Pringles sour cream & onion 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/18356",
+      "thumbnail": "https://www.dia.es/product_images/18356/18356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 16.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "166224",
+      "sku_id": "166224",
+      "brand": "Pringles",
+      "display_name": "Pringles jamón 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/166224",
+      "thumbnail": "https://www.dia.es/product_images/166224/166224_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 12.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11641",
+      "sku_id": "11641",
+      "brand": "Lay's",
+      "display_name": "Lay's al punto de sal 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/11641",
+      "thumbnail": "https://www.dia.es/product_images/11641/11641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11613",
+      "sku_id": "11613",
+      "brand": "Ruffles",
+      "display_name": "Ruffles original 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/11613",
+      "thumbnail": "https://www.dia.es/product_images/11613/11613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311110",
+      "sku_id": "311110",
+      "brand": "Pringles",
+      "display_name": "Pringles original mini 5 x 20 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/311110",
+      "thumbnail": "https://www.dia.es/product_images/311110/311110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "131253",
+      "sku_id": "131253",
+      "brand": "Pringles",
+      "display_name": "Pringles paprika 165 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/131253",
+      "thumbnail": "https://www.dia.es/product_images/131253/131253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 12.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.165,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144061",
+      "sku_id": "144061",
+      "brand": "Pringles",
+      "display_name": "Pringles original mini 40 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/144061",
+      "thumbnail": "https://www.dia.es/product_images/144061/144061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311111",
+      "sku_id": "311111",
+      "brand": "Pringles",
+      "display_name": "Pringles sour cream & onion mini 5 x 20 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/311111",
+      "thumbnail": "https://www.dia.es/product_images/311111/311111_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306379",
+      "sku_id": "306379",
+      "brand": "Lay's",
+      "display_name": "Lay's sabor cebolla 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/306379",
+      "thumbnail": "https://www.dia.es/product_images/306379/306379_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250240",
+      "sku_id": "250240",
+      "brand": "Pringles",
+      "display_name": "Pringles original 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/250240",
+      "thumbnail": "https://www.dia.es/product_images/250240/250240_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 21.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "3165",
+      "sku_id": "3165",
+      "brand": "Santa Ana",
+      "display_name": "Patatas fritas Santa Ana 270 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/3165",
+      "thumbnail": "https://www.dia.es/product_images/3165/3165_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 8.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "238196",
+      "sku_id": "238196",
+      "brand": "Lay's",
+      "display_name": "Lay's al punto de sal 80 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/238196",
+      "thumbnail": "https://www.dia.es/product_images/238196/238196_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 12.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250241",
+      "sku_id": "250241",
+      "brand": "Pringles",
+      "display_name": "Pringles sour cream & onion 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/250241",
+      "thumbnail": "https://www.dia.es/product_images/250241/250241_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 21.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105535",
+      "sku_id": "105535",
+      "brand": "Lay's",
+      "display_name": "Lay's Horno al punto de sal 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/105535",
+      "thumbnail": "https://www.dia.es/product_images/105535/105535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314000",
+      "sku_id": "314000",
+      "brand": "Pringles",
+      "display_name": "Pringles sabor nachos con queso 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/314000",
+      "thumbnail": "https://www.dia.es/product_images/314000/314000_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295527",
+      "sku_id": "295527",
+      "brand": "Pringles",
+      "display_name": "Pringles bbq 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/295527",
+      "thumbnail": "https://www.dia.es/product_images/295527/295527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313999",
+      "sku_id": "313999",
+      "brand": "Pringles",
+      "display_name": "Pringles sabor nachos original 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/313999",
+      "thumbnail": "https://www.dia.es/product_images/313999/313999_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250242",
+      "sku_id": "250242",
+      "brand": "Pringles",
+      "display_name": "Pringles paprika 70 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/250242",
+      "thumbnail": "https://www.dia.es/product_images/250242/250242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 21.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

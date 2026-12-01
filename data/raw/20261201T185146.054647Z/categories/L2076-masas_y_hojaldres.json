@@ -1,0 +1,246 @@
+{
+  "id": "L2076",
+  "name": "Masas y hojaldres",
+  "products": [
+    {
+      "id": "127848",
+      "sku_id": "127848",
+      "brand": "Dia Al Punto",
+      "display_name": "Masa de hojaldre Dia Al Punto 230 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/127848",
+      "thumbnail": "https://www.dia.es/product_images/127848/127848_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.06,
+      "price_per_unit": 4.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "224127",
+      "sku_id": "224127",
+      "brand": "Dia Al Punto",
+      "display_name": "Masa fina para pizza Dia Al Punto 260 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/224127",
+      "thumbnail": "https://www.dia.es/product_images/224127/224127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.02,
+      "price_per_unit": 3.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295382",
+      "sku_id": "295382",
+      "brand": "Cerelia",
+      "display_name": "Masa para empanada Cerelia 280 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/295382",
+      "thumbnail": "https://www.dia.es/product_images/295382/295382_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 4.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "545",
+      "sku_id": "545",
+      "brand": "Buitoni",
+      "display_name": "Masa para empanadillas y postres Buitoni 160 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/545",
+      "thumbnail": "https://www.dia.es/product_images/545/545_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.28,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305492",
+      "sku_id": "305492",
+      "brand": "Buitoni",
+      "display_name": "Masa gruesa para empanadillas estilo argentino Buitoni 350 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/305492",
+      "thumbnail": "https://www.dia.es/product_images/305492/305492_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167559",
+      "sku_id": "167559",
+      "brand": "Casa Tarradellas",
+      "display_name": "Masa hojaldre Casa Tarradellas 260 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/167559",
+      "thumbnail": "https://www.dia.es/product_images/167559/167559_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.47,
+      "price_per_unit": 5.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "149268",
+      "sku_id": "149268",
+      "brand": "Buitoni",
+      "display_name": "Masa para mini pizza Buitoni 265 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/149268",
+      "thumbnail": "https://www.dia.es/product_images/149268/149268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 7.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.265,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127851",
+      "sku_id": "127851",
+      "brand": "Dia Al Punto",
+      "display_name": "Masa quebrada Dia Al Punto 230 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/127851",
+      "thumbnail": "https://www.dia.es/product_images/127851/127851_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 5.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "79177",
+      "sku_id": "79177",
+      "brand": "Buitoni",
+      "display_name": "Masa para empanadillas y postres paquete Buitoni 280 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/79177",
+      "thumbnail": "https://www.dia.es/product_images/79177/79177_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 2.04,
+      "price_per_unit": 7.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312600",
+      "sku_id": "312600",
+      "brand": "Casa Tarradellas",
+      "display_name": "Masa fina para pizza familiar Casa Tarradellas 400 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/312600",
+      "thumbnail": "https://www.dia.es/product_images/312600/312600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 4.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "151018",
+      "sku_id": "151018",
+      "brand": "Casa Tarradellas",
+      "display_name": "Masa fina para pizza Casa Tarradellas 260 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/151018",
+      "thumbnail": "https://www.dia.es/product_images/151018/151018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 1.44,
+      "price_per_unit": 5.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307935",
+      "sku_id": "307935",
+      "brand": "Pinsami",
+      "display_name": "Base para pizza clásica Pinsami 230 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/307935",
+      "thumbnail": "https://www.dia.es/product_images/307935/307935_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 14.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+{
+  "id": "L2209",
+  "name": "Pilas, menaje y bolsas",
+  "products": [
+    {
+      "id": "168160",
+      "sku_id": "168160",
+      "brand": "Varta",
+      "display_name": "Pilas AA Varta 10 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/168160",
+      "thumbnail": "https://www.dia.es/product_images/168160/168160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 0.57,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273674",
+      "sku_id": "273674",
+      "brand": "Flam'up",
+      "display_name": "Cerillas Flam'up 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/273674",
+      "thumbnail": "https://www.dia.es/product_images/273674/273674_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "218031",
+      "sku_id": "218031",
+      "brand": "Unic",
+      "display_name": "Pinzas de madera Unic 24 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/218031",
+      "thumbnail": "https://www.dia.es/product_images/218031/218031_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 0.06,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "168161",
+      "sku_id": "168161",
+      "brand": "Varta",
+      "display_name": "Pilas AAA Varta 10 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/168161",
+      "thumbnail": "https://www.dia.es/product_images/168161/168161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 0.57,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "304888",
+      "sku_id": "304888",
+      "brand": "Clipper",
+      "display_name": "Mechero recargable Clipper 3 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/304888",
+      "thumbnail": "https://www.dia.es/product_images/304888/304888_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 0.83,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "244500",
+      "sku_id": "244500",
+      "brand": "Unic",
+      "display_name": "Palillos redondos Unic 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/244500",
+      "thumbnail": "https://www.dia.es/product_images/244500/244500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 0.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "198412",
+      "sku_id": "198412",
+      "brand": "Fiesta paper",
+      "display_name": "Papel de regalo fantasía rollo 2 mt (modelos diferentes)",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/198412",
+      "thumbnail": "https://www.dia.es/product_images/198412/198412_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "METRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "METRO"
+    },
+    {
+      "id": "312733",
+      "sku_id": "312733",
+      "brand": "Dia",
+      "display_name": "Shopping Bag Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/312733",
+      "thumbnail": "https://www.dia.es/product_images/312733/312733_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 2.49,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283969",
+      "sku_id": "283969",
+      "brand": "Betik",
+      "display_name": "Vasos de cartón 240 ml Betik 12 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/283969",
+      "thumbnail": "https://www.dia.es/product_images/283969/283969_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.17,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "292412",
+      "sku_id": "292412",
+      "brand": "Scotch brite",
+      "display_name": "Rodillo quitapelusas Scotch Brite 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/292412",
+      "thumbnail": "https://www.dia.es/product_images/292412/292412_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 3.49,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "309808",
+      "sku_id": "309808",
+      "brand": "Inecasa",
+      "display_name": "Bolsa de briquetas de carbón Inecasa 3 Kg",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/309808",
+      "thumbnail": "https://www.dia.es/product_images/309808/309808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 1.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191355",
+      "sku_id": "191355",
+      "brand": "Cegasa",
+      "display_name": "Pilas alcalinas AAA Cegasa 4 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/191355",
+      "thumbnail": "https://www.dia.es/product_images/191355/191355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 0.92,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273834",
+      "sku_id": "273834",
+      "brand": "OCB",
+      "display_name": "Papel de fumar azul X-pert OCB 60 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/273834",
+      "thumbnail": "https://www.dia.es/product_images/273834/273834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.59,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273833",
+      "sku_id": "273833",
+      "brand": "OCB",
+      "display_name": "Filtros de fumar Slim 6 mm OCB 150 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/273833",
+      "thumbnail": "https://www.dia.es/product_images/273833/273833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283968",
+      "sku_id": "283968",
+      "brand": "Betik",
+      "display_name": "Vasos desechables 350 ml Betik 15 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/283968",
+      "thumbnail": "https://www.dia.es/product_images/283968/283968_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.13,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "304833",
+      "sku_id": "304833",
+      "brand": "Dia",
+      "display_name": "Bolsa de algodón rosa Dia",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/304833",
+      "thumbnail": "https://www.dia.es/product_images/304833/304833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 2.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "283970",
+      "sku_id": "283970",
+      "brand": "Betik",
+      "display_name": "Platos de cartón Betik 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/283970",
+      "thumbnail": "https://www.dia.es/product_images/283970/283970_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273832",
+      "sku_id": "273832",
+      "brand": "OCB",
+      "display_name": "Papel de fumar Premium OCB 50 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/273832",
+      "thumbnail": "https://www.dia.es/product_images/273832/273832_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "306518",
+      "sku_id": "306518",
+      "brand": "Dia Super Paco",
+      "display_name": "Filtros de café Dia Super Paco 40 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/306518",
+      "thumbnail": "https://www.dia.es/product_images/306518/306518_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "191356",
+      "sku_id": "191356",
+      "brand": "Cegasa",
+      "display_name": "Pilas alcalinas AA Cegasa 4 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/191356",
+      "thumbnail": "https://www.dia.es/product_images/191356/191356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 0.92,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "246138",
+      "sku_id": "246138",
+      "brand": "Fackelman",
+      "display_name": "Sacacorchos 2 en 1 Fackelman 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/246138",
+      "thumbnail": "https://www.dia.es/product_images/246138/246138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 5.45,
+      "price_per_unit": 5.45,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273366",
+      "sku_id": "273366",
+      "brand": "Dia",
+      "display_name": "Bolsa de rafia isotérmica Dia",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/273366",
+      "thumbnail": "https://www.dia.es/product_images/273366/273366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "313089",
+      "sku_id": "313089",
+      "brand": "Pure ice",
+      "display_name": "Vaso con cubitos de hielo Pure ice 130 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/helados-y-hielo/p/313089",
+      "thumbnail": "https://www.dia.es/product_images/313089/313089_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 7.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284198",
+      "sku_id": "284198",
+      "brand": "Betik",
+      "display_name": "Pajitas de papel 48 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/284198",
+      "thumbnail": "https://www.dia.es/product_images/284198/284198_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "152698",
+      "sku_id": "152698",
+      "brand": "Yak",
+      "display_name": "Esponja para calzado Yak",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/152698",
+      "thumbnail": "https://www.dia.es/product_images/152698/152698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "273364",
+      "sku_id": "273364",
+      "brand": "Dia",
+      "display_name": "Bolsa de rafia 4 asas Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/273364",
+      "thumbnail": "https://www.dia.es/product_images/273364/273364_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 0.75,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "309807",
+      "sku_id": "309807",
+      "brand": "Doña Ana",
+      "display_name": "Bolsa de carbón Doña Ana 3 Kg",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/309807",
+      "thumbnail": "https://www.dia.es/product_images/309807/309807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 4.42,
+      "price_per_unit": 1.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 3.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272001",
+      "sku_id": "272001",
+      "brand": "Dia",
+      "display_name": "Bolsa de algodón azul Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/272001",
+      "thumbnail": "https://www.dia.es/product_images/272001/272001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "300836",
+      "sku_id": "300836",
+      "brand": "Baby pelon",
+      "display_name": "Muñeco solidario Frozen Anna Baby pelon 1 unidad",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/300836",
+      "thumbnail": "https://www.dia.es/product_images/300836/300836_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 15.95,
+      "price_per_unit": 15.95,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "284197",
+      "sku_id": "284197",
+      "brand": "Betik",
+      "display_name": "Vasos desechables 1 L Betik 10 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/284197",
+      "thumbnail": "https://www.dia.es/product_images/284197/284197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 0.33,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305879",
+      "sku_id": "305879",
+      "brand": "Dia",
+      "display_name": "Bolsa de algodón azul Dia",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/305879",
+      "thumbnail": "https://www.dia.es/product_images/305879/305879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 2.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "245467",
+      "sku_id": "245467",
+      "brand": "Melitta",
+      "display_name": "Filtros de café Melitta 40 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/245467",
+      "thumbnail": "https://www.dia.es/product_images/245467/245467_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "305600",
+      "sku_id": "305600",
+      "brand": "Dia",
+      "display_name": "Mochila isotérmica Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/305600",
+      "thumbnail": "https://www.dia.es/product_images/305600/305600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "108261",
+      "sku_id": "108261",
+      "brand": "Varta",
+      "display_name": "Pilas alcalinas AA Varta 4 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/108261",
+      "thumbnail": "https://www.dia.es/product_images/108261/108261_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 0.85,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "310481",
+      "sku_id": "310481",
+      "brand": "Inecasa",
+      "display_name": "Lana de madera para encendido Inecasa 24 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/310481",
+      "thumbnail": "https://www.dia.es/product_images/310481/310481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.7,
+      "price_per_unit": 0.15,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "309760",
+      "sku_id": "309760",
+      "brand": "Betik",
+      "display_name": "Set de cuchara y servilleta Betik 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/309760",
+      "thumbnail": "https://www.dia.es/product_images/309760/309760_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.2,
+      "price_per_unit": 0.2,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "225662",
+      "sku_id": "225662",
+      "brand": "Pattex",
+      "display_name": "Cola de contacto líquida Pattex blister 50 g",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/225662",
+      "thumbnail": "https://www.dia.es/product_images/225662/225662_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 79.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302249",
+      "sku_id": "302249",
+      "brand": "Dia",
+      "display_name": "Bolsa de rafia 4 asas Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/302249",
+      "thumbnail": "https://www.dia.es/product_images/302249/302249_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 0.65,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "152551",
+      "sku_id": "152551",
+      "brand": "Varta",
+      "display_name": "Pila alcalina power aa Varta 4 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/152551",
+      "thumbnail": "https://www.dia.es/product_images/152551/152551_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 1.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "304879",
+      "sku_id": "304879",
+      "brand": "Betik",
+      "display_name": "Vaso reutilizable de 515 ml Betik 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/304879",
+      "thumbnail": "https://www.dia.es/product_images/304879/304879_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.9,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "293893",
+      "sku_id": "293893",
+      "brand": "Betik",
+      "display_name": "Cuchillo reutilizable de maíz Betik 6 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/293893",
+      "thumbnail": "https://www.dia.es/product_images/293893/293893_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 0.6,
+      "price_per_unit": 0.1,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "304820",
+      "sku_id": "304820",
+      "brand": "Dia",
+      "display_name": "Bolsa de algodón azul de rayas Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/304820",
+      "thumbnail": "https://www.dia.es/product_images/304820/304820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 2.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "300638",
+      "sku_id": "300638",
+      "brand": "Dia",
+      "display_name": "Bolsa de algodón rosa Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/300638",
+      "thumbnail": "https://www.dia.es/product_images/300638/300638_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "272002",
+      "sku_id": "272002",
+      "brand": "Dia",
+      "display_name": "Bolsa de algodón roja Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/272002",
+      "thumbnail": "https://www.dia.es/product_images/272002/272002_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "248401",
+      "sku_id": "248401",
+      "brand": null,
+      "display_name": "Bolsa isotérmica Dia 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/pilas-menaje-y-bolsas/p/248401",
+      "thumbnail": "https://www.dia.es/product_images/248401/248401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "300837",
+      "sku_id": "300837",
+      "brand": "Baby pelon",
+      "display_name": "Muñeco solidario Rey León Baby pelon 1 unidad",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/300837",
+      "thumbnail": "https://www.dia.es/product_images/300837/300837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ],
+      "price": 15.95,
+      "price_per_unit": 15.95,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

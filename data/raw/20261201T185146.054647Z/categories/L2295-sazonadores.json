@@ -1,0 +1,246 @@
+{
+  "id": "L2295",
+  "name": "Sazonadores",
+  "products": [
+    {
+      "id": "307107",
+      "sku_id": "307107",
+      "brand": "Dia Vegecampo",
+      "display_name": "Sazonador patatas fritas Dia Vegecampo 65 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/307107",
+      "thumbnail": "https://www.dia.es/product_images/307107/307107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 30.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "117881",
+      "sku_id": "117881",
+      "brand": "Maggi",
+      "display_name": "Sazonador para pollo asado Maggi 34 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/117881",
+      "thumbnail": "https://www.dia.es/product_images/117881/117881_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.034,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307108",
+      "sku_id": "307108",
+      "brand": "Dia Vegecampo",
+      "display_name": "Sazonador pollo Dia Vegecampo 110 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/307108",
+      "thumbnail": "https://www.dia.es/product_images/307108/307108_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 18.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.11,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311783",
+      "sku_id": "311783",
+      "brand": "Dia Vegecampo",
+      "display_name": "Sazonador para paella con azafrán Dia Vegecampo 12 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/311783",
+      "thumbnail": "https://www.dia.es/product_images/311783/311783_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 162.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.012,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "139419",
+      "sku_id": "139419",
+      "brand": "Old El Paso",
+      "display_name": "Sazonador para fajitas Old El Paso 30 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/139419",
+      "thumbnail": "https://www.dia.es/product_images/139419/139419_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 41.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313510",
+      "sku_id": "313510",
+      "brand": "Goya",
+      "display_name": "Sazonador total Goya 156 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/313510",
+      "thumbnail": "https://www.dia.es/product_images/313510/313510_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 18.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.156,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141624",
+      "sku_id": "141624",
+      "brand": "Dia Al Punto",
+      "display_name": "Sazonador para fajitas Dia Al Punto 30 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/141624",
+      "thumbnail": "https://www.dia.es/product_images/141624/141624_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 29.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.03,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284529",
+      "sku_id": "284529",
+      "brand": "Old El Paso",
+      "display_name": "Sazonador para burritos suave Old El Paso 40 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/284529",
+      "thumbnail": "https://www.dia.es/product_images/284529/284529_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 31.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.04,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312739",
+      "sku_id": "312739",
+      "brand": "Dia Vegecampo",
+      "display_name": "Sazonador para aguacate y ensaladas Dia Vegecampo 70 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/312739",
+      "thumbnail": "https://www.dia.es/product_images/312739/312739_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 41.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11964",
+      "sku_id": "11964",
+      "brand": "Carmencita",
+      "display_name": "Sazonador para paella con azafrán Carmencita 20 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/11964",
+      "thumbnail": "https://www.dia.es/product_images/11964/11964_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 3.1,
+      "price_per_unit": 155,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291366",
+      "sku_id": "291366",
+      "brand": "Tajín",
+      "display_name": "Salsa en polvo Tajín 142 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/291366",
+      "thumbnail": "https://www.dia.es/product_images/291366/291366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 29.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.142,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298105",
+      "sku_id": "298105",
+      "brand": "El avion",
+      "display_name": "Sazonador patatas fritas El avion 65 g",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/sazonadores/p/298105",
+      "thumbnail": "https://www.dia.es/product_images/298105/298105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 43.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

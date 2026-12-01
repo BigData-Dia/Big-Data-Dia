@@ -1,0 +1,1006 @@
+{
+  "id": "L2096",
+  "name": "Aceitunas",
+  "products": [
+    {
+      "id": "69057",
+      "sku_id": "69057",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de anchoa Dia Vegecampo 3 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/69057",
+      "thumbnail": "https://www.dia.es/product_images/69057/69057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142058",
+      "sku_id": "142058",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas negras sin hueso Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/142058",
+      "thumbnail": "https://www.dia.es/product_images/142058/142058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302",
+      "sku_id": "302",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de anchoa Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/302",
+      "thumbnail": "https://www.dia.es/product_images/302/302_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274032",
+      "sku_id": "274032",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas aliñadas chupadedos Dia Vegecampo 410 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/274032",
+      "thumbnail": "https://www.dia.es/product_images/274032/274032_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.26,
+      "price_per_unit": 5.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302190",
+      "sku_id": "302190",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas verderonas chupadedos Dia Vegecampo 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/302190",
+      "thumbnail": "https://www.dia.es/product_images/302190/302190_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 8.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "219480",
+      "sku_id": "219480",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de anchoa Dia Vegecampo 3 x 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/219480",
+      "thumbnail": "https://www.dia.es/product_images/219480/219480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "116850",
+      "sku_id": "116850",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas verdes sin hueso Dia Vegecampo 3 x 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/116850",
+      "thumbnail": "https://www.dia.es/product_images/116850/116850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 8.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274031",
+      "sku_id": "274031",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas estilo casero Dia Vegecampo 410 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/274031",
+      "thumbnail": "https://www.dia.es/product_images/274031/274031_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.12,
+      "price_per_unit": 5.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142072",
+      "sku_id": "142072",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas verdes sin hueso Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/142072",
+      "thumbnail": "https://www.dia.es/product_images/142072/142072_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129165",
+      "sku_id": "129165",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas sabor anchoa con hueso Dia Vegecampo 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/129165",
+      "thumbnail": "https://www.dia.es/product_images/129165/129165_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 5.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275224",
+      "sku_id": "275224",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas gazpacha Dia Vegecampo 410 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/275224",
+      "thumbnail": "https://www.dia.es/product_images/275224/275224_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302192",
+      "sku_id": "302192",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas camperas sin hueso Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/302192",
+      "thumbnail": "https://www.dia.es/product_images/302192/302192_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.43,
+      "price_per_unit": 9.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273617",
+      "sku_id": "273617",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de anchoa suave Dia Vegecampo 3 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273617",
+      "thumbnail": "https://www.dia.es/product_images/273617/273617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273335",
+      "sku_id": "273335",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de jalapeño Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273335",
+      "thumbnail": "https://www.dia.es/product_images/273335/273335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273336",
+      "sku_id": "273336",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas gordal aliñada sin hueso Dia Vegecampo 340 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273336",
+      "thumbnail": "https://www.dia.es/product_images/273336/273336_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 10.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "46239",
+      "sku_id": "46239",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas verdes con hueso Dia Vegecampo 500 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/46239",
+      "thumbnail": "https://www.dia.es/product_images/46239/46239_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 5.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20663",
+      "sku_id": "20663",
+      "brand": "Jolca",
+      "display_name": "Aceitunas sin hueso Jolca 90 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/20663",
+      "thumbnail": "https://www.dia.es/product_images/20663/20663_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273264",
+      "sku_id": "273264",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de anchoa suave Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273264",
+      "thumbnail": "https://www.dia.es/product_images/273264/273264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273341",
+      "sku_id": "273341",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas pelotín Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273341",
+      "thumbnail": "https://www.dia.es/product_images/273341/273341_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 5.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273340",
+      "sku_id": "273340",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas negras de Aragón Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273340",
+      "thumbnail": "https://www.dia.es/product_images/273340/273340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 10,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294415",
+      "sku_id": "294415",
+      "brand": "Serpis",
+      "display_name": "Aceitunas negras sin hueso Serpis 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/294415",
+      "thumbnail": "https://www.dia.es/product_images/294415/294415_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 16.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315140",
+      "sku_id": "315140",
+      "brand": "Dcoop",
+      "display_name": "Aceitunas verdes aloreñas Dcoop 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/315140",
+      "thumbnail": "https://www.dia.es/product_images/315140/315140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289233",
+      "sku_id": "289233",
+      "brand": "Sarasa",
+      "display_name": "Aceitunas receta andaluza Sarasa 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/289233",
+      "thumbnail": "https://www.dia.es/product_images/289233/289233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 10.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302193",
+      "sku_id": "302193",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de anchoa grandes Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/302193",
+      "thumbnail": "https://www.dia.es/product_images/302193/302193_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273616",
+      "sku_id": "273616",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas rellenas de limón Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273616",
+      "thumbnail": "https://www.dia.es/product_images/273616/273616_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 11.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273338",
+      "sku_id": "273338",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas negras en rodajas Dia Vegecampo 3 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273338",
+      "thumbnail": "https://www.dia.es/product_images/273338/273338_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 12.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302295",
+      "sku_id": "302295",
+      "brand": "Fragata",
+      "display_name": "Aceitunas manzanilla rellena de anchoa Fragata 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/302295",
+      "thumbnail": "https://www.dia.es/product_images/302295/302295_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "257132",
+      "sku_id": "257132",
+      "brand": "Guerra",
+      "display_name": "Aceitunas Campo Real Guerra 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/257132",
+      "thumbnail": "https://www.dia.es/product_images/257132/257132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.52,
+      "price_per_unit": 8.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308132",
+      "sku_id": "308132",
+      "brand": "Fragata",
+      "display_name": "Aceitunas gordal sin hueso picantes Fragata 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/308132",
+      "thumbnail": "https://www.dia.es/product_images/308132/308132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 19.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "125055",
+      "sku_id": "125055",
+      "brand": "Serpis",
+      "display_name": "Aceitunas rellenas de anchoa Serpis 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/125055",
+      "thumbnail": "https://www.dia.es/product_images/125055/125055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 16.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308092",
+      "sku_id": "308092",
+      "brand": "La Española",
+      "display_name": "Aceitunas rellenas de gilda La Española 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/308092",
+      "thumbnail": "https://www.dia.es/product_images/308092/308092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.12,
+      "price_per_unit": 16.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311796",
+      "sku_id": "311796",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas negras sin hueso aliñadas Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/311796",
+      "thumbnail": "https://www.dia.es/product_images/311796/311796_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "169170",
+      "sku_id": "169170",
+      "brand": "El Faro",
+      "display_name": "Aceitunas rellenas de boquerón en vinagre El Faro 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/169170",
+      "thumbnail": "https://www.dia.es/product_images/169170/169170_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309025",
+      "sku_id": "309025",
+      "brand": "Guerra",
+      "display_name": "Kimbitos Guerra 225 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/309025",
+      "thumbnail": "https://www.dia.es/product_images/309025/309025_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 15.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.225,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273263",
+      "sku_id": "273263",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas negras con hueso Dia Vegecampo 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/273263",
+      "thumbnail": "https://www.dia.es/product_images/273263/273263_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 5.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301050",
+      "sku_id": "301050",
+      "brand": "Dia Vegecampo",
+      "display_name": "Aceitunas coloradas Dia Vegecampo 250 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/301050",
+      "thumbnail": "https://www.dia.es/product_images/301050/301050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 7.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20654",
+      "sku_id": "20654",
+      "brand": "Jolca",
+      "display_name": "Aceitunas con hueso Jolca 120 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/20654",
+      "thumbnail": "https://www.dia.es/product_images/20654/20654_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294213",
+      "sku_id": "294213",
+      "brand": "Jolca",
+      "display_name": "Aceitunas manzanilla en rodajas Jolca 3 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/294213",
+      "thumbnail": "https://www.dia.es/product_images/294213/294213_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307700",
+      "sku_id": "307700",
+      "brand": "Serpis",
+      "display_name": "Aceitunas sin hueso Serpis 75 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/307700",
+      "thumbnail": "https://www.dia.es/product_images/307700/307700_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 15.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.075,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271797",
+      "sku_id": "271797",
+      "brand": "Serpis",
+      "display_name": "Aceitunas rellenas de anchoa Serpis 4 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/271797",
+      "thumbnail": "https://www.dia.es/product_images/271797/271797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 19.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64784",
+      "sku_id": "64784",
+      "brand": "La Española",
+      "display_name": "Aceitunas rellenas de anchoa La Española 3 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/64784",
+      "thumbnail": "https://www.dia.es/product_images/64784/64784_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 21.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155149",
+      "sku_id": "155149",
+      "brand": "La Española",
+      "display_name": "Aceitunas rellenas de anchoa La Española 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/155149",
+      "thumbnail": "https://www.dia.es/product_images/155149/155149_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.12,
+      "price_per_unit": 14.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44073",
+      "sku_id": "44073",
+      "brand": "La Española",
+      "display_name": "Aceitunas rellenas de anchoa suaves La Española 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/44073",
+      "thumbnail": "https://www.dia.es/product_images/44073/44073_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.96,
+      "price_per_unit": 15.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "75342",
+      "sku_id": "75342",
+      "brand": "Jolca",
+      "display_name": "Aceitunas rellenas de anchoa del cantábrico Jolca 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/75342",
+      "thumbnail": "https://www.dia.es/product_images/75342/75342_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308094",
+      "sku_id": "308094",
+      "brand": "Jolca",
+      "display_name": "Aceitunas rellenas de anchoa suave Jolca 3 x 50 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/308094",
+      "thumbnail": "https://www.dia.es/product_images/308094/308094_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 22.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189299",
+      "sku_id": "189299",
+      "brand": "Serpis",
+      "display_name": "Aceitunas rellenas de anchoa ligeras Serpis 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/189299",
+      "thumbnail": "https://www.dia.es/product_images/189299/189299_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 16.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311615",
+      "sku_id": "311615",
+      "brand": "Jolca",
+      "display_name": "Aceitunas aliño gazpacha Jolca 185 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/311615",
+      "thumbnail": "https://www.dia.es/product_images/311615/311615_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 11.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.185,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303679",
+      "sku_id": "303679",
+      "brand": "Jolca",
+      "display_name": "Aceitunas salsaliñadas con pesto Jolca 400 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/303679",
+      "thumbnail": "https://www.dia.es/product_images/303679/303679_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 6.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "146920",
+      "sku_id": "146920",
+      "brand": "Jolca",
+      "display_name": "Aceitunas rellenas de anchoa Jolca 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/146920",
+      "thumbnail": "https://www.dia.es/product_images/146920/146920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101358",
+      "sku_id": "101358",
+      "brand": "Serpis",
+      "display_name": "Aceitunas rellenas de anchoa bajo en sal Serpis 130 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/aceitunas/p/101358",
+      "thumbnail": "https://www.dia.es/product_images/101358/101358_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

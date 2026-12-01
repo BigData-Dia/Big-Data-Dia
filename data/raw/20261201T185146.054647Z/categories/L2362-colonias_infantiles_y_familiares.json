@@ -1,0 +1,306 @@
+{
+  "id": "L2362",
+  "name": "Colonias infantiles y familiares",
+  "products": [
+    {
+      "id": "294452",
+      "sku_id": "294452",
+      "brand": "Imaqe",
+      "display_name": "Agua de colonia familiar de verbena y cítricos Imaqe 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/294452",
+      "thumbnail": "https://www.dia.es/product_images/294452/294452_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "278740",
+      "sku_id": "278740",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Colonia infantil Dia Planeta Bebé 750 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/278740",
+      "thumbnail": "https://www.dia.es/product_images/278740/278740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 0.23,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "313608",
+      "sku_id": "313608",
+      "brand": "Nenuco",
+      "display_name": "Colonia Bluey Nenuco 240 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/313608",
+      "thumbnail": "https://www.dia.es/product_images/313608/313608_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 18.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "294057",
+      "sku_id": "294057",
+      "brand": "Nenuco",
+      "display_name": "Agua de colonia Nenuco 650 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/294057",
+      "thumbnail": "https://www.dia.es/product_images/294057/294057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 0.64,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "298348",
+      "sku_id": "298348",
+      "brand": "Tulipán Negro",
+      "display_name": "Agua de colonia Tulipán Negro 800 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/298348",
+      "thumbnail": "https://www.dia.es/product_images/298348/298348_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 0.46,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "270997",
+      "sku_id": "270997",
+      "brand": "S3",
+      "display_name": "Agua de colonia classic fresh S3 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/270997",
+      "thumbnail": "https://www.dia.es/product_images/270997/270997_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 0.52,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294453",
+      "sku_id": "294453",
+      "brand": "Imaqe",
+      "display_name": "Agua de colonia familiar lavanda Imaqe 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/294453",
+      "thumbnail": "https://www.dia.es/product_images/294453/294453_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.27,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231212",
+      "sku_id": "231212",
+      "brand": "Instituto Español",
+      "display_name": "Agua de colonia gotas frescas Instituto Español 750 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/231212",
+      "thumbnail": "https://www.dia.es/product_images/231212/231212_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 8.39,
+      "price_per_unit": 1.12,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "154448",
+      "sku_id": "154448",
+      "brand": "Heno de Pravia",
+      "display_name": "Agua de colonia Heno de Pravia 780 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/154448",
+      "thumbnail": "https://www.dia.es/product_images/154448/154448_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 0.54,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "154449",
+      "sku_id": "154449",
+      "brand": "Heno de Pravia",
+      "display_name": "Agua de colonia glicerina y té blanco Heno de Pravia 780 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/154449",
+      "thumbnail": "https://www.dia.es/product_images/154449/154449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 4.88,
+      "price_per_unit": 0.63,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "301824",
+      "sku_id": "301824",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Colonia infantil Dia Planeta Bebé 100 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/301824",
+      "thumbnail": "https://www.dia.es/product_images/301824/301824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 2.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274830",
+      "sku_id": "274830",
+      "brand": "Cry babies",
+      "display_name": "Pack colonia 150 ml + 2 esmaltes Cry babies 150 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/274830",
+      "thumbnail": "https://www.dia.es/product_images/274830/274830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 8,
+      "price_per_unit": 5.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "203788",
+      "sku_id": "203788",
+      "brand": "Frozen",
+      "display_name": "Colonia corporal Frozen 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/203788",
+      "thumbnail": "https://www.dia.es/product_images/203788/203788_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 3.48,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "171264",
+      "sku_id": "171264",
+      "brand": "Princesas",
+      "display_name": "Colonia corporal Princesas 200 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/171264",
+      "thumbnail": "https://www.dia.es/product_images/171264/171264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 7.25,
+      "price_per_unit": 3.63,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274854",
+      "sku_id": "274854",
+      "brand": "Capitán América",
+      "display_name": "Pack colonia 150 ml + gel de ducha 100 ml Capitán América 250 ml",
+      "share_url": "https://www.dia.es/cabello-y-belleza/colonias-infantiles-y-familiares/p/274854",
+      "thumbnail": "https://www.dia.es/product_images/274854/274854_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ],
+      "price": 8,
+      "price_per_unit": 3.2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

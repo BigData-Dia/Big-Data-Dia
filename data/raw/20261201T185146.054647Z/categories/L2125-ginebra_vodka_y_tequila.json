@@ -1,0 +1,626 @@
+{
+  "id": "L2125",
+  "name": "Ginebra, vodka y tequila",
+  "products": [
+    {
+      "id": "48999",
+      "sku_id": "48999",
+      "brand": "Beefeater",
+      "display_name": "Ginebra Beefeater 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/48999",
+      "thumbnail": "https://www.dia.es/product_images/48999/48999_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 12.49,
+      "price_per_unit": 17.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "182580",
+      "sku_id": "182580",
+      "brand": "Seagram's",
+      "display_name": "Ginebra Seagram's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/182580",
+      "thumbnail": "https://www.dia.es/product_images/182580/182580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 15.45,
+      "price_per_unit": 22.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275605",
+      "sku_id": "275605",
+      "brand": "Bombay Sapphire",
+      "display_name": "Gin & tonic Bombay Sapphire 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/275605",
+      "thumbnail": "https://www.dia.es/product_images/275605/275605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 10.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "149262",
+      "sku_id": "149262",
+      "brand": "Bombay Sapphire",
+      "display_name": "Ginebra Bombay Sapphire 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/149262",
+      "thumbnail": "https://www.dia.es/product_images/149262/149262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 16.99,
+      "price_per_unit": 24.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272363",
+      "sku_id": "272363",
+      "brand": "Mikanoff",
+      "display_name": "Vodka Mikanoff 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/272363",
+      "thumbnail": "https://www.dia.es/product_images/272363/272363_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 6.7,
+      "price_per_unit": 6.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222418",
+      "sku_id": "222418",
+      "brand": "Barmon's",
+      "display_name": "Ginebra sabor fresa Barmon's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/222418",
+      "thumbnail": "https://www.dia.es/product_images/222418/222418_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 7.15,
+      "price_per_unit": 10.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296533",
+      "sku_id": "296533",
+      "brand": "Tanqueray",
+      "display_name": "Gin & tonic Tanqueray 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/296533",
+      "thumbnail": "https://www.dia.es/product_images/296533/296533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 10.44,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "116710",
+      "sku_id": "116710",
+      "brand": "Mikanoff",
+      "display_name": "Vodka caramelo Mikanoff 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/116710",
+      "thumbnail": "https://www.dia.es/product_images/116710/116710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 5.69,
+      "price_per_unit": 8.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "102932",
+      "sku_id": "102932",
+      "brand": "Tanqueray",
+      "display_name": "Ginebra Tanqueray 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/102932",
+      "thumbnail": "https://www.dia.es/product_images/102932/102932_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 15.67,
+      "price_per_unit": 22.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "209537",
+      "sku_id": "209537",
+      "brand": "Puerto de Indias",
+      "display_name": "Ginebra sabor fresa Puerto de Indias 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/209537",
+      "thumbnail": "https://www.dia.es/product_images/209537/209537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 16.49,
+      "price_per_unit": 23.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "48710",
+      "sku_id": "48710",
+      "brand": "Barmon's",
+      "display_name": "Ginebra Barmon's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/48710",
+      "thumbnail": "https://www.dia.es/product_images/48710/48710_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 8.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "55936",
+      "sku_id": "55936",
+      "brand": "Larios",
+      "display_name": "Ginebra Larios 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/55936",
+      "thumbnail": "https://www.dia.es/product_images/55936/55936_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 8.59,
+      "price_per_unit": 12.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277594",
+      "sku_id": "277594",
+      "brand": "Tanqueray",
+      "display_name": "Tanqueray 0,0 sin alcohol 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/277594",
+      "thumbnail": "https://www.dia.es/product_images/277594/277594_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 16.49,
+      "price_per_unit": 23.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "315197",
+      "sku_id": "315197",
+      "brand": "Larios",
+      "display_name": "Ginebra sabor pomelo Larios 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/315197",
+      "thumbnail": "https://www.dia.es/product_images/315197/315197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 11.5,
+      "price_per_unit": 16.43,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "114299",
+      "sku_id": "114299",
+      "brand": "Larios",
+      "display_name": "Ginebra 12 Premium Larios 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/114299",
+      "thumbnail": "https://www.dia.es/product_images/114299/114299_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 13.91,
+      "price_per_unit": 19.87,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "6272",
+      "sku_id": "6272",
+      "brand": "Gordon's",
+      "display_name": "Ginebra Gordon's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/6272",
+      "thumbnail": "https://www.dia.es/product_images/6272/6272_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 13.19,
+      "price_per_unit": 18.84,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303652",
+      "sku_id": "303652",
+      "brand": "Barmon's",
+      "display_name": "Ginebra exótica Barmon's 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/303652",
+      "thumbnail": "https://www.dia.es/product_images/303652/303652_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "76962",
+      "sku_id": "76962",
+      "brand": "Absolut",
+      "display_name": "Vodka Absolut 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/76962",
+      "thumbnail": "https://www.dia.es/product_images/76962/76962_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 13.99,
+      "price_per_unit": 19.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "52860",
+      "sku_id": "52860",
+      "brand": "José Cuervo",
+      "display_name": "Tequila José Cuervo 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/52860",
+      "thumbnail": "https://www.dia.es/product_images/52860/52860_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 15.19,
+      "price_per_unit": 21.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "40183",
+      "sku_id": "40183",
+      "brand": "Eristoff",
+      "display_name": "Vodka Eristoff 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/40183",
+      "thumbnail": "https://www.dia.es/product_images/40183/40183_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 11.29,
+      "price_per_unit": 16.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272364",
+      "sku_id": "272364",
+      "brand": "Barmon's",
+      "display_name": "Ginebra cítrica Barmon's 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/272364",
+      "thumbnail": "https://www.dia.es/product_images/272364/272364_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313511",
+      "sku_id": "313511",
+      "brand": "Absolut",
+      "display_name": "Vodka tabasco Absolut 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/313511",
+      "thumbnail": "https://www.dia.es/product_images/313511/313511_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 13.99,
+      "price_per_unit": 19.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "280350",
+      "sku_id": "280350",
+      "brand": "Narisara",
+      "display_name": "Ginebra Narisara 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/280350",
+      "thumbnail": "https://www.dia.es/product_images/280350/280350_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307736",
+      "sku_id": "307736",
+      "brand": "Puerto de Indias",
+      "display_name": "Ginebra sabor melón Puerto de Indias 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/307736",
+      "thumbnail": "https://www.dia.es/product_images/307736/307736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 16.49,
+      "price_per_unit": 23.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "57900",
+      "sku_id": "57900",
+      "brand": "Smirnoff",
+      "display_name": "Vodka Smirnoff 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/57900",
+      "thumbnail": "https://www.dia.es/product_images/57900/57900_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 12.59,
+      "price_per_unit": 17.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125277",
+      "sku_id": "125277",
+      "brand": "Moskovskaya",
+      "display_name": "Vodka Moskovskaya 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/125277",
+      "thumbnail": "https://www.dia.es/product_images/125277/125277_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 11.19,
+      "price_per_unit": 15.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187001",
+      "sku_id": "187001",
+      "brand": "Beefeater",
+      "display_name": "Beefeater Black 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/187001",
+      "thumbnail": "https://www.dia.es/product_images/187001/187001_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 15.45,
+      "price_per_unit": 22.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "313248",
+      "sku_id": "313248",
+      "brand": "Grey Goose",
+      "display_name": "Vodka Grey Goose 35 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/313248",
+      "thumbnail": "https://www.dia.es/product_images/313248/313248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 24.99,
+      "price_per_unit": 71.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "158105",
+      "sku_id": "158105",
+      "brand": "Finlandia",
+      "display_name": "Vodka Finlandia 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/158105",
+      "thumbnail": "https://www.dia.es/product_images/158105/158105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 14.99,
+      "price_per_unit": 21.41,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "287938",
+      "sku_id": "287938",
+      "brand": "Bombay Sapphire",
+      "display_name": "Ginebra con sabor a limón mediterráneo Bombay 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/287938",
+      "thumbnail": "https://www.dia.es/product_images/287938/287938_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 19.99,
+      "price_per_unit": 28.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187010",
+      "sku_id": "187010",
+      "brand": "Tanqueray",
+      "display_name": "Ginebra N.º TEN Tanqueray 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/ginebra-vodka-y-tequila/p/187010",
+      "thumbnail": "https://www.dia.es/product_images/187010/187010_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        }
+      ],
+      "price": 33.99,
+      "price_per_unit": 48.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

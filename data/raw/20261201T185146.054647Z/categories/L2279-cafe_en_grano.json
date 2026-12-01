@@ -1,0 +1,166 @@
+{
+  "id": "L2279",
+  "name": "Café en grano",
+  "products": [
+    {
+      "id": "289931",
+      "sku_id": "289931",
+      "brand": "Ubago",
+      "display_name": "Café en grano especial Ubago 1 Kg",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/289931",
+      "thumbnail": "https://www.dia.es/product_images/289931/289931_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 12.69,
+      "price_per_unit": 12.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "120827",
+      "sku_id": "120827",
+      "brand": "Dia Cafetería",
+      "display_name": "Café en grano natural Dia Cafetería 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/120827",
+      "thumbnail": "https://www.dia.es/product_images/120827/120827_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19612",
+      "sku_id": "19612",
+      "brand": "Bonka",
+      "display_name": "Café en grano natural Bonka 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/19612",
+      "thumbnail": "https://www.dia.es/product_images/19612/19612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 8.83,
+      "price_per_unit": 17.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277653",
+      "sku_id": "277653",
+      "brand": "Marcilla",
+      "display_name": "Café en grano natural Marcilla 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/277653",
+      "thumbnail": "https://www.dia.es/product_images/277653/277653_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 19.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306435",
+      "sku_id": "306435",
+      "brand": "Dia Cafetería",
+      "display_name": "Café en grano mezcla Dia Cafetería 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/306435",
+      "thumbnail": "https://www.dia.es/product_images/306435/306435_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311966",
+      "sku_id": "311966",
+      "brand": "Ubago",
+      "display_name": "Café en grano arábica Kaldi Ubago 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/311966",
+      "thumbnail": "https://www.dia.es/product_images/311966/311966_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 9.89,
+      "price_per_unit": 19.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305456",
+      "sku_id": "305456",
+      "brand": "La Estrella",
+      "display_name": "Café en grano natural La Estrella 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/305456",
+      "thumbnail": "https://www.dia.es/product_images/305456/305456_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 7.67,
+      "price_per_unit": 15.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306436",
+      "sku_id": "306436",
+      "brand": "Dia Cafetería",
+      "display_name": "Café en grano descafeinado natural Dia Cafetería 500 g",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-en-grano/p/306436",
+      "thumbnail": "https://www.dia.es/product_images/306436/306436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 11.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "id": "L2288",
+  "name": "Melocotón y piña",
+  "products": [
+    {
+      "id": "288687",
+      "sku_id": "288687",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo de piña sin azúcares añadidos Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/288687",
+      "thumbnail": "https://www.dia.es/product_images/288687/288687_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146298",
+      "sku_id": "146298",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de piña, manzana y uva pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/146298",
+      "thumbnail": "https://www.dia.es/product_images/146298/146298_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "288689",
+      "sku_id": "288689",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo de melocotón sin azúcares añadidos Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/288689",
+      "thumbnail": "https://www.dia.es/product_images/288689/288689_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146289",
+      "sku_id": "146289",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de melocotón y uva Dia Saborfera pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/146289",
+      "thumbnail": "https://www.dia.es/product_images/146289/146289_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 1.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146282",
+      "sku_id": "146282",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de melocotón y uva Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/146282",
+      "thumbnail": "https://www.dia.es/product_images/146282/146282_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "146291",
+      "sku_id": "146291",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de piña, manzana y uva Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/146291",
+      "thumbnail": "https://www.dia.es/product_images/146291/146291_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "118161",
+      "sku_id": "118161",
+      "brand": "Dia Saborfera",
+      "display_name": "Bebida de zumo de melocotón sin azúcares añadidos Dia Saborfera pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/118161",
+      "thumbnail": "https://www.dia.es/product_images/118161/118161_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.24,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "31803",
+      "sku_id": "31803",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo piña sin azúcares añadidos Juver pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/31803",
+      "thumbnail": "https://www.dia.es/product_images/31803/31803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 2.38,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277773",
+      "sku_id": "277773",
+      "brand": "Dia Saborfera",
+      "display_name": "Néctar de piña Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/277773",
+      "thumbnail": "https://www.dia.es/product_images/277773/277773_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50613",
+      "sku_id": "50613",
+      "brand": "Granini",
+      "display_name": "Bebida de zumo de melocotón Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/50613",
+      "thumbnail": "https://www.dia.es/product_images/50613/50613_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 3.09,
+      "price_per_unit": 3.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "50614",
+      "sku_id": "50614",
+      "brand": "Granini",
+      "display_name": "Néctar piña Granini 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/50614",
+      "thumbnail": "https://www.dia.es/product_images/50614/50614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 3.14,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "693",
+      "sku_id": "693",
+      "brand": "Dia Saborfera",
+      "display_name": "Zumo de piña Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/693",
+      "thumbnail": "https://www.dia.es/product_images/693/693_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.35,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298235",
+      "sku_id": "298235",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de piña sin azúcares añadidos Juver 1,5 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/298235",
+      "thumbnail": "https://www.dia.es/product_images/298235/298235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 2.1,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "298233",
+      "sku_id": "298233",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de melocotón sin azúcares añadidos Juver 1,5 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/298233",
+      "thumbnail": "https://www.dia.es/product_images/298233/298233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 1.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "31800",
+      "sku_id": "31800",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de melocotón sin azúcares añadidos Juver pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/31800",
+      "thumbnail": "https://www.dia.es/product_images/31800/31800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 1.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "2225",
+      "sku_id": "2225",
+      "brand": "Granini",
+      "display_name": "Bebida de zumo de melocotón Granini pack 3 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/2225",
+      "thumbnail": "https://www.dia.es/product_images/2225/2225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187166",
+      "sku_id": "187166",
+      "brand": "Don Simón",
+      "display_name": "Zumo de piña, manzana y uva Don Simón pack 6 x 200 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/187166",
+      "thumbnail": "https://www.dia.es/product_images/187166/187166_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 2.24,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "112644",
+      "sku_id": "112644",
+      "brand": "Don Simón",
+      "display_name": "Zumo de piña, manzana y uva Don Simón 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/112644",
+      "thumbnail": "https://www.dia.es/product_images/112644/112644_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "277774",
+      "sku_id": "277774",
+      "brand": "Dia Saborfera",
+      "display_name": "Néctar de melocotón Dia Saborfera 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/277774",
+      "thumbnail": "https://www.dia.es/product_images/277774/277774_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.15,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "45098",
+      "sku_id": "45098",
+      "brand": "Juver",
+      "display_name": "Néctar de melocotón Juver 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/45098",
+      "thumbnail": "https://www.dia.es/product_images/45098/45098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 2.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "112643",
+      "sku_id": "112643",
+      "brand": "Don Simón",
+      "display_name": "Zumo de melocotón, manzana y uva Don Simón 1 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/112643",
+      "thumbnail": "https://www.dia.es/product_images/112643/112643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.58,
+      "price_per_unit": 1.58,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "190046",
+      "sku_id": "190046",
+      "brand": "Don Simón",
+      "display_name": "Néctar de piña y coco Don Simón 1,5 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/190046",
+      "thumbnail": "https://www.dia.es/product_images/190046/190046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 1.63,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "2301",
+      "sku_id": "2301",
+      "brand": "Granini",
+      "display_name": "Néctar de piña Granini pack 3 x 220 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/2301",
+      "thumbnail": "https://www.dia.es/product_images/2301/2301_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 2.82,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "304091",
+      "sku_id": "304091",
+      "brand": "Juver",
+      "display_name": "Bebida de zumo de pera y piña sin azúcares añadidos Juver 1,5 L",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/304091",
+      "thumbnail": "https://www.dia.es/product_images/304091/304091_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 1.9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307183",
+      "sku_id": "307183",
+      "brand": "Auara",
+      "display_name": "Zumo de melocotón 100% exprimido Auara 330 ml",
+      "share_url": "https://www.dia.es/zumos/melocoton-y-pina/p/307183",
+      "thumbnail": "https://www.dia.es/product_images/307183/307183_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

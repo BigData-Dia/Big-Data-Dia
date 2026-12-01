@@ -1,0 +1,266 @@
+{
+  "id": "L2053",
+  "name": "Batidos",
+  "products": [
+    {
+      "id": "115833",
+      "sku_id": "115833",
+      "brand": "Dia Láctea",
+      "display_name": "Batido de cacao 90% leche Dia Láctea 6 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/115833",
+      "thumbnail": "https://www.dia.es/product_images/115833/115833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 1.46,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296458",
+      "sku_id": "296458",
+      "brand": "Dia Láctea",
+      "display_name": "Batido de chocolate Dia Láctea 6 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/296458",
+      "thumbnail": "https://www.dia.es/product_images/296458/296458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307521",
+      "sku_id": "307521",
+      "brand": "Dia Láctea",
+      "display_name": "Batido de fresa Dia Láctea 3 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/307521",
+      "thumbnail": "https://www.dia.es/product_images/307521/307521_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 0.78,
+      "price_per_unit": 1.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "307522",
+      "sku_id": "307522",
+      "brand": "Dia Láctea",
+      "display_name": "Batido de vainilla Dia Láctea 3 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/307522",
+      "thumbnail": "https://www.dia.es/product_images/307522/307522_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 0.78,
+      "price_per_unit": 1.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1269",
+      "sku_id": "1269",
+      "brand": "Dia Láctea",
+      "display_name": "Batido al cacao Dia Láctea botella 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/1269",
+      "thumbnail": "https://www.dia.es/product_images/1269/1269_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "81206",
+      "sku_id": "81206",
+      "brand": "Puleva",
+      "display_name": "Batido de chocolate Puleva 6 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/81206",
+      "thumbnail": "https://www.dia.es/product_images/81206/81206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 2.29,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "295078",
+      "sku_id": "295078",
+      "brand": "ColaCao",
+      "display_name": "Batido de cacao energy Colacao 4 x 188 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/295078",
+      "thumbnail": "https://www.dia.es/product_images/295078/295078_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 3.92,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1914",
+      "sku_id": "1914",
+      "brand": "Cacaolat",
+      "display_name": "Batido de chocolate Cacaolat botella 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/1914",
+      "thumbnail": "https://www.dia.es/product_images/1914/1914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 2.69,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311359",
+      "sku_id": "311359",
+      "brand": "Yfood",
+      "display_name": "Batido sustitutivo sabor café Yfood 500 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/311359",
+      "thumbnail": "https://www.dia.es/product_images/311359/311359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "211527",
+      "sku_id": "211527",
+      "brand": "Cacaolat",
+      "display_name": "Batido de chocolate 0% sin azúcar añadido Cacaolat botella 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/211527",
+      "thumbnail": "https://www.dia.es/product_images/211527/211527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "241808",
+      "sku_id": "241808",
+      "brand": "Puleva",
+      "display_name": "Batido de chocolate sin lactosa Puleva 6 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/241808",
+      "thumbnail": "https://www.dia.es/product_images/241808/241808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.49,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "231636",
+      "sku_id": "231636",
+      "brand": "ColaCao",
+      "display_name": "Batido de chocolate shake ColaCao 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/231636",
+      "thumbnail": "https://www.dia.es/product_images/231636/231636_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 9,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "311360",
+      "sku_id": "311360",
+      "brand": "Yfood",
+      "display_name": "Batido sustitutivo frutos rojos Yfood 500 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/311360",
+      "thumbnail": "https://www.dia.es/product_images/311360/311360_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

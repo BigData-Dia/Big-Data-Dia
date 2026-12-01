@@ -1,0 +1,706 @@
+{
+  "id": "L2325",
+  "name": "Chocolate negro",
+  "products": [
+    {
+      "id": "235055",
+      "sku_id": "235055",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 85% cacao Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/235055",
+      "thumbnail": "https://www.dia.es/product_images/235055/235055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300065",
+      "sku_id": "300065",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 85% cacao en porciones Dia Temptation 176 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/300065",
+      "thumbnail": "https://www.dia.es/product_images/300065/300065_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 16.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.176,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1553",
+      "sku_id": "1553",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/1553",
+      "thumbnail": "https://www.dia.es/product_images/1553/1553_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 11.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "235070",
+      "sku_id": "235070",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 74% cacao Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/235070",
+      "thumbnail": "https://www.dia.es/product_images/235070/235070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 16.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225442",
+      "sku_id": "225442",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 74% con cacao caramelizado Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/225442",
+      "thumbnail": "https://www.dia.es/product_images/225442/225442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 18.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11185",
+      "sku_id": "11185",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro sin azúcares añadidos Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/11185",
+      "thumbnail": "https://www.dia.es/product_images/11185/11185_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 14.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300058",
+      "sku_id": "300058",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 85% cacao sin azúcares añadidos Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/300058",
+      "thumbnail": "https://www.dia.es/product_images/300058/300058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 22.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "254524",
+      "sku_id": "254524",
+      "brand": "Dolca",
+      "display_name": "Chocolate negro Dolca 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/254524",
+      "thumbnail": "https://www.dia.es/product_images/254524/254524_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.51,
+      "price_per_unit": 15.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "58237",
+      "sku_id": "58237",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro con almendras enteras Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/58237",
+      "thumbnail": "https://www.dia.es/product_images/58237/58237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 12.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "3266",
+      "sku_id": "3266",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 55% cacao para postres Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/3266",
+      "thumbnail": "https://www.dia.es/product_images/3266/3266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 11.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "225441",
+      "sku_id": "225441",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 74% cacao con naranja confitada Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/225441",
+      "thumbnail": "https://www.dia.es/product_images/225441/225441_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 17.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311525",
+      "sku_id": "311525",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro 99% Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/311525",
+      "thumbnail": "https://www.dia.es/product_images/311525/311525_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 24.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "109821",
+      "sku_id": "109821",
+      "brand": "Valor",
+      "display_name": "Chocolate puro con almendras enteras Valor 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/109821",
+      "thumbnail": "https://www.dia.es/product_images/109821/109821_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 19.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167760",
+      "sku_id": "167760",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 70% cacao Valor 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/167760",
+      "thumbnail": "https://www.dia.es/product_images/167760/167760_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.82,
+      "price_per_unit": 24.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288257",
+      "sku_id": "288257",
+      "brand": "Trapa",
+      "display_name": "Chocolate negro con almendras Trapa 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/288257",
+      "thumbnail": "https://www.dia.es/product_images/288257/288257_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 23.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308868",
+      "sku_id": "308868",
+      "brand": "Nestlé",
+      "display_name": "Chocolate negro con caramelo salado en láminas Nestlé Dark 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/308868",
+      "thumbnail": "https://www.dia.es/product_images/308868/308868_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 33.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "239709",
+      "sku_id": "239709",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 85% cacao sin azúcar añadido Valor 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/239709",
+      "thumbnail": "https://www.dia.es/product_images/239709/239709_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 3.68,
+      "price_per_unit": 36.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189849",
+      "sku_id": "189849",
+      "brand": "Valor",
+      "display_name": "Chocolate negro con almendras enteras Valor 250 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/189849",
+      "thumbnail": "https://www.dia.es/product_images/189849/189849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 5.95,
+      "price_per_unit": 23.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "248343",
+      "sku_id": "248343",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 92% cacao Valor 170 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/248343",
+      "thumbnail": "https://www.dia.es/product_images/248343/248343_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 5.78,
+      "price_per_unit": 34,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "216332",
+      "sku_id": "216332",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 82% cacao Valor 170 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/216332",
+      "thumbnail": "https://www.dia.es/product_images/216332/216332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 29.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "129693",
+      "sku_id": "129693",
+      "brand": "Valor",
+      "display_name": "Chocolate puro Valor 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/129693",
+      "thumbnail": "https://www.dia.es/product_images/129693/129693_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 16.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300061",
+      "sku_id": "300061",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate negro para postres sin azúcares añadidos Dia Temptation 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/300061",
+      "thumbnail": "https://www.dia.es/product_images/300061/300061_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311475",
+      "sku_id": "311475",
+      "brand": "Valor",
+      "display_name": "Chocolate puro con pistacho Valor 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/311475",
+      "thumbnail": "https://www.dia.es/product_images/311475/311475_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 33.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "19092",
+      "sku_id": "19092",
+      "brand": "Nestlé",
+      "display_name": "Chocolate negro fondant para postres Nestlé 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/19092",
+      "thumbnail": "https://www.dia.es/product_images/19092/19092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 14.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "249493",
+      "sku_id": "249493",
+      "brand": "Dia Temptation",
+      "display_name": "Pétalos de chocolate negro Dia Temptation 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolatinas-y-bombones/p/249493",
+      "thumbnail": "https://www.dia.es/product_images/249493/249493_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 19.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "299366",
+      "sku_id": "299366",
+      "brand": "Trapa",
+      "display_name": "Chocolate negro 100% cacao Trapa 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/299366",
+      "thumbnail": "https://www.dia.es/product_images/299366/299366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 32.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277438",
+      "sku_id": "277438",
+      "brand": "Trapa",
+      "display_name": "Chocolate negro 80% noir 0% azúcares Trapa 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/277438",
+      "thumbnail": "https://www.dia.es/product_images/277438/277438_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 26.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267782",
+      "sku_id": "267782",
+      "brand": "Nestlé",
+      "display_name": "Chocolate negro 85% cacao Nestlé Dark 120 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/267782",
+      "thumbnail": "https://www.dia.es/product_images/267782/267782_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 34.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277436",
+      "sku_id": "277436",
+      "brand": "Trapa",
+      "display_name": "Chocolate 74% cacao con frambuesa Trapa 80 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/277436",
+      "thumbnail": "https://www.dia.es/product_images/277436/277436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 31.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311474",
+      "sku_id": "311474",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 70% con macadamia Valor 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/311474",
+      "thumbnail": "https://www.dia.es/product_images/311474/311474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 25.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "239707",
+      "sku_id": "239707",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 70% naranja sin azúcar añadido Valor 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/239707",
+      "thumbnail": "https://www.dia.es/product_images/239707/239707_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 34.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148194",
+      "sku_id": "148194",
+      "brand": "Valor",
+      "display_name": "Chocolate puro con almendras sin azúcar Valor 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/148194",
+      "thumbnail": "https://www.dia.es/product_images/148194/148194_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 28.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148195",
+      "sku_id": "148195",
+      "brand": "Valor",
+      "display_name": "Chocolate negro 70% cacao sin azúcar Valor 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/148195",
+      "thumbnail": "https://www.dia.es/product_images/148195/148195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 29.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288258",
+      "sku_id": "288258",
+      "brand": "Trapa",
+      "display_name": "Chocolate negro 70% con almendras Trapa 175 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/288258",
+      "thumbnail": "https://www.dia.es/product_images/288258/288258_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 3.5,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.175,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "219060",
+      "sku_id": "219060",
+      "brand": "Nestlé",
+      "display_name": "Chocolate negro 70% cacao Nestlé 120 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-negro/p/219060",
+      "thumbnail": "https://www.dia.es/product_images/219060/219060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 30.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

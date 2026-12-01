@@ -1,0 +1,1106 @@
+{
+  "id": "L2065",
+  "name": "Galletas clásicas y digestive",
+  "products": [
+    {
+      "id": "149293",
+      "sku_id": "149293",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas maría dorada Dia Galleteca 800 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/149293",
+      "thumbnail": "https://www.dia.es/product_images/149293/149293_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10410",
+      "sku_id": "10410",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas digestive con chocolate Dia Galleteca 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/10410",
+      "thumbnail": "https://www.dia.es/product_images/10410/10410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 4.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12008",
+      "sku_id": "12008",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas relieve Dia Galleteca 735 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/12008",
+      "thumbnail": "https://www.dia.es/product_images/12008/12008_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.54,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.735,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311332",
+      "sku_id": "311332",
+      "brand": "Dia Galleteca",
+      "display_name": "Surtido de pastas Dia Galleteca 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311332",
+      "thumbnail": "https://www.dia.es/product_images/311332/311332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 7.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307959",
+      "sku_id": "307959",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas integrales muesli, naranja y pasas Dia Galleteca 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/307959",
+      "thumbnail": "https://www.dia.es/product_images/307959/307959_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "169611",
+      "sku_id": "169611",
+      "brand": "Gullón",
+      "display_name": "Galletas hookies tuestis Gullón caja 400 + 200 g gratis",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/169611",
+      "thumbnail": "https://www.dia.es/product_images/169611/169611_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 2.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302577",
+      "sku_id": "302577",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas digestive Dia Galleteca 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/302577",
+      "thumbnail": "https://www.dia.es/product_images/302577/302577_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 0.78,
+      "price_per_unit": 1.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311411",
+      "sku_id": "311411",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas de animales prehistóricos Dia Galleteca 130 g",
+      "share_url": "https://www.dia.es/infantil/galletas-y-bolleria/p/311411",
+      "thumbnail": "https://www.dia.es/product_images/311411/311411_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 7.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "186743",
+      "sku_id": "186743",
+      "brand": "Dia Galleteca",
+      "display_name": "Surtido de galletas Dia Galleteca 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/186743",
+      "thumbnail": "https://www.dia.es/product_images/186743/186743_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 12.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "480",
+      "sku_id": "480",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas tostadas Dia Galleteca 800 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/480",
+      "thumbnail": "https://www.dia.es/product_images/480/480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 1.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148067",
+      "sku_id": "148067",
+      "brand": "Cuétara",
+      "display_name": "Galletas Cuétara TostaRica 570 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/148067",
+      "thumbnail": "https://www.dia.es/product_images/148067/148067_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 5.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.57,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "141787",
+      "sku_id": "141787",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas digestive con avena y trigo Dia Galleteca 425 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/141787",
+      "thumbnail": "https://www.dia.es/product_images/141787/141787_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "37967",
+      "sku_id": "37967",
+      "brand": "Artiach",
+      "display_name": "Galletas de cereales con vitaminas Artiach Dinosaurus 411 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/37967",
+      "thumbnail": "https://www.dia.es/product_images/37967/37967_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 8.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.411,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275425",
+      "sku_id": "275425",
+      "brand": "Lotus",
+      "display_name": "Galletas caramelizadas Lotus Biscoff 250 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/275425",
+      "thumbnail": "https://www.dia.es/product_images/275425/275425_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.98,
+      "price_per_unit": 7.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "89449",
+      "sku_id": "89449",
+      "brand": "Gullón",
+      "display_name": "Galletas digestive con avena y chocolate Gullón 425 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/89449",
+      "thumbnail": "https://www.dia.es/product_images/89449/89449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 5.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296177",
+      "sku_id": "296177",
+      "brand": "Cuétara",
+      "display_name": "Galletas con canela Cuétara Napolitanas 426 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/296177",
+      "thumbnail": "https://www.dia.es/product_images/296177/296177_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 6.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.426,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311800",
+      "sku_id": "311800",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Mini galletas speculoos Dia Dulce Noel 90 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311800",
+      "thumbnail": "https://www.dia.es/product_images/311800/311800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 9.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "232245",
+      "sku_id": "232245",
+      "brand": "Gullón",
+      "display_name": "Galletas integral con avena y naranja Gullón 425 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/232245",
+      "thumbnail": "https://www.dia.es/product_images/232245/232245_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 5.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311799",
+      "sku_id": "311799",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Galletas navideñas con canela y jengibre sin gluten Dia Dulce Noel 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311799",
+      "thumbnail": "https://www.dia.es/product_images/311799/311799_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 11.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "215450",
+      "sku_id": "215450",
+      "brand": "Blanco",
+      "display_name": "Pastas artesanas de almendras Blanco 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/215450",
+      "thumbnail": "https://www.dia.es/product_images/215450/215450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 6.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295426",
+      "sku_id": "295426",
+      "brand": "Artiach",
+      "display_name": "Galletas de desayuno Artiach Chiquilin 525 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/295426",
+      "thumbnail": "https://www.dia.es/product_images/295426/295426_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.92,
+      "price_per_unit": 5.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273488",
+      "sku_id": "273488",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Galletas de jengibre Dia Dulce Noel 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/273488",
+      "thumbnail": "https://www.dia.es/product_images/273488/273488_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "81932",
+      "sku_id": "81932",
+      "brand": "Gullón",
+      "display_name": "Galletas digestive sin azúcares Gullón 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/81932",
+      "thumbnail": "https://www.dia.es/product_images/81932/81932_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 5.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302576",
+      "sku_id": "302576",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas integrales María Dia Galleteca 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/302576",
+      "thumbnail": "https://www.dia.es/product_images/302576/302576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 2.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "34338",
+      "sku_id": "34338",
+      "brand": "Fontaneda",
+      "display_name": "Galletas de desayuno la buena maría Fontaneda 800 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/34338",
+      "thumbnail": "https://www.dia.es/product_images/34338/34338_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 4.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298563",
+      "sku_id": "298563",
+      "brand": "Cuétara",
+      "display_name": "Galletas Cuétara María Oro 600 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/298563",
+      "thumbnail": "https://www.dia.es/product_images/298563/298563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.39,
+      "price_per_unit": 5.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288344",
+      "sku_id": "288344",
+      "brand": "Florbu",
+      "display_name": "Galletas integrales con 5 cereales y chocolate Florbu 370 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/288344",
+      "thumbnail": "https://www.dia.es/product_images/288344/288344_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 7.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "258933",
+      "sku_id": "258933",
+      "brand": "Fontaneda",
+      "display_name": "Galletas digestive finas con chocolate negro Fontaneda 170 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/258933",
+      "thumbnail": "https://www.dia.es/product_images/258933/258933_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 17.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132980",
+      "sku_id": "132980",
+      "brand": "Gullón",
+      "display_name": "Galletas maría sin azúcares Gullón 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/132980",
+      "thumbnail": "https://www.dia.es/product_images/132980/132980_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "187837",
+      "sku_id": "187837",
+      "brand": "Lotus",
+      "display_name": "Galletas caramelizadas Lotus Biscoff 124 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/187837",
+      "thumbnail": "https://www.dia.es/product_images/187837/187837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 10.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.124,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294989",
+      "sku_id": "294989",
+      "brand": "El cateto",
+      "display_name": "Delicias de coco El cateto 192 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/294989",
+      "thumbnail": "https://www.dia.es/product_images/294989/294989_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 10.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.192,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314303",
+      "sku_id": "314303",
+      "brand": "Florbu",
+      "display_name": "Galletas surtidas mix 0% azúcares añadidos Florbu 270 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/314303",
+      "thumbnail": "https://www.dia.es/product_images/314303/314303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 8.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260097",
+      "sku_id": "260097",
+      "brand": "Rifacli",
+      "display_name": "Barquillos tradicionales Rifacli Neula 48 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/260097",
+      "thumbnail": "https://www.dia.es/product_images/260097/260097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 0.65,
+      "price_per_unit": 13.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.048,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "134050",
+      "sku_id": "134050",
+      "brand": "Gullón",
+      "display_name": "Galletas doradas con cereales Gullón 800 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/134050",
+      "thumbnail": "https://www.dia.es/product_images/134050/134050_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 4.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "20924",
+      "sku_id": "20924",
+      "brand": "Diet fibra",
+      "display_name": "Galletas con fibra sin azúcares Diet fibra 240 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/20924",
+      "thumbnail": "https://www.dia.es/product_images/20924/20924_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "458",
+      "sku_id": "458",
+      "brand": "Cuétara",
+      "display_name": "Galletas Cuétara Campurrianas 755 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/458",
+      "thumbnail": "https://www.dia.es/product_images/458/458_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 5.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.755,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285656",
+      "sku_id": "285656",
+      "brand": "Florbu",
+      "display_name": "Galletas integrales sin azúcar Florbu 350 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/285656",
+      "thumbnail": "https://www.dia.es/product_images/285656/285656_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 7.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303807",
+      "sku_id": "303807",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas sabor mantequilla sin gluten Dia Galleteca 120 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/303807",
+      "thumbnail": "https://www.dia.es/product_images/303807/303807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 13.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295589",
+      "sku_id": "295589",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Galletas de mantequilla Dia Dulce Noel 125 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/295589",
+      "thumbnail": "https://www.dia.es/product_images/295589/295589_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311420",
+      "sku_id": "311420",
+      "brand": "Florbu",
+      "display_name": "Digestive avena choco 0% azúcares añadidos Florbu 245 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/311420",
+      "thumbnail": "https://www.dia.es/product_images/311420/311420_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 12.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.245,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "100269",
+      "sku_id": "100269",
+      "brand": "Gullón",
+      "display_name": "Galletas digestive con muesli Gullón 365 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/100269",
+      "thumbnail": "https://www.dia.es/product_images/100269/100269_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.365,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283823",
+      "sku_id": "283823",
+      "brand": "Artiach",
+      "display_name": "Galletas a cucharadas con cereales y vitaminas Artiach Dinosaurus 320 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/283823",
+      "thumbnail": "https://www.dia.es/product_images/283823/283823_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 9.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "6547",
+      "sku_id": "6547",
+      "brand": "St Michel",
+      "display_name": "Galletas palets de mantequilla St Michel 150 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/6547",
+      "thumbnail": "https://www.dia.es/product_images/6547/6547_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 13.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "164754",
+      "sku_id": "164754",
+      "brand": "Gullón",
+      "display_name": "Galletas maría sin gluten Gullón 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/164754",
+      "thumbnail": "https://www.dia.es/product_images/164754/164754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312016",
+      "sku_id": "312016",
+      "brand": "Florbu",
+      "display_name": "Mini galletas digestive con chocolate negro 0% azúcares añadidos Florbu 80 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/312016",
+      "thumbnail": "https://www.dia.es/product_images/312016/312016_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 17.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307195",
+      "sku_id": "307195",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Kit galletas de jengibre y glaseado decorativo Dia Dulce Noel 211 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/307195",
+      "thumbnail": "https://www.dia.es/product_images/307195/307195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 18.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.211,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291058",
+      "sku_id": "291058",
+      "brand": "Gullón",
+      "display_name": "Mini galletas digestive con avena y chocolate Gullón 160 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/291058",
+      "thumbnail": "https://www.dia.es/product_images/291058/291058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291060",
+      "sku_id": "291060",
+      "brand": "Gullón",
+      "display_name": "Mini galletas digestive de chocolate con leche Gullón 160 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/291060",
+      "thumbnail": "https://www.dia.es/product_images/291060/291060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302575",
+      "sku_id": "302575",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas maría Dia Galleteca 200 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/302575",
+      "thumbnail": "https://www.dia.es/product_images/302575/302575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 0.34,
+      "price_per_unit": 1.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310759",
+      "sku_id": "310759",
+      "brand": "Blanco",
+      "display_name": "Pastas de almendras sin azúcar añadido Blanco 400 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/310759",
+      "thumbnail": "https://www.dia.es/product_images/310759/310759_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 7.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "64620",
+      "sku_id": "64620",
+      "brand": "Gullón",
+      "display_name": "Galletas integrales Gullón Active 280 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/64620",
+      "thumbnail": "https://www.dia.es/product_images/64620/64620_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207882",
+      "sku_id": "207882",
+      "brand": "Cuétara",
+      "display_name": "Galletas con fibra Cuétara TostaRica 760 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/207882",
+      "thumbnail": "https://www.dia.es/product_images/207882/207882_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 4.46,
+      "price_per_unit": 5.87,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.76,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304824",
+      "sku_id": "304824",
+      "brand": "Smileat",
+      "display_name": "Galletas de espelta y fruta Smileat 220 g",
+      "share_url": "https://www.dia.es/infantil/galletas-y-bolleria/p/304824",
+      "thumbnail": "https://www.dia.es/product_images/304824/304824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 4.46,
+      "price_per_unit": 20.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291095",
+      "sku_id": "291095",
+      "brand": "Gullón",
+      "display_name": "Galletas digestive avena y chocolate Gullón   150 GR",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/291095",
+      "thumbnail": "https://www.dia.es/product_images/291095/291095_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 17.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "153634",
+      "sku_id": "153634",
+      "brand": "Bicentury",
+      "display_name": "Galletas sabor yogur con limón Bicentury 160 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/153634",
+      "thumbnail": "https://www.dia.es/product_images/153634/153634_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 16.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.16,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "L2139",
+  "name": "Yogures y postres",
+  "products": [
+    {
+      "id": "265288",
+      "sku_id": "265288",
+      "brand": "Dia Láctea",
+      "display_name": "Petit de fresa y plátano Dia Láctea 6 x 50 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/265288",
+      "thumbnail": "https://www.dia.es/product_images/265288/265288_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312957",
+      "sku_id": "312957",
+      "brand": "Dia Láctea",
+      "display_name": "Petit de fresa líquido Gremlins Dia Láctea 4 x 80 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/312957",
+      "thumbnail": "https://www.dia.es/product_images/312957/312957_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 6.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274134",
+      "sku_id": "274134",
+      "brand": "Dia Láctea",
+      "display_name": "Bebida de fresa Dia Láctea 12 x 100 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/liquidos/p/274134",
+      "thumbnail": "https://www.dia.es/product_images/274134/274134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 1.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312954",
+      "sku_id": "312954",
+      "brand": "Dia Láctea",
+      "display_name": "Petit fresa Gremlins Dia Láctea 6 x 50 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/312954",
+      "thumbnail": "https://www.dia.es/product_images/312954/312954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "12679",
+      "sku_id": "12679",
+      "brand": "Danonino",
+      "display_name": "Petit de fresa Danonino 6 x 50 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/12679",
+      "thumbnail": "https://www.dia.es/product_images/12679/12679_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 5.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "83548",
+      "sku_id": "83548",
+      "brand": "Nestlé",
+      "display_name": "Postre lácteo de fresa Nestlé Yogolino 4 x 100 g",
+      "share_url": "https://www.dia.es/infantil/yogures-y-postres/p/83548",
+      "thumbnail": "https://www.dia.es/product_images/83548/83548_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 7.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203876",
+      "sku_id": "203876",
+      "brand": "Danonino",
+      "display_name": "Petit de fresa y plátano Danonino 6 x 50 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/203876",
+      "thumbnail": "https://www.dia.es/product_images/203876/203876_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 5.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "159174",
+      "sku_id": "159174",
+      "brand": "Nestlé",
+      "display_name": "Postre lácteo natural Nestlé Yogolino 4 x 100 g",
+      "share_url": "https://www.dia.es/infantil/yogures-y-postres/p/159174",
+      "thumbnail": "https://www.dia.es/product_images/159174/159174_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 7.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "220828",
+      "sku_id": "220828",
+      "brand": "Dairy for fun",
+      "display_name": "Natilla con sorpresa de chocolate y vainilla Dairy for fun 70 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/220828",
+      "thumbnail": "https://www.dia.es/product_images/220828/220828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 15.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "27687",
+      "sku_id": "27687",
+      "brand": "Nesquik",
+      "display_name": "Petit de chocolate Nesquik 6 x 60 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/postres-infantiles/p/27687",
+      "thumbnail": "https://www.dia.es/product_images/27687/27687_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 5.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50238",
+      "sku_id": "50238",
+      "brand": "Nestlé",
+      "display_name": "Postre lácteo de plátano Nestlé Yogolino 4 x 100 g",
+      "share_url": "https://www.dia.es/infantil/yogures-y-postres/p/50238",
+      "thumbnail": "https://www.dia.es/product_images/50238/50238_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 3.05,
+      "price_per_unit": 7.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132719",
+      "sku_id": "132719",
+      "brand": "Nestlé",
+      "display_name": "Yogur con Smarties Nestlé 2 x 128 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/132719",
+      "thumbnail": "https://www.dia.es/product_images/132719/132719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 7.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "131232",
+      "sku_id": "131232",
+      "brand": "Nestlé",
+      "display_name": "Yogur con trozos de KitKat Nestlé 2 x 115 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/de-sabores-y-frutas/p/131232",
+      "thumbnail": "https://www.dia.es/product_images/131232/131232_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 1.93,
+      "price_per_unit": 8.39,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "256427",
+      "sku_id": "256427",
+      "brand": "Nestlé",
+      "display_name": "Natillas Nestlé Yogolino 4 x 100 g",
+      "share_url": "https://www.dia.es/infantil/yogures-y-postres/p/256427",
+      "thumbnail": "https://www.dia.es/product_images/256427/256427_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        }
+      ],
+      "price": 3.28,
+      "price_per_unit": 8.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

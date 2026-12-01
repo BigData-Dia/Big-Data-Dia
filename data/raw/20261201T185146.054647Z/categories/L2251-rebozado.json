@@ -1,0 +1,346 @@
+{
+  "id": "L2251",
+  "name": "Rebozado",
+  "products": [
+    {
+      "id": "19199",
+      "sku_id": "19199",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Muslitos de mar MSC Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/19199",
+      "thumbnail": "https://www.dia.es/product_images/19199/19199_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 1.53,
+      "price_per_unit": 6.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41098",
+      "sku_id": "41098",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Rabas empanadas Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/41098",
+      "thumbnail": "https://www.dia.es/product_images/41098/41098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 3.24,
+      "price_per_unit": 8.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310377",
+      "sku_id": "310377",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Boquerón en tempura Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/310377",
+      "thumbnail": "https://www.dia.es/product_images/310377/310377_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 3.28,
+      "price_per_unit": 9.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307451",
+      "sku_id": "307451",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza rebozados Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/307451",
+      "thumbnail": "https://www.dia.es/product_images/307451/307451_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41097",
+      "sku_id": "41097",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Caprichos del mar Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/41097",
+      "thumbnail": "https://www.dia.es/product_images/41097/41097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 5.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293946",
+      "sku_id": "293946",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza empanados Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/293946",
+      "thumbnail": "https://www.dia.es/product_images/293946/293946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 7.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "289431",
+      "sku_id": "289431",
+      "brand": "Pescanova",
+      "display_name": "Nuggets de merluza Pescanova 360 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/289431",
+      "thumbnail": "https://www.dia.es/product_images/289431/289431_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 2.36,
+      "price_per_unit": 6.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271923",
+      "sku_id": "271923",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Chipirón enharinado Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/271923",
+      "thumbnail": "https://www.dia.es/product_images/271923/271923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 14.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312508",
+      "sku_id": "312508",
+      "brand": "Dia Al Punto",
+      "display_name": "Twister de langostinos Dia Al Punto 120 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/312508",
+      "thumbnail": "https://www.dia.es/product_images/312508/312508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 33.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291763",
+      "sku_id": "291763",
+      "brand": "Cocinarte",
+      "display_name": "Colas de gamba rebozadas Cocinarte 200 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/291763",
+      "thumbnail": "https://www.dia.es/product_images/291763/291763_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 11.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "214902",
+      "sku_id": "214902",
+      "brand": "Delfin",
+      "display_name": "Tortillitas de camarón Delfin 300 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/214902",
+      "thumbnail": "https://www.dia.es/product_images/214902/214902_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298633",
+      "sku_id": "298633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Varitas de merluza MSC Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/298633",
+      "thumbnail": "https://www.dia.es/product_images/298633/298633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 10.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5206",
+      "sku_id": "5206",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anillas a la romana Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/5206",
+      "thumbnail": "https://www.dia.es/product_images/5206/5206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 10.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312068",
+      "sku_id": "312068",
+      "brand": "Delfin",
+      "display_name": "Pescadito frito Delfin 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/312068",
+      "thumbnail": "https://www.dia.es/product_images/312068/312068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291396",
+      "sku_id": "291396",
+      "brand": "Findus",
+      "display_name": "Varitas de pescado MSC Findus 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/291396",
+      "thumbnail": "https://www.dia.es/product_images/291396/291396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309624",
+      "sku_id": "309624",
+      "brand": "Findus",
+      "display_name": "Burger de pescado MSC Findus 270 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/309624",
+      "thumbnail": "https://www.dia.es/product_images/309624/309624_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308436",
+      "sku_id": "308436",
+      "brand": "Selección de Dia",
+      "display_name": "Rabas empanadas Selección de Dia 300 g aprox.",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/308436",
+      "thumbnail": "https://www.dia.es/product_images/308436/308436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        }
+      ],
+      "price": 4.43,
+      "price_per_unit": 14.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "L2206",
+  "name": "Salchichas",
+  "products": [
+    {
+      "id": "273442",
+      "sku_id": "273442",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas frankfurt Dia Funky Frank 4 x 160 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/273442",
+      "thumbnail": "https://www.dia.es/product_images/273442/273442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 1.64,
+      "price_per_unit": 2.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "125955",
+      "sku_id": "125955",
+      "brand": "Campofrío",
+      "display_name": "Salchichas cocidas Frankfurt Campofrío 4 x 140 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/125955",
+      "thumbnail": "https://www.dia.es/product_images/125955/125955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 4.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273443",
+      "sku_id": "273443",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas frankfurt con queso Dia Funky Frank 4 x 140 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/273443",
+      "thumbnail": "https://www.dia.es/product_images/273443/273443_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 3.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312789",
+      "sku_id": "312789",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas viena de pavo Dia Funky Frank 3 x 200 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/312789",
+      "thumbnail": "https://www.dia.es/product_images/312789/312789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306349",
+      "sku_id": "306349",
+      "brand": "Elpozo",
+      "display_name": "Salchichas big classic Elpozo 3 x 200 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/306349",
+      "thumbnail": "https://www.dia.es/product_images/306349/306349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 4.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263728",
+      "sku_id": "263728",
+      "brand": "Elpozo",
+      "display_name": "Salchichas big queso Elpozo 200 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/263728",
+      "thumbnail": "https://www.dia.es/product_images/263728/263728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312797",
+      "sku_id": "312797",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas Frankfurt de pavo Dia Funky Frank 4 x 140 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/312797",
+      "thumbnail": "https://www.dia.es/product_images/312797/312797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 3.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283361",
+      "sku_id": "283361",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas Viena con queso Dia Funky Frank 3 x 200 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/283361",
+      "thumbnail": "https://www.dia.es/product_images/283361/283361_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1306",
+      "sku_id": "1306",
+      "brand": "Oscar Mayer",
+      "display_name": "Salchichas cocidas jumbo classic Oscar Mayer 350 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/1306",
+      "thumbnail": "https://www.dia.es/product_images/1306/1306_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.68,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274069",
+      "sku_id": "274069",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salchichas bockwurst Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/274069",
+      "thumbnail": "https://www.dia.es/product_images/274069/274069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 10.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283362",
+      "sku_id": "283362",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas Viena de pollo Dia Funky Frank 3 x 200 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/283362",
+      "thumbnail": "https://www.dia.es/product_images/283362/283362_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 3.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305798",
+      "sku_id": "305798",
+      "brand": "Elpozo",
+      "display_name": "Salchichas big pavo Elpozo 200 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/305798",
+      "thumbnail": "https://www.dia.es/product_images/305798/305798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303822",
+      "sku_id": "303822",
+      "brand": "Dia Funky Frank",
+      "display_name": "Salchichas grandes con queso Dia Funky Frank 330 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/303822",
+      "thumbnail": "https://www.dia.es/product_images/303822/303822_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294955",
+      "sku_id": "294955",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salchichas bratwurst Dia Selección Mundial 270 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/294955",
+      "thumbnail": "https://www.dia.es/product_images/294955/294955_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294954",
+      "sku_id": "294954",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salchichas bockwurst Dia Selección Mundial 270 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/294954",
+      "thumbnail": "https://www.dia.es/product_images/294954/294954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.07,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307052",
+      "sku_id": "307052",
+      "brand": "Casa westfalia",
+      "display_name": "Salchichas hot dog 82% Casa westfalia 150 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/307052",
+      "thumbnail": "https://www.dia.es/product_images/307052/307052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 14.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "287852",
+      "sku_id": "287852",
+      "brand": "Schara",
+      "display_name": "Salchichas Frankfurt artesanas Schara 340 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/287852",
+      "thumbnail": "https://www.dia.es/product_images/287852/287852_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 12.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "67436",
+      "sku_id": "67436",
+      "brand": "Oscar Mayer",
+      "display_name": "Salchichas cocidas jumbo con queso Oscar Mayer 350 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/67436",
+      "thumbnail": "https://www.dia.es/product_images/67436/67436_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.68,
+      "price_per_unit": 7.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "206775",
+      "sku_id": "206775",
+      "brand": "Campofrío",
+      "display_name": "Salchichas cocidas Frankfurt de pollo Campofrío 3 x 140 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/206775",
+      "thumbnail": "https://www.dia.es/product_images/206775/206775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 5.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274070",
+      "sku_id": "274070",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Salchicha alemana cocktail Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/274070",
+      "thumbnail": "https://www.dia.es/product_images/274070/274070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130057",
+      "sku_id": "130057",
+      "brand": "Meica",
+      "display_name": "Salchichas cocidas bockwurst Meica 250 g",
+      "share_url": "https://www.dia.es/charcuteria/salchichas/p/130057",
+      "thumbnail": "https://www.dia.es/product_images/130057/130057_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 19.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "id": "L2299",
+  "name": "Comida asiática",
+  "products": [
+    {
+      "id": "218533",
+      "sku_id": "218533",
+      "brand": "Dia Al Punto",
+      "display_name": "Noodles sabor pollo Dia Al Punto 65 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/218533",
+      "thumbnail": "https://www.dia.es/product_images/218533/218533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 12.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310248",
+      "sku_id": "310248",
+      "brand": "Dia Al Punto",
+      "display_name": "Gyozas de pollo con verdura Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/310248",
+      "thumbnail": "https://www.dia.es/product_images/310248/310248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 9.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274616",
+      "sku_id": "274616",
+      "brand": "Dia Al Punto",
+      "display_name": "Gyozas de langostino al teppanyaki Dia Al Punto 140 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-asiatica/p/274616",
+      "thumbnail": "https://www.dia.es/product_images/274616/274616_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 21.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298950",
+      "sku_id": "298950",
+      "brand": "Dia Al Punto",
+      "display_name": "Rollitos de primavera Dia Al Punto 280 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-asiatica/p/298950",
+      "thumbnail": "https://www.dia.es/product_images/298950/298950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310708",
+      "sku_id": "310708",
+      "brand": "Dia Al Punto",
+      "display_name": "Salteado asiático alto en proteínas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados/arroces-y-pasta/p/310708",
+      "thumbnail": "https://www.dia.es/product_images/310708/310708_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "218534",
+      "sku_id": "218534",
+      "brand": "Dia Al Punto",
+      "display_name": "Noodles sabor verduras Dia Al Punto 65 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/218534",
+      "thumbnail": "https://www.dia.es/product_images/218534/218534_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 12.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310610",
+      "sku_id": "310610",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillos de pollo marinados estilo asiático Selección de Dia 450 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/310610",
+      "thumbnail": "https://www.dia.es/product_images/310610/310610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 4.05,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308928",
+      "sku_id": "308928",
+      "brand": "Dia Al Punto",
+      "display_name": "Noodles sabor ternera Dia Al Punto 85 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/308928",
+      "thumbnail": "https://www.dia.es/product_images/308928/308928_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 9.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.085,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308833",
+      "sku_id": "308833",
+      "brand": "Dia Al Punto",
+      "display_name": "Noodles yakisoba sabor soja Dia Al Punto 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/308833",
+      "thumbnail": "https://www.dia.es/product_images/308833/308833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 12.37,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310418",
+      "sku_id": "310418",
+      "brand": "Maggi",
+      "display_name": "Noodles padthai Maggi 128 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/310418",
+      "thumbnail": "https://www.dia.es/product_images/310418/310418_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.78,
+      "price_per_unit": 13.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.128,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "160612",
+      "sku_id": "160612",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles sabor pollo Gallina Blanca Yatekomo 60 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/160612",
+      "thumbnail": "https://www.dia.es/product_images/160612/160612_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 27.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310412",
+      "sku_id": "310412",
+      "brand": "Maggi",
+      "display_name": "Ramen sabor pollo Maggi 90 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/310412",
+      "thumbnail": "https://www.dia.es/product_images/310412/310412_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 23.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310419",
+      "sku_id": "310419",
+      "brand": "Maggi",
+      "display_name": "Noodles sweet and sour Maggi 128 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/310419",
+      "thumbnail": "https://www.dia.es/product_images/310419/310419_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 13.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.128,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "266806",
+      "sku_id": "266806",
+      "brand": "Dia Al Punto",
+      "display_name": "Gyozas de pollo y verduras al teppanyaki Dia Al Punto 140 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-asiatica/p/266806",
+      "thumbnail": "https://www.dia.es/product_images/266806/266806_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 21.36,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "197611",
+      "sku_id": "197611",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles yakisoba Gallina Blanca Yatekomo 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/197611",
+      "thumbnail": "https://www.dia.es/product_images/197611/197611_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 21.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "258837",
+      "sku_id": "258837",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Noodles de arroz Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/258837",
+      "thumbnail": "https://www.dia.es/product_images/258837/258837_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 7.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "235248",
+      "sku_id": "235248",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles sabor pollo Gallina Blanca Yatekomo 2 x 60 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/235248",
+      "thumbnail": "https://www.dia.es/product_images/235248/235248_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 26.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308834",
+      "sku_id": "308834",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles sabor pollo Gallina Blanca Yatekomo 79 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/308834",
+      "thumbnail": "https://www.dia.es/product_images/308834/308834_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.14,
+      "price_per_unit": 14.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.079,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162857",
+      "sku_id": "162857",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles sabor pollo con soja Gallina Blanca Yatekomo 79 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/162857",
+      "thumbnail": "https://www.dia.es/product_images/162857/162857_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 15.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.079,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "89547",
+      "sku_id": "89547",
+      "brand": "Maggi",
+      "display_name": "Noodles sabor curry Maggi 71 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/89547",
+      "thumbnail": "https://www.dia.es/product_images/89547/89547_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.12,
+      "price_per_unit": 15.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.071,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190555",
+      "sku_id": "190555",
+      "brand": "Trevijano",
+      "display_name": "Alga wakame 100% natural Trevijano 50 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-asiatica/p/190555",
+      "thumbnail": "https://www.dia.es/product_images/190555/190555_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "127112",
+      "sku_id": "127112",
+      "brand": "Fusian",
+      "display_name": "Noodles yakisoba Fusian Maggi 120 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/127112",
+      "thumbnail": "https://www.dia.es/product_images/127112/127112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.05,
+      "price_per_unit": 17.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "176268",
+      "sku_id": "176268",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles sabor curry Gallina Blanca Yatekomo 61 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/176268",
+      "thumbnail": "https://www.dia.es/product_images/176268/176268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.62,
+      "price_per_unit": 26.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.061,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306520",
+      "sku_id": "306520",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles yakisoba sabor curry Gallina Blanca Yatekomo 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/306520",
+      "thumbnail": "https://www.dia.es/product_images/306520/306520_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 21.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "208863",
+      "sku_id": "208863",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles yakisoba sabor carne Gallina Blanca Yatekomo 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/208863",
+      "thumbnail": "https://www.dia.es/product_images/208863/208863_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 22.47,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280402",
+      "sku_id": "280402",
+      "brand": "Tiger Khan",
+      "display_name": "Noodles de arroz Tiger Khan 375 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/280402",
+      "thumbnail": "https://www.dia.es/product_images/280402/280402_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 8.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "16357",
+      "sku_id": "16357",
+      "brand": "Maggi",
+      "display_name": "Noodles sabor pollo Maggi 71 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/16357",
+      "thumbnail": "https://www.dia.es/product_images/16357/16357_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.09,
+      "price_per_unit": 15.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.071,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304107",
+      "sku_id": "304107",
+      "brand": "Gallina Blanca",
+      "display_name": "Yarroz con pollo teriyaki Gallina Blanca Yatekomo 84 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/304107",
+      "thumbnail": "https://www.dia.es/product_images/304107/304107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 23.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.084,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280340",
+      "sku_id": "280340",
+      "brand": "Tiger Khan",
+      "display_name": "Noodles tradicionales Tiger Khan 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/280340",
+      "thumbnail": "https://www.dia.es/product_images/280340/280340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 3.35,
+      "price_per_unit": 8.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314702",
+      "sku_id": "314702",
+      "brand": "La balinesa",
+      "display_name": "Salmón ahumado corte sashimi La Balinesa 100 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/ahumado-y-salazon/p/314702",
+      "thumbnail": "https://www.dia.es/product_images/314702/314702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 69.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "228642",
+      "sku_id": "228642",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles yakisoba Gallina Blanca Yatekomo 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/228642",
+      "thumbnail": "https://www.dia.es/product_images/228642/228642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 16.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "197610",
+      "sku_id": "197610",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles yakisoba sabor pollo Gallina Blanca Yatekomo 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/197610",
+      "thumbnail": "https://www.dia.es/product_images/197610/197610_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 24.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306519",
+      "sku_id": "306519",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles hot & spicy Gallina Blanca Yatekomo 60 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/306519",
+      "thumbnail": "https://www.dia.es/product_images/306519/306519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.62,
+      "price_per_unit": 27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.06,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "228641",
+      "sku_id": "228641",
+      "brand": "Gallina Blanca",
+      "display_name": "Noodles yakisoba sabor pollo Gallina Blanca Yatekomo 93 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/noodles/p/228641",
+      "thumbnail": "https://www.dia.es/product_images/228641/228641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 16.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.093,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "315374",
+      "sku_id": "315374",
+      "brand": "Exkimo",
+      "display_name": "Salmón marinado estilo teriyaki Exkimo 230 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/315374",
+      "thumbnail": "https://www.dia.es/product_images/315374/315374_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        }
+      ],
+      "price": 6.29,
+      "price_per_unit": 27.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

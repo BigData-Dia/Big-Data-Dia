@@ -1,0 +1,66 @@
+{
+  "id": "L2031",
+  "name": "Hierbas aromáticas",
+  "products": [
+    {
+      "id": "191539",
+      "sku_id": "191539",
+      "brand": null,
+      "display_name": "Perejil manojo 50 g",
+      "share_url": "https://www.dia.es/verduras/hierbas-aromaticas/p/191539",
+      "thumbnail": "https://www.dia.es/product_images/191539/191539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2031",
+          "name": "Hierbas aromáticas"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "233088",
+      "sku_id": "233088",
+      "brand": null,
+      "display_name": "Cilantro 20 g",
+      "share_url": "https://www.dia.es/verduras/hierbas-aromaticas/p/233088",
+      "thumbnail": "https://www.dia.es/product_images/233088/233088_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2031",
+          "name": "Hierbas aromáticas"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 64.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.02,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275734",
+      "sku_id": "275734",
+      "brand": null,
+      "display_name": "Hierbabuena 70 g",
+      "share_url": "https://www.dia.es/verduras/hierbas-aromaticas/p/275734",
+      "thumbnail": "https://www.dia.es/product_images/275734/275734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2031",
+          "name": "Hierbas aromáticas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 21.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.07,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

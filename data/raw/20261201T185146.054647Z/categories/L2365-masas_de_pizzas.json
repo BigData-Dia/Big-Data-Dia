@@ -1,0 +1,126 @@
+{
+  "id": "L2365",
+  "name": "Masas de pizzas",
+  "products": [
+    {
+      "id": "224127",
+      "sku_id": "224127",
+      "brand": "Dia Al Punto",
+      "display_name": "Masa fina para pizza Dia Al Punto 260 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/224127",
+      "thumbnail": "https://www.dia.es/product_images/224127/224127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        }
+      ],
+      "price": 1.02,
+      "price_per_unit": 3.92,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "203958",
+      "sku_id": "203958",
+      "brand": "Dia Al Punto",
+      "display_name": "Bases de pizza 3 unidades Dia Al Punto 420 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pizzas-y-masas/p/203958",
+      "thumbnail": "https://www.dia.es/product_images/203958/203958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 4.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "151018",
+      "sku_id": "151018",
+      "brand": "Casa Tarradellas",
+      "display_name": "Masa fina para pizza Casa Tarradellas 260 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/151018",
+      "thumbnail": "https://www.dia.es/product_images/151018/151018_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        }
+      ],
+      "price": 1.44,
+      "price_per_unit": 5.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "149268",
+      "sku_id": "149268",
+      "brand": "Buitoni",
+      "display_name": "Masa para mini pizza Buitoni 265 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/149268",
+      "thumbnail": "https://www.dia.es/product_images/149268/149268_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 7.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.265,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312600",
+      "sku_id": "312600",
+      "brand": "Casa Tarradellas",
+      "display_name": "Masa fina para pizza familiar Casa Tarradellas 400 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/312600",
+      "thumbnail": "https://www.dia.es/product_images/312600/312600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 4.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307935",
+      "sku_id": "307935",
+      "brand": "Pinsami",
+      "display_name": "Base para pizza clásica Pinsami 230 g",
+      "share_url": "https://www.dia.es/panaderia/masas-y-hojaldres/p/307935",
+      "thumbnail": "https://www.dia.es/product_images/307935/307935_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 14.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

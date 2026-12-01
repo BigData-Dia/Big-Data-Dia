@@ -1,0 +1,566 @@
+{
+  "id": "L2070",
+  "name": "Pan recién horneado",
+  "products": [
+    {
+      "id": "38109",
+      "sku_id": "38109",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra de pan Diana El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/38109",
+      "thumbnail": "https://www.dia.es/product_images/38109/38109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295264",
+      "sku_id": "295264",
+      "brand": "El Molino de Dia",
+      "display_name": "Hogaza El Molino de Dia 350 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/295264",
+      "thumbnail": "https://www.dia.es/product_images/295264/295264_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 2.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "121237",
+      "sku_id": "121237",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de picos El Molino de Dia 260 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/121237",
+      "thumbnail": "https://www.dia.es/product_images/121237/121237_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 2.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.26,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "66939",
+      "sku_id": "66939",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra de pan peregrina El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/66939",
+      "thumbnail": "https://www.dia.es/product_images/66939/66939_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262319",
+      "sku_id": "262319",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo rústico El Molino de Dia 80 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/262319",
+      "thumbnail": "https://www.dia.es/product_images/262319/262319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.29,
+      "price_per_unit": 3.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262566",
+      "sku_id": "262566",
+      "brand": "El Molino de Dia",
+      "display_name": "Baguette con semillas El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/262566",
+      "thumbnail": "https://www.dia.es/product_images/262566/262566_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 3.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57134",
+      "sku_id": "57134",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra integral de trigo El Molino de Dia 220 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/57134",
+      "thumbnail": "https://www.dia.es/product_images/57134/57134_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 3.14,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "157982",
+      "sku_id": "157982",
+      "brand": "El Molino de Dia",
+      "display_name": "Chapata El Molino de Dia 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/157982",
+      "thumbnail": "https://www.dia.es/product_images/157982/157982_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 2.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274756",
+      "sku_id": "274756",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan pepito El Molino de Dia 50 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/274756",
+      "thumbnail": "https://www.dia.es/product_images/274756/274756_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.2,
+      "price_per_unit": 4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291563",
+      "sku_id": "291563",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de centeno El Molino de Dia 450 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/291563",
+      "thumbnail": "https://www.dia.es/product_images/291563/291563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 1.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267307",
+      "sku_id": "267307",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo kaiser El Molino de Dia 65 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/267307",
+      "thumbnail": "https://www.dia.es/product_images/267307/267307_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.25,
+      "price_per_unit": 3.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.065,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "40814",
+      "sku_id": "40814",
+      "brand": "El Molino de Dia",
+      "display_name": "Baguette El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/40814",
+      "thumbnail": "https://www.dia.es/product_images/40814/40814_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.53,
+      "price_per_unit": 2.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "185169",
+      "sku_id": "185169",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan candeal grande El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/185169",
+      "thumbnail": "https://www.dia.es/product_images/185169/185169_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 2.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300469",
+      "sku_id": "300469",
+      "brand": "El Molino de Dia",
+      "display_name": "Hogaza de maiz 20% El Molino de Dia 330 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/300469",
+      "thumbnail": "https://www.dia.es/product_images/300469/300469_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 3.61,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209604",
+      "sku_id": "209604",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra 8 cereales El Molino de Dia 210 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/209604",
+      "thumbnail": "https://www.dia.es/product_images/209604/209604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 4.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274757",
+      "sku_id": "274757",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo viena integral de trigo 50% El Molino de Dia 80 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/274757",
+      "thumbnail": "https://www.dia.es/product_images/274757/274757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.29,
+      "price_per_unit": 3.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "249505",
+      "sku_id": "249505",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo con calcio y vitamina D El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/249505",
+      "thumbnail": "https://www.dia.es/product_images/249505/249505_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.39,
+      "price_per_unit": 3.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "169479",
+      "sku_id": "169479",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra de pan El Molino de Dia 125 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/169479",
+      "thumbnail": "https://www.dia.es/product_images/169479/169479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.29,
+      "price_per_unit": 2.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303328",
+      "sku_id": "303328",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo con hierro El Molino de Dia 90 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/303328",
+      "thumbnail": "https://www.dia.es/product_images/303328/303328_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.29,
+      "price_per_unit": 3.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284801",
+      "sku_id": "284801",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de horno de piedra El Molino de Dia 600 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/284801",
+      "thumbnail": "https://www.dia.es/product_images/284801/284801_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 2.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181326",
+      "sku_id": "181326",
+      "brand": "El Molino de Dia",
+      "display_name": "Bollo sevillano El Molino de Dia 115 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/181326",
+      "thumbnail": "https://www.dia.es/product_images/181326/181326_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.35,
+      "price_per_unit": 3.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.115,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262556",
+      "sku_id": "262556",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra premium El Molino de Dia 430 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/262556",
+      "thumbnail": "https://www.dia.es/product_images/262556/262556_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 2.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.43,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "117243",
+      "sku_id": "117243",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan picado andaluz El Molino de Dia 130 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/117243",
+      "thumbnail": "https://www.dia.es/product_images/117243/117243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.39,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.13,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303519",
+      "sku_id": "303519",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo con magnesio El Molino de Dia 80 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/303519",
+      "thumbnail": "https://www.dia.es/product_images/303519/303519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.29,
+      "price_per_unit": 3.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.08,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209602",
+      "sku_id": "209602",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra parisienne El Molino de Dia 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/209602",
+      "thumbnail": "https://www.dia.es/product_images/209602/209602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244719",
+      "sku_id": "244719",
+      "brand": "El Molino de Dia",
+      "display_name": "Panecillo con quinoa 1,8% El Molino de Dia 100 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/244719",
+      "thumbnail": "https://www.dia.es/product_images/244719/244719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.35,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207313",
+      "sku_id": "207313",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra con sésamo y fibra blanca El Molino de Dia 265 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/207313",
+      "thumbnail": "https://www.dia.es/product_images/207313/207313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.265,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "306635",
+      "sku_id": "306635",
+      "brand": "El Molino de Dia",
+      "display_name": "Barra de puntas El Molino de Dia 280 g",
+      "share_url": "https://www.dia.es/panaderia/pan-recien-horneado/p/306635",
+      "thumbnail": "https://www.dia.es/product_images/306635/306635_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 3.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

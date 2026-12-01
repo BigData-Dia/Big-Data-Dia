@@ -1,0 +1,186 @@
+{
+  "id": "L2105",
+  "name": "Tortillas y empanadas",
+  "products": [
+    {
+      "id": "308777",
+      "sku_id": "308777",
+      "brand": null,
+      "display_name": "Tortilla de patatas tradicional con cebolla Selección de Dia 1,3 Kg",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308777",
+      "thumbnail": "https://www.dia.es/product_images/308777/308777_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262522",
+      "sku_id": "262522",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortilla de patatas con cebolla Dia Al Punto 600 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/262522",
+      "thumbnail": "https://www.dia.es/product_images/262522/262522_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 4.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262523",
+      "sku_id": "262523",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortilla de patatas sin cebolla Dia Al Punto 600 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/262523",
+      "thumbnail": "https://www.dia.es/product_images/262523/262523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 4.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "183750",
+      "sku_id": "183750",
+      "brand": "Dia Al Punto",
+      "display_name": "Mini tortilla de patatas con cebolla Dia Al Punto 220 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/183750",
+      "thumbnail": "https://www.dia.es/product_images/183750/183750_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 6.77,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307540",
+      "sku_id": "307540",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanada de atún El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/307540",
+      "thumbnail": "https://www.dia.es/product_images/307540/307540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 7.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "196890",
+      "sku_id": "196890",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanada de pollo El Molino de Dia 120 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/196890",
+      "thumbnail": "https://www.dia.es/product_images/196890/196890_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307539",
+      "sku_id": "307539",
+      "brand": "El Molino de Dia",
+      "display_name": "Empanada de pollo cremoso El Molino de Dia 500 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/307539",
+      "thumbnail": "https://www.dia.es/product_images/307539/307539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 7.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "239160",
+      "sku_id": "239160",
+      "brand": "Palacios",
+      "display_name": "Tortilla de patatas con cebolla Palacios 650 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/239160",
+      "thumbnail": "https://www.dia.es/product_images/239160/239160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 8.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267420",
+      "sku_id": "267420",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortilla de patatas con chorizo Dia Al Punto 600 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/tortillas-y-empanadas/p/267420",
+      "thumbnail": "https://www.dia.es/product_images/267420/267420_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 6.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

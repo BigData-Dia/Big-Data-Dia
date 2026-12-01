@@ -1,0 +1,1006 @@
+{
+  "id": "L2303",
+  "name": "Mejor valorados",
+  "products": [
+    {
+      "id": "277828",
+      "sku_id": "277828",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Nachos naturales Dia Snack Maniac bolsa 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/snacks-salados/p/277828",
+      "thumbnail": "https://www.dia.es/product_images/277828/277828_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277827",
+      "sku_id": "277827",
+      "brand": "Dia Snack Maniac",
+      "display_name": "Patatas fritas artesanas Dia Snack Maniac 2 x 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/patatas-fritas/p/277827",
+      "thumbnail": "https://www.dia.es/product_images/277827/277827_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308573",
+      "sku_id": "308573",
+      "brand": null,
+      "display_name": "Espaguetis a la carbonara Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308573",
+      "thumbnail": "https://www.dia.es/product_images/308573/308573_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 8.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277913",
+      "sku_id": "277913",
+      "brand": "Selección de Dia",
+      "display_name": "Medallón de vacuno Selección de Dia 320 g aprox.",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/277913",
+      "thumbnail": "https://www.dia.es/product_images/277913/277913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 7.04,
+      "price_per_unit": 21.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "166223",
+      "sku_id": "166223",
+      "brand": "Selección de Dia",
+      "display_name": "Filete de lomo tierno marinado Selección de Dia bandeja 300 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/166223",
+      "thumbnail": "https://www.dia.es/product_images/166223/166223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147147",
+      "sku_id": "147147",
+      "brand": "Selección de Dia",
+      "display_name": "Chuletas de pavo al ajillo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pavo-y-conejo/p/147147",
+      "thumbnail": "https://www.dia.es/product_images/147147/147147_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 5.45,
+      "price_per_unit": 7.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261242",
+      "sku_id": "261242",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno y cerdo Selección de Dia 900 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/261242",
+      "thumbnail": "https://www.dia.es/product_images/261242/261242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 7.49,
+      "price_per_unit": 8.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297329",
+      "sku_id": "297329",
+      "brand": "Selección de Dia",
+      "display_name": "Albóndigas de pollo Selección de Dia 420 g",
+      "share_url": "https://www.dia.es/carnes/pollo/p/297329",
+      "thumbnail": "https://www.dia.es/product_images/297329/297329_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 9.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274390",
+      "sku_id": "274390",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Lomos de salmón Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/274390",
+      "thumbnail": "https://www.dia.es/product_images/274390/274390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 23.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288633",
+      "sku_id": "288633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Solomillo de atún MSC Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/288633",
+      "thumbnail": "https://www.dia.es/product_images/288633/288633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 17.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298040",
+      "sku_id": "298040",
+      "brand": "Selección de Dia",
+      "display_name": "Sepia Selección de Dia 400 g aprox.",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/fresco/p/298040",
+      "thumbnail": "https://www.dia.es/product_images/298040/298040_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 7.12,
+      "price_per_unit": 17.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309077",
+      "sku_id": "309077",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Panceta curada Dia Nuestra Alacena 100 g",
+      "share_url": "https://www.dia.es/charcuteria/bacon/p/309077",
+      "thumbnail": "https://www.dia.es/product_images/309077/309077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 15.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304849",
+      "sku_id": "304849",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de jamón cocido 93% duroc 50% Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-cocido/p/304849",
+      "thumbnail": "https://www.dia.es/product_images/304849/304849_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 22.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304850",
+      "sku_id": "304850",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Pétalos de pechuga de pavo 93% Dia Nuestra Alacena 90 g",
+      "share_url": "https://www.dia.es/charcuteria/pavo-y-pollo/p/304850",
+      "thumbnail": "https://www.dia.es/product_images/304850/304850_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273756",
+      "sku_id": "273756",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Mortadela Bologna I.G.P. Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273756",
+      "thumbnail": "https://www.dia.es/product_images/273756/273756_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300023",
+      "sku_id": "300023",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Taquitos de jamón curado Dia Nuestra Alacena 2 x 75 g",
+      "share_url": "https://www.dia.es/charcuteria/jamon-serrano/p/300023",
+      "thumbnail": "https://www.dia.es/product_images/300023/300023_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 14.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304700",
+      "sku_id": "304700",
+      "brand": "Dia El Cencerro",
+      "display_name": "Queso semicurado Dia El Cencerro 1 Kg aprox.",
+      "share_url": "https://www.dia.es/quesos/semicurado/p/304700",
+      "thumbnail": "https://www.dia.es/product_images/304700/304700_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 9.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11877",
+      "sku_id": "11877",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso brie Dia Selección Mundial 200 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/11877",
+      "thumbnail": "https://www.dia.es/product_images/11877/11877_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1253",
+      "sku_id": "1253",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Queso camembert Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/quesos/especialidades/p/1253",
+      "thumbnail": "https://www.dia.es/product_images/1253/1253_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 8.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "108698",
+      "sku_id": "108698",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Mozzarella fior di latte Dia Selección Mundial 125 g",
+      "share_url": "https://www.dia.es/quesos/fresco/p/108698",
+      "thumbnail": "https://www.dia.es/product_images/108698/108698_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 7.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.125,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "30479",
+      "sku_id": "30479",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza jamón y queso Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/30479",
+      "thumbnail": "https://www.dia.es/product_images/30479/30479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.41,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56444",
+      "sku_id": "56444",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza 4 quesos Dia Al Punto 390 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/56444",
+      "thumbnail": "https://www.dia.es/product_images/56444/56444_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.76,
+      "price_per_unit": 7.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304376",
+      "sku_id": "304376",
+      "brand": "Dia Al Punto",
+      "display_name": "Tequeños de queso Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304376",
+      "thumbnail": "https://www.dia.es/product_images/304376/304376_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303315",
+      "sku_id": "303315",
+      "brand": "Dia Al Punto",
+      "display_name": "Gnocchis con pollo y verduras Dia Al Punto 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303315",
+      "thumbnail": "https://www.dia.es/product_images/303315/303315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295570",
+      "sku_id": "295570",
+      "brand": "Dia Al Punto",
+      "display_name": "Ensalada wrap texas Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/verduras/ensaladas-preparadas/p/295570",
+      "thumbnail": "https://www.dia.es/product_images/295570/295570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 11.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "272833",
+      "sku_id": "272833",
+      "brand": "Dia Vegecampo",
+      "display_name": "Verduras para microondas Dia Vegecampo 300 g",
+      "share_url": "https://www.dia.es/verduras/brocoli-coliflor-y-judias-verdes/p/272833",
+      "thumbnail": "https://www.dia.es/product_images/272833/272833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "105299",
+      "sku_id": "105299",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada 4 estaciones Dia Vegecampo 200 g",
+      "share_url": "https://www.dia.es/verduras/lechugas-y-hojas-verdes/p/105299",
+      "thumbnail": "https://www.dia.es/product_images/105299/105299_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 4.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5528",
+      "sku_id": "5528",
+      "brand": "El Molino de Dia",
+      "display_name": "Picos de pan El Molino de Dia 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-rallado-tostado-y-picos/p/5528",
+      "thumbnail": "https://www.dia.es/product_images/5528/5528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 3.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "130617",
+      "sku_id": "130617",
+      "brand": "Dia Hola Cola",
+      "display_name": "Refresco de cola zero Dia Hola Cola 2 L",
+      "share_url": "https://www.dia.es/agua-y-refrescos/cola/p/130617",
+      "thumbnail": "https://www.dia.es/product_images/130617/130617_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 0.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54570P6",
+      "sku_id": "54570P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza doble malta Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/54570P6",
+      "thumbnail": "https://www.dia.es/product_images/54570P6/54570P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.18,
+      "price_per_unit": 1.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54570",
+      "sku_id": "54570",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza doble malta Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/54570",
+      "thumbnail": "https://www.dia.es/product_images/54570/54570_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.53,
+      "price_per_unit": 1.61,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "290564",
+      "sku_id": "290564",
+      "brand": "Dia Naturmundo",
+      "display_name": "Nuez pecana Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/290564",
+      "thumbnail": "https://www.dia.es/product_images/290564/290564_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 19.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275588",
+      "sku_id": "275588",
+      "brand": "Dia Naturmundo",
+      "display_name": "Almendras tostadas con piel sin sal Dia Naturmundo 200 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/275588",
+      "thumbnail": "https://www.dia.es/product_images/275588/275588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 14.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305810",
+      "sku_id": "305810",
+      "brand": "Dia Fruticampo",
+      "display_name": "Fresas congeladas Dia Fruticampo 300 g",
+      "share_url": "https://www.dia.es/frutas/frutas-congeladas/p/305810",
+      "thumbnail": "https://www.dia.es/product_images/305810/305810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 6.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274779",
+      "sku_id": "274779",
+      "brand": "Dia Naturmundo",
+      "display_name": "Arándanos rojos deshidratados Dia Naturmundo 150 g",
+      "share_url": "https://www.dia.es/aperitivos-y-frutos-secos/frutas-deshidratadas/p/274779",
+      "thumbnail": "https://www.dia.es/product_images/274779/274779_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.58,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300975",
+      "sku_id": "300975",
+      "brand": "Dia Temptation",
+      "display_name": "Chocolate relleno de avellana caramelizada y galleta Dia Temptation 100 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/chocolate-con-leche/p/300975",
+      "thumbnail": "https://www.dia.es/product_images/300975/300975_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 13.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "10410",
+      "sku_id": "10410",
+      "brand": "Dia Galleteca",
+      "display_name": "Galletas digestive con chocolate Dia Galleteca 300 g",
+      "share_url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/10410",
+      "thumbnail": "https://www.dia.es/product_images/10410/10410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 4.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308137",
+      "sku_id": "308137",
+      "brand": "Dia Arom'arte",
+      "display_name": "Café latte cappuccino Dia Arom'arte 250 ml",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/cafes-frios/p/308137",
+      "thumbnail": "https://www.dia.es/product_images/308137/308137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 3.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273824",
+      "sku_id": "273824",
+      "brand": "Dia Arom'arte",
+      "display_name": "Cápsulas de café fortissimo Dia Arom'arte 20 unidades",
+      "share_url": "https://www.dia.es/cafe-cacao-e-infusiones/capsulas-compatibles-nespresso/p/273824",
+      "thumbnail": "https://www.dia.es/product_images/273824/273824_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.8,
+      "price_per_unit": 0.19,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "115833",
+      "sku_id": "115833",
+      "brand": "Dia Láctea",
+      "display_name": "Batido de cacao 90% leche Dia Láctea 6 x 200 ml",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/batidos/p/115833",
+      "thumbnail": "https://www.dia.es/product_images/115833/115833_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 1.46,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "306303",
+      "sku_id": "306303",
+      "brand": "Dia Fidias",
+      "display_name": "Yogur griego natural ligero Dia Fidias 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/griegos/p/306303",
+      "thumbnail": "https://www.dia.es/product_images/306303/306303_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.97,
+      "price_per_unit": 1.94,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308602",
+      "sku_id": "308602",
+      "brand": "Dia Láctea",
+      "display_name": "Kéfir con arándanos Dia Láctea 4 x 125 g",
+      "share_url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/308602",
+      "thumbnail": "https://www.dia.es/product_images/308602/308602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307884",
+      "sku_id": "307884",
+      "brand": "Dia",
+      "display_name": "Huevos grandes L Dia 18 unidades",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/307884",
+      "thumbnail": "https://www.dia.es/product_images/307884/307884_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 4.39,
+      "price_per_unit": 2.93,
+      "measure_unit": "DOCENA",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "DOCENA"
+    },
+    {
+      "id": "504P6",
+      "sku_id": "504P6",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada Dia Láctea pack 6 x 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504P6",
+      "thumbnail": "https://www.dia.es/product_images/504P6/504P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 4.98,
+      "price_per_unit": 0.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "504",
+      "sku_id": "504",
+      "brand": "Dia Láctea",
+      "display_name": "Leche semidesnatada Dia Láctea 1 L",
+      "share_url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504",
+      "thumbnail": "https://www.dia.es/product_images/504/504_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 0.83,
+      "price_per_unit": 0.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "105",
+      "sku_id": "105",
+      "brand": "Dia La Almazara del Olivar",
+      "display_name": "Aceite de oliva intenso Dia La Almazara del Olivar 1 L",
+      "share_url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/105",
+      "thumbnail": "https://www.dia.es/product_images/105/105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 3.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300978",
+      "sku_id": "300978",
+      "brand": "Dia Super Paco",
+      "display_name": "Perfumador oriental Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/suavizantes-y-cuidado-de-la-ropa/p/300978",
+      "thumbnail": "https://www.dia.es/product_images/300978/300978_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 5.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "296004",
+      "sku_id": "296004",
+      "brand": "Dia La Llama",
+      "display_name": "Papel multiusos Revolution 3 capas Dia La Llama 1 unidad",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/296004",
+      "thumbnail": "https://www.dia.es/product_images/296004/296004_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 3.45,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "268410",
+      "sku_id": "268410",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Pañales pants 13-20 kg talla L Dia Planeta Bebé 20 unidades",
+      "share_url": "https://www.dia.es/infantil/panales-y-toallitas/p/268410",
+      "thumbnail": "https://www.dia.es/product_images/268410/268410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 0.29,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "296946",
+      "sku_id": "296946",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Toallitas bebé cremosas Dia Planeta Bebé 48 unidades",
+      "share_url": "https://www.dia.es/infantil/panales-y-toallitas/p/296946",
+      "thumbnail": "https://www.dia.es/product_images/296946/296946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 0.03,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

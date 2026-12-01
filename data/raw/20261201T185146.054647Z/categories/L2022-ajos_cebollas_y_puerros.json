@@ -1,0 +1,326 @@
+{
+  "id": "L2022",
+  "name": "Ajos, cebollas y puerros",
+  "products": [
+    {
+      "id": "11459",
+      "sku_id": "11459",
+      "brand": null,
+      "display_name": "Cebolla malla 1 kg",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/11459",
+      "thumbnail": "https://www.dia.es/product_images/11459/11459_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17653",
+      "sku_id": "17653",
+      "brand": null,
+      "display_name": "Ajos malla 250 g",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/17653",
+      "thumbnail": "https://www.dia.es/product_images/17653/17653_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 7.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17230",
+      "sku_id": "17230",
+      "brand": null,
+      "display_name": "Puerros 500 g",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/17230",
+      "thumbnail": "https://www.dia.es/product_images/17230/17230_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 4.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191535",
+      "sku_id": "191535",
+      "brand": null,
+      "display_name": "Cebolla malla 750 g",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/191535",
+      "thumbnail": "https://www.dia.es/product_images/191535/191535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 1.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.75,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273369",
+      "sku_id": "273369",
+      "brand": null,
+      "display_name": "Puerro unidad",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/273369",
+      "thumbnail": "https://www.dia.es/product_images/273369/273369_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 4.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "193474",
+      "sku_id": "193474",
+      "brand": null,
+      "display_name": "Cebolla malla 1.5 Kg",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/193474",
+      "thumbnail": "https://www.dia.es/product_images/193474/193474_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 1.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "51713",
+      "sku_id": "51713",
+      "brand": "Dia Vegecampo",
+      "display_name": "Cebolla troceada Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/51713",
+      "thumbnail": "https://www.dia.es/product_images/51713/51713_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 0.84,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "253954",
+      "sku_id": "253954",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ajo troceado Dia Vegecampo 150 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/253954",
+      "thumbnail": "https://www.dia.es/product_images/253954/253954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 6.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "57885",
+      "sku_id": "57885",
+      "brand": null,
+      "display_name": "Cebolla morada malla 500 g",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/57885",
+      "thumbnail": "https://www.dia.es/product_images/57885/57885_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 2.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "15437",
+      "sku_id": "15437",
+      "brand": null,
+      "display_name": "Ajo blanco malla 250 g",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/15437",
+      "thumbnail": "https://www.dia.es/product_images/15437/15437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 7.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302678",
+      "sku_id": "302678",
+      "brand": null,
+      "display_name": "Cebolla tierna unidad",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/302678",
+      "thumbnail": "https://www.dia.es/product_images/302678/302678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 0.79,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "307870",
+      "sku_id": "307870",
+      "brand": "Toptaste",
+      "display_name": "Cebolla frita Toptaste 150 g",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/307870",
+      "thumbnail": "https://www.dia.es/product_images/307870/307870_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.29,
+      "price_per_unit": 8.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "132920",
+      "sku_id": "132920",
+      "brand": null,
+      "display_name": "Cebolla dulce malla 1 Kg",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/132920",
+      "thumbnail": "https://www.dia.es/product_images/132920/132920_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311945",
+      "sku_id": "311945",
+      "brand": "Verleal",
+      "display_name": "Mezcla para sofrito Verleal 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/311945",
+      "thumbnail": "https://www.dia.es/product_images/311945/311945_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 3.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "45862",
+      "sku_id": "45862",
+      "brand": null,
+      "display_name": "Cebolla dulce granel 1.1 Kg aprox.",
+      "share_url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/45862",
+      "thumbnail": "https://www.dia.es/product_images/45862/45862_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 2.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "243337",
+      "sku_id": "243337",
+      "brand": "Findus",
+      "display_name": "Verduras para sofrito Findus 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/243337",
+      "thumbnail": "https://www.dia.es/product_images/243337/243337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        }
+      ],
+      "price": 2.93,
+      "price_per_unit": 11.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

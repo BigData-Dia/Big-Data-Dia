@@ -1,0 +1,606 @@
+{
+  "id": "L2042",
+  "name": "Arroz",
+  "products": [
+    {
+      "id": "151",
+      "sku_id": "151",
+      "brand": "Dia Arrozona",
+      "display_name": "Arroz extra Dia Arrozona 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/151",
+      "thumbnail": "https://www.dia.es/product_images/151/151_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.15,
+      "price_per_unit": 1.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5873",
+      "sku_id": "5873",
+      "brand": "Dia Arrozona",
+      "display_name": "Arroz largo Dia Arrozona 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/5873",
+      "thumbnail": "https://www.dia.es/product_images/5873/5873_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "21415",
+      "sku_id": "21415",
+      "brand": "SOS",
+      "display_name": "Arroz redondo SOS 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/21415",
+      "thumbnail": "https://www.dia.es/product_images/21415/21415_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 1.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310496",
+      "sku_id": "310496",
+      "brand": "Dia Arrozona",
+      "display_name": "Arroz redondo J.Sendra Dia Arrozona 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/310496",
+      "thumbnail": "https://www.dia.es/product_images/310496/310496_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 1.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "250021",
+      "sku_id": "250021",
+      "brand": "Dia Al Punto",
+      "display_name": "Vasos de arroz Dia Al Punto 2 x 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/250021",
+      "thumbnail": "https://www.dia.es/product_images/250021/250021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 4.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53397",
+      "sku_id": "53397",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Arroz basmati Dia Selección Mundial 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/53397",
+      "thumbnail": "https://www.dia.es/product_images/53397/53397_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 2.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "60069",
+      "sku_id": "60069",
+      "brand": "Brillante",
+      "display_name": "Vasos de arroz basmati Brillante 2 x 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/60069",
+      "thumbnail": "https://www.dia.es/product_images/60069/60069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "28809",
+      "sku_id": "28809",
+      "brand": "Dia Arrozona",
+      "display_name": "Arroz vaporizado Dia Arrozona 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/28809",
+      "thumbnail": "https://www.dia.es/product_images/28809/28809_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267141",
+      "sku_id": "267141",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz tres delicias Dia Al Punto 850 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/267141",
+      "thumbnail": "https://www.dia.es/product_images/267141/267141_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 2.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "145913",
+      "sku_id": "145913",
+      "brand": "Brillante",
+      "display_name": "Vasos de arroz integral Brillante 2 x 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/145913",
+      "thumbnail": "https://www.dia.es/product_images/145913/145913_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "28055",
+      "sku_id": "28055",
+      "brand": "Brillante",
+      "display_name": "Arroz vaporizado Brillante 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/28055",
+      "thumbnail": "https://www.dia.es/product_images/28055/28055_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142599",
+      "sku_id": "142599",
+      "brand": "Brillante",
+      "display_name": "Arroz redondo Sabroz Brillante 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/142599",
+      "thumbnail": "https://www.dia.es/product_images/142599/142599_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 2.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "61996",
+      "sku_id": "61996",
+      "brand": "Dia Arrozona",
+      "display_name": "Arroz integral Dia Arrozona 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/61996",
+      "thumbnail": "https://www.dia.es/product_images/61996/61996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 1.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310498",
+      "sku_id": "310498",
+      "brand": "Dia Al Punto",
+      "display_name": "Vasos de arroz con lentejas Dia Al Punto 2 x 150 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/310498",
+      "thumbnail": "https://www.dia.es/product_images/310498/310498_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310499",
+      "sku_id": "310499",
+      "brand": "Dia Al Punto",
+      "display_name": "Vasos de arroz integral con semillas Dia Al Punto 2 x 150 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/310499",
+      "thumbnail": "https://www.dia.es/product_images/310499/310499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303314",
+      "sku_id": "303314",
+      "brand": "Dia Al Punto",
+      "display_name": "Risotto con setas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303314",
+      "thumbnail": "https://www.dia.es/product_images/303314/303314_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264797",
+      "sku_id": "264797",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Arroz risotto Dia Selección Mundial 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/264797",
+      "thumbnail": "https://www.dia.es/product_images/264797/264797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 2.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "209073",
+      "sku_id": "209073",
+      "brand": "Brillante",
+      "display_name": "Vasos de arroz integral con quinoa Brillante 2 x 125 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/209073",
+      "thumbnail": "https://www.dia.es/product_images/209073/209073_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.56,
+      "price_per_unit": 6.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189013",
+      "sku_id": "189013",
+      "brand": "Brillante",
+      "display_name": "Vasos de arroz redondo Brillante 2 x 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/189013",
+      "thumbnail": "https://www.dia.es/product_images/189013/189013_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 6.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303313",
+      "sku_id": "303313",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz negro Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303313",
+      "thumbnail": "https://www.dia.es/product_images/303313/303313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184588",
+      "sku_id": "184588",
+      "brand": "Riso scotti",
+      "display_name": "Arroz risotto Riso scotti 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/184588",
+      "thumbnail": "https://www.dia.es/product_images/184588/184588_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 3.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282775",
+      "sku_id": "282775",
+      "brand": "Brillante",
+      "display_name": "Vasos de arroz basmati Brillante 2 x 200 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/282775",
+      "thumbnail": "https://www.dia.es/product_images/282775/282775_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 6.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "208673",
+      "sku_id": "208673",
+      "brand": "Tilda",
+      "display_name": "Arroz basmati Tilda 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/208673",
+      "thumbnail": "https://www.dia.es/product_images/208673/208673_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 3.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303311",
+      "sku_id": "303311",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz de marisco Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303311",
+      "thumbnail": "https://www.dia.es/product_images/303311/303311_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "48733",
+      "sku_id": "48733",
+      "brand": "SOS",
+      "display_name": "Arroz integral SOS 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/48733",
+      "thumbnail": "https://www.dia.es/product_images/48733/48733_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.09,
+      "price_per_unit": 2.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184583",
+      "sku_id": "184583",
+      "brand": "La fallera",
+      "display_name": "Arroz bomba La fallera 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/184583",
+      "thumbnail": "https://www.dia.es/product_images/184583/184583_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 4.71,
+      "price_per_unit": 4.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307944",
+      "sku_id": "307944",
+      "brand": "Calasparra",
+      "display_name": "Arroz redondo D.O.P. Calasparra 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/307944",
+      "thumbnail": "https://www.dia.es/product_images/307944/307944_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 3.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "147605",
+      "sku_id": "147605",
+      "brand": "Trevijano",
+      "display_name": "Risotto de hongos Trevijano 280 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/147605",
+      "thumbnail": "https://www.dia.es/product_images/147605/147605_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 12.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302621",
+      "sku_id": "302621",
+      "brand": "Dia Arrozona",
+      "display_name": "Arroz bomba Dia Arrozona 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/302621",
+      "thumbnail": "https://www.dia.es/product_images/302621/302621_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 5.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "308575",
+      "sku_id": "308575",
+      "brand": null,
+      "display_name": "Arroz de secreto ibérico y setas Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/308575",
+      "thumbnail": "https://www.dia.es/product_images/308575/308575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

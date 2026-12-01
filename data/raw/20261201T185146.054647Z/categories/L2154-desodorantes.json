@@ -1,0 +1,1286 @@
+{
+  "id": "L2154",
+  "name": "Desodorantes",
+  "products": [
+    {
+      "id": "274501",
+      "sku_id": "274501",
+      "brand": "Imaqe",
+      "display_name": "Desodorante con extracto de rosa mosqueta Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274501",
+      "thumbnail": "https://www.dia.es/product_images/274501/274501_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.83,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308142",
+      "sku_id": "308142",
+      "brand": "Sanex",
+      "display_name": "Desodorante roll-on dermo extra control Sanex pack 2 x 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308142",
+      "thumbnail": "https://www.dia.es/product_images/308142/308142_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 4.4,
+      "price_per_unit": 4.4,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274533",
+      "sku_id": "274533",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on con extracto de rosa mosqueta Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274533",
+      "thumbnail": "https://www.dia.es/product_images/274533/274533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295804",
+      "sku_id": "295804",
+      "brand": "Dove",
+      "display_name": "Desodorante advanced care original Dove 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/295804",
+      "thumbnail": "https://www.dia.es/product_images/295804/295804_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.75,
+      "price_per_unit": 1.88,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274499",
+      "sku_id": "274499",
+      "brand": "Imaqe",
+      "display_name": "Desodorante con extracto de algodón Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274499",
+      "thumbnail": "https://www.dia.es/product_images/274499/274499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 0.83,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274536",
+      "sku_id": "274536",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on invisible y antimanchas Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274536",
+      "thumbnail": "https://www.dia.es/product_images/274536/274536_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274531",
+      "sku_id": "274531",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on con extracto de algodón Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274531",
+      "thumbnail": "https://www.dia.es/product_images/274531/274531_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293785",
+      "sku_id": "293785",
+      "brand": "Dove",
+      "display_name": "Desodorante roll-on advanced care original Dove 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/293785",
+      "thumbnail": "https://www.dia.es/product_images/293785/293785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 5.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274507",
+      "sku_id": "274507",
+      "brand": "Imaqe",
+      "display_name": "Desodorante blue river Imaqe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274507",
+      "thumbnail": "https://www.dia.es/product_images/274507/274507_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274534",
+      "sku_id": "274534",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on invisible y antimanchas Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274534",
+      "thumbnail": "https://www.dia.es/product_images/274534/274534_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "160742",
+      "sku_id": "160742",
+      "brand": "Sanex",
+      "display_name": "Desodorante dermo extra control Sanex 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/160742",
+      "thumbnail": "https://www.dia.es/product_images/160742/160742_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 1.43,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "261734",
+      "sku_id": "261734",
+      "brand": "Old Spice",
+      "display_name": "Desodorante stick captain Old Spice 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/261734",
+      "thumbnail": "https://www.dia.es/product_images/261734/261734_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151874",
+      "sku_id": "151874",
+      "brand": "Byly",
+      "display_name": "Desodorante roll-on sensitive Byly 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/151874",
+      "thumbnail": "https://www.dia.es/product_images/151874/151874_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 3.7,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "101157",
+      "sku_id": "101157",
+      "brand": "Axe",
+      "display_name": "Desodorante dark temptation Axe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/101157",
+      "thumbnail": "https://www.dia.es/product_images/101157/101157_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 4.09,
+      "price_per_unit": 2.73,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308111",
+      "sku_id": "308111",
+      "brand": "Sanex",
+      "display_name": "Desodorante roll-on dermo sensitive Sanex 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308111",
+      "thumbnail": "https://www.dia.es/product_images/308111/308111_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 4.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "177453",
+      "sku_id": "177453",
+      "brand": "Axe",
+      "display_name": "Desodorante marine Axe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/177453",
+      "thumbnail": "https://www.dia.es/product_images/177453/177453_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.66,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "152211",
+      "sku_id": "152211",
+      "brand": "Nivea",
+      "display_name": "Desodorante roll-on invisible black & white Nivea Men 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/152211",
+      "thumbnail": "https://www.dia.es/product_images/152211/152211_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308124",
+      "sku_id": "308124",
+      "brand": "Sanex",
+      "display_name": "Desodorante roll-on extra control zero Sanex 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308124",
+      "thumbnail": "https://www.dia.es/product_images/308124/308124_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 4.58,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274506",
+      "sku_id": "274506",
+      "brand": "Imaqe",
+      "display_name": "Desodorante wild desert Imaqe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274506",
+      "thumbnail": "https://www.dia.es/product_images/274506/274506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "152362",
+      "sku_id": "152362",
+      "brand": "Rexona",
+      "display_name": "Desodorante invisible y antimanchas Rexona 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/152362",
+      "thumbnail": "https://www.dia.es/product_images/152362/152362_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 1.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "47702",
+      "sku_id": "47702",
+      "brand": "Rexona",
+      "display_name": "Desodorante cobalt dry Rexona Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/47702",
+      "thumbnail": "https://www.dia.es/product_images/47702/47702_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 1.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308112",
+      "sku_id": "308112",
+      "brand": "Sanex",
+      "display_name": "Desodorante roll-on dermo invisible Sanex 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308112",
+      "thumbnail": "https://www.dia.es/product_images/308112/308112_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 4.78,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274502",
+      "sku_id": "274502",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on sin sales de aluminio Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274502",
+      "thumbnail": "https://www.dia.es/product_images/274502/274502_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274535",
+      "sku_id": "274535",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on para pieles atópicas Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274535",
+      "thumbnail": "https://www.dia.es/product_images/274535/274535_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "285528",
+      "sku_id": "285528",
+      "brand": "Rexona",
+      "display_name": "Desodorante advanced protection bright bouquet Rexona 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/285528",
+      "thumbnail": "https://www.dia.es/product_images/285528/285528_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 1.71,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274587",
+      "sku_id": "274587",
+      "brand": "Imaqe",
+      "display_name": "Desodorante para pies Imaqe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274587",
+      "thumbnail": "https://www.dia.es/product_images/274587/274587_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 1.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "294009",
+      "sku_id": "294009",
+      "brand": "Rexona",
+      "display_name": "Desodorante roll-on advanced protection tropical Rexona 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/294009",
+      "thumbnail": "https://www.dia.es/product_images/294009/294009_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.72,
+      "price_per_unit": 5.44,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151592",
+      "sku_id": "151592",
+      "brand": "Nivea",
+      "display_name": "Desodorante invisible black & white Nivea Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/151592",
+      "thumbnail": "https://www.dia.es/product_images/151592/151592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 1.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "59688",
+      "sku_id": "59688",
+      "brand": "Nivea",
+      "display_name": "Desodorante dry impact Nivea Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/59688",
+      "thumbnail": "https://www.dia.es/product_images/59688/59688_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306522",
+      "sku_id": "306522",
+      "brand": "Imaqe",
+      "display_name": "Desodorante invisible y antimanchas Imaqe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/306522",
+      "thumbnail": "https://www.dia.es/product_images/306522/306522_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.24,
+      "price_per_unit": 0.83,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274537",
+      "sku_id": "274537",
+      "brand": "Imaqe",
+      "display_name": "Desodorante 0% alcohol y sales de aluminio Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274537",
+      "thumbnail": "https://www.dia.es/product_images/274537/274537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 0.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "304130",
+      "sku_id": "304130",
+      "brand": "Imaqe",
+      "display_name": "Desodorante en crema de larga duración Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/304130",
+      "thumbnail": "https://www.dia.es/product_images/304130/304130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.13,
+      "price_per_unit": 2.26,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "107597",
+      "sku_id": "107597",
+      "brand": "Rexona",
+      "display_name": "Desodorante invisible ice fresh Rexona Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/107597",
+      "thumbnail": "https://www.dia.es/product_images/107597/107597_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 1.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "160940",
+      "sku_id": "160940",
+      "brand": "Rexona",
+      "display_name": "Desodorante invisible Rexona Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/160940",
+      "thumbnail": "https://www.dia.es/product_images/160940/160940_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "151591",
+      "sku_id": "151591",
+      "brand": "Nivea",
+      "display_name": "Desodorante invisible black & white Nivea 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/151591",
+      "thumbnail": "https://www.dia.es/product_images/151591/151591_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.9,
+      "price_per_unit": 1.45,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274504",
+      "sku_id": "274504",
+      "brand": "Imaqe",
+      "display_name": "Desodorante invisible y antimanchas Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274504",
+      "thumbnail": "https://www.dia.es/product_images/274504/274504_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 0.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295805",
+      "sku_id": "295805",
+      "brand": "Dove",
+      "display_name": "Desodoranteadvanced care pepino y té verde Dove 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/295805",
+      "thumbnail": "https://www.dia.es/product_images/295805/295805_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 1.85,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274586",
+      "sku_id": "274586",
+      "brand": "Imaqe",
+      "display_name": "Desodorante en polvo para pies Imaqe 100 g",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274586",
+      "thumbnail": "https://www.dia.es/product_images/274586/274586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.55,
+      "price_per_unit": 2.55,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "308180",
+      "sku_id": "308180",
+      "brand": "Nivea",
+      "display_name": "Desodorante stick black&white invisible Nivea 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308180",
+      "thumbnail": "https://www.dia.es/product_images/308180/308180_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "172954",
+      "sku_id": "172954",
+      "brand": "Tulipán Negro",
+      "display_name": "Desodorante stick Tulipán Negro 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/172954",
+      "thumbnail": "https://www.dia.es/product_images/172954/172954_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.78,
+      "price_per_unit": 3.71,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274508",
+      "sku_id": "274508",
+      "brand": "Imaqe",
+      "display_name": "Desodorante red forest Imaqe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274508",
+      "thumbnail": "https://www.dia.es/product_images/274508/274508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "224138",
+      "sku_id": "224138",
+      "brand": "Rexona",
+      "display_name": "Desodorante advanced protection aloe vera Rexona 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/224138",
+      "thumbnail": "https://www.dia.es/product_images/224138/224138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 1.71,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274532",
+      "sku_id": "274532",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on sensible y delicado Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274532",
+      "thumbnail": "https://www.dia.es/product_images/274532/274532_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308114",
+      "sku_id": "308114",
+      "brand": "Sanex",
+      "display_name": "Desodorante roll-on active control Sanex Men 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308114",
+      "thumbnail": "https://www.dia.es/product_images/308114/308114_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 4.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "176930",
+      "sku_id": "176930",
+      "brand": "Axe",
+      "display_name": "Desodorante apollo Axe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/176930",
+      "thumbnail": "https://www.dia.es/product_images/176930/176930_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.66,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274585",
+      "sku_id": "274585",
+      "brand": "Imaqe",
+      "display_name": "Desodorante roll-on dry & protect Imaqe 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274585",
+      "thumbnail": "https://www.dia.es/product_images/274585/274585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "302803",
+      "sku_id": "302803",
+      "brand": "Imaqe",
+      "display_name": "Toallitas desodorantes Imaqe 12 unidades",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/302803",
+      "thumbnail": "https://www.dia.es/product_images/302803/302803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "271905",
+      "sku_id": "271905",
+      "brand": "Old Spice",
+      "display_name": "Desodorante stick deep sea Old Spice 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/271905",
+      "thumbnail": "https://www.dia.es/product_images/271905/271905_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 7.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "251985",
+      "sku_id": "251985",
+      "brand": "Byly",
+      "display_name": "Desodorante roll-on extreme frescor Byly 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/251985",
+      "thumbnail": "https://www.dia.es/product_images/251985/251985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.08,
+      "price_per_unit": 4.16,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "131487",
+      "sku_id": "131487",
+      "brand": "Nivea",
+      "display_name": "Desodorante roll-on invisible black & white Nivea 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/131487",
+      "thumbnail": "https://www.dia.es/product_images/131487/131487_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 4.98,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "313491",
+      "sku_id": "313491",
+      "brand": "Williams",
+      "display_name": "Desodorante stick sensitive Williams 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/313491",
+      "thumbnail": "https://www.dia.es/product_images/313491/313491_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 3.72,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "307226",
+      "sku_id": "307226",
+      "brand": "Nivea",
+      "display_name": "Desodorante roll-on black&white invisible Nivea 2 x 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/307226",
+      "thumbnail": "https://www.dia.es/product_images/307226/307226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 4.49,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "110701",
+      "sku_id": "110701",
+      "brand": "Nivea",
+      "display_name": "Desodorante roll-on dry impact Nivea men 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/110701",
+      "thumbnail": "https://www.dia.es/product_images/110701/110701_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.5,
+      "price_per_unit": 5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308110",
+      "sku_id": "308110",
+      "brand": "Sanex",
+      "display_name": "Desodorante roll-on dermo extra control Sanex 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/308110",
+      "thumbnail": "https://www.dia.es/product_images/308110/308110_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 4.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "203277",
+      "sku_id": "203277",
+      "brand": "Axe",
+      "display_name": "Desodorante black Axe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/203277",
+      "thumbnail": "https://www.dia.es/product_images/203277/203277_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.66,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306521",
+      "sku_id": "306521",
+      "brand": "Imaqe",
+      "display_name": "Desodorante dry protect Imaqe 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/306521",
+      "thumbnail": "https://www.dia.es/product_images/306521/306521_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.19,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "305335",
+      "sku_id": "305335",
+      "brand": "Rexona",
+      "display_name": "Desodorante advanced protection invisible pure Rexona 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/305335",
+      "thumbnail": "https://www.dia.es/product_images/305335/305335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.41,
+      "price_per_unit": 1.71,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "274500",
+      "sku_id": "274500",
+      "brand": "Imaqe",
+      "display_name": "Desodorante sensible y delicado Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/274500",
+      "thumbnail": "https://www.dia.es/product_images/274500/274500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 0.9,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "261733",
+      "sku_id": "261733",
+      "brand": "Old Spice",
+      "display_name": "Desodorante Captain Old Spice 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/261733",
+      "thumbnail": "https://www.dia.es/product_images/261733/261733_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 2.79,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "303747",
+      "sku_id": "303747",
+      "brand": "Lea",
+      "display_name": "Desodorante roll-on extra dry Lea 50 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/303747",
+      "thumbnail": "https://www.dia.es/product_images/303747/303747_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "220625",
+      "sku_id": "220625",
+      "brand": "Sanex",
+      "display_name": "Desodorante active control Sanex Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/220625",
+      "thumbnail": "https://www.dia.es/product_images/220625/220625_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "220624",
+      "sku_id": "220624",
+      "brand": "Sanex",
+      "display_name": "Desodorante invisible Sanex Men 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/220624",
+      "thumbnail": "https://www.dia.es/product_images/220624/220624_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "262449",
+      "sku_id": "262449",
+      "brand": "Sanex",
+      "display_name": "Desodorante dermo total protección Sanex 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/262449",
+      "thumbnail": "https://www.dia.es/product_images/262449/262449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "262448",
+      "sku_id": "262448",
+      "brand": "Sanex",
+      "display_name": "Desodorante natur protect Sanex 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/desodorantes/p/262448",
+      "thumbnail": "https://www.dia.es/product_images/262448/262448_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 1.75,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

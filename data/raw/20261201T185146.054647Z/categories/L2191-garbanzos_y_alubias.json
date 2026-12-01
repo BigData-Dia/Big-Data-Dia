@@ -1,0 +1,926 @@
+{
+  "id": "L2191",
+  "name": "Garbanzos y alubias",
+  "products": [
+    {
+      "id": "1232",
+      "sku_id": "1232",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos cocidos Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/1232",
+      "thumbnail": "https://www.dia.es/product_images/1232/1232_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1233",
+      "sku_id": "1233",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias blancas cocidas Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/1233",
+      "thumbnail": "https://www.dia.es/product_images/1233/1233_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 1.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "268896",
+      "sku_id": "268896",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos cocidos pedrosillanos Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/268896",
+      "thumbnail": "https://www.dia.es/product_images/268896/268896_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "47840",
+      "sku_id": "47840",
+      "brand": "Dia Al Punto",
+      "display_name": "Fabada asturiana Dia Al Punto 435 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/47840",
+      "thumbnail": "https://www.dia.es/product_images/47840/47840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 3.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.435,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "49694",
+      "sku_id": "49694",
+      "brand": "Dia Al Punto",
+      "display_name": "Cocido madrileño Dia Al Punto 440 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/49694",
+      "thumbnail": "https://www.dia.es/product_images/49694/49694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 4.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.44,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "155",
+      "sku_id": "155",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/155",
+      "thumbnail": "https://www.dia.es/product_images/155/155_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 2.15,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "254987",
+      "sku_id": "254987",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias pintas cocidas Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/254987",
+      "thumbnail": "https://www.dia.es/product_images/254987/254987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 3.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "135263",
+      "sku_id": "135263",
+      "brand": "Dia Vegecampo",
+      "display_name": "Judiones cocidos Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/135263",
+      "thumbnail": "https://www.dia.es/product_images/135263/135263_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 4.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "154",
+      "sku_id": "154",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias blancas Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/154",
+      "thumbnail": "https://www.dia.es/product_images/154/154_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 2.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "284017",
+      "sku_id": "284017",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos cocidos Dia Vegecampo 210 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/284017",
+      "thumbnail": "https://www.dia.es/product_images/284017/284017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 3.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "210523",
+      "sku_id": "210523",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias rojas cocidas Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/210523",
+      "thumbnail": "https://www.dia.es/product_images/210523/210523_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "156",
+      "sku_id": "156",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias pintas Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/156",
+      "thumbnail": "https://www.dia.es/product_images/156/156_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 2.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "194830",
+      "sku_id": "194830",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos pedrosillanos Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/194830",
+      "thumbnail": "https://www.dia.es/product_images/194830/194830_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.9,
+      "price_per_unit": 1.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "61318",
+      "sku_id": "61318",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias negras Dia Vegecampo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/61318",
+      "thumbnail": "https://www.dia.es/product_images/61318/61318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 2.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119818",
+      "sku_id": "119818",
+      "brand": "Dia Al Punto",
+      "display_name": "Fabada asturiana Dia Al Punto 865 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/119818",
+      "thumbnail": "https://www.dia.es/product_images/119818/119818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.85,
+      "price_per_unit": 3.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.865,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "50647",
+      "sku_id": "50647",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias blancas cocidas con verduras Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/50647",
+      "thumbnail": "https://www.dia.es/product_images/50647/50647_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 2.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304293",
+      "sku_id": "304293",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias blancas Dia Vegecampo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/304293",
+      "thumbnail": "https://www.dia.es/product_images/304293/304293_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 2.78,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283985",
+      "sku_id": "283985",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias blancas cocidas Dia Vegecampo 210 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/283985",
+      "thumbnail": "https://www.dia.es/product_images/283985/283985_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 3.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222740",
+      "sku_id": "222740",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos cocidos bajos en sal Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/222740",
+      "thumbnail": "https://www.dia.es/product_images/222740/222740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 2.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "101720",
+      "sku_id": "101720",
+      "brand": "Luengo",
+      "display_name": "Garbanzos cocidos Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/101720",
+      "thumbnail": "https://www.dia.es/product_images/101720/101720_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 3.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "73816",
+      "sku_id": "73816",
+      "brand": "Luengo",
+      "display_name": "Garbanzos Luengo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/73816",
+      "thumbnail": "https://www.dia.es/product_images/73816/73816_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 4.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "603",
+      "sku_id": "603",
+      "brand": "Litoral",
+      "display_name": "Fabada asturiana Litoral 420 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/603",
+      "thumbnail": "https://www.dia.es/product_images/603/603_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.65,
+      "price_per_unit": 6.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.42,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189861",
+      "sku_id": "189861",
+      "brand": "Litoral",
+      "display_name": "Garbanzos con espinacas Litoral 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/189861",
+      "thumbnail": "https://www.dia.es/product_images/189861/189861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.36,
+      "price_per_unit": 5.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275725",
+      "sku_id": "275725",
+      "brand": "Luengo",
+      "display_name": "Garbanzos cocidos ecológicos Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/275725",
+      "thumbnail": "https://www.dia.es/product_images/275725/275725_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "189831",
+      "sku_id": "189831",
+      "brand": "Luengo",
+      "display_name": "Garbanzos con verduras Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/189831",
+      "thumbnail": "https://www.dia.es/product_images/189831/189831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 3.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304400",
+      "sku_id": "304400",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada de garbanzos y verduras Dia Vegecampo 370 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/304400",
+      "thumbnail": "https://www.dia.es/product_images/304400/304400_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304291",
+      "sku_id": "304291",
+      "brand": "Dia Vegecampo",
+      "display_name": "Garbanzos Dia Vegecampo 500 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/304291",
+      "thumbnail": "https://www.dia.es/product_images/304291/304291_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.35,
+      "price_per_unit": 2.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53235",
+      "sku_id": "53235",
+      "brand": "La Asturiana",
+      "display_name": "Alubias blancas cocidas La Asturiana 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/53235",
+      "thumbnail": "https://www.dia.es/product_images/53235/53235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 4.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56160",
+      "sku_id": "56160",
+      "brand": "Litoral",
+      "display_name": "Fabada asturiana Litoral 850 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/56160",
+      "thumbnail": "https://www.dia.es/product_images/56160/56160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 4.89,
+      "price_per_unit": 5.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "166948",
+      "sku_id": "166948",
+      "brand": "La Asturiana",
+      "display_name": "Garbanzos cocidos La Asturiana 210 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/166948",
+      "thumbnail": "https://www.dia.es/product_images/166948/166948_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 5.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.21,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277678",
+      "sku_id": "277678",
+      "brand": "Bonduelle",
+      "display_name": "Lunch bowl de garbanzos Bonduelle 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/ensaladas-y-bowls/p/277678",
+      "thumbnail": "https://www.dia.es/product_images/277678/277678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "181432",
+      "sku_id": "181432",
+      "brand": "Luengo",
+      "display_name": "Alubias moradas Luengo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/181432",
+      "thumbnail": "https://www.dia.es/product_images/181432/181432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 4.73,
+      "price_per_unit": 4.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "102510",
+      "sku_id": "102510",
+      "brand": "Luengo",
+      "display_name": "Alubias blancas Luengo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/102510",
+      "thumbnail": "https://www.dia.es/product_images/102510/102510_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 4.08,
+      "price_per_unit": 4.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119810",
+      "sku_id": "119810",
+      "brand": "Luengo",
+      "display_name": "Alubias blancas cocidas Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/119810",
+      "thumbnail": "https://www.dia.es/product_images/119810/119810_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.31,
+      "price_per_unit": 3.28,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283986",
+      "sku_id": "283986",
+      "brand": "Dia Vegecampo",
+      "display_name": "Alubias blancas cocidas bajas en sal Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/283986",
+      "thumbnail": "https://www.dia.es/product_images/283986/283986_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 2.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304401",
+      "sku_id": "304401",
+      "brand": "Dia Vegecampo",
+      "display_name": "Ensalada de alubias y verduras Dia Vegecampo 370 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-verdura/p/304401",
+      "thumbnail": "https://www.dia.es/product_images/304401/304401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 5.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.37,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "47496",
+      "sku_id": "47496",
+      "brand": "La Asturiana",
+      "display_name": "Garbanzos cocidos La Asturiana 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/47496",
+      "thumbnail": "https://www.dia.es/product_images/47496/47496_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 4.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314391",
+      "sku_id": "314391",
+      "brand": "Goya",
+      "display_name": "Frijoles negros guisados Goya 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/314391",
+      "thumbnail": "https://www.dia.es/product_images/314391/314391_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 5.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "77561",
+      "sku_id": "77561",
+      "brand": "Luengo",
+      "display_name": "Garbanzos pedrosillanos Luengo 1 Kg",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/77561",
+      "thumbnail": "https://www.dia.es/product_images/77561/77561_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 3.66,
+      "price_per_unit": 3.66,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282305",
+      "sku_id": "282305",
+      "brand": "Luengo",
+      "display_name": "Alubias de la bañeza cocidas Luengo 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/282305",
+      "thumbnail": "https://www.dia.es/product_images/282305/282305_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 3.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "188235",
+      "sku_id": "188235",
+      "brand": "La Costeña",
+      "display_name": "Frijoles negros enteros La Costeña 560 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/188235",
+      "thumbnail": "https://www.dia.es/product_images/188235/188235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 3.59,
+      "price_per_unit": 6.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.56,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "35226",
+      "sku_id": "35226",
+      "brand": "Litoral",
+      "display_name": "Cocido madrileño Litoral 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/35226",
+      "thumbnail": "https://www.dia.es/product_images/35226/35226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 8.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "165208",
+      "sku_id": "165208",
+      "brand": "La Asturiana",
+      "display_name": "Garbanzos cocidos sin sal La Asturiana 400 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/165208",
+      "thumbnail": "https://www.dia.es/product_images/165208/165208_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 4.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309489",
+      "sku_id": "309489",
+      "brand": "Bonduelle",
+      "display_name": "Lunch bowl estilo mexicano Bonduelle 250 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/ensaladas-y-bowls/p/309489",
+      "thumbnail": "https://www.dia.es/product_images/309489/309489_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "244183",
+      "sku_id": "244183",
+      "brand": "Litoral",
+      "display_name": "Fabada asturiana reducido en sal Litoral 435 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-tradicional/p/244183",
+      "thumbnail": "https://www.dia.es/product_images/244183/244183_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 3.15,
+      "price_per_unit": 7.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.435,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312719",
+      "sku_id": "312719",
+      "brand": "Don Pedro",
+      "display_name": "Alubias blancas cocidas Don Pedro 300 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/312719",
+      "thumbnail": "https://www.dia.es/product_images/312719/312719_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 9.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "L2033",
+  "name": "Plátanos y uvas",
+  "products": [
+    {
+      "id": "42070",
+      "sku_id": "42070",
+      "brand": null,
+      "display_name": "Banana granel 900 g aprox.",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/42070",
+      "thumbnail": "https://www.dia.es/product_images/42070/42070_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 1.4,
+      "price_per_unit": 1.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11468",
+      "sku_id": "11468",
+      "brand": null,
+      "display_name": "Plátano de canarias 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/11468",
+      "thumbnail": "https://www.dia.es/product_images/11468/11468_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 3.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "2672",
+      "sku_id": "2672",
+      "brand": null,
+      "display_name": "Uva blanca sin semilla bandeja 500 g",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/2672",
+      "thumbnail": "https://www.dia.es/product_images/2672/2672_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "142776",
+      "sku_id": "142776",
+      "brand": "El afortunado",
+      "display_name": "Plátano de Canarias El afortunado 900 g aprox.",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/142776",
+      "thumbnail": "https://www.dia.es/product_images/142776/142776_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 3.14,
+      "price_per_unit": 3.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265910",
+      "sku_id": "265910",
+      "brand": null,
+      "display_name": "Uva roja sin semilla bandeja 500 g",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/265910",
+      "thumbnail": "https://www.dia.es/product_images/265910/265910_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 5.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "53584",
+      "sku_id": "53584",
+      "brand": null,
+      "display_name": "Plátano macho para freír granel 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/53584",
+      "thumbnail": "https://www.dia.es/product_images/53584/53584_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 2.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "170563",
+      "sku_id": "170563",
+      "brand": null,
+      "display_name": "Plátano bio 1 Kg aprox.",
+      "share_url": "https://www.dia.es/frutas/platanos-y-uvas/p/170563",
+      "thumbnail": "https://www.dia.es/product_images/170563/170563_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 3.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "L2274",
+  "name": "Pastas sin gluten",
+  "products": [
+    {
+      "id": "305754",
+      "sku_id": "305754",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de lenteja roja Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/305754",
+      "thumbnail": "https://www.dia.es/product_images/305754/305754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "167481",
+      "sku_id": "167481",
+      "brand": "Gallo",
+      "display_name": "Plumas sin gluten Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/167481",
+      "thumbnail": "https://www.dia.es/product_images/167481/167481_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "309984",
+      "sku_id": "309984",
+      "brand": "Gallo",
+      "display_name": "Hélices con tomate y espinacas sin gluten Gallo 450 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/309984",
+      "thumbnail": "https://www.dia.es/product_images/309984/309984_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 2.61,
+      "price_per_unit": 5.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310259",
+      "sku_id": "310259",
+      "brand": "Dia Al Diante",
+      "display_name": "Espirales 100% de garbanzo Dia Al Diante 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/310259",
+      "thumbnail": "https://www.dia.es/product_images/310259/310259_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297538",
+      "sku_id": "297538",
+      "brand": "Gallo",
+      "display_name": "Hélices 100% de garbanzo Gallo 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/297538",
+      "thumbnail": "https://www.dia.es/product_images/297538/297538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304785",
+      "sku_id": "304785",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa sin gluten Dia Al Punto 525 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/304785",
+      "thumbnail": "https://www.dia.es/product_images/304785/304785_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 4.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.525,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "277987",
+      "sku_id": "277987",
+      "brand": "Gallo",
+      "display_name": "Hélices 100% de lenteja roja Gallo 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/277987",
+      "thumbnail": "https://www.dia.es/product_images/277987/277987_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

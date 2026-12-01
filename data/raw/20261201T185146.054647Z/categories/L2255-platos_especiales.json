@@ -1,0 +1,406 @@
+{
+  "id": "L2255",
+  "name": "Platos especiales",
+  "products": [
+    {
+      "id": "303138",
+      "sku_id": "303138",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de gambón Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/303138",
+      "thumbnail": "https://www.dia.es/product_images/303138/303138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303139",
+      "sku_id": "303139",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de queso azul y cebolla caramelizada Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/303139",
+      "thumbnail": "https://www.dia.es/product_images/303139/303139_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311886",
+      "sku_id": "311886",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de boletus con trufa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/311886",
+      "thumbnail": "https://www.dia.es/product_images/311886/311886_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296392",
+      "sku_id": "296392",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de jamón ibérico Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/296392",
+      "thumbnail": "https://www.dia.es/product_images/296392/296392_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 7.11,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304788",
+      "sku_id": "304788",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de jamón Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304788",
+      "thumbnail": "https://www.dia.es/product_images/304788/304788_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 4.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304789",
+      "sku_id": "304789",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de pollo Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304789",
+      "thumbnail": "https://www.dia.es/product_images/304789/304789_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 4.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304800",
+      "sku_id": "304800",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de cocido Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304800",
+      "thumbnail": "https://www.dia.es/product_images/304800/304800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304790",
+      "sku_id": "304790",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de merluza y langostino Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304790",
+      "thumbnail": "https://www.dia.es/product_images/304790/304790_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 6.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312508",
+      "sku_id": "312508",
+      "brand": "Dia Al Punto",
+      "display_name": "Twister de langostinos Dia Al Punto 120 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/312508",
+      "thumbnail": "https://www.dia.es/product_images/312508/312508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 33.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303107",
+      "sku_id": "303107",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de cochinillo Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303107",
+      "thumbnail": "https://www.dia.es/product_images/303107/303107_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303109",
+      "sku_id": "303109",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de marisco Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303109",
+      "thumbnail": "https://www.dia.es/product_images/303109/303109_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303106",
+      "sku_id": "303106",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de foie y trufa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303106",
+      "thumbnail": "https://www.dia.es/product_images/303106/303106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293405",
+      "sku_id": "293405",
+      "brand": "Dia Al Punto",
+      "display_name": "Pimientos rellenos de bacalao MSC Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/293405",
+      "thumbnail": "https://www.dia.es/product_images/293405/293405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295183",
+      "sku_id": "295183",
+      "brand": "Dia Al Punto",
+      "display_name": "Hojaldre de salmón con crema de espinacas ASC Dia Al Punto 700 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/295183",
+      "thumbnail": "https://www.dia.es/product_images/295183/295183_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 14.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313330",
+      "sku_id": "313330",
+      "brand": "Dia Al Punto",
+      "display_name": "Gratin de patata Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313330",
+      "thumbnail": "https://www.dia.es/product_images/313330/313330_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313667",
+      "sku_id": "313667",
+      "brand": null,
+      "display_name": "Croquetones de pollo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313667",
+      "thumbnail": "https://www.dia.es/product_images/313667/313667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313666",
+      "sku_id": "313666",
+      "brand": null,
+      "display_name": "Croquetones de ibérico Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313666",
+      "thumbnail": "https://www.dia.es/product_images/313666/313666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312642",
+      "sku_id": "312642",
+      "brand": "Dia Al Punto",
+      "display_name": "Fideuá con carne y setas alta cocina Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/312642",
+      "thumbnail": "https://www.dia.es/product_images/312642/312642_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312643",
+      "sku_id": "312643",
+      "brand": "Dia Al Punto",
+      "display_name": "Fideuá de marisco alta cocina Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/312643",
+      "thumbnail": "https://www.dia.es/product_images/312643/312643_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 12.09,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312506",
+      "sku_id": "312506",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Tagliatelle al huevo con trufa Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/312506",
+      "thumbnail": "https://www.dia.es/product_images/312506/312506_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 9.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

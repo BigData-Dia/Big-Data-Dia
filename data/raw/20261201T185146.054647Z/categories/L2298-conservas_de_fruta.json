@@ -1,0 +1,286 @@
+{
+  "id": "L2298",
+  "name": "Conservas de fruta",
+  "products": [
+    {
+      "id": "1807",
+      "sku_id": "1807",
+      "brand": "Dia Fruticampo",
+      "display_name": "Piña en su jugo en rodajas Dia Fruticampo 3 x 137 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/1807",
+      "thumbnail": "https://www.dia.es/product_images/1807/1807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 2.06,
+      "price_per_unit": 5.01,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "4916",
+      "sku_id": "4916",
+      "brand": "Dia Fruticampo",
+      "display_name": "Piña en su jugo en rodajas Dia Fruticampo 490 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/4916",
+      "thumbnail": "https://www.dia.es/product_images/4916/4916_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 2.1,
+      "price_per_unit": 4.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.49,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "75604",
+      "sku_id": "75604",
+      "brand": "Dia Fruticampo",
+      "display_name": "Melocotón en almíbar Dia Fruticampo 3 x 115 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/75604",
+      "thumbnail": "https://www.dia.es/product_images/75604/75604_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 6.81,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310439",
+      "sku_id": "310439",
+      "brand": "Dia Fruticampo",
+      "display_name": "Melocotón light en almíbar Dia Fruticampo 240 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/310439",
+      "thumbnail": "https://www.dia.es/product_images/310439/310439_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 3.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "270",
+      "sku_id": "270",
+      "brand": "Dia Fruticampo",
+      "display_name": "Melocotón en almíbar Dia Fruticampo 480 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/270",
+      "thumbnail": "https://www.dia.es/product_images/270/270_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 4.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.48,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301694",
+      "sku_id": "301694",
+      "brand": "Dia Fruticampo",
+      "display_name": "Frutas variadas en almíbar Dia Fruticampo 240 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/301694",
+      "thumbnail": "https://www.dia.es/product_images/301694/301694_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 7.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297530",
+      "sku_id": "297530",
+      "brand": "Mocitos",
+      "display_name": "Uvas peladas y sin semillas Mocitos 50 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/297530",
+      "thumbnail": "https://www.dia.es/product_images/297530/297530_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 20,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.05,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305854",
+      "sku_id": "305854",
+      "brand": "Norvi",
+      "display_name": "Pera en almíbar Norvi 240 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/305854",
+      "thumbnail": "https://www.dia.es/product_images/305854/305854_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.88,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302081",
+      "sku_id": "302081",
+      "brand": "Norvi",
+      "display_name": "Piña en su jugo en trozos Norvi 270 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/302081",
+      "thumbnail": "https://www.dia.es/product_images/302081/302081_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.27,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314782",
+      "sku_id": "314782",
+      "brand": "Norvi",
+      "display_name": "Mango en almíbar Norvi 400 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/314782",
+      "thumbnail": "https://www.dia.es/product_images/314782/314782_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "30197",
+      "sku_id": "30197",
+      "brand": "Helios",
+      "display_name": "Cerezas rojas en almíbar Helios 90 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/30197",
+      "thumbnail": "https://www.dia.es/product_images/30197/30197_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 23.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.09,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305207",
+      "sku_id": "305207",
+      "brand": "Dia Fruticampo",
+      "display_name": "Melocotón en almíbar Dia Fruticampo 240 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/305207",
+      "thumbnail": "https://www.dia.es/product_images/305207/305207_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 4.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276992",
+      "sku_id": "276992",
+      "brand": "Del monte",
+      "display_name": "Piña en su jugo en rodajas Del monte 3 x 140 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/276992",
+      "thumbnail": "https://www.dia.es/product_images/276992/276992_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 4.59,
+      "price_per_unit": 10.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276991",
+      "sku_id": "276991",
+      "brand": "Del monte",
+      "display_name": "Piña en su jugo en rodajas Del monte 510 g",
+      "share_url": "https://www.dia.es/conservas-caldos-y-cremas/conservas-de-fruta/p/276991",
+      "thumbnail": "https://www.dia.es/product_images/276991/276991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.41,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.51,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

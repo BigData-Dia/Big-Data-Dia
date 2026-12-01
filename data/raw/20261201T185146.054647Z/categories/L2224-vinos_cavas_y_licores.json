@@ -1,0 +1,1226 @@
+{
+  "id": "L2224",
+  "name": "Vinos, cavas y licores",
+  "products": [
+    {
+      "id": "263404",
+      "sku_id": "263404",
+      "brand": "Castillo de Haro",
+      "display_name": "Vino tinto reserva D.O. Rioja Castillo de Haro 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/263404",
+      "thumbnail": "https://www.dia.es/product_images/263404/263404_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.79,
+      "price_per_unit": 9.05,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303019",
+      "sku_id": "303019",
+      "brand": "López de Haro",
+      "display_name": "Vino tinto reserva D.O. Rioja López de Haro 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/303019",
+      "thumbnail": "https://www.dia.es/product_images/303019/303019_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.59,
+      "price_per_unit": 10.12,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "303092",
+      "sku_id": "303092",
+      "brand": "Faustino Rivero",
+      "display_name": "Vino tinto crianza D.O. Utiel Requena Faustino Rivero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/303092",
+      "thumbnail": "https://www.dia.es/product_images/303092/303092_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "240236",
+      "sku_id": "240236",
+      "brand": "409",
+      "display_name": "Vino tinto D.O. Ribera del Duero 409 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/240236",
+      "thumbnail": "https://www.dia.es/product_images/240236/240236_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 10.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "132499",
+      "sku_id": "132499",
+      "brand": "Protos",
+      "display_name": "Vino tinto roble D.O. Ribera del Duero Protos 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/132499",
+      "thumbnail": "https://www.dia.es/product_images/132499/132499_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.9,
+      "price_per_unit": 13.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "67923",
+      "sku_id": "67923",
+      "brand": "Cvne",
+      "display_name": "Vino tinto crianza D.O. Rioja Cvne 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/67923",
+      "thumbnail": "https://www.dia.es/product_images/67923/67923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 9.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "30369",
+      "sku_id": "30369",
+      "brand": "Los molinos",
+      "display_name": "Vino tinto reserva D.O. Valdepeñas Los Molinos 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/30369",
+      "thumbnail": "https://www.dia.es/product_images/30369/30369_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "137097",
+      "sku_id": "137097",
+      "brand": "Castillo de Albai",
+      "display_name": "Vino tinto crianza D.O. Rioja Castillo de Albai 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/137097",
+      "thumbnail": "https://www.dia.es/product_images/137097/137097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 5.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312639",
+      "sku_id": "312639",
+      "brand": "Casa solis",
+      "display_name": "Vino tinto carmenere Casa Solís 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/312639",
+      "thumbnail": "https://www.dia.es/product_images/312639/312639_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 5.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293708",
+      "sku_id": "293708",
+      "brand": "Mucho Más",
+      "display_name": "Vino tinto Mucho Más 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/293708",
+      "thumbnail": "https://www.dia.es/product_images/293708/293708_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "225578",
+      "sku_id": "225578",
+      "brand": "Habla de la tierra",
+      "display_name": "Vino tinto Habla de la tierra 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/225578",
+      "thumbnail": "https://www.dia.es/product_images/225578/225578_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 8.3,
+      "price_per_unit": 11.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "176701",
+      "sku_id": "176701",
+      "brand": "Ramón Bilbao",
+      "display_name": "Vino tinto crianza D.O Rioja Ramón Bilbao 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/176701",
+      "thumbnail": "https://www.dia.es/product_images/176701/176701_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.49,
+      "price_per_unit": 12.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "134741",
+      "sku_id": "134741",
+      "brand": "Coto de Imaz",
+      "display_name": "Vino tinto reserva D.O. Rioja Coto de Imaz 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/134741",
+      "thumbnail": "https://www.dia.es/product_images/134741/134741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.95,
+      "price_per_unit": 10.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "178251",
+      "sku_id": "178251",
+      "brand": "Azpilicueta",
+      "display_name": "Vino tinto crianza D.O. Rioja Azpilicueta 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/178251",
+      "thumbnail": "https://www.dia.es/product_images/178251/178251_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 8.3,
+      "price_per_unit": 11.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "3475",
+      "sku_id": "3475",
+      "brand": "Ederra",
+      "display_name": "Vino tinto crianza D.O. Rioja Ederra 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/3475",
+      "thumbnail": "https://www.dia.es/product_images/3475/3475_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.95,
+      "price_per_unit": 10.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "282750",
+      "sku_id": "282750",
+      "brand": "Matsu",
+      "display_name": "Vino tinto D.O. Toro Matsu 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/282750",
+      "thumbnail": "https://www.dia.es/product_images/282750/282750_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.95,
+      "price_per_unit": 10.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "125351",
+      "sku_id": "125351",
+      "brand": "Marqués de Caceres",
+      "display_name": "Vino tinto crianza D.O. Rioja Marqués de Caceres 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/125351",
+      "thumbnail": "https://www.dia.es/product_images/125351/125351_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "221712",
+      "sku_id": "221712",
+      "brand": "Beronia",
+      "display_name": "Vino tinto D.O. Rioja Beronia 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/221712",
+      "thumbnail": "https://www.dia.es/product_images/221712/221712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 12.99,
+      "price_per_unit": 17.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "36194",
+      "sku_id": "36194",
+      "brand": "Beronia",
+      "display_name": "Vino tinto crianza D.O. Rioja Beronia 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/36194",
+      "thumbnail": "https://www.dia.es/product_images/36194/36194_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 10.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "176704",
+      "sku_id": "176704",
+      "brand": "Protos",
+      "display_name": "Vino tinto crianza D.O. Ribera del Duero Protos 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/176704",
+      "thumbnail": "https://www.dia.es/product_images/176704/176704_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 18.95,
+      "price_per_unit": 25.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187085",
+      "sku_id": "187085",
+      "brand": "Matarromera",
+      "display_name": "Vino tinto crianza D.O. Ribera del Duero Matarromera 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/187085",
+      "thumbnail": "https://www.dia.es/product_images/187085/187085_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 24.65,
+      "price_per_unit": 32.87,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "138540",
+      "sku_id": "138540",
+      "brand": "Altos de Tamarón",
+      "display_name": "Vino tinto reserva D.O. Ribera del Duero Altos del Tamarón 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/138540",
+      "thumbnail": "https://www.dia.es/product_images/138540/138540_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 8.39,
+      "price_per_unit": 11.19,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "177319",
+      "sku_id": "177319",
+      "brand": "Legaris",
+      "display_name": "Vino tinto roble D.O. Ribera del Duero Legaris 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/177319",
+      "thumbnail": "https://www.dia.es/product_images/177319/177319_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 10.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "169741",
+      "sku_id": "169741",
+      "brand": "Lagunilla",
+      "display_name": "Vino tinto reserva D.O. Rioja Lagunilla 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/169741",
+      "thumbnail": "https://www.dia.es/product_images/169741/169741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 10.49,
+      "price_per_unit": 13.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "282759",
+      "sku_id": "282759",
+      "brand": "Garnacha salvaje moncayo",
+      "display_name": "Vino tinto de Ribera del Queiles Garnacha salvaje Moncayo 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/282759",
+      "thumbnail": "https://www.dia.es/product_images/282759/282759_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.95,
+      "price_per_unit": 10.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "185547",
+      "sku_id": "185547",
+      "brand": "Faustino",
+      "display_name": "Vino tinto gran reserva D.O. Rioja Faustino 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/185547",
+      "thumbnail": "https://www.dia.es/product_images/185547/185547_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 15.99,
+      "price_per_unit": 21.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "64808",
+      "sku_id": "64808",
+      "brand": "Lagunilla",
+      "display_name": "Vino tinto crianza D.O. Rioja Lagunilla 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/64808",
+      "thumbnail": "https://www.dia.es/product_images/64808/64808_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.49,
+      "price_per_unit": 9.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "282757",
+      "sku_id": "282757",
+      "brand": "López de Haro",
+      "display_name": "Vino tinto crianza D.O. Rioja López de Haro 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-tinto/p/282757",
+      "thumbnail": "https://www.dia.es/product_images/282757/282757_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.95,
+      "price_per_unit": 9.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "69569",
+      "sku_id": "69569",
+      "brand": "Viña Albalí",
+      "display_name": "Vino blanco semidulce afrutado D.O. Valdepeñas Viña Albalí 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/69569",
+      "thumbnail": "https://www.dia.es/product_images/69569/69569_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 3.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "132500",
+      "sku_id": "132500",
+      "brand": "Protos",
+      "display_name": "Vino blanco verdejo D.O. Rueda Protos 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/132500",
+      "thumbnail": "https://www.dia.es/product_images/132500/132500_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272359",
+      "sku_id": "272359",
+      "brand": "Mourama",
+      "display_name": "Vino blanco albariño D.O. Rías Baixas Mourama 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/272359",
+      "thumbnail": "https://www.dia.es/product_images/272359/272359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.99,
+      "price_per_unit": 10.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "158173",
+      "sku_id": "158173",
+      "brand": "Cvne",
+      "display_name": "Vino blanco verdejo D.O. Rueda Cvne 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/158173",
+      "thumbnail": "https://www.dia.es/product_images/158173/158173_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 7.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "205914",
+      "sku_id": "205914",
+      "brand": "Beronia",
+      "display_name": "Vino blanco verdejo D.O. Rueda Beronia 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/205914",
+      "thumbnail": "https://www.dia.es/product_images/205914/205914_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.99,
+      "price_per_unit": 9.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "275278",
+      "sku_id": "275278",
+      "brand": "Habla de ti",
+      "display_name": "Vino blanco Habla de ti 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/275278",
+      "thumbnail": "https://www.dia.es/product_images/275278/275278_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 12.08,
+      "price_per_unit": 16.11,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119289",
+      "sku_id": "119289",
+      "brand": "Emina",
+      "display_name": "Vino blanco verdejo D.O. Rueda Emina 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/119289",
+      "thumbnail": "https://www.dia.es/product_images/119289/119289_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.5,
+      "price_per_unit": 8.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "247005",
+      "sku_id": "247005",
+      "brand": "Faustino Rivero",
+      "display_name": "Vino blanco albariño D.O. Rías Baixas Faustino Rivero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-blanco/p/247005",
+      "thumbnail": "https://www.dia.es/product_images/247005/247005_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 11.5,
+      "price_per_unit": 15.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263401",
+      "sku_id": "263401",
+      "brand": "Castillo de Haro",
+      "display_name": "Vino rosado D.O. Rioja Castillo de Haro 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/263401",
+      "thumbnail": "https://www.dia.es/product_images/263401/263401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 4.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312741",
+      "sku_id": "312741",
+      "brand": "Dulce María",
+      "display_name": "Vino rosado Dulce María 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/312741",
+      "thumbnail": "https://www.dia.es/product_images/312741/312741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 4.3,
+      "price_per_unit": 5.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189921",
+      "sku_id": "189921",
+      "brand": "El Coto",
+      "display_name": "Vino rosado D.O. Rioja El Coto 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/189921",
+      "thumbnail": "https://www.dia.es/product_images/189921/189921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187038",
+      "sku_id": "187038",
+      "brand": "Viñas del Vero",
+      "display_name": "Vino rosado Viñas del Vero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/187038",
+      "thumbnail": "https://www.dia.es/product_images/187038/187038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "85255",
+      "sku_id": "85255",
+      "brand": "Dante",
+      "display_name": "Vino rosado lambrusco Dante 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/85255",
+      "thumbnail": "https://www.dia.es/product_images/85255/85255_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 3.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "144629",
+      "sku_id": "144629",
+      "brand": "Flaminia",
+      "display_name": "Vino rosado lambrusco Flaminia 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/144629",
+      "thumbnail": "https://www.dia.es/product_images/144629/144629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222276",
+      "sku_id": "222276",
+      "brand": "Condominium",
+      "display_name": "Frizzante rosado Condominium 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/222276",
+      "thumbnail": "https://www.dia.es/product_images/222276/222276_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54531",
+      "sku_id": "54531",
+      "brand": "Grand Astoria",
+      "display_name": "Cava brut Grand Astoria 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/54531",
+      "thumbnail": "https://www.dia.es/product_images/54531/54531_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 4.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "116160",
+      "sku_id": "116160",
+      "brand": "Jaume Serra",
+      "display_name": "Cava brut nature Jaume Serra 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/116160",
+      "thumbnail": "https://www.dia.es/product_images/116160/116160_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "87666",
+      "sku_id": "87666",
+      "brand": "Freixenet",
+      "display_name": "Cava semiseco Freixenet Carta Nevada pack 3 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/87666",
+      "thumbnail": "https://www.dia.es/product_images/87666/87666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 7.45,
+      "price_per_unit": 12.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "84786",
+      "sku_id": "84786",
+      "brand": "Freixenet",
+      "display_name": "Cava semiseco Freixenet Carta Nevada 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/84786",
+      "thumbnail": "https://www.dia.es/product_images/84786/84786_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 8.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "137101",
+      "sku_id": "137101",
+      "brand": "Codorníu",
+      "display_name": "Cava brut nature Anna Codorníu 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/137101",
+      "thumbnail": "https://www.dia.es/product_images/137101/137101_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.59,
+      "price_per_unit": 12.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "46452",
+      "sku_id": "46452",
+      "brand": "Codorníu",
+      "display_name": "Cava brut Anna Codorníu 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/46452",
+      "thumbnail": "https://www.dia.es/product_images/46452/46452_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.95,
+      "price_per_unit": 13.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "273424",
+      "sku_id": "273424",
+      "brand": "Dia sidrallero",
+      "display_name": "Sidra espumosa Sidrallero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/273424",
+      "thumbnail": "https://www.dia.es/product_images/273424/273424_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 2.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187064",
+      "sku_id": "187064",
+      "brand": "El Gaitero",
+      "display_name": "Sidra extra El Gaitero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/187064",
+      "thumbnail": "https://www.dia.es/product_images/187064/187064_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 4.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187062",
+      "sku_id": "187062",
+      "brand": "El Gaitero",
+      "display_name": "Sidra El Gaitero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/187062",
+      "thumbnail": "https://www.dia.es/product_images/187062/187062_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 2.94,
+      "price_per_unit": 3.92,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "105395",
+      "sku_id": "105395",
+      "brand": "Champin",
+      "display_name": "Champán infantil Champín 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cavas-y-sidra/p/105395",
+      "thumbnail": "https://www.dia.es/product_images/105395/105395_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 3.62,
+      "price_per_unit": 4.83,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272408",
+      "sku_id": "272408",
+      "brand": "Mourama",
+      "display_name": "Crema de orujo Mourama 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272408",
+      "thumbnail": "https://www.dia.es/product_images/272408/272408_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.25,
+      "price_per_unit": 8.93,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "137105",
+      "sku_id": "137105",
+      "brand": "Ruavieja",
+      "display_name": "Crema de orujo Ruavieja 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/137105",
+      "thumbnail": "https://www.dia.es/product_images/137105/137105_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 15.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "7389",
+      "sku_id": "7389",
+      "brand": "Baileys",
+      "display_name": "Baileys 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/7389",
+      "thumbnail": "https://www.dia.es/product_images/7389/7389_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 14.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272409",
+      "sku_id": "272409",
+      "brand": "Mourama",
+      "display_name": "Licor de café Mourama 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272409",
+      "thumbnail": "https://www.dia.es/product_images/272409/272409_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 9.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283046",
+      "sku_id": "283046",
+      "brand": "La castellana",
+      "display_name": "Licor de crema de cacao La castellana 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/283046",
+      "thumbnail": "https://www.dia.es/product_images/283046/283046_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 15.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "272407",
+      "sku_id": "272407",
+      "brand": "Mourama",
+      "display_name": "Licor de hierbas Mourama 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/272407",
+      "thumbnail": "https://www.dia.es/product_images/272407/272407_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 8.56,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "308227",
+      "sku_id": "308227",
+      "brand": "Del mono",
+      "display_name": "Licor de hierbas Del mono 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/308227",
+      "thumbnail": "https://www.dia.es/product_images/308227/308227_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.99,
+      "price_per_unit": 14.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "248455",
+      "sku_id": "248455",
+      "brand": "Zoco",
+      "display_name": "Pacharán Zoco 70 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/248455",
+      "thumbnail": "https://www.dia.es/product_images/248455/248455_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        }
+      ],
+      "price": 9.25,
+      "price_per_unit": 13.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

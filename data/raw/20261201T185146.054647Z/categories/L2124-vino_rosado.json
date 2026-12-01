@@ -1,0 +1,266 @@
+{
+  "id": "L2124",
+  "name": "Vino rosado",
+  "products": [
+    {
+      "id": "85255",
+      "sku_id": "85255",
+      "brand": "Dante",
+      "display_name": "Vino rosado lambrusco Dante 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/85255",
+      "thumbnail": "https://www.dia.es/product_images/85255/85255_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 2.3,
+      "price_per_unit": 3.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263818",
+      "sku_id": "263818",
+      "brand": "Viña Danza",
+      "display_name": "Vino rosado D.O. Valdepeñas Viña Danza 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/263818",
+      "thumbnail": "https://www.dia.es/product_images/263818/263818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 2.25,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54991",
+      "sku_id": "54991",
+      "brand": "Peñascal",
+      "display_name": "Vino rosado Peñascal 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/54991",
+      "thumbnail": "https://www.dia.es/product_images/54991/54991_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 3.8,
+      "price_per_unit": 5.07,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "312741",
+      "sku_id": "312741",
+      "brand": "Dulce María",
+      "display_name": "Vino rosado Dulce María 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/312741",
+      "thumbnail": "https://www.dia.es/product_images/312741/312741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 4.3,
+      "price_per_unit": 5.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "189921",
+      "sku_id": "189921",
+      "brand": "El Coto",
+      "display_name": "Vino rosado D.O. Rioja El Coto 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/189921",
+      "thumbnail": "https://www.dia.es/product_images/189921/189921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 5.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "144629",
+      "sku_id": "144629",
+      "brand": "Flaminia",
+      "display_name": "Vino rosado lambrusco Flaminia 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/144629",
+      "thumbnail": "https://www.dia.es/product_images/144629/144629_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263401",
+      "sku_id": "263401",
+      "brand": "Castillo de Haro",
+      "display_name": "Vino rosado D.O. Rioja Castillo de Haro 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/263401",
+      "thumbnail": "https://www.dia.es/product_images/263401/263401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 4.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "222276",
+      "sku_id": "222276",
+      "brand": "Condominium",
+      "display_name": "Frizzante rosado Condominium 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/222276",
+      "thumbnail": "https://www.dia.es/product_images/222276/222276_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263931",
+      "sku_id": "263931",
+      "brand": "Castillo de Velasco",
+      "display_name": "Vino rosado Castillo de Velasco 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/263931",
+      "thumbnail": "https://www.dia.es/product_images/263931/263931_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 1.2,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "265820",
+      "sku_id": "265820",
+      "brand": "Pinta en Copas",
+      "display_name": "Vino rosado bobal Pinta en Copas 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/265820",
+      "thumbnail": "https://www.dia.es/product_images/265820/265820_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "187038",
+      "sku_id": "187038",
+      "brand": "Viñas del Vero",
+      "display_name": "Vino rosado Viñas del Vero 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/187038",
+      "thumbnail": "https://www.dia.es/product_images/187038/187038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "13106",
+      "sku_id": "13106",
+      "brand": "Viña Ardanche",
+      "display_name": "Vino rosado D.O. Navarra Viña Ardanche 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/13106",
+      "thumbnail": "https://www.dia.es/product_images/13106/13106_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 2.35,
+      "price_per_unit": 3.13,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "127645",
+      "sku_id": "127645",
+      "brand": "Señorío de Ondas",
+      "display_name": "Vino rosado D.O. Rioja Señorío de Ondas 75 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/vino-rosado/p/127645",
+      "thumbnail": "https://www.dia.es/product_images/127645/127645_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 3.99,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

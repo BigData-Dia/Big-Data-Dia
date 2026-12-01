@@ -1,0 +1,1266 @@
+{
+  "id": "L2115",
+  "name": "Cervezas",
+  "products": [
+    {
+      "id": "127641",
+      "sku_id": "127641",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/127641",
+      "thumbnail": "https://www.dia.es/product_images/127641/127641_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 7.2,
+      "price_per_unit": 0.91,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "192P12",
+      "sku_id": "192P12",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/192P12",
+      "thumbnail": "https://www.dia.es/product_images/192P12/192P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.84,
+      "price_per_unit": 0.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "188619",
+      "sku_id": "188619",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza Estrella Galicia pack 6 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/188619",
+      "thumbnail": "https://www.dia.es/product_images/188619/188619_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 3.21,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310216",
+      "sku_id": "310216",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza especial Dia Ramblers 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/310216",
+      "thumbnail": "https://www.dia.es/product_images/310216/310216_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.49,
+      "price_per_unit": 0.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1722",
+      "sku_id": "1722",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/1722",
+      "thumbnail": "https://www.dia.es/product_images/1722/1722_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 7.39,
+      "price_per_unit": 1.87,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "57921",
+      "sku_id": "57921",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza Estrella Galicia pack 10 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/57921",
+      "thumbnail": "https://www.dia.es/product_images/57921/57921_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 8.75,
+      "price_per_unit": 2.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "192",
+      "sku_id": "192",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/192",
+      "thumbnail": "https://www.dia.es/product_images/192/192_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.32,
+      "price_per_unit": 0.97,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "6171",
+      "sku_id": "6171",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/6171",
+      "thumbnail": "https://www.dia.es/product_images/6171/6171_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 10.69,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "132",
+      "sku_id": "132",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/132",
+      "thumbnail": "https://www.dia.es/product_images/132/132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 1.33,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "10681",
+      "sku_id": "10681",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza Estrella Galicia pack 12 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/10681",
+      "thumbnail": "https://www.dia.es/product_images/10681/10681_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 7.95,
+      "price_per_unit": 2.65,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "36797P12",
+      "sku_id": "36797P12",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza especial Dia Ramblers pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/36797P12",
+      "thumbnail": "https://www.dia.es/product_images/36797P12/36797P12_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "24285",
+      "sku_id": "24285",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza Estrella Galicia pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/24285",
+      "thumbnail": "https://www.dia.es/product_images/24285/24285_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 4.15,
+      "price_per_unit": 2.77,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5331",
+      "sku_id": "5331",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/5331",
+      "thumbnail": "https://www.dia.es/product_images/5331/5331_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "14752",
+      "sku_id": "14752",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/14752",
+      "thumbnail": "https://www.dia.es/product_images/14752/14752_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263592P6",
+      "sku_id": "263592P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers pack 6 x 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/263592P6",
+      "thumbnail": "https://www.dia.es/product_images/263592P6/263592P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 5.7,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "160602",
+      "sku_id": "160602",
+      "brand": "Amstel",
+      "display_name": "Cerveza clásica Amstel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/160602",
+      "thumbnail": "https://www.dia.es/product_images/160602/160602_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.5,
+      "price_per_unit": 1.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "228450",
+      "sku_id": "228450",
+      "brand": "Victoria",
+      "display_name": "Cerveza Victoria 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/228450",
+      "thumbnail": "https://www.dia.es/product_images/228450/228450_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.75,
+      "price_per_unit": 2.27,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "182P8",
+      "sku_id": "182P8",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas pack 8 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/182P8",
+      "thumbnail": "https://www.dia.es/product_images/182P8/182P8_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 7.12,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "115202",
+      "sku_id": "115202",
+      "brand": "Corona",
+      "display_name": "Cerveza Corona 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/115202",
+      "thumbnail": "https://www.dia.es/product_images/115202/115202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 4.08,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "36797",
+      "sku_id": "36797",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza especial Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/36797",
+      "thumbnail": "https://www.dia.es/product_images/36797/36797_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.35,
+      "price_per_unit": 1.06,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293648",
+      "sku_id": "293648",
+      "brand": "El Águila",
+      "display_name": "Cerveza dorada El Águila pack 6 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/293648",
+      "thumbnail": "https://www.dia.es/product_images/293648/293648_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.3,
+      "price_per_unit": 2.75,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "24286",
+      "sku_id": "24286",
+      "brand": "Estrella Galicia",
+      "display_name": "Cerveza Estrella Galicia 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/24286",
+      "thumbnail": "https://www.dia.es/product_images/24286/24286_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.9,
+      "price_per_unit": 2.73,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "12517P24",
+      "sku_id": "12517P24",
+      "brand": "Heineken",
+      "display_name": "Cerveza Heineken pack 24 x 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/12517P24",
+      "thumbnail": "https://www.dia.es/product_images/12517P24/12517P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 16.56,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "1552",
+      "sku_id": "1552",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/1552",
+      "thumbnail": "https://www.dia.es/product_images/1552/1552_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "119052",
+      "sku_id": "119052",
+      "brand": "Alhambra",
+      "display_name": "Cerveza lager Alhambra 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/119052",
+      "thumbnail": "https://www.dia.es/product_images/119052/119052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "186607",
+      "sku_id": "186607",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/186607",
+      "thumbnail": "https://www.dia.es/product_images/186607/186607_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 18.99,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "20958",
+      "sku_id": "20958",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/20958",
+      "thumbnail": "https://www.dia.es/product_images/20958/20958_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.46,
+      "price_per_unit": 0.92,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38340",
+      "sku_id": "38340",
+      "brand": "Amstel",
+      "display_name": "Cerveza Amstel pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/38340",
+      "thumbnail": "https://www.dia.es/product_images/38340/38340_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 9.35,
+      "price_per_unit": 2.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263592",
+      "sku_id": "263592",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza clásica Dia Ramblers 1 L",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/263592",
+      "thumbnail": "https://www.dia.es/product_images/263592/263592_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 0.95,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "38339",
+      "sku_id": "38339",
+      "brand": "Heineken",
+      "display_name": "Cerveza Heineken pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/38339",
+      "thumbnail": "https://www.dia.es/product_images/38339/38339_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 2.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "232317",
+      "sku_id": "232317",
+      "brand": "Heineken",
+      "display_name": "Cerveza Heineken pack 12 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/232317",
+      "thumbnail": "https://www.dia.es/product_images/232317/232317_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 10.56,
+      "price_per_unit": 2.67,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "291052",
+      "sku_id": "291052",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas pack 6 x 20 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/291052",
+      "thumbnail": "https://www.dia.es/product_images/291052/291052_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.73,
+      "price_per_unit": 3.11,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263304",
+      "sku_id": "263304",
+      "brand": "El Águila",
+      "display_name": "Cerveza dorada El Águila 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/263304",
+      "thumbnail": "https://www.dia.es/product_images/263304/263304_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.8,
+      "price_per_unit": 2.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "310216P4",
+      "sku_id": "310216P4",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza especial Dia Ramblers pack 4 x 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/310216P4",
+      "thumbnail": "https://www.dia.es/product_images/310216P4/310216P4_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.96,
+      "price_per_unit": 0.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300377",
+      "sku_id": "300377",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin filtrar Dia Ramblers 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/300377",
+      "thumbnail": "https://www.dia.es/product_images/300377/300377_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.45,
+      "price_per_unit": 1.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "216394",
+      "sku_id": "216394",
+      "brand": "Alhambra",
+      "display_name": "Cerveza Alhambra pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/216394",
+      "thumbnail": "https://www.dia.es/product_images/216394/216394_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5600",
+      "sku_id": "5600",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas pack 12 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/5600",
+      "thumbnail": "https://www.dia.es/product_images/5600/5600_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 8.29,
+      "price_per_unit": 2.76,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "43818",
+      "sku_id": "43818",
+      "brand": "San Miguel",
+      "display_name": "Cerveza San Miguel 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/43818",
+      "thumbnail": "https://www.dia.es/product_images/43818/43818_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.2,
+      "price_per_unit": 2.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "45210",
+      "sku_id": "45210",
+      "brand": "Budweiser",
+      "display_name": "Cerveza Budweiser 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/45210",
+      "thumbnail": "https://www.dia.es/product_images/45210/45210_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "135217",
+      "sku_id": "135217",
+      "brand": "Desperados",
+      "display_name": "Cerveza Desperados 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/135217",
+      "thumbnail": "https://www.dia.es/product_images/135217/135217_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 3.79,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "160602P24",
+      "sku_id": "160602P24",
+      "brand": "Amstel",
+      "display_name": "Cerveza clásica Amstel pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/160602P24",
+      "thumbnail": "https://www.dia.es/product_images/160602P24/160602P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 12,
+      "price_per_unit": 1.52,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "182P24",
+      "sku_id": "182P24",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/182P24",
+      "thumbnail": "https://www.dia.es/product_images/182P24/182P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 21.36,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "14745",
+      "sku_id": "14745",
+      "brand": "San Miguel",
+      "display_name": "Cerveza San Miguel pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/14745",
+      "thumbnail": "https://www.dia.es/product_images/14745/14745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.55,
+      "price_per_unit": 2.37,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "54101",
+      "sku_id": "54101",
+      "brand": "Alhambra",
+      "display_name": "Cerveza Alhambra 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/54101",
+      "thumbnail": "https://www.dia.es/product_images/54101/54101_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 2.39,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "14746",
+      "sku_id": "14746",
+      "brand": "San Miguel",
+      "display_name": "Cerveza San Miguel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/14746",
+      "thumbnail": "https://www.dia.es/product_images/14746/14746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.6,
+      "price_per_unit": 1.82,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "12517",
+      "sku_id": "12517",
+      "brand": "Heineken",
+      "display_name": "Cerveza Heineken 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/12517",
+      "thumbnail": "https://www.dia.es/product_images/12517/12517_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.69,
+      "price_per_unit": 2.09,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "182",
+      "sku_id": "182",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/182",
+      "thumbnail": "https://www.dia.es/product_images/182/182_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "678",
+      "sku_id": "678",
+      "brand": "Estrella Damm",
+      "display_name": "Cerveza Estrella Damm 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/678",
+      "thumbnail": "https://www.dia.es/product_images/678/678_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 2.7,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "5396",
+      "sku_id": "5396",
+      "brand": "Amstel",
+      "display_name": "Cerveza Amstel 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/5396",
+      "thumbnail": "https://www.dia.es/product_images/5396/5396_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.76,
+      "price_per_unit": 2.3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130559",
+      "sku_id": "130559",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/130559",
+      "thumbnail": "https://www.dia.es/product_images/130559/130559_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.21,
+      "price_per_unit": 2.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "12077",
+      "sku_id": "12077",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas 50 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/12077",
+      "thumbnail": "https://www.dia.es/product_images/12077/12077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 1.39,
+      "price_per_unit": 2.78,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293649",
+      "sku_id": "293649",
+      "brand": "El Águila",
+      "display_name": "Cerveza sin filtrar El Águila 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/293649",
+      "thumbnail": "https://www.dia.es/product_images/293649/293649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.94,
+      "price_per_unit": 2.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "271369",
+      "sku_id": "271369",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/271369",
+      "thumbnail": "https://www.dia.es/product_images/271369/271369_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.7,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "14751",
+      "sku_id": "14751",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/14751",
+      "thumbnail": "https://www.dia.es/product_images/14751/14751_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2.66,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "259406",
+      "sku_id": "259406",
+      "brand": "El Águila",
+      "display_name": "Cerveza sin filtrar El Águila 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/259406",
+      "thumbnail": "https://www.dia.es/product_images/259406/259406_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.94,
+      "price_per_unit": 2.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "64318",
+      "sku_id": "64318",
+      "brand": "Mahou",
+      "display_name": "Cerveza clásica Mahou pack 12 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/64318",
+      "thumbnail": "https://www.dia.es/product_images/64318/64318_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 7.09,
+      "price_per_unit": 2.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "181",
+      "sku_id": "181",
+      "brand": "Mahou",
+      "display_name": "Cerveza Mahou 5 Estrellas pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/181",
+      "thumbnail": "https://www.dia.es/product_images/181/181_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 4.2,
+      "price_per_unit": 2.8,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293456",
+      "sku_id": "293456",
+      "brand": "Mahou",
+      "display_name": "Cerveza sin filtrar Mahou 5 Estrellas 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/293456",
+      "thumbnail": "https://www.dia.es/product_images/293456/293456_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 3,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "228449",
+      "sku_id": "228449",
+      "brand": "Victoria",
+      "display_name": "Cerveza rubia especial Victoria pack 6 x 25 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/228449",
+      "thumbnail": "https://www.dia.es/product_images/228449/228449_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 2.57,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "300377P6",
+      "sku_id": "300377P6",
+      "brand": "Dia Ramblers",
+      "display_name": "Cerveza sin filtrar Dia Ramblers pack 6 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/300377P6",
+      "thumbnail": "https://www.dia.es/product_images/300377P6/300377P6_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 1.36,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "293649P24",
+      "sku_id": "293649P24",
+      "brand": "El águila",
+      "display_name": "Cerveza sin filtrar El aguila pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/293649P24",
+      "thumbnail": "https://www.dia.es/product_images/293649P24/293649P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 22.56,
+      "price_per_unit": 2.85,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "263304P24",
+      "sku_id": "263304P24",
+      "brand": "El águila",
+      "display_name": "Cerveza rubia dorada El aguila pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/263304P24",
+      "thumbnail": "https://www.dia.es/product_images/263304P24/263304P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 19.2,
+      "price_per_unit": 2.42,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "14746P24",
+      "sku_id": "14746P24",
+      "brand": "San Miguel",
+      "display_name": "Cerveza San Miguel pack 24 x 33 cl",
+      "share_url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/14746P24",
+      "thumbnail": "https://www.dia.es/product_images/14746P24/14746P24_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        }
+      ],
+      "price": 14.4,
+      "price_per_unit": 1.82,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}

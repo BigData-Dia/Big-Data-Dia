@@ -1,0 +1,566 @@
+{
+  "id": "L2014",
+  "name": "Cerdo",
+  "products": [
+    {
+      "id": "290996",
+      "sku_id": "290996",
+      "brand": "Selección de Dia",
+      "display_name": "Cerdo a tacos Selección de Dia 650 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/290996",
+      "thumbnail": "https://www.dia.es/product_images/290996/290996_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 5.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290994",
+      "sku_id": "290994",
+      "brand": "Selección de Dia",
+      "display_name": "Filete de cinta de lomo Selección de Dia 500 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/290994",
+      "thumbnail": "https://www.dia.es/product_images/290994/290994_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 3.6,
+      "price_per_unit": 7.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "11077",
+      "sku_id": "11077",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillo de cerdo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/11077",
+      "thumbnail": "https://www.dia.es/product_images/11077/11077_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 5.8,
+      "price_per_unit": 8.29,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310754",
+      "sku_id": "310754",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Torreznos de Soria Dia Nuestra Alacena 215 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/310754",
+      "thumbnail": "https://www.dia.es/product_images/310754/310754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 18.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.215,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "111575",
+      "sku_id": "111575",
+      "brand": "Selección de Dia",
+      "display_name": "Cinta de lomo adobada Selección de Dia 900 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/111575",
+      "thumbnail": "https://www.dia.es/product_images/111575/111575_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 6.74,
+      "price_per_unit": 7.49,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "166223",
+      "sku_id": "166223",
+      "brand": "Selección de Dia",
+      "display_name": "Filete de lomo tierno marinado Selección de Dia bandeja 300 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/166223",
+      "thumbnail": "https://www.dia.es/product_images/166223/166223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 8.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261238",
+      "sku_id": "261238",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de cerdo Selección de Dia 500 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/261238",
+      "thumbnail": "https://www.dia.es/product_images/261238/261238_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 5.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273359",
+      "sku_id": "273359",
+      "brand": "Selección de Dia",
+      "display_name": "Chorizo oreado Selección de Dia 340 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/273359",
+      "thumbnail": "https://www.dia.es/product_images/273359/273359_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 7.91,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.34,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260861",
+      "sku_id": "260861",
+      "brand": "Selección de Dia",
+      "display_name": "Chuleta de aguja de cerdo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/260861",
+      "thumbnail": "https://www.dia.es/product_images/260861/260861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 5.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "113270",
+      "sku_id": "113270",
+      "brand": "Elpozo",
+      "display_name": "Escalopín de lomo marinado Elpozo Extratiernos 600 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/113270",
+      "thumbnail": "https://www.dia.es/product_images/113270/113270_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 6.65,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "112150",
+      "sku_id": "112150",
+      "brand": "Selección de Dia",
+      "display_name": "Longaniza sin tripa Selección de Dia 325 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/112150",
+      "thumbnail": "https://www.dia.es/product_images/112150/112150_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.12,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.325,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "260899",
+      "sku_id": "260899",
+      "brand": "Selección de Dia",
+      "display_name": "Filetes de cabeza de lomo de cerdo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/260899",
+      "thumbnail": "https://www.dia.es/product_images/260899/260899_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 4.82,
+      "price_per_unit": 6.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271754",
+      "sku_id": "271754",
+      "brand": "Selección de Dia",
+      "display_name": "Albóndigas de cerdo Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/271754",
+      "thumbnail": "https://www.dia.es/product_images/271754/271754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 6.23,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "144690",
+      "sku_id": "144690",
+      "brand": "Selección de Dia",
+      "display_name": "Secreto de cerdo Selección de Dia 600 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/144690",
+      "thumbnail": "https://www.dia.es/product_images/144690/144690_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 4.07,
+      "price_per_unit": 6.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "134262",
+      "sku_id": "134262",
+      "brand": "Selección de Dia",
+      "display_name": "Costillas de cerdo Selección de Dia 1.1 Kg aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/134262",
+      "thumbnail": "https://www.dia.es/product_images/134262/134262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 6.59,
+      "price_per_unit": 5.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.1,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "32912",
+      "sku_id": "32912",
+      "brand": "Selección de Dia",
+      "display_name": "Chistorra de Navarra Selección de Dia 220 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/32912",
+      "thumbnail": "https://www.dia.es/product_images/32912/32912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 7.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "282904",
+      "sku_id": "282904",
+      "brand": "Selección de Dia",
+      "display_name": "Longaniza fresca Selección de Dia 350 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/282904",
+      "thumbnail": "https://www.dia.es/product_images/282904/282904_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 6.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290997",
+      "sku_id": "290997",
+      "brand": "Selección de Dia",
+      "display_name": "Panceta de cerdo Selección de Dia 650 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/290997",
+      "thumbnail": "https://www.dia.es/product_images/290997/290997_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 3.76,
+      "price_per_unit": 5.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "291164",
+      "sku_id": "291164",
+      "brand": "Selección de Dia",
+      "display_name": "Costillas troceadas de cerdo Selección de Dia 550 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/291164",
+      "thumbnail": "https://www.dia.es/product_images/291164/291164_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 8.19,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.55,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "124801",
+      "sku_id": "124801",
+      "brand": "Selección de Dia",
+      "display_name": "Morcilla de Burgos Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/124801",
+      "thumbnail": "https://www.dia.es/product_images/124801/124801_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 5.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "290992",
+      "sku_id": "290992",
+      "brand": "Selección de Dia",
+      "display_name": "Chuletas de cerdo Selección de Dia 700 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/290992",
+      "thumbnail": "https://www.dia.es/product_images/290992/290992_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 4.82,
+      "price_per_unit": 6.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "159422",
+      "sku_id": "159422",
+      "brand": "Vallina",
+      "display_name": "Compango asturiano Vallina 250 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/159422",
+      "thumbnail": "https://www.dia.es/product_images/159422/159422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 10.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "261242",
+      "sku_id": "261242",
+      "brand": "Selección de Dia",
+      "display_name": "Carne picada de vacuno y cerdo Selección de Dia 900 g",
+      "share_url": "https://www.dia.es/carnes/vacuno/p/261242",
+      "thumbnail": "https://www.dia.es/product_images/261242/261242_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 7.49,
+      "price_per_unit": 8.32,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "164337",
+      "sku_id": "164337",
+      "brand": "Selección de Dia",
+      "display_name": "Lomo de cerdo adobado Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/164337",
+      "thumbnail": "https://www.dia.es/product_images/164337/164337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "305618",
+      "sku_id": "305618",
+      "brand": "Selección de Dia",
+      "display_name": "Lomo de cerdo empanado Selección de Dia 450 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/305618",
+      "thumbnail": "https://www.dia.es/product_images/305618/305618_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 3.91,
+      "price_per_unit": 8.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "162621",
+      "sku_id": "162621",
+      "brand": "Selección de Dia",
+      "display_name": "Lomo de cerdo al ajillo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/162621",
+      "thumbnail": "https://www.dia.es/product_images/162621/162621_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 8.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288011",
+      "sku_id": "288011",
+      "brand": "Selección de Dia",
+      "display_name": "Chuletas sajonia Selección de Dia 450 g aprox.",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/288011",
+      "thumbnail": "https://www.dia.es/product_images/288011/288011_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 4.41,
+      "price_per_unit": 9.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313454",
+      "sku_id": "313454",
+      "brand": "Selección de Dia",
+      "display_name": "Costillar de cochinillo preasado Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/313454",
+      "thumbnail": "https://www.dia.es/product_images/313454/313454_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        }
+      ],
+      "price": 12.95,
+      "price_per_unit": 32.38,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

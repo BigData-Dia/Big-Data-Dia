@@ -1,0 +1,146 @@
+{
+  "id": "L2029",
+  "name": "Setas y champiñones",
+  "products": [
+    {
+      "id": "271527",
+      "sku_id": "271527",
+      "brand": null,
+      "display_name": "Champiñón entero bandeja 250 g",
+      "share_url": "https://www.dia.es/verduras/setas-y-champinones/p/271527",
+      "thumbnail": "https://www.dia.es/product_images/271527/271527_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 1.11,
+      "price_per_unit": 4.44,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "84650",
+      "sku_id": "84650",
+      "brand": "Dia Vegecampo",
+      "display_name": "Mezcla de setas Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/84650",
+      "thumbnail": "https://www.dia.es/product_images/84650/84650_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 1.43,
+      "price_per_unit": 3.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "191184",
+      "sku_id": "191184",
+      "brand": null,
+      "display_name": "Champiñón laminado bandeja 250 g",
+      "share_url": "https://www.dia.es/verduras/setas-y-champinones/p/191184",
+      "thumbnail": "https://www.dia.es/product_images/191184/191184_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 6.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "13337",
+      "sku_id": "13337",
+      "brand": null,
+      "display_name": "Seta ostra bandeja 200 g",
+      "share_url": "https://www.dia.es/verduras/setas-y-champinones/p/13337",
+      "thumbnail": "https://www.dia.es/product_images/13337/13337_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 8.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "190874",
+      "sku_id": "190874",
+      "brand": null,
+      "display_name": "Champiñón portobello bandeja 250 g",
+      "share_url": "https://www.dia.es/verduras/setas-y-champinones/p/190874",
+      "thumbnail": "https://www.dia.es/product_images/190874/190874_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 7.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307912",
+      "sku_id": "307912",
+      "brand": null,
+      "display_name": "Champiñón grande bandeja 390 g",
+      "share_url": "https://www.dia.es/verduras/setas-y-champinones/p/307912",
+      "thumbnail": "https://www.dia.es/product_images/307912/307912_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 6.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41515",
+      "sku_id": "41515",
+      "brand": "Findus",
+      "display_name": "Menestra de la huerta Findus 650 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/41515",
+      "thumbnail": "https://www.dia.es/product_images/41515/41515_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.65,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

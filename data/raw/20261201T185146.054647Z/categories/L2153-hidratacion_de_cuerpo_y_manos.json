@@ -1,0 +1,566 @@
+{
+  "id": "L2153",
+  "name": "Hidratación de cuerpo y manos",
+  "products": [
+    {
+      "id": "293729",
+      "sku_id": "293729",
+      "brand": "Imaqe",
+      "display_name": "Body milk nutritivo almendras y prebióticos Imaqe 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293729",
+      "thumbnail": "https://www.dia.es/product_images/293729/293729_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306384",
+      "sku_id": "306384",
+      "brand": "Imaqe",
+      "display_name": "Crema de manos nutritiva karité Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/306384",
+      "thumbnail": "https://www.dia.es/product_images/306384/306384_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 1.73,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293728",
+      "sku_id": "293728",
+      "brand": "Imaqe",
+      "display_name": "Body milk hidratante aloe vera y ácido hialurónico Imaqe 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293728",
+      "thumbnail": "https://www.dia.es/product_images/293728/293728_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308332",
+      "sku_id": "308332",
+      "brand": "Imaqe",
+      "display_name": "Crema de manos hidratante flor de verbena Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/308332",
+      "thumbnail": "https://www.dia.es/product_images/308332/308332_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 1.49,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293730",
+      "sku_id": "293730",
+      "brand": "Imaqe",
+      "display_name": "Body milk reafirmante con vitamina C y Q10 Dia Imaqe 400 ml Imaqe 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293730",
+      "thumbnail": "https://www.dia.es/product_images/293730/293730_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231215",
+      "sku_id": "231215",
+      "brand": "Instituto Español",
+      "display_name": "Crema reparadora con urea formato viaje Instituto Español 40 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/231215",
+      "thumbnail": "https://www.dia.es/product_images/231215/231215_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 2.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "154437",
+      "sku_id": "154437",
+      "brand": "Lactovit",
+      "display_name": "Leche corporal reparadora Lactovit Lactourea 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/154437",
+      "thumbnail": "https://www.dia.es/product_images/154437/154437_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 1.05,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "823",
+      "sku_id": "823",
+      "brand": "Nivea",
+      "display_name": "Crema corporal hidratante Nivea 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/823",
+      "thumbnail": "https://www.dia.es/product_images/823/823_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 4.5,
+      "price_per_unit": 1.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "278741",
+      "sku_id": "278741",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Aceite corporal Dia Planeta Bebé 500 ml",
+      "share_url": "https://www.dia.es/infantil/higiene-y-cuidado/p/278741",
+      "thumbnail": "https://www.dia.es/product_images/278741/278741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 0.46,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "231195",
+      "sku_id": "231195",
+      "brand": "Instituto Español",
+      "display_name": "Crema reparadora con urea Instituto Español 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/231195",
+      "thumbnail": "https://www.dia.es/product_images/231195/231195_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 3.95,
+      "price_per_unit": 0.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "288243",
+      "sku_id": "288243",
+      "brand": "Nivea",
+      "display_name": "Loción corporal hidratante express Nivea 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/288243",
+      "thumbnail": "https://www.dia.es/product_images/288243/288243_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 1.12,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293732",
+      "sku_id": "293732",
+      "brand": "Imaqe",
+      "display_name": "Crema corporal regeneradora rosa mosqueta y colágeno Imaqe 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293732",
+      "thumbnail": "https://www.dia.es/product_images/293732/293732_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 1.04,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "310356",
+      "sku_id": "310356",
+      "brand": "Nivea",
+      "display_name": "Crema de manos hidratante con aceite de oliva Nivea 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/310356",
+      "thumbnail": "https://www.dia.es/product_images/310356/310356_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "110008",
+      "sku_id": "110008",
+      "brand": "Nivea",
+      "display_name": "Crema corporal hidratante refrescante soft Nivea 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/110008",
+      "thumbnail": "https://www.dia.es/product_images/110008/110008_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293746",
+      "sku_id": "293746",
+      "brand": "Imaqe",
+      "display_name": "Aceite corporal natural anticelulítico ecocert Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293746",
+      "thumbnail": "https://www.dia.es/product_images/293746/293746_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 2.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290031",
+      "sku_id": "290031",
+      "brand": "Imaqe",
+      "display_name": "Crema de manos hidratante y recuperadora Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/290031",
+      "thumbnail": "https://www.dia.es/product_images/290031/290031_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 2.65,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293740",
+      "sku_id": "293740",
+      "brand": "Imaqe",
+      "display_name": "Aceite corporal argán Imaqe 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293740",
+      "thumbnail": "https://www.dia.es/product_images/293740/293740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 2.95,
+      "price_per_unit": 0.74,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "161258",
+      "sku_id": "161258",
+      "brand": "Nivea",
+      "display_name": "Body milk nutritivo Nivea 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/161258",
+      "thumbnail": "https://www.dia.es/product_images/161258/161258_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 5.24,
+      "price_per_unit": 1.31,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "309884",
+      "sku_id": "309884",
+      "brand": "Nivea",
+      "display_name": "Loción corporal reafirmante Q10 Nivea 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/309884",
+      "thumbnail": "https://www.dia.es/product_images/309884/309884_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "306388",
+      "sku_id": "306388",
+      "brand": "Imaqe",
+      "display_name": "Crema de manos SPF 20 Caribbean Secret Imaqe 50 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/protector-solar/p/306388",
+      "thumbnail": "https://www.dia.es/product_images/306388/306388_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 2.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "308631",
+      "sku_id": "308631",
+      "brand": "Imaqe",
+      "display_name": "Crema de manos reparadora concentrada Imaqe 75 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/308631",
+      "thumbnail": "https://www.dia.es/product_images/308631/308631_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 1.73,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "132151",
+      "sku_id": "132151",
+      "brand": "Nivea",
+      "display_name": "Leche corporal aceite de oliva Nivea 400 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/132151",
+      "thumbnail": "https://www.dia.es/product_images/132151/132151_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290115",
+      "sku_id": "290115",
+      "brand": "Imaqe",
+      "display_name": "Gel frío calmante para pies y piernas Imaqe 125 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/290115",
+      "thumbnail": "https://www.dia.es/product_images/290115/290115_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.24,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293731",
+      "sku_id": "293731",
+      "brand": "Imaqe",
+      "display_name": "Crema corporal nutritiva oliva y péptidos Imaqe 250 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293731",
+      "thumbnail": "https://www.dia.es/product_images/293731/293731_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 0.74,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "272038",
+      "sku_id": "272038",
+      "brand": "Imaqe",
+      "display_name": "Crema para cara y cuerpo Imaqe 100 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/272038",
+      "thumbnail": "https://www.dia.es/product_images/272038/272038_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 2.39,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "203365",
+      "sku_id": "203365",
+      "brand": "Nivea",
+      "display_name": "Crema para cara, cuerpo y manos Nivea Men 150 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/203365",
+      "thumbnail": "https://www.dia.es/product_images/203365/203365_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 4.95,
+      "price_per_unit": 3.3,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290114",
+      "sku_id": "290114",
+      "brand": "Imaqe",
+      "display_name": "Crema reparadora para pies con urea Imaqe 125 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/290114",
+      "thumbnail": "https://www.dia.es/product_images/290114/290114_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.24,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "293745",
+      "sku_id": "293745",
+      "brand": "Imaqe",
+      "display_name": "Manteca corporal nutritiva Imaqe 200 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/293745",
+      "thumbnail": "https://www.dia.es/product_images/293745/293745_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 2,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

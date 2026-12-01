@@ -1,0 +1,406 @@
+{
+  "id": "L2184",
+  "name": "Parafarmacia",
+  "products": [
+    {
+      "id": "283889",
+      "sku_id": "283889",
+      "brand": "Imaqe",
+      "display_name": "Bastoncillos de algodón con palo de papel Imaqe 200 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/283889",
+      "thumbnail": "https://www.dia.es/product_images/283889/283889_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 0.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "269568",
+      "sku_id": "269568",
+      "brand": "Dia Planeta Bebé",
+      "display_name": "Bastoncillos de algodón Dia Planeta Bebé 50 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/269568",
+      "thumbnail": "https://www.dia.es/product_images/269568/269568_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 0.87,
+      "price_per_unit": 0.02,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "299285",
+      "sku_id": "299285",
+      "brand": "Dia Botikit",
+      "display_name": "Toallitas de manos desinfectantes Dia Botikit 15 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/299285",
+      "thumbnail": "https://www.dia.es/product_images/299285/299285_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "236335",
+      "sku_id": "236335",
+      "brand": "Liposan",
+      "display_name": "Bálsamo labial mora Liposan 1 unidad",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/236335",
+      "thumbnail": "https://www.dia.es/product_images/236335/236335_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 2.79,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "6649",
+      "sku_id": "6649",
+      "brand": "Liposan",
+      "display_name": "Protector labial original Liposan 1 unidad",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/6649",
+      "thumbnail": "https://www.dia.es/product_images/6649/6649_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 2.75,
+      "price_per_unit": 2.75,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "298675",
+      "sku_id": "298675",
+      "brand": "Dia Botikit",
+      "display_name": "Protector cubrecamas 60 x 90 cm Dia Botikit 16 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/298675",
+      "thumbnail": "https://www.dia.es/product_images/298675/298675_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 6.89,
+      "price_per_unit": 0.43,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "274194",
+      "sku_id": "274194",
+      "brand": "Dia Botikit",
+      "display_name": "Gel de manos antiséptico Dia Botikit 100 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/274194",
+      "thumbnail": "https://www.dia.es/product_images/274194/274194_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 1.6,
+      "price_per_unit": 1.6,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "275205",
+      "sku_id": "275205",
+      "brand": "Dia Botikit",
+      "display_name": "Vaselina pura Dia Botikit 100 g",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/275205",
+      "thumbnail": "https://www.dia.es/product_images/275205/275205_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 2.15,
+      "price_per_unit": 2.15,
+      "measure_unit": "100 GR.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 GR."
+    },
+    {
+      "id": "264894",
+      "sku_id": "264894",
+      "brand": "Durex",
+      "display_name": "Preservativos contacto total Durex 12 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/264894",
+      "thumbnail": "https://www.dia.es/product_images/264894/264894_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 12.06,
+      "price_per_unit": 1.01,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "295315",
+      "sku_id": "295315",
+      "brand": "Dia Botikit",
+      "display_name": "Solución para lentes de contacto Dia Botikit 360 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/295315",
+      "thumbnail": "https://www.dia.es/product_images/295315/295315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 1.11,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "264897",
+      "sku_id": "264897",
+      "brand": "Durex",
+      "display_name": "Preservativos natural comfort Durex 12 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/264897",
+      "thumbnail": "https://www.dia.es/product_images/264897/264897_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 7.12,
+      "price_per_unit": 0.59,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "297952",
+      "sku_id": "297952",
+      "brand": "Dia Botikit",
+      "display_name": "Tapones para oídos Dia Botikit 4 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/297952",
+      "thumbnail": "https://www.dia.es/product_images/297952/297952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 0.43,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303684",
+      "sku_id": "303684",
+      "brand": "Imaqe",
+      "display_name": "Bálsamo labial reparador Imaqe 15 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/303684",
+      "thumbnail": "https://www.dia.es/product_images/303684/303684_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 2.6,
+      "price_per_unit": 17.33,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "290115",
+      "sku_id": "290115",
+      "brand": "Imaqe",
+      "display_name": "Gel frío calmante para pies y piernas Imaqe 125 ml",
+      "share_url": "https://www.dia.es/higiene-y-cuidado-del-cuerpo/hidratacion-de-cuerpo-y-manos/p/290115",
+      "thumbnail": "https://www.dia.es/product_images/290115/290115_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.24,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "300534",
+      "sku_id": "300534",
+      "brand": "Liposan",
+      "display_name": "Bálsamo labial cereza Liposan 1 unidad",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/300534",
+      "thumbnail": "https://www.dia.es/product_images/300534/300534_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 2.79,
+      "price_per_unit": 2.79,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "285847",
+      "sku_id": "285847",
+      "brand": "Dia Botikit",
+      "display_name": "Alcohol de romero Dia Botikit 250 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/285847",
+      "thumbnail": "https://www.dia.es/product_images/285847/285847_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.8,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "233825",
+      "sku_id": "233825",
+      "brand": "Durex",
+      "display_name": "Lubricante natural intimate Durex 100 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/233825",
+      "thumbnail": "https://www.dia.es/product_images/233825/233825_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 15.21,
+      "price_per_unit": 15.21,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    },
+    {
+      "id": "295270",
+      "sku_id": "295270",
+      "brand": "Imaqe",
+      "display_name": "Preservativos sensitive Imaqe 12 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/295270",
+      "thumbnail": "https://www.dia.es/product_images/295270/295270_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 3.2,
+      "price_per_unit": 0.27,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "303203",
+      "sku_id": "303203",
+      "brand": "Imaqe",
+      "display_name": "Preservativos natural Imaqe 12 unidades",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/303203",
+      "thumbnail": "https://www.dia.es/product_images/303203/303203_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 0.25,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "16621",
+      "sku_id": "16621",
+      "brand": "Autan",
+      "display_name": "Repelente de insectos Autan 100 ml",
+      "share_url": "https://www.dia.es/salud-y-parafarmacia/parafarmacia/p/16621",
+      "thumbnail": "https://www.dia.es/product_images/16621/16621_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        }
+      ],
+      "price": 5.99,
+      "price_per_unit": 5.99,
+      "measure_unit": "100 ML.",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "100 ML."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "L2259",
+  "name": "Chopped y mortadela",
+  "products": [
+    {
+      "id": "273961",
+      "sku_id": "273961",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mortadela con aceitunas Dia Nuestra Alacena 250 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273961",
+      "thumbnail": "https://www.dia.es/product_images/273961/273961_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273960",
+      "sku_id": "273960",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mortadela Dia Nuestra Alacena 250 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273960",
+      "thumbnail": "https://www.dia.es/product_images/273960/273960_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273959",
+      "sku_id": "273959",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chopped pork Dia Nuestra Alacena 250 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273959",
+      "thumbnail": "https://www.dia.es/product_images/273959/273959_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 5.2,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273952",
+      "sku_id": "273952",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mortadela de pavo Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273952",
+      "thumbnail": "https://www.dia.es/product_images/273952/273952_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.5,
+      "price_per_unit": 7.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300126",
+      "sku_id": "300126",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chopped lata Dia Nuestra Alacena 150 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/300126",
+      "thumbnail": "https://www.dia.es/product_images/300126/300126_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273756",
+      "sku_id": "273756",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Mortadela Bologna I.G.P. Dia Selección Mundial 150 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273756",
+      "thumbnail": "https://www.dia.es/product_images/273756/273756_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148433",
+      "sku_id": "148433",
+      "brand": "Campofrío",
+      "display_name": "Chopped pork Campofrío 95 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/148433",
+      "thumbnail": "https://www.dia.es/product_images/148433/148433_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 10.53,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.095,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300354",
+      "sku_id": "300354",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Cabeza de jabalí Dia Nuestra Alacena 150 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/300354",
+      "thumbnail": "https://www.dia.es/product_images/300354/300354_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 11.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "148432",
+      "sku_id": "148432",
+      "brand": "Campofrío",
+      "display_name": "Mortadela clásica Campofrío 95 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/148432",
+      "thumbnail": "https://www.dia.es/product_images/148432/148432_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 10.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.095,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273953",
+      "sku_id": "273953",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chopped de pavo Dia Nuestra Alacena 200 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/273953",
+      "thumbnail": "https://www.dia.es/product_images/273953/273953_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 8.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274754",
+      "sku_id": "274754",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Mortadela Dia Nuestra Alacena 500 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/274754",
+      "thumbnail": "https://www.dia.es/product_images/274754/274754_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 2,
+      "price_per_unit": 4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274755",
+      "sku_id": "274755",
+      "brand": "Dia Nuestra Alacena",
+      "display_name": "Chopped pork Dia Nuestra Alacena 500 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/274755",
+      "thumbnail": "https://www.dia.es/product_images/274755/274755_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 2.59,
+      "price_per_unit": 5.18,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "207576",
+      "sku_id": "207576",
+      "brand": "Mrm",
+      "display_name": "Mortadela ahumada Mrm 200 g",
+      "share_url": "https://www.dia.es/charcuteria/chopped-y-mortadela/p/207576",
+      "thumbnail": "https://www.dia.es/product_images/207576/207576_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        }
+      ],
+      "price": 2.29,
+      "price_per_unit": 11.45,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

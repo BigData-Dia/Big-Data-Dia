@@ -1,0 +1,366 @@
+{
+  "id": "L2101",
+  "name": "Pizzas refrigeradas",
+  "products": [
+    {
+      "id": "30479",
+      "sku_id": "30479",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza jamón y queso Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/30479",
+      "thumbnail": "https://www.dia.es/product_images/30479/30479_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.41,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56444",
+      "sku_id": "56444",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza 4 quesos Dia Al Punto 390 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/56444",
+      "thumbnail": "https://www.dia.es/product_images/56444/56444_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.76,
+      "price_per_unit": 7.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313073",
+      "sku_id": "313073",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza barbacoa Gremlins Dia Al Punto 425 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/313073",
+      "thumbnail": "https://www.dia.es/product_images/313073/313073_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 7.04,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.425,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "119533",
+      "sku_id": "119533",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza carbonara Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/119533",
+      "thumbnail": "https://www.dia.es/product_images/119533/119533_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "30480",
+      "sku_id": "30480",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza atún y bacon Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/30480",
+      "thumbnail": "https://www.dia.es/product_images/30480/30480_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.8,
+      "price_per_unit": 7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "302138",
+      "sku_id": "302138",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza con salsa cheddar Dia Al Punto 410 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/302138",
+      "thumbnail": "https://www.dia.es/product_images/302138/302138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.97,
+      "price_per_unit": 7.24,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.41,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "44925",
+      "sku_id": "44925",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza jamón y queso Casa Tarradellas 2 x 225 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/44925",
+      "thumbnail": "https://www.dia.es/product_images/44925/44925_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 7.22,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "168839",
+      "sku_id": "168839",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza de pollo Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/168839",
+      "thumbnail": "https://www.dia.es/product_images/168839/168839_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.7,
+      "price_per_unit": 6.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "314832",
+      "sku_id": "314832",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza pepperoni Casa Tarradellas 405 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/314832",
+      "thumbnail": "https://www.dia.es/product_images/314832/314832_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.405,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "24712",
+      "sku_id": "24712",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza jamón y queso Casa Tarradellas 405 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/24712",
+      "thumbnail": "https://www.dia.es/product_images/24712/24712_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.405,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "18126",
+      "sku_id": "18126",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza atún y bacon Casa Tarradellas 405 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/18126",
+      "thumbnail": "https://www.dia.es/product_images/18126/18126_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.02,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.405,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "66228",
+      "sku_id": "66228",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza 4 quesos Casa Tarradellas 2 x 210 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/66228",
+      "thumbnail": "https://www.dia.es/product_images/66228/66228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.32,
+      "price_per_unit": 7.9,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "226508",
+      "sku_id": "226508",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza serrana Dia Al Punto 390 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/226508",
+      "thumbnail": "https://www.dia.es/product_images/226508/226508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 2.83,
+      "price_per_unit": 7.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "39962",
+      "sku_id": "39962",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza 4 quesos Casa Tarradellas 390 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/39962",
+      "thumbnail": "https://www.dia.es/product_images/39962/39962_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.39,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271401",
+      "sku_id": "271401",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza artesana jamón y mozzarella Casa Tarradellas 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/271401",
+      "thumbnail": "https://www.dia.es/product_images/271401/271401_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 10.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276130",
+      "sku_id": "276130",
+      "brand": "Dia Al Punto",
+      "display_name": "Pizza jamón y queso familiar Dia Al Punto 600 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/276130",
+      "thumbnail": "https://www.dia.es/product_images/276130/276130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 5.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "276410",
+      "sku_id": "276410",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza artesana bianca 4 quesos Casa Tarradellas 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/276410",
+      "thumbnail": "https://www.dia.es/product_images/276410/276410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 4.25,
+      "price_per_unit": 10.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "56021",
+      "sku_id": "56021",
+      "brand": "Casa Tarradellas",
+      "display_name": "Pizza carbonara Casa Tarradellas 400 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/pizzas-refrigeradas/p/56021",
+      "thumbnail": "https://www.dia.es/product_images/56021/56021_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        }
+      ],
+      "price": 3.25,
+      "price_per_unit": 8.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

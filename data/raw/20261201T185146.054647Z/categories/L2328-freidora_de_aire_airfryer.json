@@ -1,0 +1,1326 @@
+{
+  "id": "L2328",
+  "name": "Freidora de aire - Airfryer",
+  "products": [
+    {
+      "id": "313398",
+      "sku_id": "313398",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillo de pollo con ñoquis Selección de Dia 375 g",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313398",
+      "thumbnail": "https://www.dia.es/product_images/313398/313398_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 12.51,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.375,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313399",
+      "sku_id": "313399",
+      "brand": "Selección de Dia",
+      "display_name": "Contramuslo de pollo con patatas Selección de Dia 400 g",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313399",
+      "thumbnail": "https://www.dia.es/product_images/313399/313399_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 11.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313130",
+      "sku_id": "313130",
+      "brand": "Selección de Dia",
+      "display_name": "Cachopines de pollo con bacon y queso Selección de Dia 350 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313130",
+      "thumbnail": "https://www.dia.es/product_images/313130/313130_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.85,
+      "price_per_unit": 10.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313351",
+      "sku_id": "313351",
+      "brand": "Selección de Dia",
+      "display_name": "Solomillos de pollo empanado Gremlins Selección de Dia 600 g aprox.",
+      "share_url": "https://www.dia.es/carnes/pollo/p/313351",
+      "thumbnail": "https://www.dia.es/product_images/313351/313351_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 5.39,
+      "price_per_unit": 8.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313666",
+      "sku_id": "313666",
+      "brand": null,
+      "display_name": "Croquetones de ibérico Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313666",
+      "thumbnail": "https://www.dia.es/product_images/313666/313666_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313667",
+      "sku_id": "313667",
+      "brand": null,
+      "display_name": "Croquetones de pollo Selección de Dia 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/313667",
+      "thumbnail": "https://www.dia.es/product_images/313667/313667_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.97,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296200",
+      "sku_id": "296200",
+      "brand": "Dia Al Punto",
+      "display_name": "Flautas de bacon y 2 quesos Dia Al Punto 275 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/296200",
+      "thumbnail": "https://www.dia.es/product_images/296200/296200_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296202",
+      "sku_id": "296202",
+      "brand": "Dia Al Punto",
+      "display_name": "Fajitas de pollo con verduras Dia Al Punto 275 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/sandwiches-y-hamburguesas/p/296202",
+      "thumbnail": "https://www.dia.es/product_images/296202/296202_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.2,
+      "price_per_unit": 8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.275,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "285410",
+      "sku_id": "285410",
+      "brand": "Dia Al Punto",
+      "display_name": "Tortillas de trigo integral Dia Al Punto 320 g",
+      "share_url": "https://www.dia.es/panaderia/tortillas-de-trigo-y-pitas/p/285410",
+      "thumbnail": "https://www.dia.es/product_images/285410/285410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.38,
+      "price_per_unit": 4.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.32,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "222880",
+      "sku_id": "222880",
+      "brand": "Dia Al Punto",
+      "display_name": "Relleno para fajitas con pollo, pimientos y cebolla Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-mexicana/p/222880",
+      "thumbnail": "https://www.dia.es/product_images/222880/222880_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 6.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298950",
+      "sku_id": "298950",
+      "brand": "Dia Al Punto",
+      "display_name": "Rollitos de primavera Dia Al Punto 280 g",
+      "share_url": "https://www.dia.es/platos-preparados-y-pizzas/comida-asiatica/p/298950",
+      "thumbnail": "https://www.dia.es/product_images/298950/298950_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.45,
+      "price_per_unit": 8.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.28,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313104",
+      "sku_id": "313104",
+      "brand": "Dia Al Punto",
+      "display_name": "Fingers de pollo Gremlins Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313104",
+      "thumbnail": "https://www.dia.es/product_images/313104/313104_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.19,
+      "price_per_unit": 7.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313103",
+      "sku_id": "313103",
+      "brand": "Dia Al Punto",
+      "display_name": "Nuggets de pollo Gremlins Dia al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313103",
+      "thumbnail": "https://www.dia.es/product_images/313103/313103_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.16,
+      "price_per_unit": 5.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304376",
+      "sku_id": "304376",
+      "brand": "Dia Al Punto",
+      "display_name": "Tequeños de queso Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304376",
+      "thumbnail": "https://www.dia.es/product_images/304376/304376_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.49,
+      "price_per_unit": 14.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1413",
+      "sku_id": "1413",
+      "brand": "Dia Al Punto",
+      "display_name": "Mini empanadillas de atún Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/1413",
+      "thumbnail": "https://www.dia.es/product_images/1413/1413_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.52,
+      "price_per_unit": 3.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304349",
+      "sku_id": "304349",
+      "brand": "Dia Al Punto",
+      "display_name": "Kebab de pollo con verduras alto en proteínas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/304349",
+      "thumbnail": "https://www.dia.es/product_images/304349/304349_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 9.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313330",
+      "sku_id": "313330",
+      "brand": "Dia Al Punto",
+      "display_name": "Gratin de patata Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/313330",
+      "thumbnail": "https://www.dia.es/product_images/313330/313330_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 9.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "312508",
+      "sku_id": "312508",
+      "brand": "Dia Al Punto",
+      "display_name": "Twister de langostinos Dia Al Punto 120 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/312508",
+      "thumbnail": "https://www.dia.es/product_images/312508/312508_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 33.25,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.12,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304800",
+      "sku_id": "304800",
+      "brand": "Dia Al Punto",
+      "display_name": "Croquetas de cocido Dia Al Punto 350 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/croquetas-y-rebozados/p/304800",
+      "thumbnail": "https://www.dia.es/product_images/304800/304800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.95,
+      "price_per_unit": 5.57,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275223",
+      "sku_id": "275223",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña boloñesa Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275223",
+      "thumbnail": "https://www.dia.es/product_images/275223/275223_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.45,
+      "price_per_unit": 4.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275228",
+      "sku_id": "275228",
+      "brand": "Dia Al Punto",
+      "display_name": "Lasaña de verdura Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275228",
+      "thumbnail": "https://www.dia.es/product_images/275228/275228_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275225",
+      "sku_id": "275225",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de carne Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275225",
+      "thumbnail": "https://www.dia.es/product_images/275225/275225_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "275226",
+      "sku_id": "275226",
+      "brand": "Dia Al Punto",
+      "display_name": "Canelones de atún Dia Al Punto 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/275226",
+      "thumbnail": "https://www.dia.es/product_images/275226/275226_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.59,
+      "price_per_unit": 5.3,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273235",
+      "sku_id": "273235",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambón crudo Dia Mari Marinera 800 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/273235",
+      "thumbnail": "https://www.dia.es/product_images/273235/273235_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 10.99,
+      "price_per_unit": 13.74,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.8,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293405",
+      "sku_id": "293405",
+      "brand": "Dia Al Punto",
+      "display_name": "Pimientos rellenos de bacalao MSC Dia Al Punto 240 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/293405",
+      "thumbnail": "https://www.dia.es/product_images/293405/293405_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 11.21,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "274390",
+      "sku_id": "274390",
+      "brand": "Dia Selección Mundial",
+      "display_name": "Lomos de salmón Dia Selección Mundial 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/274390",
+      "thumbnail": "https://www.dia.es/product_images/274390/274390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 5.89,
+      "price_per_unit": 23.56,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "288633",
+      "sku_id": "288633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Solomillo de atún MSC Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/288633",
+      "thumbnail": "https://www.dia.es/product_images/288633/288633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 17.16,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "4542",
+      "sku_id": "4542",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de bacalao MSC Dia Mari Marinera 360 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/4542",
+      "thumbnail": "https://www.dia.es/product_images/4542/4542_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 7.1,
+      "price_per_unit": 19.72,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.36,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269058",
+      "sku_id": "269058",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambas peladas y crudas grandes Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/269058",
+      "thumbnail": "https://www.dia.es/product_images/269058/269058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 5.79,
+      "price_per_unit": 16.54,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "269059",
+      "sku_id": "269059",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Gambas peladas y crudas medianas Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/269059",
+      "thumbnail": "https://www.dia.es/product_images/269059/269059_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.76,
+      "price_per_unit": 13.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "17384",
+      "sku_id": "17384",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza Argentina sin piel Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/17384",
+      "thumbnail": "https://www.dia.es/product_images/17384/17384_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 9.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "72170",
+      "sku_id": "72170",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza del cabo sin piel MSC Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/72170",
+      "thumbnail": "https://www.dia.es/product_images/72170/72170_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 5.6,
+      "price_per_unit": 9.33,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "26442",
+      "sku_id": "26442",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Medallones de merluza del cabo MSC Dia Mari Marinera 475 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/congelado/p/26442",
+      "thumbnail": "https://www.dia.es/product_images/26442/26442_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 10.08,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.475,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293946",
+      "sku_id": "293946",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza empanados Dia Mari Marinera 600 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/293946",
+      "thumbnail": "https://www.dia.es/product_images/293946/293946_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.69,
+      "price_per_unit": 7.82,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.6,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "298633",
+      "sku_id": "298633",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Varitas de merluza MSC Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/298633",
+      "thumbnail": "https://www.dia.es/product_images/298633/298633_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 10.64,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "5206",
+      "sku_id": "5206",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anillas a la romana Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/5206",
+      "thumbnail": "https://www.dia.es/product_images/5206/5206_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.19,
+      "price_per_unit": 10.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41098",
+      "sku_id": "41098",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Rabas empanadas Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/41098",
+      "thumbnail": "https://www.dia.es/product_images/41098/41098_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.24,
+      "price_per_unit": 8.1,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "41097",
+      "sku_id": "41097",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Caprichos del mar Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/41097",
+      "thumbnail": "https://www.dia.es/product_images/41097/41097_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.19,
+      "price_per_unit": 5.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307451",
+      "sku_id": "307451",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Filetes de merluza rebozados Dia Mari Marinera 500 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/307451",
+      "thumbnail": "https://www.dia.es/product_images/307451/307451_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.29,
+      "price_per_unit": 8.58,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.5,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "271923",
+      "sku_id": "271923",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Chipirón enharinado Dia Mari Marinera 250 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/rebozado/p/271923",
+      "thumbnail": "https://www.dia.es/product_images/271923/271923_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.69,
+      "price_per_unit": 14.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286539",
+      "sku_id": "286539",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Calamar troceado Dia Mari Marinera 450 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/286539",
+      "thumbnail": "https://www.dia.es/product_images/286539/286539_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 5.59,
+      "price_per_unit": 12.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286537",
+      "sku_id": "286537",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Tiras de potón Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/286537",
+      "thumbnail": "https://www.dia.es/product_images/286537/286537_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 11.4,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "293705",
+      "sku_id": "293705",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Sepia faraónica Dia Mari Marinera 400 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/293705",
+      "thumbnail": "https://www.dia.es/product_images/293705/293705_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 5.79,
+      "price_per_unit": 14.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "286538",
+      "sku_id": "286538",
+      "brand": "Dia Mari Marinera",
+      "display_name": "Anillas de pota Dia Mari Marinera 350 g",
+      "share_url": "https://www.dia.es/pescados-y-mariscos/marisco-gamba-y-calamar/p/286538",
+      "thumbnail": "https://www.dia.es/product_images/286538/286538_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 14.26,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.35,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267141",
+      "sku_id": "267141",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz tres delicias Dia Al Punto 850 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/267141",
+      "thumbnail": "https://www.dia.es/product_images/267141/267141_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.42,
+      "price_per_unit": 2.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.85,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262863",
+      "sku_id": "262863",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Patatas corte fino Dia Patatas Unidas 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262863",
+      "thumbnail": "https://www.dia.es/product_images/262863/262863_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 1.85,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "280262",
+      "sku_id": "280262",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Patatas prefritas Dia Patatas Unidas 2 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/280262",
+      "thumbnail": "https://www.dia.es/product_images/280262/280262_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 1.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 2.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "262861",
+      "sku_id": "262861",
+      "brand": "Dia Patatas Unidas",
+      "display_name": "Patatas corte clásico Dia Patatas Unidas 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/262861",
+      "thumbnail": "https://www.dia.es/product_images/262861/262861_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 1.89,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "304390",
+      "sku_id": "304390",
+      "brand": "Dia Al Punto",
+      "display_name": "Verduras en tempura Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/304390",
+      "thumbnail": "https://www.dia.es/product_images/304390/304390_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 6.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303315",
+      "sku_id": "303315",
+      "brand": "Dia Al Punto",
+      "display_name": "Gnocchis con pollo y verduras Dia Al Punto 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303315",
+      "thumbnail": "https://www.dia.es/product_images/303315/303315_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 2.25,
+      "price_per_unit": 5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303314",
+      "sku_id": "303314",
+      "brand": "Dia Al Punto",
+      "display_name": "Risotto con setas Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303314",
+      "thumbnail": "https://www.dia.es/product_images/303314/303314_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.89,
+      "price_per_unit": 5.73,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303313",
+      "sku_id": "303313",
+      "brand": "Dia Al Punto",
+      "display_name": "Arroz negro Dia Al Punto 330 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/arroces-y-pasta/p/303313",
+      "thumbnail": "https://www.dia.es/product_images/303313/303313_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 6.03,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.33,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267133",
+      "sku_id": "267133",
+      "brand": "Dia Al Punto",
+      "display_name": "Parrillada de verduras asadas Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267133",
+      "thumbnail": "https://www.dia.es/product_images/267133/267133_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.65,
+      "price_per_unit": 4.13,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267137",
+      "sku_id": "267137",
+      "brand": "Dia Al Punto",
+      "display_name": "Pisto de verduras con tomate Dia Al Punto 450 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267137",
+      "thumbnail": "https://www.dia.es/product_images/267137/267137_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.42,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267138",
+      "sku_id": "267138",
+      "brand": "Dia Al Punto",
+      "display_name": "Braseado de verduras con pollo asado Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267138",
+      "thumbnail": "https://www.dia.es/product_images/267138/267138_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.85,
+      "price_per_unit": 4.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267140",
+      "sku_id": "267140",
+      "brand": "Dia Al Punto",
+      "display_name": "Quinoa con verduras  Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267140",
+      "thumbnail": "https://www.dia.es/product_images/267140/267140_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 4.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "267132",
+      "sku_id": "267132",
+      "brand": "Dia Al Punto",
+      "display_name": "Salteado de verduras Dia Al Punto 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/267132",
+      "thumbnail": "https://www.dia.es/product_images/267132/267132_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 2.48,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "1389",
+      "sku_id": "1389",
+      "brand": "Dia Vegecampo",
+      "display_name": "Menestra de verduras Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/1389",
+      "thumbnail": "https://www.dia.es/product_images/1389/1389_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 1.75,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283127",
+      "sku_id": "283127",
+      "brand": "Dia Vegecampo",
+      "display_name": "Mezcla de pimientos Dia Vegecampo 400 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/283127",
+      "thumbnail": "https://www.dia.es/product_images/283127/283127_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.07,
+      "price_per_unit": 2.68,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "263266",
+      "sku_id": "263266",
+      "brand": "Dia Vegecampo",
+      "display_name": "Guisantes finos Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/263266",
+      "thumbnail": "https://www.dia.es/product_images/263266/263266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.55,
+      "price_per_unit": 1.55,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264185",
+      "sku_id": "264185",
+      "brand": "Dia Vegecampo",
+      "display_name": "Brócoli Dia Vegecampo 900 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/264185",
+      "thumbnail": "https://www.dia.es/product_images/264185/264185_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 1.99,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.9,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265079",
+      "sku_id": "265079",
+      "brand": "Dia Vegecampo",
+      "display_name": "Brócoli, coliflor y zanahoria Dia Vegecampo 1 Kg",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/265079",
+      "thumbnail": "https://www.dia.es/product_images/265079/265079_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.8,
+      "price_per_unit": 1.8,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.0,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "283124",
+      "sku_id": "283124",
+      "brand": "Dia Vegecampo",
+      "display_name": "Guisantes superfinos Dia Vegecampo 300 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/verduras-y-patatas/p/283124",
+      "thumbnail": "https://www.dia.es/product_images/283124/283124_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.05,
+      "price_per_unit": 3.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "294457",
+      "sku_id": "294457",
+      "brand": "Dia Al Punto",
+      "display_name": "Porras fritas Dia Al Punto 250 g",
+      "share_url": "https://www.dia.es/congelados-y-helados/roscones-tartas-y-churros/p/294457",
+      "thumbnail": "https://www.dia.es/product_images/294457/294457_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 7.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "301380",
+      "sku_id": "301380",
+      "brand": "Dia Super Paco",
+      "display_name": "Papel para freidora de aire Dia Super Paco 25 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/301380",
+      "thumbnail": "https://www.dia.es/product_images/301380/301380_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 0.08,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    },
+    {
+      "id": "288355",
+      "sku_id": "288355",
+      "brand": "Dia Super Paco",
+      "display_name": "Papel de horno Dia Super Paco 20 unidades",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/film-aluminio-y-conservacion/p/288355",
+      "thumbnail": "https://www.dia.es/product_images/288355/288355_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        }
+      ],
+      "price": 1.3,
+      "price_per_unit": 0.07,
+      "measure_unit": "UNIDAD",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "UNIDAD"
+    }
+  ]
+}

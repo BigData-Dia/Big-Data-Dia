@@ -1,0 +1,226 @@
+{
+  "id": "L2166",
+  "name": "Limpieza cocina",
+  "products": [
+    {
+      "id": "305585",
+      "sku_id": "305585",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador de cocina quitagrasas Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/305585",
+      "thumbnail": "https://www.dia.es/product_images/305585/305585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 2.98,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305586",
+      "sku_id": "305586",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador de cocina potente Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/305586",
+      "thumbnail": "https://www.dia.es/product_images/305586/305586_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "305587",
+      "sku_id": "305587",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador de freidora de aire Dia Super Paco 600 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/305587",
+      "thumbnail": "https://www.dia.es/product_images/305587/305587_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 1.99,
+      "price_per_unit": 3.32,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274781",
+      "sku_id": "274781",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador de vitrocerámica e inducción Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/274781",
+      "thumbnail": "https://www.dia.es/product_images/274781/274781_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 1.75,
+      "price_per_unit": 3.5,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "225793",
+      "sku_id": "225793",
+      "brand": "Nuca max",
+      "display_name": "Desengrasante milagrito Nuca Max 1 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/225793",
+      "thumbnail": "https://www.dia.es/product_images/225793/225793_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 2.68,
+      "price_per_unit": 2.68,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "233091",
+      "sku_id": "233091",
+      "brand": "Sanytol",
+      "display_name": "Desinfectante quitagrasas Sanytol 750 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/lejia-y-desinfectantes/p/233091",
+      "thumbnail": "https://www.dia.es/product_images/233091/233091_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 3.45,
+      "price_per_unit": 4.6,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "283410",
+      "sku_id": "283410",
+      "brand": "KH-7",
+      "display_name": "Quitagrasas KH-7 780 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/283410",
+      "thumbnail": "https://www.dia.es/product_images/283410/283410_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 3.7,
+      "price_per_unit": 4.74,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "274780",
+      "sku_id": "274780",
+      "brand": "Dia Super Paco",
+      "display_name": "Limpiador de vitrocerámica en crema Dia Super Paco 500 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/274780",
+      "thumbnail": "https://www.dia.es/product_images/274780/274780_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 1.7,
+      "price_per_unit": 3.4,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "115519",
+      "sku_id": "115519",
+      "brand": "Don Limpio",
+      "display_name": "Limpiador cocina limón Don Limpio 1,5 L",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/115519",
+      "thumbnail": "https://www.dia.es/product_images/115519/115519_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 3.79,
+      "price_per_unit": 2.53,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "130058",
+      "sku_id": "130058",
+      "brand": "Vitroclen",
+      "display_name": "Limpiador de vitrocerámica en crema Vitroclen 200 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/130058",
+      "thumbnail": "https://www.dia.es/product_images/130058/130058_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 3.89,
+      "price_per_unit": 19.45,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    },
+    {
+      "id": "245068",
+      "sku_id": "245068",
+      "brand": "Induclen",
+      "display_name": "Limpiador para placas de inducción Induclen 250 ml",
+      "share_url": "https://www.dia.es/limpieza-y-hogar/limpieza-cocina/p/245068",
+      "thumbnail": "https://www.dia.es/product_images/245068/245068_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        }
+      ],
+      "price": 5.75,
+      "price_per_unit": 23,
+      "measure_unit": "LITRO",
+      "currency": "EUR",
+      "cantidad_contenido": null,
+      "unidad_contenido": "LITRO"
+    }
+  ]
+}
