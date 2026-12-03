@@ -1,136 +1,57 @@
-# Análisis de productos y precios del supermercado DIA
+# Análisis de productos y precios de DIA
 
-Recopilación y análisis de datos del catálogo online de DIA para estudiar la evolución de los precios, los formatos de los productos y las promociones entre diferentes capturas.
+Proyecto de recopilación y preparación del catálogo online de DIA. Documentación revisada el 03/12/2026 para el código nuevo, con referencia a la captura `20261201T185146.054647Z`. Los datos históricos de noviembre no se usan como resultados de este proceso.
 
-## 1. Fuente
+## Documentación
 
-- **Entidad:** Supermercados DIA.
-- **Web oficial:** [https://www.dia.es/](https://www.dia.es/)
-- **Origen de los datos:** Catálogo de productos de la tienda online de DIA.
-- **Método de obtención:** Recopilación automatizada mediante consultas a los servicios utilizados por la tienda online.
-- **Fecha de consulta:** 10/11/2026 y 23/11/2026.
+- [Recopilación y organización](docs/recopilacion.md).
+- [Diseño, diagnóstico, transformación y guardado: tareas 3.1–3.4](docs/preparacion.md).
 
-Los datos proceden del catálogo online español de DIA. Se conservan los archivos originales obtenidos en cada captura y se generan archivos JSON transformados para facilitar su análisis.
+## Estado comprobado
 
-## 2. Registros y campos
-
-Cada registro del dataset procesado representa un producto en una captura determinada. Un mismo producto puede aparecer en varias categorías del catálogo.
-
-Los principales campos utilizados son:
-
-| Campo | Descripción |
+| Elemento | Resultado |
 |---|---|
-| `producto_id` | Identificador del producto utilizado para reconocerlo entre capturas. |
-| `nombre` | Nombre comercial del producto. |
-| `marca` | Marca comercial del producto, cuando está disponible. |
-| `categoria` | Categorías del catálogo en las que aparece el producto. |
-| `precio` | Precio publicado del producto o del pack. |
-| `precio_unidad` | Precio por unidad de referencia, por ejemplo, por kilogramo o litro, expresado en céntimos. |
-| `promociones` | Información sobre las promociones asociadas al producto. |
+| Captura actual | 01/12/2026; 265 archivos de subcategoría y metadatos `complete`. |
+| Datos recopilados | 7.298 apariciones, 5.618 productos distintos por ID. |
+| Productos preparados | 5.618 productos que reúnen 7.298 apariciones válidas. |
+| Apartados | 0 apariciones; 1.680 apariciones adicionales agrupadas. |
+| Formato de salida | Tres tablas Parquet: productos, apartados y procedencias. |
 
-El diccionario completo de campos, sus tipos y las transformaciones aplicadas se encuentra en [docs/preparacion.md](docs/preparacion.md).
+La transformación y el guardado comparten reglas; se verifican controles previos, error intencionado, repetición desde RAW y recuperación de Parquet. Hay 151 productos con contenido desconocido: se conservan con cantidad y unidad nulas. Las limitaciones de conservación de la ingesta permanecen documentadas.
 
-## 3. Formato y tamaño
-
-- **Formato original:** JSON.
-- **Formato procesado:** JSON.
-- **Tamaño de los archivos:** Pendiente de determinar.
-- **Ámbito de recopilación:** Catálogo online de DIA.
-- **Conjunto de datos:** Se trabaja con las capturas disponibles, conservando los datos originales y sus correspondientes transformaciones.
-
-### Capturas disponibles
-
-Inventario consultado el 23 de noviembre de 2026.
-
-| Fecha de captura | Apariciones RAW | Productos únicos | JSON procesado |
-|---|---:|---:|---|
-| 10/11/2026 | 7.233 | 5.755 | Disponible |
-| 23/11/2026 | 7.267 | 5.750 | Pendiente |
-
-Las apariciones RAW representan registros producto-categoría. Por tanto, un mismo producto puede aparecer varias veces si pertenece a diferentes categorías.
-
-Las capturas no tienen cobertura completa del catálogo, por lo que los resultados deben interpretarse teniendo en cuenta esta limitación.
-
-## 4. Cobertura
-
-- **Ámbito geográfico:** España.
-- **Fuente:** Catálogo online español de DIA.
-- **Periodo de observación:** Del 10 y 23 de noviembre de 2026.
-- **Fechas de captura disponibles:** 10 y 23 de noviembre de 2026.
-
-Las fechas corresponden a los momentos en los que se recopilaron los datos, no a las fechas de inicio o finalización de las promociones.
-
-No se ha confirmado un código postal o un surtido concreto. Los productos, precios y disponibilidad pueden variar según la ubicación y las condiciones de la tienda online.
-
-## 5. Condiciones de uso
-
-Los datos proceden de la web oficial de DIA. Está pendiente revisar y documentar las condiciones específicas de extracción automatizada, reutilización y redistribución de la información.
-
-No se utilizarán métodos para eludir sistemas de protección o restricciones de acceso.
-
-Hasta confirmar las condiciones aplicables, no se considera verificado que los archivos puedan compartirse o redistribuirse libremente.
-
-## 6. Preguntas de investigación
-
-El proyecto pretende responder a las siguientes preguntas:
-
-1. ¿Cómo cambia el precio de los productos que aparecen en varias capturas?
-2. ¿Qué categorías y marcas tienen una mayor variedad de productos?
-3. ¿Qué promociones generales y del Club DIA aparecen en las distintas categorías?
-4. ¿Qué diferencias existen entre el precio del pack, el precio por unidad y el precio de referencia?
-5. ¿Qué productos presentan cambios de precio entre las capturas disponibles?
-
-Estas preguntas permiten estudiar tanto la evolución temporal de los precios como las características del catálogo y sus promociones.
-
-## 7. Limitación inicial
-
-La principal limitación detectada es que las capturas no contienen la totalidad del catálogo. Además, algunos productos pueden aparecer en varias categorías y existen diferencias entre los datos de stock de distintas apariciones.
-
-También se han detectado discrepancias en algunos precios de referencia respecto al contenido indicado en el nombre del producto. Estos casos deben revisarse antes de realizar comparaciones.
-
-Por otra parte, el número de capturas disponibles todavía es reducido, por lo que no permite establecer tendencias de precios a largo plazo.
-
-## 8. Motivo de elección
-
-Se ha elegido este dataset porque permite trabajar con datos reales de un sector cercano a la vida cotidiana: la distribución alimentaria.
-
-Además de estudiar la evolución de los precios, los formatos, las categorías y las promociones de DIA, el proyecto tiene como objetivo facilitar una posible comparación con los datasets de otros grupos de clase, que están recopilando información de otros supermercados.
-
-Este trabajo conjunto permitirá analizar semejanzas y diferencias entre supermercados, por ejemplo, en los precios de productos equivalentes, la variedad de marcas, las categorías disponibles y las estrategias de promoción.
-
-Para ello, será necesario identificar qué campos e información pueden utilizarse de forma común entre los distintos datasets, teniendo en cuenta que cada supermercado puede presentar sus propios formatos, identificadores y condiciones comerciales.
-
-El proyecto permitirá aplicar durante el curso diferentes técnicas de Big Data e inteligencia artificial:
-
-- Recopilación automatizada de datos.
-- Python y tratamiento de archivos JSON.
-- Limpieza y transformación de datos.
-- Análisis exploratorio de datos (EDA).
-- Comparación temporal de precios.
-- Análisis de categorías, formatos y promociones.
-- Integración y comparación de datos procedentes de diferentes supermercados.
-- Almacenamiento y visualización de resultados.
-
----
-
-## 9. Documentación del proyecto
-
-- [Recopilación y organización del dataset](docs/recopilacion.md)
-- [Preparación: diseño, diagnóstico y transformación](docs/preparacion.md)
-
-## 10. Organización del proyecto
+## Organización y ejecución
 
 ```text
-scripts/
-    1_ingesta.py
-    2_diagnostico.py
-    3_transformacion.py
-
-data/
-    raw/          Archivos originales JSON
-    processed/    Archivos JSON transformados
-
-docs/
-    recopilacion.md
-    preparacion.md
+scripts/1_ingesta.py          Captura y adaptación de respuestas de DIA
+scripts/2_diagnostico.py      Diagnóstico del formato nuevo con pandas
+scripts/3_transformacion.py   Preparación del formato nuevo sin guardar
+scripts/4_guardado.py         Preparación del formato nuevo y guardado Parquet
+data/raw/<captura>/           Menú, metadatos y archivos por subcategoría
+data/processed/parquet/dia/<captura>/
+    productos.parquet
+    apartados.parquet
+    procedencias.parquet
 ```
+
+Desde la raíz del proyecto:
+
+```powershell
+python -m pip install requests pandas pyarrow
+python scripts/2_diagnostico.py
+python scripts/3_transformacion.py 20261201T185146.054647Z
+python scripts/4_guardado.py 20261201T185146.054647Z
+```
+
+El diagnóstico selecciona la captura más reciente compatible; fijar CAPTURA para una concreta. Transformación y guardado permiten indicar la captura como argumento. El guardado repite las comprobaciones y regenera los resultados; `--salida <carpeta>` permite un destino alternativo. La descarga `python scripts/1_ingesta.py` es independiente y consulta la web.
+
+## Campos y preguntas
+
+La salida actual contiene `producto_id`, `nombre`, `marca`, `categorias`, `imagen_url`, `precio_centimos`, `unidad_contenido` y `cantidad_contenido`. Las procedencias enlazan los productos con archivo y posición RAW. Productos conserva además fecha UTC, supermercado, moneda y origen de la cantidad (ingesta, nombre o desconocido).
+
+El objetivo inmediato es preparar productos y precios comparables con otros supermercados. Para analizar cambios temporales hacen falta capturas compatibles adicionales; para cruzar supermercados se necesitan equivalencias, no igualdad de sus IDs. La ingesta actual no conserva promociones, precio tachado ni indicadores Club, por lo que esas preguntas quedan pendientes de recuperar los campos.
+
+## Cobertura y conservación
+
+Fuente: catálogo online español de [DIA](https://www.dia.es/). No se ha confirmado un código postal o surtido local. `complete` se limita al alcance que controla el script; no acredita el catálogo nacional ni disponibilidad real.
+
+Los JSON en `raw` ya contienen una selección y adaptación de campos; no son las respuestas HTTP íntegras. Esta limitación de conservación debe corregirse en la ingesta. Las condiciones de extracción, reutilización y redistribución siguen pendientes de revisión. No se han realizado las tareas 4.1 ni 4.2.
