@@ -1,0 +1,1275 @@
+{
+  "count": 30,
+  "results": [
+    {
+      "id": "L124",
+      "name": "Navidad",
+      "icon_url": "https://www.dia.es/category_images/L124/L124_icon.png",
+      "categories": [
+        {
+          "id": "L2225",
+          "name": "Entrantes y aperitivos"
+        },
+        {
+          "id": "L2222",
+          "name": "Ibéricos y quesos"
+        },
+        {
+          "id": "L2230",
+          "name": "Carnes, pescados y mariscos"
+        },
+        {
+          "id": "L2255",
+          "name": "Platos especiales"
+        },
+        {
+          "id": "L2355",
+          "name": "Caldos y cremas"
+        },
+        {
+          "id": "L2257",
+          "name": "Panettones, roscones y postres"
+        },
+        {
+          "id": "L2356",
+          "name": "Bombones, chocolates y trufas"
+        },
+        {
+          "id": "L2219",
+          "name": "Chocolatinas, galletas y barquillos"
+        },
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        },
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        },
+        {
+          "id": "L2256",
+          "name": "Frutos secos y deshidratados"
+        },
+        {
+          "id": "L2224",
+          "name": "Vinos, cavas y licores"
+        },
+        {
+          "id": "L2258",
+          "name": "Mesa y hogar"
+        }
+      ]
+    },
+    {
+      "id": "L128",
+      "name": "Novedades y recomendados",
+      "icon_url": "https://www.dia.es/category_images/L128/L128_icon.png",
+      "categories": [
+        {
+          "id": "L2302",
+          "name": "Novedades"
+        },
+        {
+          "id": "L2328",
+          "name": "Freidora de aire - Airfryer"
+        },
+        {
+          "id": "L2350",
+          "name": "Selección sin gluten"
+        },
+        {
+          "id": "L2351",
+          "name": "Nutrición deportiva"
+        },
+        {
+          "id": "L2303",
+          "name": "Mejor valorados"
+        }
+      ]
+    },
+    {
+      "id": "L105",
+      "name": "Frutas",
+      "icon_url": "https://www.dia.es/category_images/L105/L105_icon.png",
+      "categories": [
+        {
+          "id": "L2040",
+          "name": "Frutas de temporada"
+        },
+        {
+          "id": "L2033",
+          "name": "Plátanos y uvas"
+        },
+        {
+          "id": "L2032",
+          "name": "Manzanas y peras"
+        },
+        {
+          "id": "L2196",
+          "name": "Naranjas, mandarinas y limones"
+        },
+        {
+          "id": "L2267",
+          "name": "Melón y sandía"
+        },
+        {
+          "id": "L2039",
+          "name": "Frutas tropicales"
+        },
+        {
+          "id": "L2038",
+          "name": "Frutos rojos y del bosque"
+        },
+        {
+          "id": "L2268",
+          "name": "Frutas congeladas"
+        }
+      ]
+    },
+    {
+      "id": "L104",
+      "name": "Verduras",
+      "icon_url": "https://www.dia.es/category_images/L104/L104_icon.png",
+      "categories": [
+        {
+          "id": "L2027",
+          "name": "Lechugas y hojas verdes"
+        },
+        {
+          "id": "L2030",
+          "name": "Ensaladas preparadas"
+        },
+        {
+          "id": "L2023",
+          "name": "Tomates, pimientos y pepinos"
+        },
+        {
+          "id": "L2022",
+          "name": "Ajos, cebollas y puerros"
+        },
+        {
+          "id": "L2181",
+          "name": "Calabacín, calabaza y berenjena"
+        },
+        {
+          "id": "L2028",
+          "name": "Patatas y zanahorias"
+        },
+        {
+          "id": "L2024",
+          "name": "Brócoli, coliflor y judías verdes"
+        },
+        {
+          "id": "L2029",
+          "name": "Setas y champiñones"
+        },
+        {
+          "id": "L2031",
+          "name": "Hierbas aromáticas"
+        },
+        {
+          "id": "L2025",
+          "name": "Verduras congeladas"
+        },
+        {
+          "id": "L2026",
+          "name": "Conservas de verduras"
+        }
+      ]
+    },
+    {
+      "id": "L102",
+      "name": "Carnes",
+      "icon_url": "https://www.dia.es/category_images/L102/L102_icon.png",
+      "categories": [
+        {
+          "id": "L2202",
+          "name": "Pollo"
+        },
+        {
+          "id": "L2013",
+          "name": "Vacuno"
+        },
+        {
+          "id": "L2014",
+          "name": "Cerdo"
+        },
+        {
+          "id": "L2015",
+          "name": "Pavo y conejo"
+        },
+        {
+          "id": "L2017",
+          "name": "Hamburguesas"
+        },
+        {
+          "id": "L2265",
+          "name": "Empanados y elaborados"
+        },
+        {
+          "id": "L2266",
+          "name": "Arreglos y despieces"
+        }
+      ]
+    },
+    {
+      "id": "L103",
+      "name": "Pescados y mariscos",
+      "icon_url": "https://www.dia.es/category_images/L103/L103_icon.png",
+      "categories": [
+        {
+          "id": "L2019",
+          "name": "Fresco"
+        },
+        {
+          "id": "L2249",
+          "name": "Congelado"
+        },
+        {
+          "id": "L2251",
+          "name": "Rebozado"
+        },
+        {
+          "id": "L2253",
+          "name": "Marisco, gamba y calamar"
+        },
+        {
+          "id": "L2020",
+          "name": "Ahumado y salazón"
+        },
+        {
+          "id": "L2021",
+          "name": "Surimi y elaborados"
+        }
+      ]
+    },
+    {
+      "id": "L134",
+      "name": "Charcutería",
+      "icon_url": "https://www.dia.es/category_images/L134/L134_icon.png",
+      "categories": [
+        {
+          "id": "L2001",
+          "name": "Jamón cocido"
+        },
+        {
+          "id": "L2342",
+          "name": "Pavo y pollo"
+        },
+        {
+          "id": "L2004",
+          "name": "Jamón serrano"
+        },
+        {
+          "id": "L2005",
+          "name": "Lomo y chorizo"
+        },
+        {
+          "id": "L2343",
+          "name": "Fuet y salchichón"
+        },
+        {
+          "id": "L2259",
+          "name": "Chopped y mortadela"
+        },
+        {
+          "id": "L2206",
+          "name": "Salchichas"
+        },
+        {
+          "id": "L2344",
+          "name": "Bacon"
+        },
+        {
+          "id": "L2012",
+          "name": "Paté y sobrasada"
+        }
+      ]
+    },
+    {
+      "id": "L101",
+      "name": "Quesos",
+      "icon_url": "https://www.dia.es/category_images/L101/L101_icon.png",
+      "categories": [
+        {
+          "id": "L2007",
+          "name": "Curado"
+        },
+        {
+          "id": "L2345",
+          "name": "Semicurado"
+        },
+        {
+          "id": "L2346",
+          "name": "Tierno"
+        },
+        {
+          "id": "L2008",
+          "name": "Fresco"
+        },
+        {
+          "id": "L2011",
+          "name": "Especialidades"
+        },
+        {
+          "id": "L2009",
+          "name": "Azul y de cabra"
+        },
+        {
+          "id": "L2205",
+          "name": "En lonchas"
+        },
+        {
+          "id": "L2347",
+          "name": "Rallado"
+        },
+        {
+          "id": "L2010",
+          "name": "Untable y en porciones"
+        }
+      ]
+    },
+    {
+      "id": "L108",
+      "name": "Huevos, leche y mantequilla",
+      "icon_url": "https://www.dia.es/category_images/L108/L108_icon.png",
+      "categories": [
+        {
+          "id": "L2055",
+          "name": "Huevos"
+        },
+        {
+          "id": "L2051",
+          "name": "Leche"
+        },
+        {
+          "id": "L2261",
+          "name": "Leche sin lactosa y enriquecidas"
+        },
+        {
+          "id": "L2052",
+          "name": "Bebidas vegetales y horchatas"
+        },
+        {
+          "id": "L2053",
+          "name": "Batidos"
+        },
+        {
+          "id": "L2264",
+          "name": "Leche condensada y evaporada"
+        },
+        {
+          "id": "L2056",
+          "name": "Mantequilla y margarina"
+        },
+        {
+          "id": "L2054",
+          "name": "Nata"
+        }
+      ]
+    },
+    {
+      "id": "L112",
+      "name": "Panadería",
+      "icon_url": "https://www.dia.es/category_images/L112/L112_icon.png",
+      "categories": [
+        {
+          "id": "L2070",
+          "name": "Pan recién horneado"
+        },
+        {
+          "id": "L2069",
+          "name": "Pan de molde y especiales"
+        },
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        },
+        {
+          "id": "L2074",
+          "name": "Tortillas de trigo y pitas"
+        },
+        {
+          "id": "L2200",
+          "name": "Pan sin gluten"
+        },
+        {
+          "id": "L2072",
+          "name": "Pan rallado, tostado y picos"
+        },
+        {
+          "id": "L2304",
+          "name": "Horno"
+        },
+        {
+          "id": "L2076",
+          "name": "Masas y hojaldres"
+        },
+        {
+          "id": "L2366",
+          "name": "Harina y levadura"
+        }
+      ]
+    },
+    {
+      "id": "L113",
+      "name": "Yogures y postres",
+      "icon_url": "https://www.dia.es/category_images/L113/L113_icon.png",
+      "categories": [
+        {
+          "id": "L2079",
+          "name": "Naturales y desnatados"
+        },
+        {
+          "id": "L2081",
+          "name": "De sabores y frutas"
+        },
+        {
+          "id": "L2082",
+          "name": "Griegos"
+        },
+        {
+          "id": "L2248",
+          "name": "Líquidos"
+        },
+        {
+          "id": "L2078",
+          "name": "Bífidus"
+        },
+        {
+          "id": "L2085",
+          "name": "Kéfir y postres vegetales"
+        },
+        {
+          "id": "L2229",
+          "name": "Postres y batidos de proteínas"
+        },
+        {
+          "id": "L2083",
+          "name": "Postres infantiles"
+        },
+        {
+          "id": "L2087",
+          "name": "Postres tradicionales"
+        },
+        {
+          "id": "L2088",
+          "name": "Natillas, flan y arroz con leche"
+        },
+        {
+          "id": "L2089",
+          "name": "Gelatinas y cuajadas"
+        }
+      ]
+    },
+    {
+      "id": "L119",
+      "name": "Congelados y helados",
+      "icon_url": "https://www.dia.es/category_images/L119/L119_icon.png",
+      "categories": [
+        {
+          "id": "L2131",
+          "name": "Pizzas y masas"
+        },
+        {
+          "id": "L2135",
+          "name": "Croquetas y rebozados"
+        },
+        {
+          "id": "L2132",
+          "name": "Pescado y marisco"
+        },
+        {
+          "id": "L2210",
+          "name": "Verduras y patatas"
+        },
+        {
+          "id": "L2137",
+          "name": "Arroces y pasta"
+        },
+        {
+          "id": "L2130",
+          "name": "Helados y hielo"
+        },
+        {
+          "id": "L2136",
+          "name": "Roscones, tartas y churros"
+        }
+      ]
+    },
+    {
+      "id": "L106",
+      "name": "Arroz, pastas y legumbres",
+      "icon_url": "https://www.dia.es/category_images/L106/L106_icon.png",
+      "categories": [
+        {
+          "id": "L2042",
+          "name": "Arroz"
+        },
+        {
+          "id": "L2044",
+          "name": "Macarrones, espaguetis y pastas"
+        },
+        {
+          "id": "L2271",
+          "name": "Pastas rellenas y en salsa"
+        },
+        {
+          "id": "L2272",
+          "name": "Lasaña y canelones"
+        },
+        {
+          "id": "L2297",
+          "name": "Salsas para pasta"
+        },
+        {
+          "id": "L2270",
+          "name": "Fideos"
+        },
+        {
+          "id": "L2273",
+          "name": "Noodles"
+        },
+        {
+          "id": "L2274",
+          "name": "Pastas sin gluten"
+        },
+        {
+          "id": "L2191",
+          "name": "Garbanzos y alubias"
+        },
+        {
+          "id": "L2193",
+          "name": "Lentejas"
+        },
+        {
+          "id": "L2043",
+          "name": "Quinoa, couscous y soja"
+        }
+      ]
+    },
+    {
+      "id": "L107",
+      "name": "Aceites, salsas y especias",
+      "icon_url": "https://www.dia.es/category_images/L107/L107_icon.png",
+      "categories": [
+        {
+          "id": "L2046",
+          "name": "Aceites"
+        },
+        {
+          "id": "L2047",
+          "name": "Vinagres y aliños"
+        },
+        {
+          "id": "L2050",
+          "name": "Ketchup, mayonesa y mostaza"
+        },
+        {
+          "id": "L2296",
+          "name": "Salsas especiales y picantes"
+        },
+        {
+          "id": "L2208",
+          "name": "Salsas de tomate y pasta"
+        },
+        {
+          "id": "L2048",
+          "name": "Ajo, sal y pimienta"
+        },
+        {
+          "id": "L2294",
+          "name": "Especias y hierbas"
+        },
+        {
+          "id": "L2295",
+          "name": "Sazonadores"
+        }
+      ]
+    },
+    {
+      "id": "L114",
+      "name": "Conservas, caldos y cremas",
+      "icon_url": "https://www.dia.es/category_images/L114/L114_icon.png",
+      "categories": [
+        {
+          "id": "L2179",
+          "name": "Atún y bonito"
+        },
+        {
+          "id": "L2207",
+          "name": "Caballa y sardinas"
+        },
+        {
+          "id": "L2195",
+          "name": "Mejillones, berberechos y pescado"
+        },
+        {
+          "id": "L2093",
+          "name": "Caldos y sopas"
+        },
+        {
+          "id": "L2094",
+          "name": "Cremas y purés"
+        },
+        {
+          "id": "L2341",
+          "name": "Patés"
+        },
+        {
+          "id": "L2092",
+          "name": "Conservas de verdura"
+        },
+        {
+          "id": "L2298",
+          "name": "Conservas de fruta"
+        }
+      ]
+    },
+    {
+      "id": "L109",
+      "name": "Café, cacao e infusiones",
+      "icon_url": "https://www.dia.es/category_images/L109/L109_icon.png",
+      "categories": [
+        {
+          "id": "L2057",
+          "name": "Cápsulas compatibles Nespresso"
+        },
+        {
+          "id": "L2275",
+          "name": "Cápsulas compatibles Dolce Gusto"
+        },
+        {
+          "id": "L2276",
+          "name": "Cápsulas compatibles Tassimo"
+        },
+        {
+          "id": "L2277",
+          "name": "Café molido"
+        },
+        {
+          "id": "L2278",
+          "name": "Café soluble"
+        },
+        {
+          "id": "L2279",
+          "name": "Café en grano"
+        },
+        {
+          "id": "L2280",
+          "name": "Cafés fríos"
+        },
+        {
+          "id": "L2058",
+          "name": "Cacao y chocolate a la taza"
+        },
+        {
+          "id": "L2281",
+          "name": "Té"
+        },
+        {
+          "id": "L2059",
+          "name": "Infusiones"
+        }
+      ]
+    },
+    {
+      "id": "L132",
+      "name": "Bollería, repostería y azúcar",
+      "icon_url": "https://www.dia.es/category_images/L132/L132_icon.png",
+      "categories": [
+        {
+          "id": "L2317",
+          "name": "Bollería de horno dulce"
+        },
+        {
+          "id": "L2067",
+          "name": "Magdalenas y bollería clásica"
+        },
+        {
+          "id": "L2318",
+          "name": "Rosquillas y pastelitos"
+        },
+        {
+          "id": "L2319",
+          "name": "Tartas"
+        },
+        {
+          "id": "L2075",
+          "name": "Harinas y levaduras"
+        },
+        {
+          "id": "L2077",
+          "name": "Preparados para postres y decoración"
+        },
+        {
+          "id": "L2060",
+          "name": "Azúcar, miel y edulcorantes"
+        }
+      ]
+    },
+    {
+      "id": "L111",
+      "name": "Galletas, cereales y mermeladas",
+      "icon_url": "https://www.dia.es/category_images/L111/L111_icon.png",
+      "categories": [
+        {
+          "id": "L2320",
+          "name": "Galletas de chocolate y rellenas"
+        },
+        {
+          "id": "L2065",
+          "name": "Galletas clásicas y digestive"
+        },
+        {
+          "id": "L2066",
+          "name": "Galletas saladas y crackers"
+        },
+        {
+          "id": "L2068",
+          "name": "Cereales"
+        },
+        {
+          "id": "L2321",
+          "name": "Cereales integrales y muesli"
+        },
+        {
+          "id": "L2322",
+          "name": "Barritas de cereales y proteínas"
+        },
+        {
+          "id": "L2216",
+          "name": "Tortitas"
+        },
+        {
+          "id": "L2323",
+          "name": "Galletas, cereales y tortitas sin gluten"
+        },
+        {
+          "id": "L2062",
+          "name": "Mermeladas"
+        }
+      ]
+    },
+    {
+      "id": "L110",
+      "name": "Chocolates y golosinas",
+      "icon_url": "https://www.dia.es/category_images/L110/L110_icon.png",
+      "categories": [
+        {
+          "id": "L2324",
+          "name": "Chocolate con leche"
+        },
+        {
+          "id": "L2325",
+          "name": "Chocolate negro"
+        },
+        {
+          "id": "L2326",
+          "name": "Chocolate blanco"
+        },
+        {
+          "id": "L2063",
+          "name": "Chocolatinas y bombones"
+        },
+        {
+          "id": "L2228",
+          "name": "Cremas de cacao y de untar"
+        },
+        {
+          "id": "L2353",
+          "name": "Turrones y dulces de Navidad"
+        },
+        {
+          "id": "L2064",
+          "name": "Golosinas"
+        },
+        {
+          "id": "L2327",
+          "name": "Chicles y caramelos"
+        }
+      ]
+    },
+    {
+      "id": "L116",
+      "name": "Platos preparados y pizzas",
+      "icon_url": "https://www.dia.es/category_images/L116/L116_icon.png",
+      "categories": [
+        {
+          "id": "L2102",
+          "name": "Listos para comer"
+        },
+        {
+          "id": "L2105",
+          "name": "Tortillas y empanadas"
+        },
+        {
+          "id": "L2101",
+          "name": "Pizzas refrigeradas"
+        },
+        {
+          "id": "L2246",
+          "name": "Pizzas congeladas"
+        },
+        {
+          "id": "L2365",
+          "name": "Masas de pizzas"
+        },
+        {
+          "id": "L2104",
+          "name": "Sándwiches y hamburguesas"
+        },
+        {
+          "id": "L2247",
+          "name": "Comida tradicional"
+        },
+        {
+          "id": "L2103",
+          "name": "Comida mexicana"
+        },
+        {
+          "id": "L2299",
+          "name": "Comida asiática"
+        },
+        {
+          "id": "L2300",
+          "name": "Ensaladas y bowls"
+        },
+        {
+          "id": "L2106",
+          "name": "Gazpachos y salmorejos"
+        },
+        {
+          "id": "L2269",
+          "name": "Hummus y guacamoles"
+        }
+      ]
+    },
+    {
+      "id": "L115",
+      "name": "Aperitivos y frutos secos",
+      "icon_url": "https://www.dia.es/category_images/L115/L115_icon.png",
+      "categories": [
+        {
+          "id": "L2098",
+          "name": "Patatas fritas"
+        },
+        {
+          "id": "L2282",
+          "name": "Snacks salados"
+        },
+        {
+          "id": "L2285",
+          "name": "Snacks vegetales"
+        },
+        {
+          "id": "L2097",
+          "name": "Frutos secos"
+        },
+        {
+          "id": "L2283",
+          "name": "Mix de frutos secos"
+        },
+        {
+          "id": "L2041",
+          "name": "Frutas deshidratadas"
+        },
+        {
+          "id": "L2096",
+          "name": "Aceitunas"
+        },
+        {
+          "id": "L2284",
+          "name": "Encurtidos"
+        }
+      ]
+    },
+    {
+      "id": "L117",
+      "name": "Agua y refrescos",
+      "icon_url": "https://www.dia.es/category_images/L117/L117_icon.png",
+      "categories": [
+        {
+          "id": "L2107",
+          "name": "Agua"
+        },
+        {
+          "id": "L2108",
+          "name": "Cola"
+        },
+        {
+          "id": "L2212",
+          "name": "Naranja, limón y lima-limón"
+        },
+        {
+          "id": "L2112",
+          "name": "Tónica, gaseosa y bitter"
+        },
+        {
+          "id": "L2111",
+          "name": "Té frío"
+        },
+        {
+          "id": "L2192",
+          "name": "Refrescos sin gas"
+        },
+        {
+          "id": "L2114",
+          "name": "Bebidas isotónicas y deportivas"
+        },
+        {
+          "id": "L2217",
+          "name": "Bebidas energéticas"
+        },
+        {
+          "id": "L2110",
+          "name": "Kombucha y aguas vitaminadas"
+        },
+        {
+          "id": "L2286",
+          "name": "Packs de agua y refrescos"
+        }
+      ]
+    },
+    {
+      "id": "L127",
+      "name": "Zumos",
+      "icon_url": "https://www.dia.es/category_images/L127/L127_icon.png",
+      "categories": [
+        {
+          "id": "L2113",
+          "name": "Recién exprimido y fresco"
+        },
+        {
+          "id": "L2287",
+          "name": "Naranja"
+        },
+        {
+          "id": "L2312",
+          "name": "Limonadas"
+        },
+        {
+          "id": "L2288",
+          "name": "Melocotón y piña"
+        },
+        {
+          "id": "L2289",
+          "name": "Multifrutas y otros sabores"
+        },
+        {
+          "id": "L2290",
+          "name": "Fruta y leche"
+        },
+        {
+          "id": "L2292",
+          "name": "Packs de zumos"
+        }
+      ]
+    },
+    {
+      "id": "L118",
+      "name": "Cervezas, vinos y licores",
+      "icon_url": "https://www.dia.es/category_images/L118/L118_icon.png",
+      "categories": [
+        {
+          "id": "L2115",
+          "name": "Cervezas"
+        },
+        {
+          "id": "L2117",
+          "name": "Cervezas prémium y especiales"
+        },
+        {
+          "id": "L2182",
+          "name": "Cervezas con limón"
+        },
+        {
+          "id": "L2118",
+          "name": "Cervezas sin alcohol"
+        },
+        {
+          "id": "L2293",
+          "name": "Packs de cervezas"
+        },
+        {
+          "id": "L2119",
+          "name": "Tinto de verano y sangría"
+        },
+        {
+          "id": "L2120",
+          "name": "Vino tinto"
+        },
+        {
+          "id": "L2121",
+          "name": "Vino blanco"
+        },
+        {
+          "id": "L2124",
+          "name": "Vino rosado"
+        },
+        {
+          "id": "L2122",
+          "name": "Cavas y sidra"
+        },
+        {
+          "id": "L2125",
+          "name": "Ginebra, vodka y tequila"
+        },
+        {
+          "id": "L2128",
+          "name": "Ron y whisky"
+        },
+        {
+          "id": "L2127",
+          "name": "Vermouth y aperitivos"
+        },
+        {
+          "id": "L2129",
+          "name": "Cremas, licores y brandy"
+        }
+      ]
+    },
+    {
+      "id": "L122",
+      "name": "Limpieza y hogar",
+      "icon_url": "https://www.dia.es/category_images/L122/L122_icon.png",
+      "categories": [
+        {
+          "id": "L2170",
+          "name": "Detergentes"
+        },
+        {
+          "id": "L2306",
+          "name": "Suavizantes y cuidado de la ropa"
+        },
+        {
+          "id": "L2167",
+          "name": "Lavavajillas"
+        },
+        {
+          "id": "L2168",
+          "name": "Papel higiénico, cocina y servilletas"
+        },
+        {
+          "id": "L2160",
+          "name": "Bolsas de basura, escobas y fregonas"
+        },
+        {
+          "id": "L2166",
+          "name": "Limpieza cocina"
+        },
+        {
+          "id": "L2164",
+          "name": "Limpieza baño"
+        },
+        {
+          "id": "L2163",
+          "name": "Limpieza suelos, cristales y muebles"
+        },
+        {
+          "id": "L2161",
+          "name": "Lejía y desinfectantes"
+        },
+        {
+          "id": "L2159",
+          "name": "Estropajos, bayetas y guantes"
+        },
+        {
+          "id": "L2169",
+          "name": "Film, aluminio y conservación"
+        },
+        {
+          "id": "L2226",
+          "name": "Ambientadores, recambios y velas"
+        },
+        {
+          "id": "L2173",
+          "name": "Insecticidas"
+        },
+        {
+          "id": "L2209",
+          "name": "Pilas, menaje y bolsas"
+        }
+      ]
+    },
+    {
+      "id": "L129",
+      "name": "Higiene y cuidado del cuerpo",
+      "icon_url": "https://www.dia.es/category_images/L129/L129_icon.png",
+      "categories": [
+        {
+          "id": "L2211",
+          "name": "Gel de ducha y esponjas"
+        },
+        {
+          "id": "L2156",
+          "name": "Jabón de manos"
+        },
+        {
+          "id": "L2153",
+          "name": "Hidratación de cuerpo y manos"
+        },
+        {
+          "id": "L2151",
+          "name": "Higiene bucal"
+        },
+        {
+          "id": "L2154",
+          "name": "Desodorantes"
+        },
+        {
+          "id": "L2150",
+          "name": "Afeitado y cuidado para hombre"
+        },
+        {
+          "id": "L2188",
+          "name": "Depilación"
+        },
+        {
+          "id": "L2158",
+          "name": "Compresas e higiene íntima"
+        }
+      ]
+    },
+    {
+      "id": "L130",
+      "name": "Cabello y belleza",
+      "icon_url": "https://www.dia.es/category_images/L130/L130_icon.png",
+      "categories": [
+        {
+          "id": "L2144",
+          "name": "Champú"
+        },
+        {
+          "id": "L2145",
+          "name": "Acondicionadores y mascarillas"
+        },
+        {
+          "id": "L2146",
+          "name": "Espumas y fijadores"
+        },
+        {
+          "id": "L2147",
+          "name": "Tintes"
+        },
+        {
+          "id": "L2358",
+          "name": "Limpieza facial"
+        },
+        {
+          "id": "L2359",
+          "name": "Cremas y cuidado facial"
+        },
+        {
+          "id": "L2360",
+          "name": "Perfumes y colonias mujer"
+        },
+        {
+          "id": "L2361",
+          "name": "Perfumes y colonias hombre"
+        },
+        {
+          "id": "L2362",
+          "name": "Colonias infantiles y familiares"
+        }
+      ]
+    },
+    {
+      "id": "L131",
+      "name": "Salud y parafarmacia",
+      "icon_url": "https://www.dia.es/category_images/L131/L131_icon.png",
+      "categories": [
+        {
+          "id": "L2183",
+          "name": "Complementos nutricionales"
+        },
+        {
+          "id": "L2184",
+          "name": "Parafarmacia"
+        },
+        {
+          "id": "L2307",
+          "name": "Botiquín"
+        },
+        {
+          "id": "L2340",
+          "name": "Protector solar"
+        }
+      ]
+    },
+    {
+      "id": "L120",
+      "name": "Infantil",
+      "icon_url": "https://www.dia.es/category_images/L120/L120_icon.png",
+      "categories": [
+        {
+          "id": "L2142",
+          "name": "Pañales y toallitas"
+        },
+        {
+          "id": "L2143",
+          "name": "Higiene y cuidado"
+        },
+        {
+          "id": "L2138",
+          "name": "Leches infantiles"
+        },
+        {
+          "id": "L2141",
+          "name": "Purés y papillas"
+        },
+        {
+          "id": "L2139",
+          "name": "Yogures y postres"
+        },
+        {
+          "id": "L2140",
+          "name": "Pouches y snacks"
+        },
+        {
+          "id": "L2314",
+          "name": "Zumos y batidos"
+        },
+        {
+          "id": "L2315",
+          "name": "Galletas y bollería"
+        },
+        {
+          "id": "L2316",
+          "name": "Golosinas y chocolatinas"
+        }
+      ]
+    },
+    {
+      "id": "L123",
+      "name": "Mascotas",
+      "icon_url": "https://www.dia.es/category_images/L123/L123_icon.png",
+      "categories": [
+        {
+          "id": "L2308",
+          "name": "Gato comida húmeda"
+        },
+        {
+          "id": "L2175",
+          "name": "Gato comida seca"
+        },
+        {
+          "id": "L2309",
+          "name": "Gato snacks y cuidado"
+        },
+        {
+          "id": "L2310",
+          "name": "Perro comida húmeda"
+        },
+        {
+          "id": "L2174",
+          "name": "Perro comida seca"
+        },
+        {
+          "id": "L2311",
+          "name": "Perro snacks y cuidado"
+        }
+      ]
+    }
+  ]
+}

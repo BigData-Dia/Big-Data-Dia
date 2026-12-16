@@ -1,0 +1,146 @@
+{
+  "id": "L2073",
+  "name": "Pan para hamburguesas y perritos",
+  "products": [
+    {
+      "id": "313069",
+      "sku_id": "313069",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de hamburguesa maxi Gremlins El Molino de Dia 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/313069",
+      "thumbnail": "https://www.dia.es/product_images/313069/313069_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 0.85,
+      "price_per_unit": 2.83,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "297060",
+      "sku_id": "297060",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de hamburguesa brioche El Molino de Dia 300 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/297060",
+      "thumbnail": "https://www.dia.es/product_images/297060/297060_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 1.69,
+      "price_per_unit": 5.63,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.3,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307211",
+      "sku_id": "307211",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan hot dog El Molino de Dia 220 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/307211",
+      "thumbnail": "https://www.dia.es/product_images/307211/307211_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 0.79,
+      "price_per_unit": 3.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "310002",
+      "sku_id": "310002",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de hamburguesa brioche El Molino de Dia 150 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/310002",
+      "thumbnail": "https://www.dia.es/product_images/310002/310002_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 1,
+      "price_per_unit": 6.67,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307212",
+      "sku_id": "307212",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan hot dog rústico El Molino de Dia 220 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/307212",
+      "thumbnail": "https://www.dia.es/product_images/307212/307212_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 0.89,
+      "price_per_unit": 4.05,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "300803",
+      "sku_id": "300803",
+      "brand": "El Molino de Dia",
+      "display_name": "Pan de hamburguesa sin gluten El Molino de Dia 170 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/300803",
+      "thumbnail": "https://www.dia.es/product_images/300803/300803_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 1.88,
+      "price_per_unit": 11.06,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.17,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "307015",
+      "sku_id": "307015",
+      "brand": "St pierre",
+      "display_name": "Pan de hamburguesa brioche St pierre 250 g",
+      "share_url": "https://www.dia.es/panaderia/pan-para-hamburguesas-y-perritos/p/307015",
+      "thumbnail": "https://www.dia.es/product_images/307015/307015_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2073",
+          "name": "Pan para hamburguesas y perritos"
+        }
+      ],
+      "price": 2.99,
+      "price_per_unit": 11.96,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

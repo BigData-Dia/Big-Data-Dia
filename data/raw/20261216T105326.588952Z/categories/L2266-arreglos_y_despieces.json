@@ -1,0 +1,46 @@
+{
+  "id": "L2266",
+  "name": "Arreglos y despieces",
+  "products": [
+    {
+      "id": "186429",
+      "sku_id": "186429",
+      "brand": "Selección de Dia",
+      "display_name": "Arreglo para caldo Selección de Dia 1.15 Kg aprox.",
+      "share_url": "https://www.dia.es/carnes/arreglos-y-despieces/p/186429",
+      "thumbnail": "https://www.dia.es/product_images/186429/186429_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2266",
+          "name": "Arreglos y despieces"
+        }
+      ],
+      "price": 6.43,
+      "price_per_unit": 5.59,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 1.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "159422",
+      "sku_id": "159422",
+      "brand": "Vallina",
+      "display_name": "Compango asturiano Vallina 250 g",
+      "share_url": "https://www.dia.es/carnes/cerdo/p/159422",
+      "thumbnail": "https://www.dia.es/product_images/159422/159422_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2266",
+          "name": "Arreglos y despieces"
+        }
+      ],
+      "price": 2.69,
+      "price_per_unit": 10.76,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.25,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

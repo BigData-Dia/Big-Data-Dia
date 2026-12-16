@@ -6,6 +6,7 @@ Proyecto de recopilación y preparación del catálogo online de DIA. Documentac
 
 - [Recopilación y organización](docs/recopilacion.md).
 - [Diseño, diagnóstico, transformación y guardado: tareas 3.1–3.4](docs/preparacion.md).
+- [Modelo PostgreSQL y carga: tareas 4.1–4.2](docs/analisis.md).
 
 ## Estado comprobado
 
@@ -54,4 +55,16 @@ El objetivo inmediato es preparar productos y precios comparables con otros supe
 
 Fuente: catálogo online español de [DIA](https://www.dia.es/). No se ha confirmado un código postal o surtido local. `complete` se limita al alcance que controla el script; no acredita el catálogo nacional ni disponibilidad real.
 
-Los JSON en `raw` ya contienen una selección y adaptación de campos; no son las respuestas HTTP íntegras. Esta limitación de conservación debe corregirse en la ingesta. Las condiciones de extracción, reutilización y redistribución siguen pendientes de revisión. No se han realizado las tareas 4.1 ni 4.2.
+Los JSON en `raw` ya contienen una selección y adaptación de campos; no son las respuestas HTTP íntegras. Esta limitación de conservación debe corregirse en la ingesta. Las condiciones de extracción, reutilización y redistribución siguen pendientes de revisión. El usuario confirmó la creación del esquema 4.1. La exportación CSV 4.2 está preparada y comprobada; el usuario confirmó COMMIT en la carga local y aportó una prueba ROLLBACK satisfactoria. La segunda carga también terminó con COMMIT y los mismos recuentos, verificando el reemplazo sin duplicados del lote.
+
+## Exportación para la Tarea 4.2
+
+```powershell
+python scripts/5_preparar_carga.py 20261201T185146.054647Z
+```
+
+Genera los seis CSV en `data/processed/sql/dia/<captura>/` y el ZIP a su lado. Los excluidos del contrato común se conservan en `data/processed/revision_carga/dia/<captura>/`. Las instrucciones de carga y prueba ROLLBACK están en [Análisis](docs/analisis.md). No repetir la creación del esquema si ya se ejecutó correctamente.
+
+## Lote de entrega actualizado
+
+Captura del 16/12/2026: `20261216T105326.588952Z`, completa según sus metadatos (265/265 subcategorías). Preparados 5.612 productos; exportados 5.456 compatibles con el contrato común. El ZIP de entrega es `data/processed/sql/dia/DIA_2026-12-16.zip`. Las pruebas de carga local documentadas siguen correspondiendo al 01/12; el lote del 16/12 se ha diagnosticado, preparado y exportado sin cargarlo en PostgreSQL.

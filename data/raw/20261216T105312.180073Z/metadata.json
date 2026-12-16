@@ -1,0 +1,14 @@
+{
+  "source": "https://www.dia.es",
+  "started_at": "2026-12-16T10:53:12.180073+00:00",
+  "status": "failed",
+  "summary": {
+    "expected_subcategories": 0,
+    "successful_subcategories": 0
+  },
+  "requests": [],
+  "errors": [
+    "No se pudo establecer la sesión con DIA: HTTPSConnectionPool(host='www.dia.es', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.dia.es', port=443): Failed to establish a new connection: [WinError 10013] Intento de acceso a un socket no permitido por sus permisos de acceso\"))"
+  ],
+  "finished_at": "2026-12-16T10:53:13.232362+00:00"
+}

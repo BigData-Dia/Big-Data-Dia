@@ -1,0 +1,406 @@
+{
+  "id": "L2218",
+  "name": "Turrones",
+  "products": [
+    {
+      "id": "296017",
+      "sku_id": "296017",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón crujiente clásico Dia Dulce Noel 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/296017",
+      "thumbnail": "https://www.dia.es/product_images/296017/296017_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 1.19,
+      "price_per_unit": 8.5,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184614",
+      "sku_id": "184614",
+      "brand": "Suchard",
+      "display_name": "Turrón clásico Suchard 230 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/184614",
+      "thumbnail": "https://www.dia.es/product_images/184614/184614_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 21.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264736",
+      "sku_id": "264736",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de Jijona artesano Dia Dulce Noel 240 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/264736",
+      "thumbnail": "https://www.dia.es/product_images/264736/264736_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 18.71,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.24,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265841",
+      "sku_id": "265841",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de Jijona Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/265841",
+      "thumbnail": "https://www.dia.es/product_images/265841/265841_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295585",
+      "sku_id": "295585",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de crema de galleta belga Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/295585",
+      "thumbnail": "https://www.dia.es/product_images/295585/295585_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 12.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264740",
+      "sku_id": "264740",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón yema tostada Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/264740",
+      "thumbnail": "https://www.dia.es/product_images/264740/264740_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265840",
+      "sku_id": "265840",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de Alicante Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/265840",
+      "thumbnail": "https://www.dia.es/product_images/265840/265840_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265831",
+      "sku_id": "265831",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de praliné tres chocolates Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/265831",
+      "thumbnail": "https://www.dia.es/product_images/265831/265831_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 1.94,
+      "price_per_unit": 12.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265844",
+      "sku_id": "265844",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de coco Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/265844",
+      "thumbnail": "https://www.dia.es/product_images/265844/265844_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 0.99,
+      "price_per_unit": 6.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264742",
+      "sku_id": "264742",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de crema de cacahuete Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/264742",
+      "thumbnail": "https://www.dia.es/product_images/264742/264742_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 6.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "295580",
+      "sku_id": "295580",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de pistacho Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/295580",
+      "thumbnail": "https://www.dia.es/product_images/295580/295580_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 2.39,
+      "price_per_unit": 15.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264737",
+      "sku_id": "264737",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de Alicante artesano Dia Dulce Noel 220 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/264737",
+      "thumbnail": "https://www.dia.es/product_images/264737/264737_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 3.37,
+      "price_per_unit": 15.31,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.22,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311806",
+      "sku_id": "311806",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de praliné cremoso de croissant Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/311806",
+      "thumbnail": "https://www.dia.es/product_images/311806/311806_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 2.49,
+      "price_per_unit": 16.6,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "273482",
+      "sku_id": "273482",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón imperial de almendras sin azúcares añadidos Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/273482",
+      "thumbnail": "https://www.dia.es/product_images/273482/273482_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 2.89,
+      "price_per_unit": 19.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "264741",
+      "sku_id": "264741",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón imperial de cacahuete Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/264741",
+      "thumbnail": "https://www.dia.es/product_images/264741/264741_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 0.95,
+      "price_per_unit": 6.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "265845",
+      "sku_id": "265845",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de fruta Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/265845",
+      "thumbnail": "https://www.dia.es/product_images/265845/265845_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 1.49,
+      "price_per_unit": 9.95,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "311807",
+      "sku_id": "311807",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Turrón de praliné de arroz con leche Dia Dulce Noel 150 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/311807",
+      "thumbnail": "https://www.dia.es/product_images/311807/311807_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 3.29,
+      "price_per_unit": 21.93,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "303489",
+      "sku_id": "303489",
+      "brand": "Nestlé",
+      "display_name": "Turrón con Filipinos Nestlé Extrafino 232 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/303489",
+      "thumbnail": "https://www.dia.es/product_images/303489/303489_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 19.35,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.232,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "184618",
+      "sku_id": "184618",
+      "brand": "Suchard",
+      "display_name": "Turrón de chocolate blanco con oreo Suchard 230 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/184618",
+      "thumbnail": "https://www.dia.es/product_images/184618/184618_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 4.99,
+      "price_per_unit": 21.7,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.23,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313800",
+      "sku_id": "313800",
+      "brand": "Nestlé",
+      "display_name": "Turrón La Roja Nestlé 207 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/313800",
+      "thumbnail": "https://www.dia.es/product_images/313800/313800_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2218",
+          "name": "Turrones"
+        }
+      ],
+      "price": 4.49,
+      "price_per_unit": 21.69,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.207,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}

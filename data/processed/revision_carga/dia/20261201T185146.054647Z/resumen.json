@@ -1,0 +1,29 @@
+{
+  "captura": "20261201T185146.054647Z",
+  "fecha": "2026-12-01",
+  "productos_parquet": 5618,
+  "productos_excluidos": 154,
+  "procedencias_excluidas": 158,
+  "filas_csv": {
+    "productos": 5464,
+    "categorias": 264,
+    "productos_categorias": 7140,
+    "precios": 5464,
+    "archivos_origen": 265,
+    "procedencias": 7140
+  },
+  "ejemplos_precios": [
+    {
+      "producto_id": "312882",
+      "precio_centimos": 379,
+      "cantidad_contenido": 0.45,
+      "unidad_contenido": "KG"
+    },
+    {
+      "producto_id": "273737",
+      "precio_centimos": 199,
+      "cantidad_contenido": 0.15,
+      "unidad_contenido": "KG"
+    }
+  ]
+}

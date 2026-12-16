@@ -1,0 +1,126 @@
+{
+  "id": "L2221",
+  "name": "Polvorones y mantecados",
+  "products": [
+    {
+      "id": "125266",
+      "sku_id": "125266",
+      "brand": "Hojaldrina",
+      "display_name": "Hojaldrinas Mata 400 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/125266",
+      "thumbnail": "https://www.dia.es/product_images/125266/125266_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        }
+      ],
+      "price": 4.79,
+      "price_per_unit": 11.98,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.4,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "236265",
+      "sku_id": "236265",
+      "brand": "Dia Dulce Noel ",
+      "display_name": "Bandeja decorativa selección de Navidad Dia Dulce Noel 700 g ",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/236265",
+      "thumbnail": "https://www.dia.es/product_images/236265/236265_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        }
+      ],
+      "price": 6.49,
+      "price_per_unit": 9.27,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.7,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296366",
+      "sku_id": "296366",
+      "brand": "La flor de Antequera",
+      "display_name": "Cortadillo relleno de cabello de ángel La flor de Antequera 144 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/296366",
+      "thumbnail": "https://www.dia.es/product_images/296366/296366_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 12.43,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.144,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "296367",
+      "sku_id": "296367",
+      "brand": "La flor de Antequera",
+      "display_name": "Hojaldrada rellena de cacao La Flor de Antequera 140 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/296367",
+      "thumbnail": "https://www.dia.es/product_images/296367/296367_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        }
+      ],
+      "price": 1.79,
+      "price_per_unit": 12.79,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.14,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "136798",
+      "sku_id": "136798",
+      "brand": "La estepeña",
+      "display_name": "Surtido selección La Estepeña 580 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/136798",
+      "thumbnail": "https://www.dia.es/product_images/136798/136798_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        }
+      ],
+      "price": 7.9,
+      "price_per_unit": 13.62,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.58,
+      "unidad_contenido": "KILO"
+    },
+    {
+      "id": "313334",
+      "sku_id": "313334",
+      "brand": "El lobo",
+      "display_name": "Polvorones de galleta speculoos El Lobo 200 g",
+      "share_url": "https://www.dia.es/chocolates-y-golosinas/turrones-y-dulces-de-navidad/p/313334",
+      "thumbnail": "https://www.dia.es/product_images/313334/313334_ISO_0_ES.jpg",
+      "categories": [
+        {
+          "id": "L2221",
+          "name": "Polvorones y mantecados"
+        }
+      ],
+      "price": 3.99,
+      "price_per_unit": 22.17,
+      "measure_unit": "KILO",
+      "currency": "EUR",
+      "cantidad_contenido": 0.2,
+      "unidad_contenido": "KILO"
+    }
+  ]
+}
