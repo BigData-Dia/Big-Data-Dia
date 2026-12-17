@@ -169,3 +169,127 @@ El diagnóstico de la captura completa contabiliza 7.269 apariciones y 5.612 pro
 Para el contrato CSV se excluyeron 156 productos por unidad y 160 procedencias, conservados en revision_carga. El lote contiene 5.456 productos, 264 categorías, 7.109 relaciones, 5.456 precios, 265 archivos y 7.109 procedencias. Se verificaron las claves, las relaciones, la fecha 2026-12-16 y la integridad del ZIP.
 
 El ZIP de entrega se ha renombrado a `data/processed/sql/dia/DIA_2026-12-16.zip`; contiene los seis CSV en su raíz. Regenerar la exportación crea el nombre automático basado en la captura y no renombra el ZIP de entrega. Esta captura está preparada para compartir; no se ha cargado en PostgreSQL durante esta ejecución. Las evidencias de carga y ROLLBACK anteriores corresponden al lote del 01/12.
+
+## 4. Análisis inicial de los datos mediante SQL (Tarea 4.3)
+
+### 4.1. Objetivo y alcance
+
+Una vez cargados los datos en PostgreSQL, se realizan consultas SQL para explorar el catálogo de DIA, resumir sus características y comparar los precios registrados en dos capturas.
+
+Se utilizan las observaciones correspondientes al **01/12/2026** y al **16/12/2026**. La primera captura contiene 5.464 productos y la segunda 5.456.
+
+Las consultas se guardan en `sql/consultas.sql`. El análisis se organiza en cinco preguntas:
+
+1. ¿Cuántos productos tenemos registrados por unidad de contenido?
+2. ¿Cuáles son los productos más caros y más baratos?
+3. ¿Qué categorías tienen más productos asociados?
+4. ¿Cuál es el precio medio por kg y por litro?
+5. ¿Cómo han evolucionado los precios entre las dos fechas?
+
+### 4.2. Distribución de productos por unidad de contenido
+
+Se cuentan los productos agrupados por unidad de contenido (KG, L y UD). También se comprueba cuántos tienen informada la cantidad de contenido.
+
+Resultados:
+
+| Unidad | Productos (01/12) | Productos (16/12) |
+|---|---:|---:|
+| KG | 3.312 | 3.316 |
+| L | 1.669 | 1.665 |
+| UD | 483 | 475 |
+| **Total** | **5.464** | **5.456** |
+
+En la consulta de la primera captura, todos los productos tienen informada la cantidad de contenido: 3.312 productos en KG, 1.669 en L y 483 en UD. No se encontraron cantidades nulas.
+
+Entre las dos fechas se observa un ligero aumento de cuatro productos en KG y una disminución de cuatro productos en L y ocho en UD. El número total de productos registrados disminuye en ocho.
+
+### 4.3. Productos más caros y más baratos
+
+Se consultan los diez productos con mayor y menor precio de presentación en la captura del 01/12/2026.
+
+El precio corresponde al producto o pack completo, no al precio por kilogramo o litro.
+
+Entre los productos más caros aparecen, por ejemplo, un jamón serrano reserva de aproximadamente 7 kg, con un precio de 69 €, y varias bebidas y productos de alimentación con precios superiores a 20 €.
+
+Entre los productos más baratos aparecen pequeñas piezas de bollería, productos de panadería y botellas de agua, con precios desde 0,15 €.
+
+Esta consulta permite conocer los extremos del catálogo, aunque los precios de presentaciones diferentes no son directamente comparables por su tamaño o contenido.
+
+### 4.4. Categorías con más productos asociados
+
+Se relacionan las tablas `categorias` y `productos_categorias` para contar cuántos productos están asociados a cada categoría.
+
+Se utiliza `COUNT(DISTINCT producto_id)` para evitar contar varias veces un mismo producto dentro de una categoría.
+
+En la captura del 01/12/2026, las categorías con mayor número de productos son:
+
+| Categoría | Número de productos |
+|---|---:|
+| Chocolatinas y bombones | 114 |
+| Vino tinto | 100 |
+| Golosinas | 99 |
+| Conservas de verdura | 86 |
+| Galletas de chocolate y rellenas | 84 |
+| Conservas de verduras | 80 |
+| Snacks salados | 75 |
+| Magdalenas y bollería clásica | 74 |
+
+Se observa una presencia destacada de productos de confitería, bebidas y alimentación envasada.
+
+Las categorías proceden de la clasificación original de DIA. Por tanto, nombres similares, como «Conservas de verdura» y «Conservas de verduras», se mantienen como categorías independientes.
+
+### 4.5. Precio medio por kilogramo y por litro
+
+Se calcula el precio por unidad de medida utilizando el precio de la presentación y su cantidad de contenido. Se excluyen las unidades UD y los productos sin cantidad conocida, y se analizan KG y L por separado.
+
+Resultados de la captura del 01/12/2026:
+
+| Unidad | Productos | Precio medio | Precio mínimo | Precio máximo |
+|---|---:|---:|---:|---:|
+| KG | 3.312 | 16,03 €/kg | 0,32 €/kg | 6.875,00 €/kg |
+| L | 1.669 | 12,53 €/L | 0,14 €/L | 419,00 €/L |
+
+Los resultados muestran diferencias importantes entre productos y unidades de medida.
+
+Los valores máximos pueden estar condicionados por productos que se comercializan en cantidades muy pequeñas. Por ejemplo, el azafrán en hebras de 0,4 g presenta un precio calculado de 6.875 €/kg, aunque su presentación cuesta 2,75 €.
+
+Por tanto, el precio por kilogramo o litro permite comparar presentaciones de distinto tamaño, pero los valores extremos deben interpretarse teniendo en cuenta el tipo de producto y su cantidad.
+
+### 4.6. Evolución de precios entre las dos fechas
+
+Se comparan los precios de los productos presentes en ambas capturas, relacionando los registros mediante `supermercado` y `producto_id`.
+
+Para cada producto se calcula:
+
+- Precio anterior: correspondiente al 01/12/2026.
+- Precio actual: correspondiente al 16/12/2026.
+- Diferencia en euros entre ambos precios.
+- Variación porcentual respecto al precio anterior.
+- Evolución: subida, bajada o sin cambios.
+
+La comparación se realiza sobre el precio de la presentación completa. También se muestran las cantidades de contenido de ambas fechas para poder detectar posibles cambios en el tamaño de las presentaciones.
+
+En los primeros resultados obtenidos aparecen numerosos productos con subidas de precio. Algunos ejemplos muestran incrementos superiores al 30 % y, en determinados casos, superiores al 50 %.
+
+Estos resultados deben interpretarse con precaución: una variación del precio de la presentación no implica necesariamente que haya cambiado el precio por kilogramo o litro. Si la cantidad de contenido también cambia, es necesario tenerlo en cuenta.
+
+La consulta excluye los productos cuyo precio no ha variado, por lo que permite centrarse en las subidas y bajadas. No se establece todavía un balance global de productos con cada tipo de evolución.
+
+### 4.7. Consideraciones y limitaciones del análisis
+
+- La comparación temporal se limita a dos capturas separadas por quince días. No permite establecer una tendencia general ni explicar las causas de los cambios.
+- Solo pueden compararse directamente los productos que aparecen en ambas fechas y mantienen el mismo identificador.
+- El precio analizado corresponde a la presentación completa, salvo cuando se calcula expresamente el precio por kg o litro.
+- Los cambios en la cantidad de contenido pueden afectar a la interpretación de las variaciones de precio.
+- Las categorías se mantienen según la clasificación original de DIA, sin unificar nombres similares.
+- Los resultados describen los datos recogidos en las capturas y no deben interpretarse como una evolución permanente de los precios del supermercado.
+
+### 4.8. Conclusión
+
+Las consultas SQL permiten explorar la estructura del catálogo, conocer la distribución de productos por unidad de contenido, identificar las categorías con mayor presencia y analizar los precios de las presentaciones y sus equivalencias por kilogramo o litro.
+
+La comparación entre las capturas del 01/12/2026 y del 16/12/2026 añade una dimensión temporal al análisis y permite detectar variaciones de precio en los productos presentes en ambas fechas.
+
+Con este apartado se completa el análisis inicial mediante SQL, aplicando consultas de selección, filtrado, ordenación, agregación, agrupación y combinación de tablas.
+
+Las consultas utilizadas se encuentran documentadas en `sql/consultas.sql`.
