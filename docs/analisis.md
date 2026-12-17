@@ -293,3 +293,125 @@ La comparación entre las capturas del 01/12/2026 y del 16/12/2026 añade una di
 Con este apartado se completa el análisis inicial mediante SQL, aplicando consultas de selección, filtrado, ordenación, agregación, agrupación y combinación de tablas.
 
 Las consultas utilizadas se encuentran documentadas en `sql/consultas.sql`.
+
+# 5. Interpretación de resultados (Tarea 4.4)
+
+## 5.1. Indicador seleccionado
+
+Para interpretar los resultados del análisis SQL, hemos seleccionado la evolución de los precios entre las dos capturas disponibles de DIA.
+
+La medida elegida es el porcentaje de productos cuyo precio ha aumentado entre el 1 y el 16 de diciembre de 2026.
+
+Se trata de una **métrica**, ya que describe el comportamiento de los precios observados. No se considera un KPI porque no se ha establecido un objetivo de negocio ni una referencia justificada para evaluar su cumplimiento.
+
+### Definición del indicador
+
+| Elemento | Definición |
+|---|---|
+| Pregunta | ¿Qué porcentaje de productos ha aumentado su precio entre las dos capturas disponibles? |
+| Población | Productos de DIA presentes en ambas capturas y con la misma cantidad y unidad de contenido. |
+| Periodo observado | Del 1 al 16 de diciembre de 2026. |
+| Cálculo | Productos con subida divididos entre productos comparables, multiplicado por 100. |
+| Unidad | Porcentaje (%). |
+| Exclusiones | Productos que solo aparecen en una captura, precios ausentes y productos cuya cantidad o unidad de contenido ha cambiado. |
+| Datos insuficientes | Si no existen productos comparables con precios conocidos en ambas fechas, no se puede calcular el indicador. |
+
+La fórmula utilizada es:
+
+**Porcentaje de subidas = (Productos con subida / Productos comparables) × 100**
+
+Los productos se clasifican en tres grupos:
+- Subida: el precio del 16 de diciembre es superior al del 1 de diciembre.
+- Bajada: el precio del 16 de diciembre es inferior al del 1 de diciembre.
+- Sin cambios: ambos precios son iguales.
+
+## 5.2. Consulta y procedimiento
+
+El cálculo se ha guardado como una vista SQL en `sql/indicadores.sql`, denominada `supermercados.indicadores_precios`.
+
+La consulta relaciona la tabla `supermercados.precios` consigo misma mediante un JOIN, utilizando el identificador del producto y el supermercado.
+
+Se comparan las observaciones correspondientes a las fechas 01/12/2026 y 16/12/2026. También se comprueba que la cantidad y la unidad de contenido sean iguales en ambas observaciones, para evitar comparar presentaciones diferentes.
+
+La vista calcula:
+- Número de productos comparables.
+- Número de productos con subida, bajada y sin cambios.
+- Porcentaje correspondiente a cada grupo.
+
+Para reproducir el resultado, desde la raíz del proyecto se ejecuta:
+
+```powershell
+psql -U postgres -p 5432 -d bigdata_dia -f sql/indicadores.sql
+```
+
+Después, dentro de `psql`, se consulta la vista:
+
+```sql
+SELECT *
+FROM supermercados.indicadores_precios;
+```
+
+La vista utiliza los datos almacenados en PostgreSQL y permite volver a obtener el indicador sin escribir nuevamente la consulta.
+
+## 5.3. Resultados obtenidos
+
+La comparación entre ambas fechas ha proporcionado los siguientes resultados:
+
+| Indicador | Número de productos | Porcentaje |
+|---|---:|---:|
+| Productos comparables | 5.285 | 100 % |
+| Productos con subida | 327 | 6,19 % |
+| Productos con bajada | 356 | 6,74 % |
+| Productos sin cambios | 4.602 | 87,08 % |
+
+Los porcentajes pueden sumar 100,01 % debido al redondeo a dos decimales.
+
+## 5.4. Validación del resultado
+
+Se ha comprobado el resultado mediante cálculos independientes.
+
+En primer lugar, verificamos que la suma de las tres categorías coincide con el total de productos comparables:
+
+327 + 356 + 4.602 = 5.285
+
+A continuación, comprobamos los porcentajes:
+
+- Subidas: (327 / 5.285) × 100 = 6,19 %.
+- Bajadas: (356 / 5.285) × 100 = 6,74 %.
+- Sin cambios: (4.602 / 5.285) × 100 = 87,08 %.
+
+Los cálculos manuales coinciden con los resultados obtenidos mediante SQL.
+
+## 5.5. Interpretación y limitaciones
+
+Los resultados muestran que el 87,08 % de los productos comparables mantuvo el mismo precio entre las dos capturas. Un 6,19 % experimentó una subida y un 6,74 % registró una bajada.
+
+Por tanto, durante el periodo analizado hubo 29 productos más con bajadas que con subidas.
+
+Esta medida describe la proporción de productos que han cambiado de precio, pero no permite conocer el impacto económico global de esos cambios. Todos los productos tienen el mismo peso en el recuento, independientemente de su precio o de la magnitud de su variación.
+
+También debemos tener en cuenta las siguientes limitaciones:
+
+- Solo se incluyen productos presentes en ambas capturas.
+- Se exige que mantengan la misma cantidad y unidad de contenido.
+- Únicamente se dispone de dos observaciones, por lo que no conocemos la evolución diaria de los precios.
+- El indicador no tiene en cuenta la importancia de cada producto en una cesta de compra.
+- Los datos no permiten determinar las causas de las variaciones observadas.
+
+Por tanto, no podemos afirmar que el coste general de la compra haya disminuido ni que exista una tendencia sostenida de bajada de precios.
+
+## 5.6. Conservación del resultado
+
+La consulta SQL se conserva en `sql/indicadores.sql` y el resultado se exporta a `reports/indicadores_precios.csv`.
+
+La exportación se realiza desde `psql` mediante:
+
+```sql
+\copy (SELECT * FROM supermercados.indicadores_precios) TO 'reports/indicadores_precios.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+```
+
+La vista SQL permite recalcular el indicador utilizando los datos actuales de la base de datos, mientras que el CSV conserva el resultado obtenido en el momento de la exportación.
+
+La carga de las dos capturas se realizó previamente mediante el procedimiento de la Tarea 4.2, que permite repetir la carga sin introducir duplicados.
+
+Con este procedimiento se conserva tanto el cálculo como su resultado, y es posible reproducir el análisis a partir de los datos almacenados en PostgreSQL.
